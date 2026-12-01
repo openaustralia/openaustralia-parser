@@ -1,0 +1,59 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "bundler/setup"
+
+$LOAD_PATH.unshift "#{File.dirname(__FILE__)}/lib"
+require "date"
+require "optparse"
+
+require_relative "lib/configuration"
+require_relative "lib/nsw_hansard_fetcher"
+
+# Saves NSW Parliament Hansard from the Parliament's API into <xml_path>/orig. It only fetches: nothing is parsed or
+# loaded, and nothing is written to the database.
+class FetchNsw
+  def initialize(args)
+    @args = args
+  end
+
+  def parse_date(text)
+    case text
+    when "today" then Date.today
+    when "yesterday" then Date.today - 1
+    else Date.parse(text)
+    end
+  end
+
+  def run
+    options = { delay: 0.5 }
+
+    OptionParser.new do |opts|
+      opts.banner = <<~USAGE
+        Usage: fetch-nsw.rb [options] <from-date> [<to-date>]
+            formatting of date:
+              year-month-day or today or yesterday
+      USAGE
+      opts.on("--output-dir=PATH", "Save into PATH/orig instead of conf.xml_path/orig") do |path|
+        options[:output_dir] = path
+      end
+      opts.on("--delay=SECONDS", Float, "Wait this long before each request (default 0.5)") do |seconds|
+        options[:delay] = seconds
+      end
+    end.parse!(@args)
+
+    unless [1, 2].include?(@args.size)
+      puts "Need to supply one or two dates"
+      exit 1
+    end
+
+    from_date = parse_date(@args[0])
+    to_date = @args.size == 1 ? from_date : parse_date(@args[1])
+    output_dir = options[:output_dir] || Configuration.new.xml_path
+
+    result = NswHansardFetcher.new(output_dir: output_dir, delay: options[:delay]).fetch(from_date, to_date)
+    puts "Fetched #{result[:fetched]} chamber days into #{output_dir}/orig, #{result[:skipped]} were already saved"
+  end
+end
+
+Configuration.report_errors { FetchNsw.new(ARGV).run } if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
