@@ -16,6 +16,8 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/senators.csv` | period of service (stint) in the Senate | `d.m.yyyy` |
 | `data/ministers.csv` | person-portfolio period in the ministry | `dd/mm/yyyy` |
 | `data/shadow-ministers.csv` | person-portfolio period in the shadow ministry | `dd/mm/yyyy` |
+| `data/nsw/people.csv` | NSW member | |
+| `data/nsw/members.csv` | period of service in a NSW chamber | `d.m.yyyy` |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
 (`13/05/2025`). Always use 4-digit years: the date parser accepts `14.2.18` silently and produces the year 18
@@ -73,6 +75,32 @@ Columns: `Name, From, To, Position`.
 - A blank **To** date means they still hold the position.
 - Row order doesn't matter to the parser. Convention: keep a person's rows together — add new rows adjacent to
   their existing block; there is no global ordering.
+
+### data/nsw/people.csv and data/nsw/members.csv
+
+New South Wales members, kept apart from the federal files. NSW Hansard prints the Parliament's own member id with
+every speech, so these files link that id to a person and need no name matching. `parse-members.rb` does not read
+them. twfy will load them with its own `php artisan` command.
+
+`data/nsw/people.csv` has one row per person. Columns: `nsw id, title, first name, last name`.
+
+- **nsw id** - the number in `data-value` on the speaker's name in the saved Hansard (`MemberSpeech-H`). It never
+  changes, so it is the key. twfy derives the person's id from it (3,000,000 plus the id), so there is no id of our
+  own to allocate.
+- **title, first name, last name** - as Hansard prints them, with the case fixed (`The Hon`, `Mr`, `Ms`, `Dr`). Split
+  the name by hand where the last name has several words, such as `Di Pasqua`.
+
+`data/nsw/members.csv` has one row per period in a chamber. Columns: `nsw id, chamber, electorate, party, date of
+election, type of election, date ceased to be a member, reason`.
+
+- **chamber** - `Legislative Assembly` or `Legislative Council`. Someone who has sat in both has a row for each.
+- **electorate** - blank for the Council.
+- The other columns are blank until someone fills them in. The Hansard gives neither party nor dates, so none of them
+  was guessed. Use the federal conventions for dates (`d.m.yyyy`), types and reasons.
+
+The first rows came from the speakers in the Hansard saved so far, so a member who has not spoken yet is missing.
+Two ids, 23 (the Speaker) and 133 (the President), only ever appear labelled by office, so their names are blank.
+Link someone to their federal record later with a column here, not by adding them to the federal files.
 
 ## Workflows
 
