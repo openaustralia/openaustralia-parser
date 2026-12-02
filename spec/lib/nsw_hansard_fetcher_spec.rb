@@ -245,6 +245,16 @@ RSpec.describe NswHansardFetcher do
       end
     end
 
+    context "when the connection fails once" do
+      [Errno::ETIMEDOUT, OpenSSL::SSL::SSLError].each do |error|
+        it "tries again after #{error}" do
+          stub_request(:get, "#{base}/daily/fragment/HANSARD-1-11").to_raise(error).then.to_return(body: "<hansard>second try</hansard>")
+          fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+          expect(File.read(File.join(assembly_day, "fragments", "HANSARD-1-11.xml"))).to eq("<hansard>second try</hansard>")
+        end
+      end
+    end
+
     context "when the API says a document is unknown" do
       before { stub_request(:get, "#{base}/daily/fragment/HANSARD-1-12").to_return(status: 400) }
 

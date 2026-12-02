@@ -5,6 +5,7 @@ require "json"
 require "logger"
 require "net/http"
 require "nokogiri"
+require "openssl"
 require "uri"
 
 # Fetches NSW Parliament Hansard from the Parliament's public API and saves every response untouched under
@@ -33,6 +34,11 @@ class NswHansardFetcher
   }.freeze
 
   RETRIES = 4
+
+  # Trouble with the connection, which a later try can get past.
+  NETWORK_ERRORS = [
+    Net::OpenTimeout, Net::ReadTimeout, SocketError, Errno::ECONNRESET, Errno::ETIMEDOUT, OpenSSL::SSL::SSLError, IOError
+  ].freeze
 
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
@@ -183,7 +189,7 @@ class NswHansardFetcher
       raise Error, "#{uri} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
 
       response.body
-    rescue Net::OpenTimeout, Net::ReadTimeout, SocketError, Errno::ECONNRESET, IOError, Error => e
+    rescue *NETWORK_ERRORS, Error => e
       attempts += 1
       close_connection
       raise if attempts > RETRIES || (e.is_a?(Error) && !retryable?(e))
