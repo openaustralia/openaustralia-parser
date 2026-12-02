@@ -92,8 +92,12 @@ naming the file and line.
 - **title, first name, last name** - as Hansard prints them, with the case fixed (`The Hon`, `Mr`, `Ms`, `Dr`). Split
   the name by hand where the last name has several words, such as `Di Pasqua`.
 
-`data/nsw/members.csv` has one row per period in a chamber. Columns: `nsw id, chamber, electorate, party, date of
+`data/nsw/members.csv` has one row per period in a chamber. Columns: `nsw id, name, chamber, electorate, party, date of
 election, type of election, date ceased to be a member, reason`.
+
+- **name** - the person's first and last name, written beside the id so the file can be read and checked by eye. The
+  id is what links the row to the person. The load stops, naming the line, if the name is not the one `people.csv` has
+  for that id, which catches a mistyped id. Leave it blank only for someone `people.csv` has no name for.
 
 - **chamber** - `Legislative Assembly` or `Legislative Council`. Someone who has sat in both has a row for each.
 - **electorate** - blank for the Council.
