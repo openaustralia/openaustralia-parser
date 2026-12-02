@@ -80,7 +80,9 @@ Columns: `Name, From, To, Position`.
 
 New South Wales members, kept apart from the federal files. NSW Hansard prints the Parliament's own member id with
 every speech, so these files link that id to a person and need no name matching. `parse-members.rb` does not read
-them. twfy will load them with its own `php artisan` command.
+them. Load them into twfy's database with `php artisan hansard:load-nsw-members ../openaustralia-parser/data/nsw`, run in
+the twfy folder, and run it again after any edit. It checks both files first and saves nothing if a line is wrong,
+naming the file and line.
 
 `data/nsw/people.csv` has one row per person. Columns: `nsw id, title, first name, last name`.
 
@@ -95,11 +97,18 @@ election, type of election, date ceased to be a member, reason`.
 
 - **chamber** - `Legislative Assembly` or `Legislative Council`. Someone who has sat in both has a row for each.
 - **electorate** - blank for the Council.
+- **One row per person in each chamber.** A member's database id comes from their NSW id and the chamber, so a person
+  who left and came back to the same chamber can't have two rows yet.
 - The other columns are blank until someone fills them in. The Hansard gives neither party nor dates, so none of them
-  was guessed. Use the federal conventions for dates (`d.m.yyyy`), types and reasons.
+  was guessed. Dates are written `d.m.yyyy`. The type of election and the reason use the values in twfy's `member`
+  table (`by_election`, `resigned`, `died`, ...). Unlike the federal files, a blank type of election means unknown, not
+  a general election, and a blank end date means still in the chamber.
+- A speech read out in the other chamber is printed under the original member's id, so a person's row is for the
+  chamber they sit in, not wherever they were seen speaking.
 
 The first rows came from the speakers in the Hansard saved so far, so a member who has not spoken yet is missing.
-Two ids, 23 (the Speaker) and 133 (the President), only ever appear labelled by office, so their names are blank.
+Two ids, 23 (the Speaker) and 133 (the President), only ever appear labelled by office, so their names are blank. A
+person with no last name is not loaded, and the command says who was left out.
 Link someone to their federal record later with a column here, not by adding them to the federal files.
 
 ## Workflows
