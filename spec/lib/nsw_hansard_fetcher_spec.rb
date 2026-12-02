@@ -37,6 +37,30 @@ RSpec.describe NswHansardFetcher do
     File.join(output_dir, "orig", "nsw_legislative_council_debates", "2026-03-05")
   end
 
+  def staging_day
+    File.join(output_dir, "orig", "nsw_legislative_assembly_debates", ".2026-03-05.partial")
+  end
+
+  def assembly_entry(uncorrected: true)
+    { "date" => "2026-03-05", "style" => "", "tooltip" => "", "Chamber" => "Legislative Assembly",
+      "PdfDocId" => "HANSARD-1-20", "TocDocId" => "HANSARD-1-10", "Uncorrected" => uncorrected }
+  end
+
+  def save_staging(uncorrected:, fragment: "<hansard>saved earlier</hansard>")
+    FileUtils.mkdir_p(File.join(staging_day, "fragments"))
+    File.write(File.join(staging_day, "listing.json"), JSON.generate(assembly_entry(uncorrected: uncorrected)))
+    File.write(File.join(staging_day, "fragments", "HANSARD-1-11.xml"), fragment)
+  end
+
+  def fetch_day
+    fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+  end
+
+  def correct_the_draft
+    listing[0]["Events"][0]["Uncorrected"] = false
+    stub_request(:get, "#{base}/year/2026").to_return(body: JSON.generate(listing))
+  end
+
   def toc(*ids)
     topics = ids.map { |id| %(<topic uid="#{id}" ref="1"><topicinfo><text>A fictional bill</text></topicinfo></topic>) }
     %(<hansard.toc sid="HANSARD-1-09"><proceeding>#{topics.join}</proceeding></hansard.toc>)
@@ -86,6 +110,14 @@ RSpec.describe NswHansardFetcher do
       it "leaves no temporary files behind" do
         expect(Dir.glob(File.join(output_dir, "**", "*.tmp"))).to be_empty
       end
+
+      it "leaves no staging folder behind" do
+        expect(Dir.glob(File.join(output_dir, "orig", "*", ".*.partial*"))).to be_empty
+      end
+
+      it "leaves no listing marker in the finished day" do
+        expect(File).not_to exist(File.join(assembly_day, "listing.json"))
+      end
     end
 
     context "when the same range is fetched again" do
@@ -120,11 +152,10 @@ RSpec.describe NswHansardFetcher do
       end
     end
 
-    context "when an earlier run stopped part way through a day" do
+    context "when an earlier run stopped part way through the same listing" do
       before do
-        FileUtils.mkdir_p(File.join(assembly_day, "fragments"))
-        File.write(File.join(assembly_day, "fragments", "HANSARD-1-11.xml"), "<hansard>saved earlier</hansard>")
-        fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+        save_staging(uncorrected: true)
+        fetch_day
       end
 
       it "keeps the fragments it already has" do
@@ -133,6 +164,68 @@ RSpec.describe NswHansardFetcher do
 
       it "fetches the missing ones" do
         expect(File).to exist(File.join(assembly_day, "fragments", "HANSARD-1-12.xml"))
+      end
+
+      it "leaves no staging folder behind" do
+        expect(Dir.exist?(staging_day)).to be(false)
+      end
+    end
+
+    context "when an earlier run was for a draft that has since been corrected" do
+      before do
+        save_staging(uncorrected: true)
+        correct_the_draft
+        fetch_day
+      end
+
+      it "does not keep the draft's fragments" do
+        expect(File.read(File.join(assembly_day, "fragments", "HANSARD-1-11.xml"))).to eq("<hansard>HANSARD-1-11</hansard>")
+      end
+    end
+
+    context "when the earlier run left a day folder with no listing entry" do
+      before do
+        FileUtils.mkdir_p(File.join(assembly_day, "fragments"))
+        File.write(File.join(assembly_day, "fragments", "HANSARD-1-99.xml"), "<hansard>left by an old run</hansard>")
+        fetch_day
+      end
+
+      it "replaces the folder" do
+        expect(Dir.children(File.join(assembly_day, "fragments")).sort).to eq(["HANSARD-1-11.xml", "HANSARD-1-12.xml"])
+      end
+    end
+
+    context "when a correction removes a topic" do
+      before do
+        fetch_day
+        correct_the_draft
+        stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-10").to_return(body: toc("HANSARD-1-11"))
+        fetch_day
+      end
+
+      it "removes its fragment" do
+        expect(Dir.children(File.join(assembly_day, "fragments"))).to eq(["HANSARD-1-11.xml"])
+      end
+    end
+
+    context "when fetching a correction fails" do
+      before do
+        fetch_day
+        correct_the_draft
+        stub_request(:get, "#{base}/daily/fragment/HANSARD-1-12").to_return(status: 400)
+        begin
+          fetch_day
+        rescue described_class::Error
+          nil
+        end
+      end
+
+      it "keeps the day it already had" do
+        expect(JSON.parse(File.read(File.join(assembly_day, "event.json")))).to include("Uncorrected" => true)
+      end
+
+      it "keeps its fragments" do
+        expect(File.read(File.join(assembly_day, "fragments", "HANSARD-1-12.xml"))).to eq("<hansard>HANSARD-1-12</hansard>")
       end
     end
 
@@ -156,16 +249,74 @@ RSpec.describe NswHansardFetcher do
       before { stub_request(:get, "#{base}/daily/fragment/HANSARD-1-12").to_return(status: 400) }
 
       it "stops without trying again" do
-        expect { fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5)) }.to raise_error(described_class::Error, /400/)
+        expect { fetch_day }.to raise_error(described_class::Error, /400/)
       end
 
-      it "does not mark the day complete" do
+      it "does not create the day's folder" do
         begin
-          fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+          fetch_day
         rescue described_class::Error
           nil
         end
-        expect(File).not_to exist(File.join(assembly_day, "event.json"))
+        expect(Dir.exist?(assembly_day)).to be(false)
+      end
+
+      it "keeps what it fetched for a later run" do
+        begin
+          fetch_day
+        rescue described_class::Error
+          nil
+        end
+        expect(File).to exist(File.join(staging_day, "fragments", "HANSARD-1-11.xml"))
+      end
+    end
+
+    context "when the table of contents is not the expected XML" do
+      it "raises an error for an HTML page" do
+        stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-10").to_return(body: "<html><body>Oops</body></html>")
+
+        expect { fetch_day }.to raise_error(described_class::Error, /does not start with hansard.toc/)
+      end
+
+      it "raises an error for an empty body" do
+        stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-10").to_return(body: "")
+
+        expect { fetch_day }.to raise_error(described_class::Error, /not XML|does not start/)
+      end
+
+      it "does not create the day's folder" do
+        stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-10").to_return(body: "<html></html>")
+        begin
+          fetch_day
+        rescue described_class::Error
+          nil
+        end
+        expect(Dir.exist?(assembly_day)).to be(false)
+      end
+    end
+
+    context "when the table of contents lists no topics" do
+      it "raises an error" do
+        stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-10").to_return(body: toc)
+
+        expect { fetch_day }.to raise_error(described_class::Error, /no topics/)
+      end
+    end
+
+    context "when a fragment is not XML" do
+      before { stub_request(:get, "#{base}/daily/fragment/HANSARD-1-11").to_return(body: "<p>Service unavailable") }
+
+      it "raises an error" do
+        expect { fetch_day }.to raise_error(described_class::Error, /Fragment HANSARD-1-11 is not XML/)
+      end
+
+      it "does not save it" do
+        begin
+          fetch_day
+        rescue described_class::Error
+          nil
+        end
+        expect(File).not_to exist(File.join(staging_day, "fragments", "HANSARD-1-11.xml"))
       end
     end
 
