@@ -16,6 +16,10 @@ require "uri"
 #
 # The files hold exactly what the API sent, so later code can parse them again without asking the API. The API has
 # no whole-day endpoint, so a day is the table of contents plus one request for each of its topics.
+#
+# A day is fetched into a hidden staging folder beside it (.2026-11-19.partial) and only swapped into place once the
+# table of contents and every topic have been fetched and checked. So a day folder is either complete and current,
+# or not there, and an interrupted run, a bad response or a correction can never leave a mix of old and new files.
 # See https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api
 class NswHansardFetcher
   class Error < StandardError; end
@@ -74,32 +78,93 @@ class NswHansardFetcher
     raise Error, "The NSW year listing for #{year} was not JSON: #{e.message}"
   end
 
-  # Returns :fetched or :skipped. A day is complete once its event.json is written, which happens last, and is
-  # fetched again if the listing has changed since, for example when a draft becomes the corrected transcript.
+  # Returns :fetched or :skipped. A day is complete when its folder's event.json is the listing's entry, and is
+  # fetched again when the listing has changed since, for example when a draft becomes the corrected transcript.
   def fetch_chamber_day(date, entry)
     directory = day_directory(date, entry["Chamber"])
-    event_file = File.join(directory, "event.json")
-    saved = File.exist?(event_file) ? JSON.parse(File.read(event_file)) : nil
+    saved = read_json(File.join(directory, "event.json"))
     return :skipped if saved == entry
 
-    # Keep fragments from an interrupted run, but replace everything when the listing changed.
-    replace = !saved.nil?
-    @logger.info "#{date} #{entry['Chamber']}: fetching#{' again, the listing changed' if replace}"
-
-    toc = get("daily/tableofcontents/#{entry['TocDocId']}")
-    save(File.join(directory, "toc.xml"), toc)
-    fragment_ids(toc).each do |id|
-      path = File.join(directory, "fragments", "#{id}.xml")
-      next if File.exist?(path) && !replace
-
-      save(path, get("daily/fragment/#{id}"))
-    end
-    save(event_file, JSON.pretty_generate(entry))
+    @logger.info "#{date} #{entry['Chamber']}: fetching#{' again, the listing changed' if saved}"
+    staging = stage_day(directory, entry)
+    ids = fetch_into(staging, entry)
+    remove_unlisted_fragments(staging, ids)
+    save(File.join(staging, "event.json"), JSON.pretty_generate(entry))
+    File.delete(File.join(staging, "listing.json"))
+    swap_in(staging, directory)
     :fetched
   end
 
+  # The folder a day is fetched into. A folder left by an interrupted run is only kept for the same listing entry, as
+  # its fragments could otherwise be a draft that has since been corrected.
+  def stage_day(directory, entry)
+    staging = File.join(File.dirname(directory), ".#{File.basename(directory)}.partial")
+    listing = File.join(staging, "listing.json")
+    FileUtils.rm_rf(staging) unless read_json(listing) == entry
+    FileUtils.mkdir_p(File.join(staging, "fragments"))
+    save(listing, JSON.pretty_generate(entry))
+    staging
+  end
+
+  # Fetches the table of contents and every topic it lists that the staging folder does not have yet, checking each is
+  # the XML it should be. Returns the topics' ids.
+  def fetch_into(staging, entry)
+    toc = get_xml("daily/tableofcontents/#{entry['TocDocId']}", "hansard.toc", "The table of contents")
+    ids = fragment_ids(toc)
+    save(File.join(staging, "toc.xml"), toc)
+    ids.each do |id|
+      path = File.join(staging, "fragments", "#{id}.xml")
+      save(path, get_xml("daily/fragment/#{id}", "hansard", "Fragment #{id}")) unless File.exist?(path)
+    end
+    ids
+  end
+
   def fragment_ids(toc)
-    Nokogiri::XML(toc).xpath("//topic[@uid]").map { |topic| topic["uid"] }.uniq
+    ids = Nokogiri::XML(toc).xpath("//topic[@uid]").map { |topic| topic["uid"] }.uniq
+    raise Error, "The table of contents lists no topics" if ids.empty?
+
+    ids
+  end
+
+  def remove_unlisted_fragments(staging, ids)
+    Dir.children(File.join(staging, "fragments")).each do |file|
+      File.delete(File.join(staging, "fragments", file)) unless ids.include?(File.basename(file, ".xml"))
+    end
+  end
+
+  # Puts the finished folder in place of the day's folder, if it has one. The old folder is moved aside first and put
+  # back if the swap fails, so there is always a complete day to read.
+  def swap_in(staging, directory)
+    old = "#{staging}.old"
+    FileUtils.rm_rf(old)
+    File.rename(directory, old) if File.exist?(directory)
+    begin
+      File.rename(staging, directory)
+    rescue SystemCallError
+      File.rename(old, directory) if File.exist?(old)
+      raise
+    end
+    FileUtils.rm_rf(old)
+  end
+
+  # The response, once it is known to be XML with the expected root. A success with an empty body or an HTML error page
+  # is not a transcript, and is not saved.
+  def get_xml(path, root, what)
+    body = get(path)
+    document = begin
+      Nokogiri::XML(body, &:strict)
+    rescue Nokogiri::XML::SyntaxError => e
+      raise Error, "#{what} is not XML: #{e.message}"
+    end
+    raise Error, "#{what} does not start with #{root}" unless document.root&.name == root
+
+    body
+  end
+
+  def read_json(path)
+    File.exist?(path) ? JSON.parse(File.read(path)) : nil
+  rescue JSON::ParserError
+    nil
   end
 
   # Writes to a temporary name first, so an interrupted run never leaves a half-written file that looks complete.
