@@ -57,6 +57,8 @@ class NswHansardFetcher
     result
   end
 
+  private
+
   def house_directory(chamber)
     HOUSE_DIRECTORIES.fetch(chamber) { raise Error, "Unknown NSW chamber #{chamber.inspect}" }
   end
@@ -64,8 +66,6 @@ class NswHansardFetcher
   def day_directory(date, chamber)
     File.join(@orig_dir, house_directory(chamber), date.to_s)
   end
-
-  private
 
   # The API's listing of every sitting day in a year, newest first.
   def sitting_days(year)
@@ -118,8 +118,9 @@ class NswHansardFetcher
       raise Error, "#{uri} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
 
       response.body
-    rescue Net::OpenTimeout, Net::ReadTimeout, SocketError, Errno::ECONNRESET, Error => e
+    rescue Net::OpenTimeout, Net::ReadTimeout, SocketError, Errno::ECONNRESET, IOError, Error => e
       attempts += 1
+      close_connection
       raise if attempts > RETRIES || (e.is_a?(Error) && !retryable?(e))
 
       wait = 2**attempts
@@ -135,9 +136,17 @@ class NswHansardFetcher
     error.message.match?(/returned (429|5\d\d)\z/)
   end
 
+  # One connection is kept open for the whole run, as a new one for every request is slow.
   def request(uri)
-    Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 20, read_timeout: 120) do |http|
-      http.request(Net::HTTP::Get.new(uri, "User-Agent" => USER_AGENT))
-    end
+    @http ||= Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 20, read_timeout: 120)
+    @http.request(Net::HTTP::Get.new(uri, "User-Agent" => USER_AGENT))
+  end
+
+  def close_connection
+    @http&.finish if @http&.started?
+  rescue IOError
+    nil
+  ensure
+    @http = nil
   end
 end
