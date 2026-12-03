@@ -58,7 +58,7 @@ class PeopleImageDownloader
         puts "Looking on bio page for #{person.name.full_name} for image ..."
         page = person_bio_page(person)
         unless page
-          puts "  WARNING: No bio page found for #{name.full_name}"
+          puts "  WARNING: No bio page found for #{person.name.full_name}"
           next
         end
 
