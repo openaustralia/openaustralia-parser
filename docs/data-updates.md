@@ -16,6 +16,8 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/senators.csv` | period of service (stint) in the Senate | `d.m.yyyy` |
 | `data/ministers.csv` | person-portfolio period in the ministry | `dd/mm/yyyy` |
 | `data/shadow-ministers.csv` | person-portfolio period in the shadow ministry | `dd/mm/yyyy` |
+| `data/nsw/people.csv` | NSW member | |
+| `data/nsw/members.csv` | period of service in a NSW chamber | `d.m.yyyy` |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
 (`13/05/2025`). Always use 4-digit years: the date parser accepts `14.2.18` silently and produces the year 18
@@ -73,6 +75,59 @@ Columns: `Name, From, To, Position`.
 - A blank **To** date means they still hold the position.
 - Row order doesn't matter to the parser. Convention: keep a person's rows together — add new rows adjacent to
   their existing block; there is no global ordering.
+
+### data/nsw/people.csv and data/nsw/members.csv
+
+New South Wales members, kept apart from the federal files. NSW Hansard prints the Parliament's own member id with
+every speech, so these files link that id to a person and need no name matching. `parse-members.rb` does not read
+them. Load them into twfy's database with `php artisan hansard:load-nsw-members ../openaustralia-parser/data/nsw`, run in
+the twfy folder, and run it again after any edit. It checks both files first and saves nothing if a line is wrong,
+naming the file and line.
+
+`data/nsw/people.csv` has one row per person. Columns: `nsw id, title, first name, last name`.
+
+- **nsw id** - the number in `data-value` on the speaker's name in the saved Hansard (`MemberSpeech-H`). It never
+  changes, so it is the key. twfy derives the person's id from it (3,000,000 plus the id), so there is no id of our
+  own to allocate.
+- **title, first name, last name** - as Hansard prints them, with the case fixed (`The Hon`, `Mr`, `Ms`, `Dr`). Split
+  the name by hand where the last name has several words, such as `Di Pasqua`.
+
+`data/nsw/members.csv` has one row for each period of service, as the federal chamber files do. Columns: `member id,
+nsw id, name, chamber, electorate, party, date of election, type of election, date ceased to be a member, reason`.
+
+- **member id** - the row's permanent id in twfy's database, like the federal `member count`. Append-only: give a new row
+  the next number, starting from 3100001, and never reuse one. The first 137 rows keep the ids twfy had already given
+  them, which are 3,000,000 plus the NSW id times ten plus 1 for the Assembly or 2 for the Council.
+- **nsw id** - links the row to a person in `people.csv`.
+- **name** - the person's first and last name, written beside the id so the file can be read and checked by eye. The
+  load stops, naming the line, if the name is not the one `people.csv` has for that id, which catches a mistyped id.
+  Leave it blank only for someone `people.csv` has no name for.
+- **chamber** - `Legislative Assembly` or `Legislative Council`.
+- **electorate** - blank for the Council.
+- **party** - the party as the Parliament prints it. Still blank: the Hansard doesn't carry it.
+- **date of election, type of election** - when and how the period began. Dates are written `d.m.yyyy`. The type uses
+  the values in twfy's `member` table (`general_election`, `by_election`, `changed_party`, ...). Unlike the federal
+  files, a blank type means unknown, not a general election.
+- **date ceased to be a member, reason** - how it ended (`resigned`, `retired`, `died`, `changed_party`, ...). A blank
+  end date means still in the chamber.
+
+A person can have several rows, but never two at once. The load refuses rows for one person that overlap. A period
+ending on a date and the next one starting the same date is fine, and on that day Hansard speeches go to the later row.
+
+A speech read out in the other chamber is printed under the original member's id, so a person's rows are for the
+chamber they sit in, not wherever they were seen speaking.
+
+Workflows, as for the federal files:
+- **Someone leaves:** fill in the end date and reason on their last row.
+- **Someone changes party, or becomes Speaker or President:** fill in the end date on their current row with reason
+  `changed_party`, and add a new row starting the same date with type of election `changed_party` and the new party.
+- **Someone enters (a by-election, or a vacancy filled):** add them to `people.csv` if they are new, and a new row to
+  `members.csv` with the type `by_election`, or whatever applies, and the next member id.
+
+The first rows came from the speakers in the Hansard saved so far, so a member who has not spoken yet is missing.
+Two ids, 23 (the Speaker) and 133 (the President), only ever appear labelled by office, so their names are blank. A
+person with no last name is not loaded, and the command says who was left out.
+Link someone to their federal record later with a column here, not by adding them to the federal files.
 
 ## Workflows
 
