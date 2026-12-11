@@ -18,6 +18,7 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/shadow-ministers.csv` | person-portfolio period in the shadow ministry | `dd/mm/yyyy` |
 | `data/nsw/people.csv` | NSW member | |
 | `data/nsw/members.csv` | period of service in a NSW chamber | `d.m.yyyy` |
+| `data/nsw-federal.csv` | NSW member who was also a federal member | |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
 (`13/05/2025`). Always use 4-digit years: the date parser accepts `14.2.18` silently and produces the year 18
@@ -116,6 +117,20 @@ ending on a date and the next one starting the same date is fine, and on that da
 
 A speech read out in the other chamber is printed under the original member's id, so a person's rows are for the
 chamber they sit in, not wherever they were seen speaking.
+
+### data/nsw-federal.csv
+
+Marks a NSW member and a federal member as the same person, for people who have sat in both parliaments. Columns:
+`nsw id, person count, aph id, name`. Only people who sat in both are listed.
+
+- **nsw id** - the person's id in `data/nsw/people.csv`.
+- **person count** - the same person's `person count` in `data/people.csv`.
+- **aph id** - the `aph id` that `data/people.csv` has for them, written beside the ids so the file can be checked by
+  eye.
+- **name** - the person's name, for the same reason.
+
+The spec in `spec/lib/nsw_federal_crosswalk_spec.rb` fails if a row names a person who is missing from either file, has
+the wrong APH id, or repeats a person. Nothing in twfy reads this file yet.
 
 Workflows, as for the federal files:
 - **Someone leaves:** fill in the end date and reason on their last row.
