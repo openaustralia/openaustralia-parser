@@ -56,7 +56,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3001302,130,Courtney Houssos,Legislative Council,,Australian Labor Party,,,,
 3001332,133,Ben Franklin,Legislative Council,,The Nationals,,,,
 3001352,135,Daniel Mookhey,Legislative Council,,Australian Labor Party,,,,
-3020851,2085,Janelle Saffin,Legislative Assembly,Lismore,Australian Labor Party,,,,
+3020851,2085,Janelle Saffin,Legislative Assembly,Lismore,Australian Labor Party,23.3.2019,general_election,,
+3020852,2085,Janelle Saffin,Legislative Council,,Australian Labor Party,25.3.1995,general_election,28.2.2003,
 3021761,2176,Steve Whan,Legislative Assembly,Monaro,Australian Labor Party,,,,
 3021982,2198,Cate Faehrmann,Legislative Council,,The Greens,,,,
 3022242,2224,John Graham,Legislative Council,,Australian Labor Party,,,,
@@ -80,7 +81,9 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3022461,2246,Marjorie O'Neill,Legislative Assembly,Coogee,Australian Labor Party,,,,
 3022491,2249,Robyn Preston,Legislative Assembly,Hawkesbury,Liberal Party,,,,
 3022502,2250,Tara Moriarty,Legislative Council,,Australian Labor Party,,,,
-3022512,2251,Mark Latham,Legislative Council,,Independent,,,,
+3022512,2251,Mark Latham,Legislative Council,,One Nation,23.3.2019,general_election,2.3.2023,resigned
+3022513,2251,Mark Latham,Legislative Council,,One Nation,25.3.2023,general_election,22.8.2023,changed_party
+3022514,2251,Mark Latham,Legislative Council,,Independent,22.8.2023,changed_party,,
 3022522,2252,Anthony D'Adam,Legislative Council,,Australian Labor Party,,,,
 3022532,2253,Mark Buttigieg,Legislative Council,,Australian Labor Party,,,,
 3022542,2254,Emma Hurst,Legislative Council,,Animal Justice Party,,,,
