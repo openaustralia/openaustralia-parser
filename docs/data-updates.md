@@ -93,6 +93,10 @@ naming the file and line.
 - **title, first name, last name** - as Hansard prints them, with the case fixed (`The Hon`, `Mr`, `Ms`, `Dr`). Split
   the name by hand where the last name has several words, such as `Di Pasqua`.
 
+Hansard prints the Speaker and the President by office, not by name. `bundle exec ./fill-nsw-names.rb` fills each
+blank name in both files from the Parliament's Hansard "by speaker" search, which gives the preferred first name, last
+name and title for a member id. It never changes a name already there. Add `--dry-run` to see the names first.
+
 `data/nsw/members.csv` has one row for each period of service, as the federal chamber files do. Columns: `member id,
 nsw id, name, chamber, electorate, party, date of election, type of election, date ceased to be a member, reason`.
 
