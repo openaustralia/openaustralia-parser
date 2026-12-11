@@ -6,6 +6,7 @@ require "logger"
 require "net/http"
 require "nokogiri"
 require "openssl"
+require "sentry-ruby"
 require "uri"
 
 # Fetches NSW Parliament Hansard from the Parliament's public API and saves every response untouched under
@@ -92,12 +93,16 @@ class NswHansardFetcher
     return :skipped if saved == entry
 
     @logger.info "#{date} #{entry['Chamber']}: fetching#{' again, the listing changed' if saved}"
-    staging = stage_day(directory, entry)
-    ids = fetch_into(staging, entry)
-    remove_unlisted_fragments(staging, ids)
-    save(File.join(staging, "event.json"), JSON.pretty_generate(entry))
-    File.delete(File.join(staging, "listing.json"))
-    swap_in(staging, directory)
+    Sentry.with_child_span(op: "nsw.fetch_day", description: "#{date} #{entry['Chamber']}") do |span|
+      span&.set_data(:refetch, !saved.nil?)
+      staging = stage_day(directory, entry)
+      ids = fetch_into(staging, entry)
+      span&.set_data(:fragments, ids.size)
+      remove_unlisted_fragments(staging, ids)
+      save(File.join(staging, "event.json"), JSON.pretty_generate(entry))
+      File.delete(File.join(staging, "listing.json"))
+      swap_in(staging, directory)
+    end
     :fetched
   end
 
@@ -185,7 +190,7 @@ class NswHansardFetcher
     attempts = 0
     begin
       @sleeper.call(@delay) if @delay.positive?
-      response = request(uri)
+      response = timed_request(uri, path)
       raise Error, "#{uri} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
 
       response.body
@@ -196,6 +201,8 @@ class NswHansardFetcher
 
       wait = 2**attempts
       @logger.warn "#{e.message}; trying again in #{wait} seconds"
+      Sentry.add_breadcrumb(Sentry::Breadcrumb.new(category: "nsw.retry", message: e.message, level: "warning",
+                                                   data: { attempt: attempts, wait: wait }))
       @sleeper.call(wait)
       retry
     end
@@ -205,6 +212,15 @@ class NswHansardFetcher
   # document, will not change.
   def retryable?(error)
     error.message.match?(/returned (429|5\d\d)\z/)
+  end
+
+  def timed_request(uri, path)
+    response = nil
+    Sentry.with_child_span(op: "http.client", description: "GET #{path}") do |span|
+      response = request(uri)
+      span&.set_http_status(response.code.to_i)
+    end
+    response
   end
 
   # One connection is kept open for the whole run, as a new one for every request is slow.

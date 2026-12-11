@@ -341,4 +341,46 @@ RSpec.describe NswHansardFetcher do
       end
     end
   end
+
+  describe "Sentry instrumentation" do
+    let(:transactions) { [] }
+    let(:spans) { transactions.first.spans }
+
+    before do
+      sent = transactions
+      Sentry.init do |config|
+        config.dsn = "http://key@sentry.example.com/1"
+        config.traces_sample_rate = 1.0
+        config.background_worker_threads = 0
+        config.send_client_reports = false
+        config.before_send_transaction = lambda { |event, _hint|
+          sent << event
+          nil
+        }
+      end
+      transaction = Sentry.start_transaction(op: "cli.script", name: "fetch-nsw.rb")
+      Sentry.get_current_scope.set_span(transaction)
+      fetch_day
+      transaction.finish
+    end
+
+    after { Sentry.close }
+
+    it "adds a span for each chamber day" do
+      expect(spans.select { |span| span[:op] == "nsw.fetch_day" }.map { |span| span[:description] }).to eq(["2026-03-05 Legislative Assembly", "2026-03-05 Legislative Council"])
+    end
+
+    it "records how many topics a day had" do
+      day = spans.find { |span| span[:description] == "2026-03-05 Legislative Assembly" }
+      expect(day[:data]).to include(fragments: 2)
+    end
+
+    it "adds a span for each request" do
+      expect(spans.select { |span| span[:op] == "http.client" }.map { |span| span[:description] }).to include("GET year/2026", "GET daily/fragment/HANSARD-1-11")
+    end
+
+    it "records each request's status" do
+      expect(spans.select { |span| span[:op] == "http.client" }.map { |span| span[:data]["http.response.status_code"] }.uniq).to eq([200])
+    end
+  end
 end
