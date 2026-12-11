@@ -1,7 +1,7 @@
 member id,nsw id,name,chamber,electorate,party,date of election,type of election,date ceased to be a member,reason
 3000032,3,Peter Primrose,Legislative Council,,,,,,
 3000201,20,Anthony Roberts,Legislative Assembly,Lane Cove,,,,,
-3000231,23,,Legislative Assembly,,,,,,
+3000231,23,Shelley Hancock,Legislative Assembly,,,,,,
 3000262,26,Greg Donnelly,Legislative Council,,,,,,
 3000271,27,Michael Daley,Legislative Assembly,Maroubra,,,,,
 3000282,28,Penny Sharpe,Legislative Council,,,,,,
@@ -53,7 +53,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3001281,128,Yasmin Catley,Legislative Assembly,Swansea,,,,,
 3001291,129,Hugh McDermott,Legislative Assembly,Prospect,,,,,
 3001302,130,Courtney Houssos,Legislative Council,,,,,,
-3001332,133,,Legislative Council,,,,,,
+3001332,133,Ben Franklin,Legislative Council,,,,,,
 3001352,135,Daniel Mookhey,Legislative Council,,,,,,
 3020851,2085,Janelle Saffin,Legislative Assembly,Lismore,,,,,
 3021761,2176,Steve Whan,Legislative Assembly,Monaro,,,,,
