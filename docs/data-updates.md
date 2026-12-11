@@ -85,6 +85,11 @@ them. Load them into twfy's database with `php artisan hansard:load-nsw-members 
 the twfy folder, and run it again after any edit. It checks both files first and saves nothing if a line is wrong,
 naming the file and line.
 
+The Parliament publishes spreadsheets of current and former members, ministers and office holders on its
+[downloadable lists](https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/downloadable-lists)
+page. Use them as the source for the party, dates and offices in these files. The page is behind a browser check, so
+download the files by hand; the parser can't fetch them.
+
 `data/nsw/people.csv` has one row per person. Columns: `nsw id, title, first name, last name`.
 
 - **nsw id** - the number in `data-value` on the speaker's name in the saved Hansard (`MemberSpeech-H`). It never
