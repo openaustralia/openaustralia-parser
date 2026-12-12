@@ -10,8 +10,38 @@ class NswFederalDuplicates
   HONORIFICS = %w[the hon mr mrs ms miss dr prof professor senator sir dame ac ao am oam mp mlc mla rev].freeze
   Match = Struct.new(:kind, :nsw_id, :nsw_name, :federal_id, :federal_name, :linked, :nsw_service, :federal_service, keyword_init: true)
 
-  def initialize(data_dir:)
+  def self.parse_args(args)
+    options = { data_dir: File.join(__dir__, "data"), kinds: ["full name", "middle name"], all: false }
+    OptionParser.new do |opts|
+      opts.banner = "Usage: find-nsw-federal-duplicates.rb [options]"
+      opts.on("--data-dir=PATH", "Folder holding people.csv, nsw/ and person-links.csv (default data)") { |path| options[:data_dir] = path }
+      opts.on("--surnames", "Also list people with the same surname and first initial") { options[:kinds] << "surname only" }
+      opts.on("--linked", "Also list pairs already in person-links.csv") { options[:all] = true }
+    end.parse!(args)
+    options
+  end
+
+  def initialize(data_dir:, kinds: ["full name", "middle name"], all: false)
     @data_dir = data_dir
+    @kinds = kinds
+    @all = all
+  end
+
+  def report
+    found = matches.select { |m| @kinds.include?(m.kind) }
+    found = found.reject(&:linked) unless @all
+    if found.empty?
+      puts "No unlinked duplicates found"
+      return
+    end
+
+    found.group_by(&:kind).each do |kind, group|
+      puts "#{kind} (#{group.size})"
+      group.each do |m|
+        puts "  nsw #{m.nsw_id} #{m.nsw_name} (#{m.nsw_service})"
+        puts "    federal person #{m.federal_id} #{m.federal_name} (#{m.federal_service || 'no federal service listed'})#{' [linked]' if m.linked}"
+      end
+    end
   end
 
   # Matches of three kinds, strongest first:
@@ -123,29 +153,4 @@ class NswFederalDuplicates
   end
 end
 
-def find_nsw_federal_duplicates(args)
-  options = { data_dir: File.join(__dir__, "data"), kinds: ["full name", "middle name"], all: false }
-  OptionParser.new do |opts|
-    opts.banner = "Usage: find-nsw-federal-duplicates.rb [options]"
-    opts.on("--data-dir=PATH", "Folder holding people.csv, nsw/ and person-links.csv (default data)") { |path| options[:data_dir] = path }
-    opts.on("--surnames", "Also list people with the same surname and first initial") { options[:kinds] << "surname only" }
-    opts.on("--linked", "Also list pairs already in person-links.csv") { options[:all] = true }
-  end.parse!(args)
-
-  found = NswFederalDuplicates.new(data_dir: options[:data_dir]).matches.select { |m| options[:kinds].include?(m.kind) }
-  found = found.reject(&:linked) unless options[:all]
-  if found.empty?
-    puts "No unlinked duplicates found"
-    return
-  end
-
-  found.group_by(&:kind).each do |kind, group|
-    puts "#{kind} (#{group.size})"
-    group.each do |m|
-      puts "  nsw #{m.nsw_id} #{m.nsw_name} (#{m.nsw_service})"
-      puts "    federal person #{m.federal_id} #{m.federal_name} (#{m.federal_service || 'no federal service listed'})#{' [linked]' if m.linked}"
-    end
-  end
-end
-
-find_nsw_federal_duplicates(ARGV) if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
+NswFederalDuplicates.new(**NswFederalDuplicates.parse_args(ARGV)).report if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)

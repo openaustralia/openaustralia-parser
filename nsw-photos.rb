@@ -10,6 +10,18 @@ require "optparse"
 require "rmagick"
 
 class NswPhotos
+  def self.parse_args(args)
+    options = {}
+    parser = OptionParser.new do |opts|
+      opts.banner = "Usage: bundle exec ruby nsw-photos.rb --input=PATH --output-dir=PATH"
+      opts.on("--input=PATH", "Saved browser result or JSON containing NSW member photos") { |path| options[:input] = path }
+      opts.on("--output-dir=PATH", "Existing empty directory for staged photos") { |path| options[:output] = path }
+    end
+    parser.parse!(args)
+    abort(parser.to_s) unless options[:input] && options[:output] && args.empty?
+    [options[:input], options[:output]]
+  end
+
   def initialize(input, output)
     @input = input
     @output = output
@@ -64,14 +76,4 @@ class NswPhotos
   end
 end
 
-if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
-  options = {}
-  parser = OptionParser.new do |opts|
-    opts.banner = "Usage: bundle exec ruby nsw-photos.rb --input=PATH --output-dir=PATH"
-    opts.on("--input=PATH", "Saved browser result or JSON containing NSW member photos") { |path| options[:input] = path }
-    opts.on("--output-dir=PATH", "Existing empty directory for staged photos") { |path| options[:output] = path }
-  end
-  parser.parse!
-  abort(parser.to_s) unless options[:input] && options[:output] && ARGV.empty?
-  NswPhotos.new(options[:input], options[:output]).run
-end
+NswPhotos.new(*NswPhotos.parse_args(ARGV)).run if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
