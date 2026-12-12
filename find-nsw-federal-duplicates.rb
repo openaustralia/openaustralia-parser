@@ -146,7 +146,6 @@ def find_nsw_federal_duplicates(args)
       puts "    federal person #{m.federal_id} #{m.federal_name} (#{m.federal_service || 'no federal service listed'})#{' [linked]' if m.linked}"
     end
   end
-  puts "\nLink a pair by adding it to data/person-links.csv: person id,NSW,nsw id,name"
 end
 
 find_nsw_federal_duplicates(ARGV) if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)

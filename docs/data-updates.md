@@ -125,6 +125,12 @@ nsw id, name, chamber, electorate, party, date of election, type of election, da
 A person can have several rows, but never two at once. The load refuses rows for one person that overlap. A period
 ending on a date and the next one starting the same date is fine, and on that day Hansard speeches go to the later row.
 
+For former members, adjacent terms in the same electorate may be combined. Where electorate dates leave gaps within
+a chamber period, rows with a blank electorate record the chamber service without assigning a seat. Unknown party
+affiliations are left blank. `data/nsw/former-members-review.csv` lists profiles not imported because their chamber
+periods conflict or are missing, and imported profiles whose electorate histories were omitted. Check the linked
+Parliament profile and resolve each entry before removing it.
+
 A speech read out in the other chamber is printed under the original member's id, so a person's rows are for the
 chamber they sit in, not wherever they were seen speaking.
 
