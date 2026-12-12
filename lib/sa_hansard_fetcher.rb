@@ -1,0 +1,199 @@
+# frozen_string_literal: true
+
+require "date"
+require "fileutils"
+require "json"
+require "logger"
+require "sentry-ruby"
+require "uri"
+
+require_relative "sa_chrome_client"
+
+# Fetches Parliament of South Australia Hansard from the Parliament's Hansard Public API and saves every answer
+# untouched under <output_dir>/orig, one folder per chamber per sitting day:
+#
+#   orig/sa_house_of_assembly_debates/2026-11-26/event.json         the events list's entry for the day
+#   orig/sa_house_of_assembly_debates/2026-11-26/toc.json           the day's table of contents
+#   orig/sa_house_of_assembly_debates/2026-11-26/subjects/2.xml     one subject, as the API sent it
+#
+# The API lists a year's sitting days at /api/hansard/events/{year}, a day's subjects at .../{date}/toc, and each
+# subject at .../{date}/subject/{index}. The table of contents is the list of subjects: an event's subjectCount counts
+# something else, and asking for a subject past the last one listed answers 404.
+#
+# A day is fetched again when its table of contents changes. It is fetched into a hidden staging folder beside it and
+# only swapped into place once every subject has been fetched, as fetch-vic.rb does.
+# See https://hansardsearch.parliament.sa.gov.au/docs/api/index.html
+class SaHansardFetcher
+  class Error < StandardError; end
+
+  BASE_URL = "https://hansardsearch.parliament.sa.gov.au/api/hansard"
+  API_VERSION = "1.0"
+
+  # Estimates committees have house codes too, but only the chambers are fetched.
+  HOUSE_DIRECTORIES = {
+    "lh" => "sa_house_of_assembly_debates",
+    "uh" => "sa_legislative_council_debates"
+  }.freeze
+
+  RETRIES = 4
+
+  # client: answers get(url) with [status, body]; a SaChromeClient, or a fake in specs.
+  # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
+  # sleeper: called with the seconds to wait, replaced in specs.
+  def initialize(output_dir:, client:, delay: 1.0, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep))
+    @orig_dir = File.join(output_dir, "orig")
+    @client = client
+    @delay = delay
+    @logger = logger
+    @sleeper = sleeper
+  end
+
+  # Fetches both chambers' sitting days from from_date to to_date inclusive. Returns how many chamber days were fetched
+  # and how many were already saved and unchanged.
+  def fetch(from_date, to_date)
+    result = { fetched: 0, skipped: 0 }
+    (from_date.year..to_date.year).each do |year|
+      events(year).each do |event|
+        next unless HOUSE_DIRECTORIES.key?(event["houseCode"])
+
+        date = event_date(event)
+        next unless (from_date..to_date).cover?(date)
+
+        result[fetch_chamber_day(date, event)] += 1
+      end
+    end
+    result
+  end
+
+  private
+
+  def events(year)
+    JSON.parse(get("events/#{year}")).fetch("events")
+  rescue JSON::ParserError, KeyError, TypeError => e
+    raise Error, "The events for #{year} were not what was expected: #{e.message}"
+  end
+
+  def event_date(event)
+    Date.iso8601(event["date"].to_s)
+  rescue Date::Error
+    raise Error, "The event #{event.inspect} has no date"
+  end
+
+  def day_directory(date, event)
+    File.join(@orig_dir, HOUSE_DIRECTORIES.fetch(event["houseCode"]), date.to_s)
+  end
+
+  # Returns :fetched or :skipped.
+  def fetch_chamber_day(date, event)
+    directory = day_directory(date, event)
+    toc = get("#{event['houseCode']}/#{date}/toc")
+    saved = File.join(directory, "toc.json")
+    return :skipped if File.exist?(saved) && File.read(saved) == toc
+
+    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: fetching#{' again, its contents changed' if File.exist?(saved)}"
+    Sentry.with_child_span(op: "sa.fetch_day", description: "#{date} #{event['houseCode']}") do |span|
+      indices = subject_indices(toc)
+      span&.set_data(:subjects, indices.size)
+      staging = stage_day(directory, toc)
+      indices.each { |index| subject(staging, date, event["houseCode"], index) }
+      save(File.join(staging, "event.json"), JSON.pretty_generate(event))
+      swap_in(staging, directory)
+    end
+    :fetched
+  end
+
+  # The subjects' indices, in the table of contents' order.
+  def subject_indices(toc)
+    indices = []
+    walk = lambda do |node|
+      case node
+      when Hash
+        indices << node["index"] if node["type"] == "subject" && node["index"].is_a?(Integer)
+        node.each_value { |value| walk.call(value) }
+      when Array
+        node.each { |value| walk.call(value) }
+      end
+    end
+    walk.call(JSON.parse(toc))
+    raise Error, "The day's table of contents lists no subjects" if indices.empty?
+
+    indices.uniq
+  rescue JSON::ParserError => e
+    raise Error, "The day's table of contents is not JSON: #{e.message}"
+  end
+
+  # The folder a day is fetched into. A folder left by an interrupted run is only kept for the same table of contents.
+  def stage_day(directory, toc)
+    staging = File.join(File.dirname(directory), ".#{File.basename(directory)}.partial")
+    listed = File.join(staging, "toc.json")
+    FileUtils.rm_rf(staging) unless File.exist?(listed) && File.read(listed) == toc
+    FileUtils.mkdir_p(File.join(staging, "subjects"))
+    save(listed, toc)
+    staging
+  end
+
+  def subject(staging, date, house_code, index)
+    path = File.join(staging, "subjects", "#{index}.xml")
+    return if File.exist?(path)
+
+    body = get("#{house_code}/#{date}/subject/#{index}", content_type: "text/xml")
+    raise Error, "Subject #{index} of #{house_code} #{date} is not Hansard XML" unless body.include?("<hansard")
+
+    save(path, body)
+  end
+
+  # Puts the finished folder in place of the day's folder, if it has one. The old folder is moved aside first and put
+  # back if the swap fails, so there is always a complete day to read.
+  def swap_in(staging, directory)
+    old = "#{staging}.old"
+    FileUtils.rm_rf(old)
+    File.rename(directory, old) if File.exist?(directory)
+    begin
+      File.rename(staging, directory)
+    rescue SystemCallError
+      File.rename(old, directory) if File.exist?(old)
+      raise
+    end
+    FileUtils.rm_rf(old)
+  end
+
+  # Writes to a temporary name first, so an interrupted run never leaves a half-written file that looks complete.
+  def save(path, body)
+    FileUtils.mkdir_p(File.dirname(path))
+    File.binwrite("#{path}.tmp", body)
+    File.rename("#{path}.tmp", path)
+  end
+
+  def url(path, content_type)
+    query = { contentType: content_type, "api-version" => API_VERSION }.compact
+    "#{BASE_URL}/#{path}?#{URI.encode_www_form(query)}"
+  end
+
+  def get(path, content_type: nil)
+    address = url(path, content_type)
+    attempts = 0
+    begin
+      @sleeper.call(@delay) if @delay.positive?
+      status, body = @client.get(address)
+      raise Error, "#{address} returned #{status}" unless status == 200
+
+      body
+    rescue Error, SaChromeClient::Error => e
+      attempts += 1
+      raise if attempts > RETRIES || !retryable?(e)
+
+      wait = 2**attempts
+      @logger.warn "#{e.message}; trying again in #{wait} seconds"
+      Sentry.add_breadcrumb(Sentry::Breadcrumb.new(category: "sa.retry", message: e.message, level: "warning",
+                                                   data: { attempt: attempts, wait: wait }))
+      @sleeper.call(wait)
+      retry
+    end
+  end
+
+  # Only server trouble, rate limiting and a browser that couldn't get an answer are worth another try. Anything else,
+  # such as a 404, will not change.
+  def retryable?(error)
+    !error.is_a?(Error) || error.message.match?(/returned (429|5\d\d)\z/)
+  end
+end
