@@ -18,7 +18,7 @@ gem "rake"
 gem "rmagick"
 gem "ruby-progressbar"
 # Pinned to the current major, matching the other OAF repos (see
-# docs/monitoring.md in the infrastructure repo) - majors move defaults
+# wiki page operations/monitoring in the infrastructure repo) - majors move defaults
 # around, so take them deliberately.
 gem "sentry-ruby", "~> 7.0"
 
