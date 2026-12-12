@@ -2,3 +2,6 @@
 # mise asks you to trust this file once per checkout, which `make setup` does.
 [settings]
 idiomatic_version_file_enable_tools = ["ruby"]
+
+[tools]
+php = "8.3"
