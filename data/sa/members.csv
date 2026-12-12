@@ -1,0 +1,1637 @@
+member id,sa id,name,chamber,electorate,party,date of election,type of election,date ceased to be a member,reason
+5005261,526,Patrick Conlon,House of Assembly,Elder,Australian Labor Party,11.10.1997,"",15.3.2014,retired
+5005271,527,Kris Hanna,House of Assembly,Mitchell,Australian Labor Party,11.10.1997,"",30.1.2003,changed_party
+5005273,527,Kris Hanna,House of Assembly,Mitchell,Greens SA,1.2.2003,changed_party,7.2.2006,changed_party
+5005274,527,Kris Hanna,House of Assembly,Mitchell,Independent,8.2.2006,changed_party,19.3.2010,general_election_standing
+5005281,528,Murray De Laine,House of Assembly,Price,Australian Labor Party,7.12.1985,"",8.2.2002,general_election_standing
+5005301,530,Gay Thompson,House of Assembly,Reynell,Australian Labor Party,11.10.1997,"",15.3.2014,retired
+5005311,531,Michael Atkinson,House of Assembly,Spence,Australian Labor Party,25.11.1989,"",8.2.2002,general_election
+5005313,531,Michael Atkinson,House of Assembly,Croydon,Australian Labor Party,9.2.2002,"",16.3.2018,retired
+5005321,532,Kevin Foley,House of Assembly,Hart (Boundary Redistribution),Australian Labor Party,11.12.1993,"",8.2.2002,general_election
+5005323,532,Kevin Foley,House of Assembly,Port Adelaide,Australian Labor Party,9.2.2002,"",12.12.2011,""
+5005331,533,Annette Hurley,House of Assembly,Napier,Australian Labor Party,11.12.1993,"",8.2.2002,general_election_standing
+5005341,534,Lea Stevens,House of Assembly,Elizabeth,Australian Labor Party,9.4.1994,"",17.4.2006,general_election
+5005343,534,Lea Stevens,House of Assembly,Little Para,Australian Labor Party,18.4.2006,"",19.3.2010,retired
+5005351,535,John Hill,House of Assembly,Kaurna,Australian Labor Party,11.10.1997,"",14.3.2014,retired
+5005361,536,Trish White,House of Assembly,Taylor,Australian Labor Party,5.11.1994,"",19.3.2010,retired
+5005371,537,Vini Ciccarello,House of Assembly,Norwood,Australian Labor Party,11.10.1997,"",19.3.2010,general_election_standing
+5005381,538,Robyn Geraghty,House of Assembly,Torrens,Australian Labor Party,7.5.1994,"",15.3.2014,retired
+5005391,539,Steph Key,House of Assembly,Hanson,Australian Labor Party,11.10.1997,"",8.2.2002,general_election
+5005393,539,Steph Key,House of Assembly,Ashford,Australian Labor Party,9.2.2002,"",16.3.2018,retired
+5005401,540,Joe Scalzi,House of Assembly,Hartley,Liberal Party,11.12.1993,"",17.3.2006,general_election_standing
+5005411,541,Peter Lewis,House of Assembly,Mallee,Liberal Party,15.9.1979,"",6.12.1985,general_election
+5005413,541,Peter Lewis,House of Assembly,Murray-Mallee,Liberal Party,7.12.1985,"",10.12.1993,general_election
+5005414,541,Peter Lewis,House of Assembly,Ridley,Liberal Party,11.12.1993,"",10.10.1997,general_election
+5005415,541,Peter Lewis,House of Assembly,Hammond,Liberal Party,11.10.1997,"",14.8.2000,changed_party
+5005416,541,Peter Lewis,House of Assembly,Hammond,Independent,15.8.2000,changed_party,17.3.2006,general_election_standing
+5005431,543,Frances Bedford,House of Assembly,Florey,Australian Labor Party,11.10.1997,"",27.3.2017,changed_party
+5005433,543,Frances Bedford,House of Assembly,Florey,Independent,28.3.2017,changed_party,19.3.2022,general_election_standing
+5005441,544,Rob Kerin,House of Assembly,Frome,Liberal Party,11.12.1993,"",12.11.2008,resigned
+5005451,545,Joan Hall,House of Assembly,Coles,Liberal Party,11.12.1993,"",8.2.2002,general_election
+5005453,545,Joan Hall,House of Assembly,Morialta,Liberal Party,9.2.2002,"",17.3.2006,general_election_standing
+5005461,546,Mitch Williams,House of Assembly,MacKillop,Independent Liberal,11.11.1997,"",5.12.1999,changed_party
+5005463,546,Mitch Williams,House of Assembly,MacKillop,Liberal Party,6.12.1999,changed_party,16.3.2018,retired
+5005471,547,Dean Brown,House of Assembly,Davenport,Liberal and Country League,10.3.1973,"",21.7.1974,changed_party
+5005473,547,Dean Brown,House of Assembly,Davenport,Liberal Party,22.7.1974,changed_party,7.12.1985,general_election_standing
+5005474,547,Dean Brown,House of Assembly,Alexandra,Liberal Party,9.5.1992,"",10.10.1993,general_election
+5005475,547,Dean Brown,House of Assembly,Finniss,Liberal Party,11.10.1993,"",17.3.2006,retired
+5005481,548,Liz Penfold,House of Assembly,Flinders,Liberal Party,11.12.1993,"",19.3.2010,retired
+5005491,549,Ivan Venning,House of Assembly,Custance,Liberal Party,23.6.1990,"",10.10.1997,general_election
+5005493,549,Ivan Venning,House of Assembly,Schubert,Liberal Party,11.10.1997,"",15.3.2014,retired
+5005521,552,David Wotton,House of Assembly,Heysen,Liberal Party,12.7.1975,"",16.9.1977,general_election
+5005523,552,David Wotton,House of Assembly,Murray,Liberal Party,17.9.1977,"",6.12.1985,general_election
+5005524,552,David Wotton,House of Assembly,Heysen,Liberal Party,7.12.1985,"",9.2.2002,retired
+5005541,554,John Meier,House of Assembly,Goyder,Liberal Party,6.11.1982,"",17.3.2006,retired
+5005561,556,Malcolm Buckby,House of Assembly,Light,Liberal Party,11.12.1993,"",17.3.2006,general_election_standing
+5005571,557,Mark Brindal,House of Assembly,Hayward,Liberal Party,25.11.1989,"",10.12.1993,general_election
+5005573,557,Mark Brindal,House of Assembly,Unley,Liberal Party,11.12.1993,"",17.3.2006,retired
+5005581,558,Wayne Matthew,House of Assembly,Bright,Liberal Party,25.11.1989,"",17.3.2006,retired
+5005601,560,Rory McEwen,House of Assembly,Gordon,Independent,11.10.1997,"",8.2.2002,general_election
+5005603,560,Rory McEwen,House of Assembly,Mount Gambier,Independent,9.2.2002,"",19.3.2010,retired
+5005621,562,Graham Gunn,House of Assembly,Eyre,Liberal Party,22.7.1974,"",10.10.1997,general_election
+5005623,562,Graham Gunn,House of Assembly,Stuart,Liberal Party,11.10.1997,"",19.3.2010,retired
+5005631,563,Iain Evans,House of Assembly,Davenport,Liberal Party,11.12.1993,"",30.10.2014,resigned
+5005641,564,Dorothy Kotz,House of Assembly,Newland,Liberal Party,25.11.1989,"",17.3.2006,retired
+5005662,566,Trevor Crothers,Legislative Council,The State,Independent,24.2.1987,"",8.2.2002,""
+5005692,569,Terry Cameron,Legislative Council,The State,Independent,11.10.1994,"",17.3.2006,general_election_standing
+5005722,572,Ian Gilfillan,Legislative Council,The State (LC),Democrats,6.11.1982,"",18.11.1993,resigned
+5005723,572,Ian Gilfillan,Legislative Council,The State (LC),Democrats,11.10.1997,"",17.3.2006,retired
+5005741,574,Paul Holloway,House of Assembly,Mitchell,Australian Labor Party,25.11.1989,"",11.12.1993,general_election_standing
+5005742,574,Paul Holloway,Legislative Council,Member,Australian Labor Party,26.9.1995,"",15.8.2011,resigned
+5005752,575,Terry Roberts,Legislative Council,The State,Australian Labor Party,7.12.1985,"",18.2.2006,died
+5005762,576,Ron Roberts,Legislative Council,The State,Australian Labor Party,14.2.1989,"",17.3.2006,retired
+5005792,579,Carolyn Pickles,Legislative Council,The State,Australian Labor Party,7.12.1985,"",8.2.2002,retired
+5005892,589,Mike Elliott,Legislative Council,The State,Democrats,7.12.1985,"",18.11.1993,resigned
+5005893,589,Mike Elliott,Legislative Council,The State,Democrats,10.2.1994,"",10.12.2002,resigned
+5005902,590,Diana Laidlaw,Legislative Council,The State,Liberal Party,6.11.1982,"",6.6.2003,resigned
+5005912,591,Trevor Griffin,Legislative Council,The State,Liberal Party,7.3.1978,"",8.2.2002,retired
+5005932,593,Julian Stefani,Legislative Council,The State (LC),Liberal Party,4.8.1988,"",17.3.2006,retired
+5005972,597,Caroline Schaefer,Legislative Council,The State (LC),Liberal Party,3.8.1993,"",19.3.2010,resigned
+5005982,598,Legh Davis,Legislative Council,The State,Liberal Party,31.7.1979,"",8.2.2002,retired
+5005992,599,John Dawkins,Legislative Council,Member,Liberal Party,11.10.1997,"",19.3.2022,retired
+5006022,602,Angus Redford,Legislative Council,The State,Liberal Party,11.12.1993,"",27.2.2006,resigned
+5006032,603,Robert Lawson,Legislative Council,The State (LC),Liberal Party,11.12.1993,"",19.3.2010,retired
+5006042,604,Nick Xenophon,Legislative Council,The State,Independent,11.10.1997,"",15.10.2007,resigned
+5006052,605,Rob Lucas,Legislative Council,Member,Liberal Party,6.11.1982,"",19.3.2022,retired
+5006121,612,Graham Ingerson,House of Assembly,Bragg,Liberal Party,14.5.1983,"",8.2.2002,retired
+5006141,614,Jennifer Rankine,House of Assembly,Wright,Australian Labor Party,11.12.1997,"",16.3.2018,retired
+5006151,615,John Olsen,House of Assembly,Rocky River,Liberal Party,15.9.1979,"",6.12.1985,general_election
+5006153,615,John Olsen,House of Assembly,Custance,Liberal Party,7.12.1985,"",6.5.1990,resigned
+5006154,615,John Olsen,House of Assembly,Kavel,Liberal Party,9.5.1992,"",8.2.2002,retired
+5006161,616,John Oswald,House of Assembly,Morphett,Liberal Party,15.9.1979,"",8.2.2002,retired
+5006191,619,Lyn Breuer,House of Assembly,Giles,Australian Labor Party,11.10.1997,"",15.3.2014,retired
+5006241,624,Ralph Clarke,House of Assembly,Ross Smith,Australian Labor Party,11.12.1993,"",8.2.2002,general_election_standing
+5006252,625,Sandra Kanck,Legislative Council,The State,Democrats,11.12.1993,"",30.1.2009,retired
+5006271,627,Jack Snelling,House of Assembly,Playford,Australian Labor Party,11.10.1997,"",16.3.2018,retired
+5006281,628,Steve Condous,House of Assembly,Colton,Liberal Party,11.12.1993,"",8.2.2002,retired
+5006292,629,Carmel Zollo,Legislative Council,The State,Australian Labor Party,11.10.1997,"",14.3.2014,retired
+5006301,630,Michael Armitage,House of Assembly,Adelaide,Liberal Party,25.11.1989,"",8.2.2002,general_election_standing
+5006311,631,Martin Hamilton-Smith,House of Assembly,Waite,Liberal Party,11.10.1997,"",26.5.2014,changed_party
+5006313,631,Martin Hamilton-Smith,House of Assembly,Waite,Independent Liberal,27.5.2014,changed_party,16.3.2018,retired
+5006322,632,Jamie Irwin,Legislative Council,The State,Liberal Party,7.12.1985,"",8.2.2002,retired
+5006331,633,Tom Koutsantonis,House of Assembly,Peake,Australian Labor Party,11.10.1997,"",8.2.2002,general_election
+5006333,633,Tom Koutsantonis,House of Assembly,West Torrens,Australian Labor Party,9.2.2002,"","",""
+5006341,634,Mike Rann,House of Assembly,Briggs,Australian Labor Party,7.12.1985,"",10.12.1993,general_election
+5006343,634,Mike Rann,House of Assembly,Ramsay,Australian Labor Party,11.12.1993,"",13.1.2012,resigned
+5006361,636,Michael Wright,House of Assembly,Lee,Australian Labor Party,11.10.1997,"",15.3.2014,retired
+5017042,1704,Bob Sneath,Legislative Council,Member,Australian Labor Party,4.10.2000,"",5.10.2012,retired
+5017831,1783,Karlene Maywald,House of Assembly,Chaffey,Nationals SA,11.10.1997,"",19.3.2010,general_election_standing
+5018021,1802,Paul Caica,House of Assembly,Colton,Australian Labor Party,9.2.2002,"",16.3.2018,retired
+5018041,1804,Vickie Chapman,House of Assembly,Bragg,Liberal Party,9.2.2002,"",31.5.2022,resigned
+5018051,1805,Mark Goldsworthy,House of Assembly,Kavel,Liberal Party,9.2.2002,"",16.3.2018,retired
+5018061,1806,Jane Lomax-Smith,House of Assembly,Adelaide,Australian Labor Party,9.2.2002,"",19.3.2010,general_election_standing
+5018071,1807,Duncan McFetridge,House of Assembly,Morphett,Liberal Party,9.2.2002,"",30.4.2017,changed_party
+5018073,1807,Duncan McFetridge,House of Assembly,Morphett,Independent,1.5.2017,changed_party,17.3.2018,general_election_standing
+5018081,1808,Michael O'Brien,House of Assembly,Napier,Australian Labor Party,9.2.2002,"",15.3.2014,retired
+5018101,1810,John Rau,House of Assembly,Enfield,Australian Labor Party,9.2.2002,"",17.12.2018,retired
+5018121,1812,Jay Weatherill,House of Assembly,Cheltenham,Australian Labor Party,9.2.2002,"",17.12.2018,resigned
+5018131,1813,Isobel Redmond,House of Assembly,Heysen,Liberal Party,9.2.2002,"",16.3.2018,retired
+5018192,1819,Terry Stephens,Legislative Council,Member,Liberal Party,9.2.2002,"",20.3.2026,retired
+5018202,1820,David Ridgway,Legislative Council,The State (LC),Liberal Party,9.2.2002,"",30.6.2021,resigned
+5018212,1821,Gail Gago,Legislative Council,Member of the Legislative Council,Australian Labor Party,9.2.2002,"",16.3.2018,retired
+5018222,1822,John Gazzola,Legislative Council,The State (LC),Australian Labor Party,9.2.2002,"",16.3.2018,retired
+5024821,2482,Vic Heron,House of Assembly,Peake,Australian Labor Party,25.11.1989,"",10.12.1993,general_election_standing
+5024831,2483,Roy Abbott,House of Assembly,Spence,Australian Labor Party,12.7.1975,"",24.11.1989,general_election_standing
+5024841,2484,Harold Allison,House of Assembly,Mount Gambier,Liberal Party,12.7.1975,"",10.12.1993,general_election
+5024843,2484,Harold Allison,House of Assembly,Gordon,Liberal Party,11.12.1993,"",10.10.1997,retired
+5024851,2485,Kent Andrew,House of Assembly,Chaffey,Liberal Party,11.12.1993,"",10.10.1997,general_election_standing
+5024861,2486,June Appleby,House of Assembly,Brighton,Australian Labor Party,6.11.1982,"",6.12.1985,general_election
+5024863,2486,June Appleby,House of Assembly,Hayward,Australian Labor Party,7.12.1985,"",24.11.1989,general_election_standing
+5024871,2487,Lynn Arnold,House of Assembly,Salisbury,Australian Labor Party,15.9.1979,"",6.12.1985,general_election
+5024873,2487,Lynn Arnold,House of Assembly,Ramsay,Australian Labor Party,7.12.1985,"",10.12.1993,general_election
+5024874,2487,Lynn Arnold,House of Assembly,Taylor,Australian Labor Party,11.12.1993,"",21.9.1994,resigned
+5024881,2488,Peter Arnold,House of Assembly,Chaffey,Liberal and Country League,2.3.1968,"",30.5.1970,general_election_standing
+5024883,2488,Peter Arnold,House of Assembly,Chaffey,Liberal and Country League,10.3.1973,"",21.7.1974,changed_party
+5024884,2488,Peter Arnold,House of Assembly,Chaffey,Liberal Party,22.7.1974,changed_party,10.12.1993,retired
+5024891,2489,Scott Ashenden,House of Assembly,Todd,Liberal Party,15.9.1979,"",6.12.1985,general_election_standing
+5024893,2489,Scott Ashenden,House of Assembly,Wright,Liberal Party,11.12.1993,"",10.10.1997,general_election_standing
+5024901,2490,Dale Baker,House of Assembly,Victoria,Liberal Party,7.12.1985,"",10.12.1993,general_election
+5024903,2490,Dale Baker,House of Assembly,MacKillop,Liberal Party,11.12.1993,"",10.10.1997,general_election_standing
+5024911,2491,Stephen Baker,House of Assembly,Mitcham,Liberal Party,6.11.1982,"",10.12.1993,general_election
+5024913,2491,Stephen Baker,House of Assembly,Waite,Liberal Party,11.12.1993,"",10.10.1997,resigned
+5024922,2492,Donald Banfield,Legislative Council,Central District No 1,Australian Labor Party,6.3.1965,"",11.7.1975,""
+5024923,2492,Donald Banfield,Legislative Council,The State,Australian Labor Party,12.7.1975,"",14.9.1979,""
+5024931,2493,John Bannon,House of Assembly,Ross Smith,Australian Labor Party,17.9.1977,"",10.12.1993,retired
+5024941,2494,Sam Bass,House of Assembly,Florey,Liberal Party,11.12.1993,"",10.10.1997,general_election_standing
+5024951,2495,Heini Becker,House of Assembly,Hanson,Liberal and Country League,30.5.1970,"",21.7.1974,changed_party
+5024953,2495,Heini Becker,House of Assembly,Hanson,Liberal Party,22.7.1974,changed_party,10.12.1993,general_election
+5024954,2495,Heini Becker,House of Assembly,Peake,Liberal Party,11.12.1993,"",10.10.1997,retired
+5024961,2496,Brian Billard,House of Assembly,Newland,Liberal Party,15.9.1979,"",5.11.1982,general_election_standing
+5024971,2497,Peter Blacker,House of Assembly,Flinders,National Party,10.3.1973,"",10.12.1993,general_election_standing
+5024982,2498,Frank Blevins,Legislative Council,The State,Australian Labor Party,12.7.1975,"",15.11.1985,resigned
+5024981,2498,Frank Blevins,House of Assembly,Whyalla,Australian Labor Party,7.12.1985,"",10.12.1993,general_election
+5024983,2498,Frank Blevins,House of Assembly,Giles,Australian Labor Party,11.12.1993,"",10.10.1997,general_election_standing
+5024991,2499,David Boundy,House of Assembly,Goyder,Liberal Movement,8.6.1974,"",3.6.1976,changed_party
+5024993,2499,David Boundy,House of Assembly,Goyder,Liberal Party,4.6.1976,changed_party,16.9.1977,general_election_standing
+5025001,2500,Glen Broomhill,House of Assembly,West Torrens,Australian Labor Party,6.3.1965,"",29.5.1970,general_election
+5025003,2500,Glen Broomhill,House of Assembly,Henley Beach,Australian Labor Party,30.5.1970,"",14.9.1979,general_election_standing
+5025011,2501,Max Brown,House of Assembly,Whyalla,Australian Labor Party,30.5.1970,"",6.12.1985,general_election_standing
+5025021,2502,Molly Byrne,House of Assembly,Barossa,Australian Labor Party,6.3.1965,"",29.5.1970,general_election
+5025023,2502,Molly Byrne,House of Assembly,Tea Tree Gully,Australian Labor Party,30.5.1970,"",16.9.1977,general_election
+5025024,2502,Molly Byrne,House of Assembly,Todd,Australian Labor Party,17.9.1977,"",14.9.1979,general_election_standing
+5025031,2503,Gabe Bywaters,House of Assembly,Murray,Australian Labor Party,3.3.1956,"",1.3.1968,general_election_standing
+5025042,2504,Martin Cameron,Legislative Council,Southern District,Liberal and Country League,3.7.1971,"",1.4.1973,changed_party
+5025043,2504,Martin Cameron,Legislative Council,Southern District,Liberal Movement,2.4.1973,changed_party,11.7.1975,general_election
+5025044,2504,Martin Cameron,Legislative Council,The State (LC),Liberal Movement,12.7.1975,"",3.6.1976,changed_party
+5025045,2504,Martin Cameron,Legislative Council,The State (LC),Liberal Party,4.6.1976,changed_party,31.8.1990,retired
+5025051,2505,John Carnie,House of Assembly,Flinders,Liberal and Country League,30.5.1970,"",10.3.1973,general_election_standing
+5025052,2505,John Carnie,Legislative Council,The State (LC),Liberal Movement,12.7.1975,"",3.6.1976,changed_party
+5025053,2505,John Carnie,Legislative Council,The State (LC),Liberal Party,4.6.1976,changed_party,5.11.1982,retired
+5025061,2506,Thomas Casey,House of Assembly,Frome,Australian Labor Party,5.11.1960,"",14.5.1970,general_election
+5025062,2506,Thomas Casey,Legislative Council,Central District No 1,Australian Labor Party,15.5.1970,"",14.9.1979,""
+5025071,2507,Jennifer Cashmore,House of Assembly,Coles,Liberal Party,17.9.1977,"",10.12.1993,retired
+5025081,2508,Colin Caudell,House of Assembly,Mitchell,Liberal Party,11.12.1993,"",10.10.1997,general_election_standing
+5025091,2509,Ted Chapman,House of Assembly,Alexandra,Liberal Party,10.3.1973,"",11.3.1992,retired
+5025102,2510,Brian Chatterton,Legislative Council,Midland District,Australian Labor Party,10.3.1973,"",2.2.1987,retired
+5025111,2511,Ted Connelly,House of Assembly,Pirie,Independent,12.7.1975,"",16.9.1977,general_election_standing
+5025121,2512,Des Corcoran,House of Assembly,Millicent,Australian Labor Party,3.3.1962,"",28.5.1968,declared_void
+5025123,2512,Des Corcoran,House of Assembly,Millicent,Australian Labor Party,22.6.1968,"",11.7.1975,general_election
+5025124,2512,Des Corcoran,House of Assembly,Coles,Australian Labor Party,12.7.1975,"",16.9.1977,general_election
+5025125,2512,Des Corcoran,House of Assembly,Hartley,Australian Labor Party,17.9.1977,"",5.11.1982,retired
+5025132,2513,John Cornwall,Legislative Council,The State,Australian Labor Party,12.7.1975,"",31.1.1989,retired
+5025141,2514,Greg Crafter,House of Assembly,Norwood,Australian Labor Party,10.3.1979,"",14.9.1979,general_election_standing
+5025143,2514,Greg Crafter,House of Assembly,Norwood,Australian Labor Party,16.2.1980,"",10.12.1993,general_election_standing
+5025152,2515,Cecil Creedon,Legislative Council,Midland District,Australian Labor Party,10.3.1973,"",11.7.1975,general_election
+5025153,2515,Cecil Creedon,Legislative Council,The State,Australian Labor Party,12.7.1975,"",6.12.1985,general_election_standing
+5025161,2516,John Cummins,House of Assembly,Norwood,Liberal Party,11.12.1993,"",10.10.1997,general_election_standing
+5025172,2517,Renfrey De Garis,Legislative Council,Southern District,Liberal Party,15.12.1962,"",11.7.1975,""
+5025173,2517,Renfrey De Garis,Legislative Council,The State,Liberal Party,12.7.1975,"",3.11.1985,""
+5025181,2518,Mike Duigan,House of Assembly,Adelaide,Australian Labor Party,7.12.1985,"",24.11.1989,general_election_standing
+5025191,2519,Peter Duncan,House of Assembly,Elizabeth,Australian Labor Party,10.3.1973,"",25.10.1984,resigned
+5025202,2520,Peter Dunn,Legislative Council,The State (LC),Liberal Party,6.11.1982,"",10.10.1997,retired
+5025211,2521,Bruce Eastick,House of Assembly,Light,Liberal and Country League,30.5.1970,"",21.7.1974,changed_party
+5025213,2521,Bruce Eastick,House of Assembly,Light,Liberal Party,22.7.1974,changed_party,10.12.1993,resigned
+5025221,2522,Martyn Evans,House of Assembly,Elizabeth,Independent Labor,1.12.1984,"",10.12.1993,changed_party
+5025223,2522,Martyn Evans,House of Assembly,Elizabeth,Australian Labor Party,11.12.1993,changed_party,18.2.1994,resigned
+5025231,2523,Stan Evans,House of Assembly,Onkaparinga,Liberal and Country League,2.3.1968,"",29.5.1970,general_election
+5025233,2523,Stan Evans,House of Assembly,Fisher,Liberal and Country League,30.5.1970,"",21.7.1974,changed_party
+5025234,2523,Stan Evans,House of Assembly,Fisher,Liberal Party,22.7.1974,changed_party,6.12.1985,general_election
+5025235,2523,Stan Evans,House of Assembly,Davenport,Liberal Party,7.12.1985,"",10.12.1993,retired
+5025242,2524,Mario Feleppa,Legislative Council,The State (LC),Australian Labor Party,1.6.1982,"",4.10.1995,resigned
+5025251,2525,Don Ferguson,House of Assembly,Henley Beach,Australian Labor Party,6.11.1982,"",10.12.1993,resigned
+5025262,2526,Norm Foster,Legislative Council,Southern District,Australian Labor Party,12.7.1975,"",5.11.1982,general_election_standing
+5025271,2527,John Freebairn,House of Assembly,Light,Liberal and Country League,3.3.1962,"",29.5.1970,""
+5025281,2528,Di Gayler,House of Assembly,Newland,Australian Labor Party,7.12.1985,"",24.11.1989,general_election_standing
+5025291,2529,Bryant Giles,House of Assembly,Gumeracha,LCL,2.3.1968,"",29.5.1970,general_election_standing
+5025301,2530,Richard Glazbrook,House of Assembly,Brighton,Liberal Party,15.9.1979,"",5.11.1982,general_election_standing
+5025311,2531,Roger Goldsworthy,House of Assembly,Kavel,Liberal and Country League,30.5.1970,"",21.7.1974,changed_party
+5025313,2531,Roger Goldsworthy,House of Assembly,Kavel,Liberal Party,22.7.1974,changed_party,8.4.1992,resigned
+5025321,2532,Bob Gregory,House of Assembly,Florey,Australian Labor Party,4.9.1982,"",10.12.1993,general_election_standing
+5025331,2533,Julie Greig,House of Assembly,Reynell,Liberal Party,11.12.1993,"",11.10.1997,general_election_standing
+5025341,2534,Terry Groom,House of Assembly,Morphett,Australian Labor Party,17.9.1977,"",14.9.1979,general_election_standing
+5025343,2534,Terry Groom,House of Assembly,Hartley,Australian Labor Party,6.11.1982,"",19.12.1991,changed_party
+5025344,2534,Terry Groom,House of Assembly,Hartley,Independent Labor,20.12.1991,changed_party,10.12.1993,general_election_standing
+5025351,2535,Steele Hall,House of Assembly,Gouger,Liberal and Country League,7.3.1959,"",9.3.1973,general_election
+5025353,2535,Steele Hall,House of Assembly,Goyder,Liberal and Country League,10.3.1973,"",1.4.1973,changed_party
+5025354,2535,Steele Hall,House of Assembly,Goyder,Liberal Movement,2.4.1973,changed_party,11.4.1974,resigned
+5025361,2536,Kevin Hamilton,House of Assembly,Albert Park,Australian Labor Party,15.9.1979,"",11.12.1993,general_election
+5025371,2537,Terry Hemmings,House of Assembly,Napier,Australian Labor Party,17.9.1977,"",10.12.1993,retired
+5025382,2538,Murray Hill,Legislative Council,Central District No 2,Liberal and Country League,4.12.1965,"",1.4.1974,changed_party
+5025383,2538,Murray Hill,Legislative Council,Central District No 2,Liberal Party,2.4.1974,changed_party,11.7.1975,general_election
+5025384,2538,Murray Hill,Legislative Council,The State,Liberal Party,12.7.1975,"",4.7.1988,retired
+5025391,2539,Don Hopgood,House of Assembly,Mawson,Australian Labor Party,30.5.1970,"",16.9.1977,general_election
+5025393,2539,Don Hopgood,House of Assembly,Baudin,Australian Labor Party,17.9.1977,"",10.12.1993,retired
+5025401,2540,Colleen Hutchison,House of Assembly,Stuart,Australian Labor Party,25.11.1989,"",10.12.1993,general_election_standing
+5025411,2541,Gavin Keneally,House of Assembly,Stuart,Australian Labor Party,30.5.1970,"",24.11.1989,retired
+5025421,2542,Len King,House of Assembly,Coles,Australian Labor Party,30.5.1970,"",20.6.1975,retired
+5025431,2543,John Klunder,House of Assembly,Newland,Australian Labor Party,17.9.1977,"",14.9.1979,general_election_standing
+5025433,2543,John Klunder,House of Assembly,Newland,Australian Labor Party,6.11.1982,"",6.12.1985,general_election
+5025434,2543,John Klunder,House of Assembly,Todd,Australian Labor Party,7.12.1985,"",10.12.1993,general_election_standing
+5025442,2544,Frank Kneebone,Legislative Council,Central District No 1,Australian Labor Party,16.9.1961,"",11.7.1975,""
+5025452,2545,Don Laidlaw,Legislative Council,The State,Liberal Party,12.7.1975,"",5.11.1982,retired
+5025461,2546,Stewart Leggett,House of Assembly,Hanson,Liberal Party,11.12.1993,"",11.10.1997,general_election_standing
+5025471,2547,Susan Lenehan,House of Assembly,Mawson,Australian Labor Party,6.11.1982,"",11.12.1993,general_election_standing
+5025482,2548,Anne Levy,Legislative Council,The State (LC),Australian Labor Party,12.7.1975,"",10.10.1997,retired
+5025491,2549,John Mathwin,House of Assembly,Glenelg,Liberal and Country League,30.5.1970,"",21.7.1974,changed_party
+5025493,2549,John Mathwin,House of Assembly,Glenelg,Liberal Party,22.7.1974,changed_party,6.12.1985,general_election_standing
+5025501,2550,Kym Mayes,House of Assembly,Unley,Australian Labor Party,6.11.1982,"",11.12.1993,general_election_standing
+5025511,2551,Colin McKee,House of Assembly,Gilles,Australian Labor Party,25.11.1989,"",10.12.1993,general_election_standing
+5025521,2552,David McKee,House of Assembly,Port Pirie,Australian Labor Party,7.3.1959,"",29.5.1970,general_election
+5025523,2552,David McKee,House of Assembly,Pirie,Australian Labor Party,30.5.1970,"",11.7.1975,general_election_standing
+5025531,2553,Terry McRae,House of Assembly,Playford,Australian Labor Party,30.5.1970,"",24.11.1989,retired
+5025541,2554,Robin Millhouse,House of Assembly,Mitcham,Liberal and Country League,7.5.1955,"",1.4.1973,changed_party
+5025543,2554,Robin Millhouse,House of Assembly,Mitcham,Liberal Movement,2.4.1973,changed_party,8.5.1977,changed_party
+5025544,2554,Robin Millhouse,House of Assembly,Mitcham,Democrats,9.5.1977,changed_party,7.4.1982,resigned
+5025551,2555,Bill Nankivell,House of Assembly,Albert,Liberal and Country League,7.3.1959,"",29.5.1970,general_election
+5025553,2555,Bill Nankivell,House of Assembly,Mallee,Liberal and Country League,30.5.1970,"",21.7.1974,changed_party
+5025554,2555,Bill Nankivell,House of Assembly,Mallee,Liberal Party,22.7.1974,changed_party,14.9.1979,retired
+5025562,2556,Paolo Nocella,Legislative Council,The State,Australian Labor Party,10.10.1995,"",10.10.1997,general_election_standing
+5025571,2557,Jack Olson,House of Assembly,Semaphore,Australian Labor Party,2.6.1973,"",14.9.1979,general_election_standing
+5025581,2558,Ronald Payne,House of Assembly,Mitchell,Australian Labor Party,30.5.1970,"",24.11.1989,retired
+5025591,2559,Norm Peterson,House of Assembly,Semaphore,Independent Labor,15.9.1979,"",10.12.1993,general_election
+5025602,2560,Bernice Pfitzner,Legislative Council,The State (LC),Liberal Party,23.10.1990,"",10.10.1997,general_election_standing
+5025611,2561,John Quirke,House of Assembly,Playford,Australian Labor Party,25.11.1989,"",17.9.1997,resigned
+5025621,2562,Bob Randall,House of Assembly,Henley Beach,Liberal Party,15.9.1979,"",5.11.1982,general_election_standing
+5025632,2563,Robert Ritson,Legislative Council,The State,Liberal Party,15.9.1979,"",28.7.1993,resigned
+5025641,2564,Allan Rodda,House of Assembly,Victoria,Liberal and Country League,6.3.1965,"",22.7.1974,changed_party
+5025651,2565,Lorraine Rosenberg,House of Assembly,Kaurna,Liberal Party,11.12.1993,"",11.10.1997,general_election_standing
+5025661,2566,Joe Rossi,House of Assembly,Lee,Liberal Party,11.12.1993,"",11.10.1997,general_election_standing
+5025671,2567,Ivar Schmidt,House of Assembly,Mawson,Liberal Party,15.9.1979,"",6.11.1982,general_election_standing
+5025681,2568,Heather Southcott,House of Assembly,Mitcham,Democrats,8.5.1982,"",5.11.1982,general_election_standing
+5025692,2569,Chris Sumner,Legislative Council,The State,Australian Labor Party,12.7.1975,"",7.10.1994,resigned
+5025701,2570,John Trainer,House of Assembly,Ascot Park,Australian Labor Party,15.9.1979,"",6.12.1985,general_election
+5025703,2570,John Trainer,House of Assembly,Walsh,Australian Labor Party,7.12.1985,"",10.12.1993,general_election_standing
+5025711,2571,Phil Tyler,House of Assembly,Fisher,Australian Labor Party,17.12.1985,"",24.11.1989,general_election_standing
+5025721,2572,David Wade,House of Assembly,Elder,Liberal Party,11.12.1993,"",11.10.1997,general_election_standing
+5025731,2573,Ivon Wardle,House of Assembly,Murray,Liberal and Country League,2.3.1968,"",22.7.1974,changed_party
+5025742,2574,George Weatherill,Legislative Council,The State,Australian Labor Party,11.2.1986,"",1.9.2000,retired
+5025751,2575,Frank Webster,House of Assembly,Norwood,Liberal Party,15.9.1979,"",22.1.1980,""
+5025762,2576,Arthur Whyte,Legislative Council,Northern District,Liberal and Country League,29.10.1966,"",21.7.1974,changed_party
+5025763,2576,Arthur Whyte,Legislative Council,Northern District,Liberal Party,22.7.1974,changed_party,11.7.1975,general_election
+5025764,2576,Arthur Whyte,Legislative Council,The State,Liberal Party,12.7.1975,"",19.11.1985,resigned
+5025772,2577,Barbara Wiese,Legislative Council,The State,Australian Labor Party,15.9.1979,"",15.9.1995,resigned
+5025781,2578,Michael Wilson,House of Assembly,Torrens,Liberal Party,17.9.1977,"",6.12.1985,general_election_standing
+5025842,2584,John Burdett,Legislative Council,Southern District,Liberal and Country League,11.8.1973,"",21.7.1974,changed_party
+5025843,2584,John Burdett,Legislative Council,Southern District,Liberal Party,22.7.1974,changed_party,11.7.1975,general_election
+5025844,2584,John Burdett,Legislative Council,The State,Liberal Party,15.9.1975,"",25.11.1993,died
+5025852,2585,Jessie Cooper,Legislative Council,Central District No 2,Liberal Party,7.3.1959,"",10.7.1979,""
+5025862,2586,Richard Geddes,Legislative Council,Northern District,Liberal Party,6.3.1965,"",11.7.1975,""
+5025863,2586,Richard Geddes,Legislative Council,The State,Liberal Party,12.7.1975,"",14.9.1979,""
+5025871,2587,Reginald Groth,House of Assembly,Salisbury,Australian Labor Party,30.5.1970,"",14.9.1979,general_election_standing
+5025881,2588,Lloyd Hughes,House of Assembly,Wallaroo,Australian Labor Party,31.8.1957,"",29.5.1970,general_election_standing
+5025891,2589,Sir Condor Laucke,House of Assembly,Barossa,Liberal and Country League,15.2.1956,"",5.3.1965,general_election_standing
+5025901,2590,Keith Plunkett,House of Assembly,Peake,Australian Labor Party,15.9.1979,"",24.11.1989,general_election_standing
+5025911,2591,Bert Shard,House of Assembly,Prospect,Australian Labor Party,29.4.1944,"",7.3.1947,general_election_standing
+5025912,2591,Bert Shard,Legislative Council,Central District No 1,Australian Labor Party,15.2.1956,"",11.7.1975,retired
+5025922,2592,Ross Story,Legislative Council,Midland District,Liberal and Country League,26.2.1955,"",21.7.1974,changed_party
+5025923,2592,Ross Story,Legislative Council,Midland District,Liberal Party,22.7.1974,changed_party,11.7.1975,retired
+5025931,2593,Bert Teusner,House of Assembly,Angas,Liberal and Country League,10.6.1944,"",29.5.1970,general_election_standing
+5025941,2594,Joe Tiernan,House of Assembly,Torrens,Liberal Party,11.12.1993,"",31.3.1994,died
+5025951,2595,Howard Venning,House of Assembly,Rocky River,LCL,2.3.1968,"",14.9.1979,general_election_standing
+5025961,2596,Jack Jennings,House of Assembly,Prospect,Australian Labor Party,7.3.1953,"",2.3.1956,general_election
+5025963,2596,Jack Jennings,House of Assembly,Enfield,Australian Labor Party,3.3.1956,"",29.5.1970,general_election
+5025964,2596,Jack Jennings,House of Assembly,Ross Smith,Australian Labor Party,30.5.1970,"",16.9.1977,general_election_standing
+5025972,2597,Gordon Bruce,Legislative Council,The State,Australian Labor Party,15.9.1979,"",11.12.1993,""
+5025982,2598,Lance Milne,Legislative Council,The State,Democrats,15.9.1979,"",6.12.1985,retired
+5025992,2599,Boyd Dawkins,Legislative Council,Midland District,Liberal Party,3.3.1962,"",11.7.1975,""
+5025993,2599,Boyd Dawkins,Legislative Council,The State,Liberal Party,12.7.1975,"",5.11.1982,retired
+5026001,2600,Jack Slater,House of Assembly,Gilles,Australian Labor Party,30.5.1970,"",24.11.1989,retired
+5026011,2601,Reg Curren,House of Assembly,Chaffey,Australian Labor Party,3.3.1962,"",1.3.1968,general_election_standing
+5026013,2601,Reg Curren,House of Assembly,Chaffey,Australian Labor Party,30.5.1970,"",9.3.1973,general_election_standing
+5026021,2602,Don Dunstan,House of Assembly,Norwood,Australian Labor Party,7.3.1953,"",15.2.1979,resigned
+5026032,2603,Keith Russack,Legislative Council,Midland District,Liberal and Country League,12.9.1970,"",9.3.1973,general_election
+5026031,2603,Keith Russack,House of Assembly,Gouger,Liberal and Country League,10.3.1973,"",21.7.1974,general_election
+5026033,2603,Keith Russack,House of Assembly,Gouger,Liberal Party,22.7.1974,"",16.9.1977,general_election
+5026034,2603,Keith Russack,House of Assembly,Goyder,Liberal Party,17.9.1977,"",5.11.1982,retired
+5026041,2604,David Tonkin,House of Assembly,Bragg,Liberal and Country League,30.5.1970,"",21.7.1974,changed_party
+5026043,2604,David Tonkin,House of Assembly,Bragg,Liberal Party,22.7.1974,changed_party,10.4.1983,resigned
+5026071,2607,Geoffrey Virgo,House of Assembly,Edwardstown,Australian Labor Party,2.3.1968,"",29.5.1970,general_election
+5026073,2607,Geoffrey Virgo,House of Assembly,Ascot Park,Australian Labor Party,30.5.1970,"",14.9.1979,general_election_standing
+5026081,2608,Gil Langley,House of Assembly,Unley,Australian Labor Party,3.3.1962,"",5.11.1982,general_election_standing
+5026091,2609,George Whitten,House of Assembly,Price,Australian Labor Party,12.7.1975,"",6.12.1985,general_election_standing
+5026101,2610,Allan Burdon,House of Assembly,Mount Gambier,Australian Labor Party,15.12.1962,"",11.7.1975,general_election_standing
+5026492,2649,Kate Reynolds (McPhee),Legislative Council,The State,Democrats,17.2.2003,"",17.3.2006,general_election_standing
+5027422,2742,Michelle Lensink,Legislative Council,Member,Liberal Party,26.6.2003,"","",""
+5028191,2819,Bob Such,House of Assembly,Fisher,Liberal Party,25.11.1989,"",11.10.2000,changed_party
+5028193,2819,Bob Such,House of Assembly,Fisher,Independent,12.10.2000,changed_party,11.10.2014,died
+5031151,3115,Chloe Fox,House of Assembly,Bright,Australian Labor Party,18.3.2006,"",14.3.2014,general_election_standing
+5031171,3117,Leon Bignell,House of Assembly,Mawson,Australian Labor Party,18.3.2006,"",10.4.2024,changed_party
+5031173,3117,Leon Bignell,House of Assembly,Mawson,Independent,11.4.2024,changed_party,4.9.2025,changed_party
+5031174,3117,Leon Bignell,House of Assembly,Mawson,Australian Labor Party,5.9.2025,changed_party,20.3.2026,retired
+5031181,3118,Steven Griffiths,House of Assembly,Goyder,Liberal Party,18.6.2006,"",16.3.2018,retired
+5031191,3119,Tom Kenyon,House of Assembly,Newland,Australian Labor Party,18.3.2006,"",16.3.2018,general_election_standing
+5031201,3120,Adrian Pederick,House of Assembly,Hammond,Liberal Party,18.3.2006,"",20.3.2026,general_election_standing
+5031211,3121,Michael Pengilly,House of Assembly,Finniss,Liberal Party,18.3.2006,"",16.3.2018,retired
+5031222,3122,Ian Hunter,Legislative Council,Member,Australian Labor Party,18.3.2006,"","",""
+5031231,3123,Tony Piccolo,House of Assembly,Light,Australian Labor Party,18.3.2006,"",20.3.2026,general_election_standing
+5031241,3124,David Pisoni,House of Assembly,Unley,Liberal Party,18.3.2006,"",20.3.2026,retired
+5031252,3125,Russell Wortley,Legislative Council,Member,Australian Labor Party,18.3.2006,"","",""
+5031262,3126,Dennis Hood,Legislative Council,Member,Family First Party,18.3.2006,"",25.3.2018,changed_party
+5031263,3126,Dennis Hood,Legislative Council,Member,Liberal Party,26.3.2018,changed_party,"",""
+5031271,3127,Grace Portolesi,House of Assembly,Hartley,Australian Labor Party,18.3.2006,"",14.3.2014,general_election_standing
+5031282,3128,Ann Bressington,Legislative Council,Member,Independent,18.3.2006,"",14.3.2014,retired
+5031291,3129,Lindsay Simmons,House of Assembly,Morialta,Australian Labor Party,18.3.2006,"",19.3.2010,general_election_standing
+5031302,3130,Mark Parnell,Legislative Council,The State (LC),Greens SA,18.3.2006,"",9.4.2021,retired
+5031642,3164,Stephen Wade,Legislative Council,Member,Liberal Party,2.5.2006,"",27.1.2023,resigned
+5031652,3165,Bernard Finnigan,Legislative Council,Member of the Legislative Council,Australian Labor Party,2.5.2006,"",20.4.2011,changed_party
+5031653,3165,Bernard Finnigan,Legislative Council,Member of the Legislative Council,Independent,21.4.2011,changed_party,12.11.2015,resigned
+5032632,3263,David Winderlich,Legislative Council,The State (LC),Democrats,17.2.2009,"",6.10.2009,changed_party
+5032633,3263,David Winderlich,Legislative Council,The State (LC),Independent,7.10.2009,changed_party,20.3.2010,general_election_standing
+5034042,3404,John Darley,Legislative Council,Member,Independent,21.11.2007,"",19.3.2022,general_election_standing
+5034891,3489,Robert Brokenshire,House of Assembly,Mawson,Liberal Party,11.12.1993,"",18.3.2006,general_election_standing
+5034892,3489,Robert Brokenshire,Legislative Council,The State (LC),Family First Party,24.7.2008,"",24.4.2017,changed_party
+5034893,3489,Robert Brokenshire,Legislative Council,The State (LC),Australian Conservatives,25.4.2017,changed_party,17.3.2018,general_election_standing
+5035331,3533,Geoff Brock,House of Assembly,Frome,Independent,17.1.2009,"",18.3.2022,general_election
+5035333,3533,Geoff Brock,House of Assembly,Stuart,Independent,19.3.2022,"","",""
+5035621,3562,Frederick Coneybeer,House of Assembly,East Torrens,United Labor Party,15.4.1893,"",2.5.1902,general_election
+5035623,3562,Frederick Coneybeer,House of Assembly,Torrens,United Labor Party,3.5.1902,"",26.3.1915,general_election
+5035624,3562,Frederick Coneybeer,House of Assembly,East Torrens,United Labor Party,27.3.1915,"",27.6.1917,general_election_standing
+5035625,3562,Frederick Coneybeer,House of Assembly,East Torrens,National Party,28.6.1917,"",8.4.1921,general_election_standing
+5035626,3562,Frederick Coneybeer,House of Assembly,East Torrens,"",5.4.1924,"",4.4.1930,general_election_standing
+5035631,3563,Mountifort Conner,House of Assembly,Light,Pre-Party System,14.12.1871,"",11.9.1873,resigned
+5035633,3563,Mountifort Conner,House of Assembly,Albert,Pre-Party System,22.2.1875,"",23.6.1875,resigned
+5035641,3564,George Connor,House of Assembly,Alexandra,Independent,10.2.1934,"",4.3.1941,general_election_standing
+5035651,3565,Peter Allen,House of Assembly,Wallaroo,"",3.5.1902,"",9.2.1912,general_election_standing
+5035653,3565,Peter Allen,House of Assembly,Yorke Peninsula,"",27.3.1915,"",22.10.1925,died
+5035661,3566,Alexander Anderson,House of Assembly,Noarlunga,Pre-Party System,23.3.1860,"",16.11.1862,general_election_standing
+5035671,3567,Sir Charles Abbott,House of Assembly,East Torrens,Liberal and Country League,8.4.1933,"",18.3.1938,general_election
+5035673,3567,Sir Charles Abbott,House of Assembly,Burnside,Liberal and Country League,19.3.1938,"",2.5.1946,resigned
+5035681,3568,Ernest Allen,House of Assembly,Burra,Liberal and Country League,2.3.1968,"",29.5.1970,general_election
+5035683,3568,Ernest Allen,House of Assembly,Frome,Liberal and Country League,30.5.1970,"",21.7.1974,changed_party
+5035684,3568,Ernest Allen,House of Assembly,Frome,Liberal Party,22.7.1974,changed_party,16.9.1977,general_election_standing
+5035691,3569,Richard Andrews,House of Assembly,Yatala,Pre-Party System,5.6.1857,"",22.3.1860,general_election_standing
+5035693,3569,Richard Andrews,House of Assembly,The Sturt,Pre-Party System,10.11.1862,"",18.1.1870,resigned
+5035701,3570,George Ash,House of Assembly,Albert,"",9.4.1890,"",23.2.1897,died
+5035711,3571,Neville Blyth,House of Assembly,East Torrens,Pre-Party System,13.3.1860,"",9.7.1867,resigned
+5035713,3571,Neville Blyth,House of Assembly,Encounter Bay,Pre-Party System,15.4.1868,"",4.4.1870,general_election_standing
+5035714,3571,Neville Blyth,House of Assembly,Victoria,Pre-Party System,24.8.1871,"",6.12.1871,general_election_standing
+5035715,3571,Neville Blyth,House of Assembly,North Adelaide,Pre-Party System,14.3.1877,"",2.12.1878,resigned
+5035721,3572,George Bockelberg,House of Assembly,Eyre,Liberal and Country League,3.3.1956,"",1.3.1968,general_election_standing
+5035731,3573,George Bodey,House of Assembly,Victoria and Albert,Liberal Union,10.2.1912,"",26.3.1915,general_election_standing
+5035741,3574,T. Wylde Boothby,House of Assembly,Victoria,Pre-Party System,17.6.1873,"",21.2.1875,general_election_standing
+5035751,3575,Sir James Boucaut,House of Assembly,City of Adelaide,Pre-Party System,9.12.1861,"",9.11.1862,general_election_standing
+5035753,3575,Sir James Boucaut,House of Assembly,West Adelaide,Pre-Party System,9.3.1865,"",5.4.1868,general_election
+5035754,3575,Sir James Boucaut,House of Assembly,The Burra,Pre-Party System,15.4.1868,"",13.4.1870,general_election_standing
+5035755,3575,Sir James Boucaut,House of Assembly,West Torrens,Pre-Party System,10.8.1871,"",9.2.1875,general_election
+5035756,3575,Sir James Boucaut,House of Assembly,Encounter Bay,Pre-Party System,22.2.1875,"",25.9.1878,resigned
+5035761,3576,Horace Bowden,House of Assembly,Gouger,Australian Labor Party,10.7.1943,"",28.4.1944,general_election_standing
+5035771,3577,David Bower,House of Assembly,Port Adelaide,Pre-Party System,1.3.1865,"",4.4.1870,general_election_standing
+5035773,3577,David Bower,House of Assembly,Port Adelaide,Pre-Party System,22.2.1875,"",18.3.1887,general_election_standing
+5035781,3578,Edward Coles,House of Assembly,Flinders,"",26.3.1927,"",4.4.1930,general_election_standing
+5035791,3579,Ebenezer Cooke,House of Assembly,Flinders,Pre-Party System,1.3.1875,"",24.10.1882,resigned
+5035801,3580,George Cooke,House of Assembly,Barossa,Australian Labor Party,5.4.1924,"",13.8.1931,changed_party
+5035803,3580,George Cooke,House of Assembly,Barossa,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5035811,3581,E.H. Coombe,House of Assembly,Barossa,Pre-Party System,8.6.1901,"",2.11.1906,changed_party
+5035813,3581,E.H. Coombe,House of Assembly,Barossa,Liberal & Democratic Union,3.11.1906,changed_party,1.4.1910,changed_party
+5035814,3581,E.H. Coombe,House of Assembly,Barossa,Independent,2.4.1910,changed_party,9.2.1912,general_election_standing
+5035815,3581,E.H. Coombe,House of Assembly,Barossa,Australian Labor Party,27.3.1915,"",5.4.1917,died
+5035821,3582,Tom Howard,House of Assembly,Adelaide,Premiers Plan Labor,8.4.1933,"",18.10.1933,changed_party
+5035823,3582,Tom Howard,House of Assembly,Adelaide,Lang Labor,19.10.1933,changed_party,22.6.1934,changed_party
+5035824,3582,Tom Howard,House of Assembly,Adelaide,Australian Labor Party,23.6.1934,changed_party,18.3.1938,general_election_standing
+5035831,3583,James McLachlan Jnr,House of Assembly,Wooroora,Liberal Union,6.4.1918,"",15.10.1923,changed_party
+5035833,3583,James McLachlan Jnr,House of Assembly,Wooroora,Liberal Federation,16.10.1923,changed_party,31.1.1930,resigned
+5035841,3584,Roy McLachlan,House of Assembly,Victoria,Liberal and Country League,8.3.1947,"",6.3.1953,general_election_standing
+5035851,3585,Sir John McLeay,House of Assembly,Unley,Independent,19.3.1938,"",28.3.1941,general_election_standing
+5035861,3586,Frederick McMillan,House of Assembly,Albert,"",16.4.1921,"",7.4.1933,general_election_standing
+5035871,3587,John McPherson,House of Assembly,East Adelaide,"",23.1.1892,"",13.12.1897,died
+5035881,3588,Matthew Madge,House of Assembly,Wallaroo,Pre-Party System,22.2.1875,"",20.5.1875,declared_void
+5035891,3589,William Magarey,House of Assembly,West Torrens,Pre-Party System,2.4.1878,"",7.4.1881,general_election_standing
+5035901,3590,Benjamin Babbage,House of Assembly,Encounter Bay,Pre-Party System,9.3.1857,"",17.12.1857,resigned
+5035911,3591,John Bagot,House of Assembly,Victoria,Pre-Party System,8.4.1884,"",5.4.1887,general_election_standing
+5035921,3592,Josiah Bagster,House of Assembly,Yatala,Pre-Party System,5.9.1881,"",21.4.1890,general_election_standing
+5035931,3593,Samuel Bakewell,House of Assembly,City of Adelaide,Pre-Party System,13.3.1860,"",9.11.1862,general_election_standing
+5035941,3594,William Bakewell,House of Assembly,Barossa,Pre-Party System,13.6.1857,"",22.3.1860,general_election_standing
+5035943,3594,William Bakewell,House of Assembly,East Adelaide,Pre-Party System,10.11.1862,"",27.10.1864,resigned
+5035951,3595,Herbert Baldock,House of Assembly,Torrens,Australian Labor Party,29.4.1944,"",7.3.1947,general_election_standing
+5035961,3596,Thomas Atkinson,House of Assembly,Noarlunga,Pre-Party System,14.9.1878,"",18.3.1887,general_election_standing
+5035971,3597,William Angus,House of Assembly,Victoria and Albert,"",10.2.1912,"",26.5.1915,general_election
+5035973,3597,William Angus,House of Assembly,Albert,"",27.5.1915,"",9.4.1921,general_election_standing
+5035981,3598,Douglas Bardolph,House of Assembly,Adelaide,Independent Labor,19.3.1938,"",28.4.1944,general_election_standing
+5035991,3599,Joseph Barritt,House of Assembly,Barossa,Pre-Party System,10.11.1862,"",1.3.1864,resigned
+5036001,3600,Harry Bartlett,House of Assembly,Yorke Peninsula,"",22.3.1887,"",24.4.1896,general_election_standing
+5036011,3601,Sir Henry Barwell,House of Assembly,Stanley,Liberal Union,27.3.1915,"",15.10.1923,changed_party
+5036013,3601,Sir Henry Barwell,House of Assembly,Stanley,Liberal Federation,16.10.1923,changed_party,17.12.1925,resigned
+5036021,3602,Herbert Basedow,House of Assembly,Barossa,Independent,26.3.1927,"",4.4.1930,general_election_standing
+5036023,3602,Herbert Basedow,House of Assembly,Barossa,Independent,8.4.1933,"",4.6.1933,died
+5036031,3603,Lee Batchelor,House of Assembly,West Adelaide,"",15.4.1893,"",9.5.1901,resigned
+5036041,3604,William Beaglehole,House of Assembly,Wallaroo,Pre-Party System,11.4.1881,"",7.4.1884,general_election
+5036043,3604,William Beaglehole,House of Assembly,Yorke Peninsula,Pre-Party System,8.4.1884,"",21.3.1887,general_election_standing
+5036051,3605,George Bean,House of Assembly,West Torrens,Pre-Party System,21.4.1868,"",20.1.1870,disqualified
+5036061,3606,William Bean,House of Assembly,West Torrens,Pre-Party System,28.3.1870,"",13.12.1871,general_election_standing
+5036063,3606,William Bean,House of Assembly,West Torrens,Pre-Party System,2.4.1878,"",22.4.1884,general_election_standing
+5036071,3607,David Bews,House of Assembly,Wallaroo,Pre-Party System,15.2.1885,"",23.2.1891,died
+5036081,3608,Frederick Birrell,House of Assembly,North Adelaide,Australian Labor Party,9.4.1921,"",13.8.1931,changed_party
+5036083,3608,Frederick Birrell,House of Assembly,North Adelaide,Premiers Plan Labor,14.8.1931,changed_party,8.4.1933,general_election_standing
+5036091,3609,Arthur Blackburn,House of Assembly,Sturt,National Party,6.4.1918,"",8.4.1921,general_election_standing
+5036101,3610,William Blacker,House of Assembly,Noarlunga,"",26.3.1892,"",2.5.1902,general_election
+5036103,3610,William Blacker,House of Assembly,Alexandra,"",3.5.1902,"",22.11.1913,died
+5036111,3611,Alfred Blackwell,House of Assembly,West Torrens,Australian Labor Party,6.4.1918,"",13.8.1931,changed_party
+5036113,3611,Alfred Blackwell,House of Assembly,West Torrens,Premiers Plan Labor,14.8.1931,changed_party,22.6.1934,changed_party
+5036114,3611,Alfred Blackwell,House of Assembly,West Torrens,Australian Labor Party,23.6.1934,changed_party,18.3.1938,general_election_standing
+5036121,3612,Reginald Blundell,House of Assembly,Adelaide,United Labor Party,26.1.1907,"",26.6.1917,changed_party
+5036123,3612,Reginald Blundell,House of Assembly,Adelaide,National Party,27.6.1917,changed_party,5.4.1918,general_election_standing
+5036131,3613,Sir Jenkin Coles,House of Assembly,Light,Pre-Party System,17.5.1875,"",15.4.1878,general_election_standing
+5036133,3613,Sir Jenkin Coles,House of Assembly,Light,Pre-Party System,25.4.1881,"",2.5.1902,general_election
+5036134,3613,Sir Jenkin Coles,House of Assembly,Wooroora,National Defence League,3.5.1902,"",1.4.1910,changed_party
+5036135,3613,Sir Jenkin Coles,House of Assembly,Wooroora,Liberal Union,2.4.1910,changed_party,17.11.1911,disqualified
+5036141,3614,Martin Collaton,House of Assembly,Adelaide,"",25.7.1931,"",7.4.1933,general_election_standing
+5036151,3615,Clement Collins,House of Assembly,Murray,Australian Labor Party,5.4.1924,"",13.8.1931,changed_party
+5036153,3615,Clement Collins,House of Assembly,Murray,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5036161,3616,Edward Collinson,House of Assembly,Port Adelaide,Pre-Party System,11.10.1858,"",12.3.1860,general_election_standing
+5036171,3617,Bill Denny,House of Assembly,West Adelaide,Pre-Party System,17.3.1900,"",2.5.1902,general_election
+5036173,3617,Bill Denny,House of Assembly,Adelaide,Independent Liberal,3.5.1902,"",26.5.1905,general_election_standing
+5036174,3617,Bill Denny,House of Assembly,Adelaide,United Labor Party,3.11.1906,"",15.2.1917,changed_party
+5036175,3617,Bill Denny,House of Assembly,Adelaide,Australian Labor Party,16.2.1917,changed_party,12.8.1931,changed_party
+5036176,3617,Bill Denny,House of Assembly,Adelaide,Premiers Plan Labor,13.8.1931,changed_party,13.8.1931,general_election_standing
+5036177,3617,Bill Denny,House of Assembly,Adelaide,Premiers Plan Labor,14.8.1931,"",7.4.1933,general_election_standing
+5036181,3618,Edwin Derrington,House of Assembly,Victoria,Pre-Party System,7.12.1871,"",6.5.1873,resigned
+5036191,3619,Samuel Dickson,House of Assembly,Burra Burra,"",9.4.1921,"",4.4.1924,general_election_standing
+5036201,3620,Sir Hugh Dixson,House of Assembly,North Adelaide,Pre-Party System,1.6.1901,"",2.5.1902,general_election
+5036203,3620,Sir Hugh Dixson,House of Assembly,Adelaide,Pre-Party System,3.5.1902,"",26.5.1905,general_election_standing
+5036211,3621,Robert Dixson,House of Assembly,Light,Pre-Party System,25.4.1881,"",22.4.1884,general_election_standing
+5036221,3622,Wentworth Cavenagh,House of Assembly,Yatala,Pre-Party System,17.11.1862,"",6.5.1875,resigned
+5036223,3622,Wentworth Cavenagh,House of Assembly,Yatala,Pre-Party System,17.5.1875,"",24.4.1881,general_election_standing
+5036231,3623,John Chapman,House of Assembly,Flinders,Country Party,6.4.1918,"",4.4.1924,general_election_standing
+5036241,3624,William Dunn,House of Assembly,Onkaparinga,Pre-Party System,22.2.1875,"",1.4.1878,general_election_standing
+5036251,3625,Colin Dunnage,House of Assembly,Unley,LCL,29.3.1941,"",2.3.1962,general_election_standing
+5036261,3626,Ernie Edwards,House of Assembly,Eyre,LCL,2.3.1968,"",29.5.1970,general_election_standing
+5036271,3627,Albert Edwards,House of Assembly,Adelaide,Australian Labor Party,12.5.1917,"",23.6.1931,disqualified
+5036281,3628,Thomas Edwards,House of Assembly,Barossa,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5036283,3628,Thomas Edwards,House of Assembly,Barossa,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5036291,3629,James Ferguson,House of Assembly,Yorke Peninsula,Liberal and Country League,9.2.1963,"",29.5.1970,general_election
+5036293,3629,James Ferguson,House of Assembly,Goyder,Liberal and Country League,30.5.1970,"",9.3.1973,general_election_standing
+5036301,3630,Daniel Fisher,House of Assembly,East Torrens,Pre-Party System,22.7.1867,"",27.5.1870,general_election_standing
+5036311,3631,Sir John Colton,House of Assembly,Noarlunga,Pre-Party System,17.11.1862,"",27.3.1870,general_election_standing
+5036313,3631,Sir John Colton,House of Assembly,Noarlunga,Pre-Party System,16.2.1875,"",29.8.1878,resigned
+5036314,3631,Sir John Colton,House of Assembly,Noarlunga,Pre-Party System,6.1.1880,"",18.3.1887,general_election_standing
+5036321,3632,Arthur McArthur,House of Assembly,East Torrens,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5036323,3632,Arthur McArthur,House of Assembly,East Torrens,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5036331,3633,Alexander McCulloch,House of Assembly,The Burra,Pre-Party System,15.10.1866,"",14.4.1868,general_election_standing
+5036341,3634,Alexander McDonald,House of Assembly,Noarlunga,"",19.3.1887,"",2.5.1902,general_election
+5036343,3634,Alexander McDonald,House of Assembly,Alexandra,"",3.5.1902,"",17.5.1915,resigned
+5036351,3635,Archibald McDonald,House of Assembly,Burra Burra,"",8.4.1933,"",18.3.1938,general_election
+5036353,3635,Archibald McDonald,House of Assembly,Burra,"",19.3.1938,"",7.3.1947,general_election_standing
+5036361,3636,Allan McFarlane,House of Assembly,The Murray,Pre-Party System,8.5.1862,"",23.11.1862,general_election
+5036363,3636,Allan McFarlane,House of Assembly,Mount Barker,Pre-Party System,24.11.1862,"",11.3.1864,died
+5036371,3637,Ivor MacGillivray,House of Assembly,Port Adelaide,Australian Labor Party,15.4.1893,"",5.4.1918,general_election_standing
+5036381,3638,Sydney McHugh,House of Assembly,Burra Burra,Australian Labor Party,5.4.1924,"",25.3.1927,general_election_standing
+5036383,3638,Sydney McHugh,House of Assembly,Burra Burra,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5036384,3638,Sydney McHugh,House of Assembly,Burra Burra,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5036385,3638,Sydney McHugh,House of Assembly,Light,Australian Labor Party,29.3.1941,"",28.4.1944,general_election_standing
+5036391,3639,John McInnes,House of Assembly,West Torrens,Australian Labor Party,6.4.1918,"",13.8.1931,changed_party
+5036393,3639,John McInnes,House of Assembly,West Torrens,Premiers Plan Labor,14.8.1931,changed_party,22.6.1934,changed_party
+5036394,3639,John McInnes,House of Assembly,West Torrens,Australian Labor Party,23.6.1934,changed_party,18.3.1938,general_election
+5036395,3639,John McInnes,House of Assembly,Hindmarsh,Australian Labor Party,19.3.1938,"",13.2.1950,retired
+5036401,3640,Sir Malcolm McIntosh,House of Assembly,Albert,Country Party,9.4.1921,"",13.2.1928,changed_party
+5036403,3640,Sir Malcolm McIntosh,House of Assembly,Albert,Liberal Federation,14.2.1928,changed_party,8.6.1932,changed_party
+5036404,3640,Sir Malcolm McIntosh,House of Assembly,Albert,Liberal and Country League,9.6.1932,changed_party,16.2.1959,retired
+5036411,3641,John Carr,House of Assembly,Noarlunga,Pre-Party System,9.3.1865,"",16.12.1879,resigned
+5036413,3641,John Carr,House of Assembly,Onkaparinga,Pre-Party System,25.4.1881,"",7.4.1884,general_election_standing
+5036421,3642,John Cheriton,House of Assembly,Mount Barker,Pre-Party System,4.5.1868,"",11.8.1868,declared_void
+5036423,3642,John Cheriton,House of Assembly,Mount Barker,Pre-Party System,3.9.1868,"",13.12.1871,general_election_standing
+5036431,3643,Henry Chesson,House of Assembly,Port Adelaide,"",27.5.1905,"",11.3.1915,general_election
+5036433,3643,Henry Chesson,House of Assembly,West Torrens,"",12.3.1915,"",5.4.1918,general_election_standing
+5036441,3644,Arthur Christian,House of Assembly,Flinders,LCL,8.4.1933,"",18.3.1938,general_election
+5036443,3644,Arthur Christian,House of Assembly,Eyre,LCL,19.3.1938,"",8.1.1956,died
+5036451,3645,John Clark,House of Assembly,Gawler,Australian Labor Party,19.4.1952,"",29.5.1970,general_election
+5036453,3645,John Clark,House of Assembly,Elizabeth,Australian Labor Party,30.5.1970,"",9.3.1973,general_election_standing
+5036461,3646,Geoffrey Clarke,House of Assembly,Burnside,LCL,22.6.1946,"",6.3.1959,general_election_standing
+5036471,3647,James Cock,House of Assembly,Victoria,"",23.4.1890,"",28.4.1899,general_election_standing
+5036481,3648,Sir Herbert Hudd,House of Assembly,Torrens,Liberal Union,10.2.1912,"",26.3.1915,general_election_standing
+5036483,3648,Sir Herbert Hudd,House of Assembly,Alexandra,Liberal Union,12.6.1920,"",15.10.1923,changed_party
+5036484,3648,Sir Herbert Hudd,House of Assembly,Alexandra,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5036485,3648,Sir Herbert Hudd,House of Assembly,Alexandra,Liberal and Country League,9.6.1932,changed_party,18.3.1938,general_election_standing
+5036486,3648,Sir Herbert Hudd,House of Assembly,Alexandra,Liberal and Country League,5.3.1941,"",30.4.1948,died
+5036491,3649,Donald Campbell,House of Assembly,Victoria and Albert,Australian Labor Party,3.11.1906,"",9.2.1912,general_election_standing
+5036501,3650,William Carpenter,House of Assembly,Encounter Bay,Pre-Party System,25.4.1896,"",2.5.1902,general_election_standing
+5036511,3651,Richard Hooper,House of Assembly,Wallaroo,"",23.5.1891,"",2.5.1902,general_election_standing
+5036521,3652,Frank Carroll,House of Assembly,Light,Pre-Party System,16.4.1878,"",31.5.1878,resigned
+5036531,3653,Reginald Carter,House of Assembly,Burra Burra,Country Party,26.3.1927,"",14.2.1928,changed_party
+5036533,3653,Reginald Carter,House of Assembly,Burra Burra,Liberal Federation,21.2.1928,changed_party,4.4.1930,general_election_standing
+5036541,3654,Sir John Bray,House of Assembly,East Adelaide,Pre-Party System,14.12.1871,"",6.1.1892,resigned
+5036551,3655,Thomas Brooker,House of Assembly,West Torrens,Pre-Party System,8.4.1890,"",2.3.1902,general_election
+5036553,3655,Thomas Brooker,House of Assembly,Port Adelaide,Pre-Party System,3.5.1902,"",26.5.1905,general_election_standing
+5036561,3656,David Brookman,House of Assembly,Alexandra,Liberal and Country League,19.6.1948,"",9.3.1973,general_election_standing
+5036571,3657,John Brown,House of Assembly,Northern Territory,Liberal Union,2.4.1910,"",5.1.1911,""
+5036581,3658,William Browne,House of Assembly,Flinders,Pre-Party System,19.3.1860,"",27.11.1862,general_election_standing
+5036591,3659,Frederick Bucknall,House of Assembly,West Torrens,Pre-Party System,8.4.1881,"",1.4.1887,general_election_standing
+5036601,3660,Sir William Bundey,House of Assembly,Onkaparinga,Pre-Party System,14.12.1871,"",21.2.1875,general_election_standing
+5036603,3660,Sir William Bundey,House of Assembly,Onkaparinga,Pre-Party System,2.4.1878,"",24.4.1881,general_election_standing
+5036611,3661,William Burford,House of Assembly,City of Adelaide,Pre-Party System,9.3.1857,"",29.4.1859,resigned
+5036621,3662,Thomas Burgoyne,House of Assembly,Newcastle,"",23.4.1884,"",2.5.1902,general_election
+5036623,3662,Thomas Burgoyne,House of Assembly,Flinders,National Defence League,3.5.1902,"",26.5.1905,changed_party
+5036624,3662,Thomas Burgoyne,House of Assembly,Flinders,Farmers and Producers Political Union,27.5.1905,changed_party,2.11.1906,changed_party
+5036625,3662,Thomas Burgoyne,House of Assembly,Flinders,Liberal & Democratic Union,3.11.1906,changed_party,1.4.1910,changed_party
+5036626,3662,Thomas Burgoyne,House of Assembly,Flinders,Liberal Union,2.4.1910,changed_party,26.3.1915,general_election_standing
+5036631,3663,Sir Richard Layton Butler,House of Assembly,Wooroora,Liberal Union,27.3.1915,"",5.4.1918,general_election_standing
+5036633,3663,Sir Richard Layton Butler,House of Assembly,Wooroora,Liberal Union,9.4.1921,"",15.10.1923,changed_party
+5036634,3663,Sir Richard Layton Butler,House of Assembly,Wooroora,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5036635,3663,Sir Richard Layton Butler,House of Assembly,Wooroora,Liberal and Country League,9.6.1932,changed_party,18.3.1938,general_election
+5036636,3663,Sir Richard Layton Butler,House of Assembly,Light,Liberal and Country League,19.3.1938,"",5.11.1938,resigned
+5036641,3664,Sir Richard Butler,House of Assembly,Yatala,Pre-Party System,13.8.1890,"",2.5.1902,general_election
+5036643,3664,Sir Richard Butler,House of Assembly,Barossa,Pre-Party System,3.5.1902,"",9.8.1904,changed_party
+5036644,3664,Sir Richard Butler,House of Assembly,Barossa,Farmers and Producers Political Union,10.8.1904,changed_party,1.4.1910,changed_party
+5036645,3664,Sir Richard Butler,House of Assembly,Barossa,Liberal Union,2.4.1910,changed_party,15.10.1923,changed_party
+5036646,3664,Sir Richard Butler,House of Assembly,Barossa,Liberal Federation,16.10.1923,changed_party,4.4.1924,general_election_standing
+5036651,3665,Thomas Butterfield,House of Assembly,Newcastle,Australian Labor Party,27.3.1915,"",21.3.1917,resigned
+5036653,3665,Thomas Butterfield,House of Assembly,Newcastle,Australian Labor Party,6.4.1918,"",13.8.1931,changed_party
+5036654,3665,Thomas Butterfield,House of Assembly,Newcastle,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5036661,3666,Harry Buxton,House of Assembly,Burra Burra,Australian Labor Party,6.4.1918,"",8.4.1921,general_election_standing
+5036671,3667,Daniel Livingston,House of Assembly,Victoria,Pre-Party System,6.4.1887,"",30.9.1888,died
+5036681,3668,John Livingston,House of Assembly,Victoria,"",29.4.1899,"",2.5.1902,general_election
+5036683,3668,John Livingston,House of Assembly,Victoria and Albert,"",3.5.1902,"",2.11.1906,general_election_standing
+5036691,3669,Ronald Loveday,House of Assembly,Whyalla,Australian Labor Party,15.2.1956,"",29.5.1970,general_election_standing
+5036701,3670,Herbert Lyons,House of Assembly,Barossa,"",8.4.1933,"",18.3.1938,general_election_standing
+5036711,3671,John Lyons,House of Assembly,Stanley,Liberal Country Pact,16.3.1926,"",18.3.1938,general_election
+5036713,3671,John Lyons,House of Assembly,Rocky River,Liberal Country Pact,19.3.1938,"",19.12.1948,died
+5036721,3672,Hughie McAlees,House of Assembly,Wallaroo,Australian Labor Party,4.3.1950,"",2.3.1956,general_election_standing
+5036731,3673,William McAnaney,House of Assembly,Stirling,LCL,28.9.1963,"",29.5.1970,general_election
+5036733,3673,William McAnaney,House of Assembly,Heysen,LCL,30.5.1970,"",11.7.1975,general_election_standing
+5036741,3674,David McKenzie,House of Assembly,Flinders,"",29.4.1899,"",26.5.1905,general_election_standing
+5036751,3675,James McLachlan Snr,House of Assembly,Wooroora,"",15.4.1893,"",2.5.1902,general_election_standing
+5036761,3676,William Mair,House of Assembly,The Sturt,Pre-Party System,7.9.1874,"",9.2.1875,general_election_standing
+5036771,3677,Charles Mann,House of Assembly,The Burra,Pre-Party System,14.4.1870,"",11.2.1875,general_election
+5036773,3677,Charles Mann,House of Assembly,Stanley,Pre-Party System,12.2.1875,"",26.4.1881,general_election_standing
+5036781,3678,Morris Marks,House of Assembly,The Burra and Clare,Pre-Party System,9.3.1857,"",2.8.1858,resigned
+5036791,3679,William Mattinson,House of Assembly,Port Adelaide,"",8.4.1881,"",8.4.1890,general_election_standing
+5036801,3680,"Herbert ""Don"" Michael",House of Assembly,Light,Liberal and Country League,21.1.1939,"",28.3.1941,general_election_standing
+5036803,3680,"Herbert ""Don"" Michael",House of Assembly,Light,Liberal and Country League,29.4.1944,"",14.2.1956,general_election_standing
+5036811,3681,Henry Mildred,House of Assembly,East Torrens,Pre-Party System,28.3.1870,"",13.12.1871,general_election_standing
+5036821,3682,John Miller,House of Assembly,Stanley,Pre-Party System,23.4.1884,"",20.4.1885,resigned
+5036823,3682,John Miller,House of Assembly,Stanley,Pre-Party System,23.4.1890,"",14.4.1893,general_election_standing
+5036824,3682,John Miller,House of Assembly,Stanley,Pre-Party System,25.4.1896,"",2.5.1902,general_election_standing
+5036831,3683,William Miller,House of Assembly,Burra Burra,"",3.5.1902,"",5.4.1918,general_election_standing
+5036841,3684,Samuel Mitchell,House of Assembly,Northern Territory,Pre-Party System,15.6.1901,"",2.11.1906,changed_party
+5036843,3684,Samuel Mitchell,House of Assembly,Northern Territory,Liberal & Democratic Union,3.11.1906,changed_party,18.1.1910,resigned
+5036851,3685,Roy Moir,House of Assembly,Norwood,Liberal and Country League,29.3.1941,"",28.4.1944,general_election_standing
+5036853,3685,Roy Moir,House of Assembly,Norwood,Liberal and Country League,8.3.1947,"",6.3.1953,general_election_standing
+5036861,3686,David Moody,House of Assembly,Light,Pre-Party System,12.6.1878,"",24.4.1881,general_election_standing
+5036863,3686,David Moody,House of Assembly,Light,Pre-Party System,23.4.1884,"",21.3.1887,general_election_standing
+5036864,3686,David Moody,House of Assembly,Light,"",25.4.1896,"",28.4.1899,general_election_standing
+5036871,3687,Matthew Moorhouse,House of Assembly,City of Adelaide,Pre-Party System,13.3.1860,"",9.11.1862,general_election_standing
+5036881,3688,George Morphett,House of Assembly,West Torrens,Pre-Party System,13.3.1860,"",15.4.1861,resigned
+5036891,3689,George Morphett,House of Assembly,Murray,"",8.4.1933,"",18.3.1938,general_election_standing
+5036901,3690,James Morris,House of Assembly,Victoria,"",25.4.1896,"",2.5.1902,general_election_standing
+5036911,3691,Robert Caldwell,House of Assembly,Yorke Peninsula,Pre-Party System,7.4.1884,"",21.4.1890,general_election
+5036913,3691,Robert Caldwell,House of Assembly,Onkaparinga,Pre-Party System,22.4.1890,"",2.5.1902,general_election_standing
+5036921,3692,Archie Cameron,House of Assembly,Wooroora,Country Party,26.3.1927,"",8.6.1932,changed_party
+5036923,3692,Archie Cameron,House of Assembly,Wooroora,Liberal and Country League,9.6.1932,changed_party,7.8.1934,resigned
+5036931,3693,John Castine,House of Assembly,Wooroora,"",23.4.1884,"",2.5.1902,general_election_standing
+5036941,3694,Alfred Catt,House of Assembly,Stanley,Pre-Party System,27.4.1881,"",1.4.1884,general_election
+5036943,3694,Alfred Catt,House of Assembly,Gladstone,"",2.4.1884,"",2.5.1902,general_election
+5036944,3694,Alfred Catt,House of Assembly,Stanley,"",3.5.1902,"",2.11.1906,general_election_standing
+5036951,3695,Daniel Davies,House of Assembly,Yorke Peninsula,Independent,8.4.1933,"",28.3.1941,general_election_standing
+5036961,3696,Charles Davis,House of Assembly,Port Pirie,Australian Labor Party,17.2.1947,"",27.1.1959,died
+5036971,3697,Edgar Dawes,House of Assembly,Sturt,Australian Labor Party,5.4.1930,"",7.4.1933,general_election_standing
+5036981,3698,William Dawes,House of Assembly,Onkaparinga,Pre-Party System,9.3.1857,"",24.11.1857,resigned
+5036991,3699,Horace Dean,House of Assembly,Barossa,Pre-Party System,9.3.1857,"",7.5.1857,declared_void
+5036993,3699,Horace Dean,House of Assembly,Barossa,Pre-Party System,1.6.1857,"",13.6.1857,declared_void
+5037001,3700,Samuel Dennison,House of Assembly,Wooroora,"",5.4.1930,"",18.3.1938,general_election_standing
+5037011,3701,Sir John Newland,House of Assembly,Burra Burra,Australian Labor Party,3.11.1906,"",9.2.1912,general_election_standing
+5037021,3702,Sir John Cockburn,House of Assembly,Burra,Pre-Party System,23.4.1884,"",5.4.1887,general_election
+5037023,3702,Sir John Cockburn,House of Assembly,Mount Barker,Pre-Party System,6.4.1887,"",20.4.1898,resigned
+5037031,3703,Patrick Coglin,House of Assembly,Port Adelaide,Pre-Party System,13.3.1860,"",12.3.1865,general_election
+5037033,3703,Patrick Coglin,House of Assembly,Light,Pre-Party System,13.3.1865,"",3.5.1868,general_election_standing
+5037034,3703,Patrick Coglin,House of Assembly,West Adelaide,Pre-Party System,28.3.1870,"",13.12.1871,general_election_standing
+5037035,3703,Patrick Coglin,House of Assembly,Flinders,Pre-Party System,1.3.1875,"",19.4.1881,general_election_standing
+5037036,3703,Patrick Coglin,House of Assembly,Flinders,Pre-Party System,1.12.1882,"",22.4.1884,general_election
+5037037,3703,Patrick Coglin,House of Assembly,Newcastle,Pre-Party System,23.4.1884,"",5.4.1887,general_election_standing
+5037041,3704,Sir Lewis Cohen,House of Assembly,North Adelaide,Pre-Party System,18.3.1887,"",13.4.1893,general_election_standing
+5037043,3704,Sir Lewis Cohen,House of Assembly,Adelaide,National Defence League,3.5.1902,"",2.11.1906,general_election_standing
+5037051,3705,George Cole,House of Assembly,The Burra and Clare,Pre-Party System,23.3.1860,"",19.11.1862,general_election
+5037053,3705,George Cole,House of Assembly,The Burra,Pre-Party System,20.11.1862,"",28.9.1866,resigned
+5037061,3706,James Cole,House of Assembly,West Torrens,Pre-Party System,9.3.1857,"",12.3.1860,general_election_standing
+5037071,3707,William Cole,House of Assembly,Stanley,"",2.4.1910,"",11.3.1915,general_election
+5037073,3707,William Cole,House of Assembly,Port Pirie,"",12.3.1915,"",5.4.1918,general_election_standing
+5037081,3708,William Haines,House of Assembly,Gumeracha,Pre-Party System,16.4.1878,"",7.4.1884,general_election_standing
+5037091,3709,John Hallett,House of Assembly,The Sturt,Pre-Party System,9.3.1857,"",9.11.1862,general_election_standing
+5037101,3710,George Hambour,House of Assembly,Light,Liberal and Country League,15.2.1956,"",25.3.1960,died
+5037111,3711,Edward Hamilton,House of Assembly,Light,Pre-Party System,5.4.1870,"",28.7.1871,resigned
+5037121,3712,Walter Hamilton,House of Assembly,East Torrens,Liberal and Country League,21.5.1917,"",4.4.1924,general_election_standing
+5037123,3712,Walter Hamilton,House of Assembly,East Torrens,Liberal and Country League,28.11.1925,"",4.4.1930,general_election_standing
+5037124,3712,Walter Hamilton,House of Assembly,East Torrens,Liberal and Country League,8.4.1933,"",18.3.1938,general_election_standing
+5037131,3713,Joseph Hancock,House of Assembly,Newcastle,"",11.4.1890,"",18.4.1893,general_election_standing
+5037141,3714,Andrew Handyside,House of Assembly,Albert,"",5.1.1885,"",2.5.1902,general_election
+5037143,3714,Andrew Handyside,House of Assembly,Victoria and Albert,"",3.5.1902,"",23.5.1904,died
+5037151,3715,Ernest Hannaford,House of Assembly,Murray,"",26.3.1927,"",4.4.1930,general_election_standing
+5037161,3716,Frederick Hannaford,House of Assembly,Gumeracha,Pre-Party System,12.2.1875,"",15.4.1878,general_election_standing
+5037172,3717,Sir Richard Hanson,Legislative Council,The Province,Pre-Party System,21.2.1851,"",2.2.1857,dissolution
+5037171,3717,Sir Richard Hanson,House of Assembly,City of Adelaide,Pre-Party System,9.3.1857,"",20.11.1861,resigned
+5037181,3718,Leslie Harding,House of Assembly,Victoria,LCL,3.3.1956,"",5.3.1965,general_election_standing
+5037191,3719,Edward Peake,House of Assembly,The Burra and Clare,Pre-Party System,9.3.1857,"",1.10.1859,disqualified
+5037201,3720,George Pearce,House of Assembly,East Torrens,Pre-Party System,4.5.1868,"",27.3.1870,general_election_standing
+5037211,3721,Robert Cottrell,House of Assembly,East Adelaide,Pre-Party System,6.4.1868,"",9.2.1875,general_election_standing
+5037221,3722,John Coumbe,House of Assembly,Torrens,Liberal and Country League,3.3.1956,"",22.7.1974,changed_party
+5037231,3723,James Cowan,House of Assembly,Yatala,"",23.4.1890,"",21.7.1890,died
+5037241,3724,Thomas Cowan,House of Assembly,Yatala,Pre-Party System,17.5.1875,"",15.4.1878,general_election_standing
+5037251,3725,Edward Craigie,House of Assembly,Flinders,Independent,5.4.1930,"",28.3.1941,general_election_standing
+5037261,3726,Ernie Crimes,House of Assembly,Spence,Australian Labor Party,30.5.1970,"",11.7.1975,general_election_standing
+5037271,3727,Jack Critchley,House of Assembly,Burra Burra,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5037273,3727,Jack Critchley,House of Assembly,Burra Burra,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5037281,3728,Henry Crosby,House of Assembly,Barossa,"",2.6.1917,"",4.4.1924,general_election_standing
+5037283,3728,Henry Crosby,House of Assembly,Barossa,"",22.11.1924,"",4.4.1930,general_election_standing
+5037284,3728,Henry Crosby,House of Assembly,Barossa,"",8.4.1933,"",18.3.1938,general_election_standing
+5037291,3729,Thomas Crush,House of Assembly,Northern Territory,"",5.12.1908,"",5.1.1911,""
+5037301,3730,William Cummins,House of Assembly,Stanley,"",17.10.1896,"",9.3.1907,died
+5037311,3731,Bob Dale,House of Assembly,Sturt,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5037313,3731,Bob Dale,House of Assembly,Sturt,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election
+5037314,3731,Bob Dale,House of Assembly,Adelaide,Australian Labor Party,8.4.1933,"",18.10.1933,changed_party
+5037315,3731,Bob Dale,House of Assembly,Adelaide,Lang Labor,19.10.1933,changed_party,22.6.1934,changed_party
+5037316,3731,Bob Dale,House of Assembly,Adelaide,Australian Labor Party,23.6.1934,changed_party,18.3.1938,general_election_standing
+5037317,3731,Bob Dale,House of Assembly,Adelaide,Australian Labor Party,29.4.1944,"",7.3.1947,general_election_standing
+5037321,3732,William Dale,House of Assembly,The Burra and Clare,Pre-Party System,23.3.1860,"",22.3.1862,resigned
+5037331,3733,George Dankel,House of Assembly,Torrens,"",27.5.1905,"",9.2.1912,general_election_standing
+5037341,3734,John Darling Jnr,House of Assembly,East Torrens,"",25.4.1896,"",2.5.1902,general_election
+5037343,3734,John Darling Jnr,House of Assembly,Torrens,"",3.5.1902,"",26.5.1905,general_election_standing
+5037351,3735,Charles Dashwood,House of Assembly,Noarlunga,"",19.3.1887,"",24.2.1892,resigned
+5037361,3736,Henry Downer,House of Assembly,Encounter Bay,"",27.4.1881,"",24.4.1896,general_election_standing
+5037371,3737,Leslie Drury,House of Assembly,Mawson,Australian Labor Party,17.9.1977,"",14.9.1979,general_election_standing
+5037381,3738,Oscar Duhst,House of Assembly,Wooroora,"",10.2.1912,"",26.3.1915,general_election_standing
+5037391,3739,Charles Dumas,House of Assembly,Mount Barker,"",14.5.1898,"",2.5.1902,general_election_standing
+5037401,3740,Leslie Duncan,House of Assembly,Gawler,Australian Labor Party,19.3.1938,"",27.2.1952,died
+5037411,3741,Walter Duncan,House of Assembly,Onkaparinga,National Defence League,25.4.1896,"",2.5.1902,general_election
+5037413,3741,Walter Duncan,House of Assembly,Murray,National Defence League,3.5.1902,"",12.5.1906,died
+5037421,3742,Henry Dunks,House of Assembly,Sturt,LCL,8.4.1933,"",18.3.1938,general_election
+5037423,3742,Henry Dunks,House of Assembly,Mitcham,LCL,19.3.1938,"",22.3.1955,died
+5037431,3743,George Dunn,House of Assembly,Murray,"",27.3.1915,"",5.4.1918,general_election_standing
+5037441,3744,William Fisk,House of Assembly,Glenelg,"",19.3.1938,"",18.12.1940,died
+5037451,3745,John Fitzgerald,House of Assembly,Port Pirie,Australian Labor Party,6.4.1918,"",22.12.1936,died
+5037461,3746,Richard Foster,House of Assembly,Newcastle,Pre-Party System,18.4.1893,"",2.5.1902,general_election
+5037463,3746,Richard Foster,House of Assembly,Flinders,National Defence League,3.5.1902,"",24.7.1904,changed_party
+5037464,3746,Richard Foster,House of Assembly,Flinders,Farmers and Producers Political Union,25.7.1904,changed_party,2.11.1906,general_election_standing
+5037471,3747,George Fowler,House of Assembly,East Adelaide,Pre-Party System,2.4.1878,"",7.6.1881,resigned
+5037481,3748,Arthur Fox,House of Assembly,West Adelaide,Pre-Party System,8.4.1884,"",18.3.1887,general_election_standing
+5037491,3749,Hugh Fraser,House of Assembly,West Adelaide,Pre-Party System,2.4.1878,"",7.4.1884,general_election_standing
+5037501,3750,Luke Furner,House of Assembly,Wallaroo,"",5.4.1878,"",8.4.1890,general_election_standing
+5037511,3751,Even George,House of Assembly,Burra Burra,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5037513,3751,Even George,House of Assembly,Burra Burra,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5037521,3752,Herbert George,House of Assembly,Adelaide,Australian Labor Party,21.9.1926,"",7.4.1933,general_election_standing
+5037523,3752,Herbert George,House of Assembly,Adelaide,Australian Labor Party,8.3.1947,"",3.3.1950,general_election_standing
+5037531,3753,William Gilbert,House of Assembly,Yatala,"",25.4.1881,"",2.5.1902,general_election
+5037533,3753,William Gilbert,House of Assembly,Barossa,"",3.5.1902,"",2.11.1906,general_election_standing
+5037541,3754,Clement Giles,House of Assembly,Frome,"",6.4.1887,"",2.5.1902,general_election_standing
+5037551,3755,Edward Giles,House of Assembly,Yorke Peninsula,"",20.1.1926,"",7.4.1933,general_election_standing
+5037561,3756,Peter Gillen,House of Assembly,Stanley,"",25.6.1889,"",22.9.1896,died
+5037571,3757,Hampton Gleeson,House of Assembly,Flinders,Pre-Party System,21.4.1870,"",26.12.1871,general_election_standing
+5037581,3758,George Hussey,House of Assembly,Sturt,"",9.4.1921,"",4.4.1924,general_election_standing
+5037591,3759,Cyril Hutchens,House of Assembly,Hindmarsh,Australian Labor Party,14.2.1950,"",29.5.1970,general_election_standing
+5037601,3760,James Hutchison,House of Assembly,East Adelaide,Australian Labor Party,22.1.1898,"",2.5.1902,general_election_standing
+5037611,3761,George Illingworth,House of Assembly,Goodwood,"",19.3.1938,"",28.3.1941,general_election_standing
+5037621,3762,John Ingleby,House of Assembly,Victoria,Pre-Party System,22.2.1875,"",11.4.1877,resigned
+5037631,3763,Arthur Inkster,House of Assembly,Flinders,"",27.5.1905,"",29.3.1907,died
+5037641,3764,Harry Jackson,House of Assembly,Stanley,United Labor Party,3.11.1906,"",11.3.1915,general_election
+5037643,3764,Harry Jackson,House of Assembly,Port Pirie,United Labor Party,12.3.1915,"",27.6.1917,general_election_standing
+5037644,3764,Harry Jackson,House of Assembly,Port Pirie,National Party,28.6.1917,"",5.4.1918,general_election_standing
+5037651,3765,David James,House of Assembly,Wooroora,"",3.5.1902,"",5.4.1918,general_election_standing
+5037661,3766,William Jamieson,House of Assembly,Gumeracha,"",8.6.1901,"",2.3.1902,general_election_standing
+5037663,3766,William Jamieson,House of Assembly,Murray,"",27.5.1905,"",15.10.1912,died
+5037671,3767,Sir Shirley Jeffries,House of Assembly,North Adelaide,Liberal Federation,26.3.1927,"",4.4.1930,general_election_standing
+5037673,3767,Sir Shirley Jeffries,House of Assembly,North Adelaide,Liberal and Country League,8.4.1933,"",18.3.1938,general_election
+5037674,3767,Sir Shirley Jeffries,House of Assembly,Torrens,Liberal and Country League,19.3.1938,"",28.7.1944,general_election_standing
+5037675,3767,Sir Shirley Jeffries,House of Assembly,Torrens,Liberal and Country League,8.3.1947,"",6.3.1953,retired
+5037681,3768,Lavington Glyde,House of Assembly,East Torrens,Pre-Party System,6.10.1857,"",22.3.1860,general_election
+5037683,3768,Lavington Glyde,House of Assembly,Yatala,Pre-Party System,23.3.1860,"",6.5.1875,resigned
+5037684,3768,Lavington Glyde,House of Assembly,Victoria,Pre-Party System,17.5.1877,"",7.4.1884,general_election_standing
+5037691,3769,Samuel Glyde,House of Assembly,Sturt,Pre-Party System,17.7.1885,"",1.4.1887,general_election_standing
+5037701,3770,Paddy Glynn,House of Assembly,Light,Pre-Party System,22.3.1887,"",22.4.1890,general_election_standing
+5037703,3770,Paddy Glynn,House of Assembly,North Adelaide,National Defence League,8.6.1895,"",24.4.1896,general_election_standing
+5037704,3770,Paddy Glynn,House of Assembly,North Adelaide,Pre-Party System,22.5.1897,"",9.5.1901,resigned
+5037711,3771,John Godfree,House of Assembly,Murray,"",9.4.1921,"",4.4.1924,general_election_standing
+5037721,3772,Rufus Goldney,House of Assembly,Gouger,LCL,29.4.1944,"",6.3.1959,general_election_standing
+5037731,3773,Sir Charles Goode,House of Assembly,East Torrens,Pre-Party System,1.3.1865,"",22.11.1866,resigned
+5037741,3774,Charles Goode,House of Assembly,Burra,"",25.4.1896,"",28.4.1899,general_election_standing
+5037751,3775,Clarence Goode,House of Assembly,Stanley,"",27.5.1905,"",26.3.1915,general_election
+5037753,3775,Clarence Goode,House of Assembly,Victoria,"",27.3.1915,"",5.4.1918,general_election_standing
+5037761,3776,Adam Lindsay Gordon,House of Assembly,Victoria,Pre-Party System,1.3.1865,"",10.11.1866,resigned
+5037771,3777,Benjamin Gould,House of Assembly,West Torrens,"",2.4.1887,"",14.4.1893,general_election_standing
+5037781,3778,Allerdale Grainger,House of Assembly,Wallaroo,Pre-Party System,8.4.1884,"",19.1.1885,resigned
+5037783,3778,Allerdale Grainger,House of Assembly,Wallaroo,"",9.4.1890,"",30.5.1901,resigned
+5037791,3779,Lawrence Grayson,House of Assembly,West Adelaide,"",19.3.1887,"",14.4.1893,general_election_standing
+5037801,3780,Dutton Green,House of Assembly,East Adelaide,Pre-Party System,8.4.1884,"",15.5.1886,resigned
+5037811,3781,Thompson Green,House of Assembly,Port Adelaide,"",2.4.1910,"",11.3.1915,general_election
+5037813,3781,Thompson Green,House of Assembly,West Torrens,"",12.3.1915,"",5.4.1918,general_election_standing
+5037821,3782,Walter Griffiths,House of Assembly,Northern Territory,"",6.5.1893,"",4.9.1900,died
+5037831,3783,Edward Grundy,House of Assembly,Barossa,Pre-Party System,23.3.1860,"",9.11.1862,general_election_standing
+5037841,3784,John Gunn,House of Assembly,Adelaide,Australian Labor Party,12.3.1915,"",21.3.1917,resigned
+5037843,3784,John Gunn,House of Assembly,Adelaide,Australian Labor Party,6.4.1918,"",28.8.1926,resigned
+5037851,3785,Theodore Hack,House of Assembly,Gumeracha,"",23.4.1890,"",14.4.1893,general_election_standing
+5037861,3786,James Hague,House of Assembly,Barossa,"",23.4.1890,"",2.5.1902,general_election_standing
+5037871,3787,William Hague,House of Assembly,Barossa,"",10.2.1912,"",9.10.1924,died
+5037881,3788,Arthur Hardy,House of Assembly,Albert,Pre-Party System,22.2.1875,"",8.2.1886,resigned
+5037883,3788,Arthur Hardy,House of Assembly,Albert,Pre-Party System,9.5.1886,"",5.4.1887,general_election_standing
+5037891,3789,Joseph Harper,House of Assembly,East Torrens,"",9.4.1921,"",4.4.1924,general_election_standing
+5037901,3790,Charles Harrison,House of Assembly,Albert Park,Australian Labor Party,30.5.1970,"",14.9.1979,general_election_standing
+5037911,3791,Arthur Harrold,House of Assembly,North Adelaide,"",25.4.1896,"",2.4.1897,resigned
+5037921,3792,John Hart Jnr,House of Assembly,Port Adelaide,Pre-Party System,27.7.1880,"",7.4.1881,general_election_standing
+5037931,3793,Arthur Harvey,House of Assembly,West Torrens,Pre-Party System,23.4.1884,"",1.4.1887,general_election_standing
+5037941,3794,John Harvey,House of Assembly,Yatala,Pre-Party System,9.3.1857,"",22.3.1860,general_election_standing
+5037951,3795,William Harvey,House of Assembly,Newcastle,Australian Labor Party,6.4.1918,"",13.8.1931,changed_party
+5037953,3795,William Harvey,House of Assembly,Newcastle,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5037961,3796,Albert Hawke,House of Assembly,Burra Burra,Australian Labor Party,5.4.1924,"",25.3.1927,general_election_standing
+5037971,3797,Thomas Hawke,House of Assembly,Burra Burra,"",9.4.1921,"",4.4.1924,general_election_standing
+5037981,3798,Edward Hawker,House of Assembly,Stanley,Pre-Party System,23.4.1884,"",28.5.1889,resigned
+5037983,3798,Edward Hawker,House of Assembly,Stanley,"",15.4.1893,"",24.4.1896,general_election_standing
+5037991,3799,George Hawker,House of Assembly,Victoria,Pre-Party System,5.1.1858,"",28.2.1865,general_election_standing
+5037993,3799,George Hawker,House of Assembly,Victoria,Pre-Party System,22.2.1875,"",11.5.1883,resigned
+5037994,3799,George Hawker,House of Assembly,North Adelaide,Pre-Party System,8.4.1884,"",21.5.1895,died
+5038001,3800,Stanley Hawker,House of Assembly,Burra,Liberal and Country League,8.3.1947,"",2.3.1956,general_election_standing
+5038011,3801,James Heaslip,House of Assembly,Rocky River,LCL,26.2.1949,"",1.3.1968,general_election_standing
+5038021,3802,Leslie Heath,House of Assembly,Wallaroo,LCL,3.3.1956,"",16.7.1957,died
+5038031,3803,Percy Heggaton,House of Assembly,Alexandra,Liberal & Democratic Union,3.11.1906,"",1.4.1910,changed_party
+5038033,3803,Percy Heggaton,House of Assembly,Alexandra,Liberal Union,2.4.1910,changed_party,26.3.1915,general_election_standing
+5038034,3803,Percy Heggaton,House of Assembly,Alexandra,Liberal Federation,20.1.1923,"",8.6.1932,changed_party
+5038035,3803,Percy Heggaton,House of Assembly,Alexandra,Liberal and Country League,9.6.1932,changed_party,18.3.1938,general_election_standing
+5038041,3804,Rudolph Henning,House of Assembly,Albert,Pre-Party System,18.4.1878,"",24.11.1884,died
+5038051,3805,Charles Herbert,House of Assembly,Northern Territory,National Defence League,20.10.1900,"",26.5.1905,general_election_standing
+5038061,3806,John Herbert,House of Assembly,Wallaroo,"",10.2.1912,"",5.4.1918,general_election_standing
+5038071,3807,Charles Hewett,House of Assembly,Noarlunga,Pre-Party System,17.11.1862,"",8.3.1865,general_election_standing
+5038081,3808,Henry Hill,House of Assembly,Port Adelaide,Pre-Party System,4.5.1868,"",4.4.1870,general_election_standing
+5038091,3809,Henry Moyle,House of Assembly,Light,Pre-Party System,25.4.1881,"",22.4.1884,general_election_standing
+5038101,3810,Alexander Murray,House of Assembly,The Sturt,Pre-Party System,14.8.1867,"",5.4.1868,general_election_standing
+5038111,3811,Charles Myles,House of Assembly,Noarlunga,Pre-Party System,14.12.1871,"",15.2.1875,general_election_standing
+5038121,3812,Benjamin Nash,House of Assembly,West Torrens,"",2.4.1887,"",8.4.1890,general_election_standing
+5038131,3813,John Rounsevell,House of Assembly,Light,Pre-Party System,12.10.1865,"",16.11.1865,disqualified
+5038133,3813,John Rounsevell,House of Assembly,Gumeracha,Pre-Party System,27.11.1865,"",3.5.1868,general_election_standing
+5038134,3813,John Rounsevell,House of Assembly,Gumeracha,Pre-Party System,24.4.1880,"",24.4.1881,general_election_standing
+5038141,3814,Ben Rounsevell,House of Assembly,Burra,Pre-Party System,15.2.1875,"",7.4.1890,general_election
+5038143,3814,Ben Rounsevell,House of Assembly,Port Adelaide,Pre-Party System,8.4.1890,"",13.4.1893,general_election_standing
+5038144,3814,Ben Rounsevell,House of Assembly,Burra,National Defence League,29.4.1899,"",2.5.1902,general_election
+5038145,3814,Ben Rounsevell,House of Assembly,Burra Burra,Pre-Party System,3.5.1902,"",2.11.1906,general_election_standing
+5038151,3815,John Rowe,House of Assembly,Light,Pre-Party System,8.5.1862,"",16.11.1862,general_election_standing
+5038161,3816,Elder Whittle,House of Assembly,Prospect,"",19.3.1938,"",28.4.1944,general_election_standing
+5038163,3816,Elder Whittle,House of Assembly,Prospect,"",8.3.1947,"",6.3.1953,general_election_standing
+5038171,3817,William Wigley,House of Assembly,Albert,Pre-Party System,12.7.1875,"",5.3.1878,resigned
+5038181,3818,Lionel Hill,House of Assembly,East Torrens,Australian Labor Party,27.3.1915,"",21.3.1917,resigned
+5038183,3818,Lionel Hill,House of Assembly,Port Pirie,Australian Labor Party,6.4.1918,"",12.8.1931,changed_party
+5038184,3818,Lionel Hill,House of Assembly,Port Pirie,Premiers Plan Labor,13.8.1931,changed_party,13.8.1931,resigned
+5038185,3818,Lionel Hill,House of Assembly,Port Pirie,Premiers Plan Labor,14.8.1931,"",8.3.1933,resigned
+5038191,3819,Sir Cecil Hincks,House of Assembly,Yorke Peninsula,Liberal and Country League,29.3.1941,"",1.1.1963,died
+5038201,3820,Horace Hogben,House of Assembly,Sturt,"",8.4.1933,"",18.3.1938,general_election_standing
+5038211,3821,Sir Frederick Holder,House of Assembly,Burra,Pre-Party System,22.3.1887,"",9.5.1901,resigned
+5038221,3822,Lindsay Riches,House of Assembly,Newcastle,Australian Labor Party,8.4.1933,"",22.2.1938,general_election
+5038223,3822,Lindsay Riches,House of Assembly,Stuart,Australian Labor Party,23.2.1938,"",29.5.1970,general_election_standing
+5038231,3823,John Riddoch,House of Assembly,Victoria,Pre-Party System,1.3.1865,"",13.4.1870,general_election_standing
+5038233,3823,John Riddoch,House of Assembly,Victoria,Pre-Party System,7.12.1871,"",28.4.1873,resigned
+5038241,3824,Joyce Steele,House of Assembly,Burnside,Liberal and Country League,7.3.1959,"",29.5.1970,general_election
+5038243,3824,Joyce Steele,House of Assembly,Davenport,Liberal and Country League,30.5.1970,"",9.3.1973,general_election_standing
+5038251,3825,James Stephens,House of Assembly,Port Adelaide,Australian Labor Party,8.4.1933,"",6.3.1959,general_election_standing
+5038261,3826,George Stevenson,House of Assembly,East Torrens,Pre-Party System,14.12.1871,"",9.2.1875,general_election_standing
+5038271,3827,James Stewart,House of Assembly,Noarlunga,Pre-Party System,28.3.1870,"",13.12.1871,general_election_standing
+5038281,3828,Sir Edward Stirling,House of Assembly,North Adelaide,Pre-Party System,8.4.1884,"",18.3.1887,general_election_standing
+5038291,3829,William Stock,House of Assembly,Sturt,"",2.4.1887,"",14.4.1893,general_election_standing
+5038301,3830,Francis Stokes,House of Assembly,Mount Barker,Pre-Party System,16.4.1878,"",4.4.1881,general_election_standing
+5038311,3831,Robert Homburg Snr,House of Assembly,Gumeracha,"",8.4.1884,"",2.5.1902,general_election
+5038313,3831,Robert Homburg Snr,House of Assembly,Murray,"",3.5.1902,"",26.5.1905,general_election_standing
+5038321,3832,Robert Homburg Jnr,House of Assembly,Burra Burra,Liberal Union,10.2.1912,"",26.3.1915,general_election_standing
+5038331,3833,George Hopkins,House of Assembly,Port Adelaide,"",19.3.1887,"",14.4.1893,general_election_standing
+5038341,3834,Leonard Hopkins,House of Assembly,Barossa,Australian Labor Party,5.4.1924,"",25.3.1927,general_election_standing
+5038343,3834,Leonard Hopkins,House of Assembly,Barossa,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5038344,3834,Leonard Hopkins,House of Assembly,Barossa,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5038351,3835,William Horn,House of Assembly,Flinders,"",21.4.1887,"",18.4.1893,general_election_standing
+5038361,3836,Frank Hourigan,House of Assembly,West Torrens,"",15.4.1893,"",1.12.1901,died
+5038371,3837,Hugh Hudson,House of Assembly,Glenelg,Australian Labor Party,6.3.1965,"",29.5.1970,general_election
+5038373,3837,Hugh Hudson,House of Assembly,Brighton,Australian Labor Party,30.5.1970,"",14.9.1979,general_election_standing
+5038381,3838,Leslie Hunkin,House of Assembly,East Torrens,Australian Labor Party,9.4.1921,"",25.3.1927,general_election_standing
+5038391,3839,Ronald Hunt,House of Assembly,Victoria,"",8.4.1933,"",18.3.1938,general_election_standing
+5038401,3840,Robert Hunter,House of Assembly,Murray,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5038403,3840,Robert Hunter,House of Assembly,Murray,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5038411,3841,Reginald Hurst,House of Assembly,Semaphore,Australian Labor Party,3.10.1964,"",31.3.1973,died
+5038421,3842,Charles Hussey,House of Assembly,Encounter Bay,"",22.3.1887,"",22.4.1890,general_election_standing
+5038431,3843,Sir George Jenkins,House of Assembly,Burra Burra,Liberal Union,6.4.1918,"",15.10.1923,changed_party
+5038433,3843,Sir George Jenkins,House of Assembly,Burra Burra,Liberal Federation,16.10.1923,changed_party,4.4.1924,general_election_standing
+5038434,3843,Sir George Jenkins,House of Assembly,Burra Burra,Liberal Federation,26.3.1927,"",4.4.1930,general_election_standing
+5038435,3843,Sir George Jenkins,House of Assembly,Burra Burra,Liberal and Country League,8.4.1933,"",18.3.1938,general_election
+5038436,3843,Sir George Jenkins,House of Assembly,Newcastle,Liberal and Country League,19.3.1938,"",2.3.1956,retired
+5038441,3844,Leslie Nicholson,House of Assembly,Light,Liberal and Country League,23.4.1960,"",2.3.1962,retired
+5038451,3845,Frank Nieass,House of Assembly,East Torrens,Australian Labor Party,5.4.1930,"",7.4.1933,general_election_standing
+5038453,3845,Frank Nieass,House of Assembly,Norwood,Australian Labor Party,19.3.1938,"",28.3.1941,general_election_standing
+5038454,3845,Frank Nieass,House of Assembly,Norwood,Australian Labor Party,29.4.1944,"",7.3.1947,general_election_standing
+5038461,3846,David Nock,House of Assembly,Light,Pre-Party System,12.2.1875,"",15.4.1878,general_election_standing
+5038471,3847,John O'Connor,House of Assembly,Flinders,"",5.4.1924,"",25.3.1927,general_election_standing
+5038481,3848,Richard O'Connor,House of Assembly,Albert,"",27.3.1915,"",9.4.1921,general_election_standing
+5038491,3849,Sid O'Flaherty,House of Assembly,Murray,Australian Labor Party,6.4.1918,"",8.4.1921,general_election_standing
+5038501,3850,Mick O'Halloran,House of Assembly,Burra Burra,Australian Labor Party,6.4.1918,"",8.4.1921,general_election_standing
+5038503,3850,Mick O'Halloran,House of Assembly,Burra Burra,Australian Labor Party,5.4.1924,"",25.3.1927,general_election_standing
+5038504,3850,Mick O'Halloran,House of Assembly,Frome,Australian Labor Party,19.3.1938,"",22.9.1960,died
+5038511,3851,Laurence O'Loughlin,House of Assembly,Frome,Pre-Party System,11.4.1890,"",22.7.1891,changed_party
+5038513,3851,Laurence O'Loughlin,House of Assembly,Frome,National Defence League,23.7.1891,changed_party,24.4.1896,changed_party
+5038514,3851,Laurence O'Loughlin,House of Assembly,Frome,Pre-Party System,25.4.1896,changed_party,2.5.1902,general_election
+5038515,3851,Laurence O'Loughlin,House of Assembly,Burra Burra,Pre-Party System,3.5.1902,"",9.8.1904,changed_party
+5038516,3851,Laurence O'Loughlin,House of Assembly,Burra Burra,Farmers and Producers Political Union,10.8.1904,changed_party,1.4.1910,changed_party
+5038517,3851,Laurence O'Loughlin,House of Assembly,Burra Burra,Liberal Union,2.4.1910,changed_party,5.4.1918,general_election_standing
+5038521,3852,Sir Glen Pearson,House of Assembly,Flinders,Liberal and Country League,2.6.1951,"",29.5.1970,general_election_standing
+5038531,3853,Rex Pearson,House of Assembly,Flinders,Liberal and Country League,29.3.1941,"",22.3.1951,resigned
+5038541,3854,John Pedler,House of Assembly,Wallaroo,Australian Labor Party,6.4.1918,"",13.8.1931,changed_party
+5038543,3854,John Pedler,House of Assembly,Wallaroo,Premiers Plan Labor,14.8.1931,changed_party,22.6.1934,changed_party
+5038544,3854,John Pedler,House of Assembly,Wallaroo,Australian Labor Party,23.6.1934,changed_party,18.3.1938,general_election_standing
+5038551,3855,Vernon Petherick,House of Assembly,Victoria,"",6.4.1918,"",4.4.1924,general_election_standing
+5038553,3855,Vernon Petherick,House of Assembly,Victoria,"",5.3.1932,"",18.3.1938,general_election_standing
+5038554,3855,Vernon Petherick,House of Assembly,Victoria,"",29.3.1941,"",14.8.1945,died
+5038561,3856,Friedrich Pflaum,House of Assembly,Murray,"",3.5.1902,"",26.3.1915,general_election_standing
+5038571,3857,John Pick,House of Assembly,Burra Burra,"",27.3.1915,"",5.4.1918,general_election_standing
+5038581,3858,Sir Thomas Playford,House of Assembly,Murray,Liberal and Country League,8.4.1933,"",18.3.1938,general_election
+5038583,3858,Sir Thomas Playford,House of Assembly,Gumeracha,Liberal and Country League,19.3.1938,"",1.3.1968,retired
+5038591,3859,John Sinclair,House of Assembly,West Torrens,Pre-Party System,27.9.1876,"",1.4.1878,general_election_standing
+5038601,3860,Thomas Smeaton,House of Assembly,Torrens,"",27.5.1905,"",26.3.1915,general_election
+5038603,3860,Thomas Smeaton,House of Assembly,Sturt,"",27.3.1915,"",8.4.1921,general_election_standing
+5038611,3861,Carrington Smedley,House of Assembly,Light,Pre-Party System,26.2.1857,"",23.12.1857,resigned
+5038621,3862,Clement Smith,House of Assembly,Victoria,Independent,19.3.1938,"",28.3.1941,general_election_standing
+5038631,3863,King O'Malley,House of Assembly,Encounter Bay,Pre-Party System,25.4.1896,"",28.4.1899,general_election_standing
+5038641,3864,Harold O'Neill,House of Assembly,Florey,Australian Labor Party,15.9.1979,"",11.8.1982,resigned
+5038651,3865,John Osman,House of Assembly,Victoria,"",1.11.1888,"",14.4.1893,general_election_standing
+5038661,3866,William Owen,House of Assembly,City of Adelaide,Pre-Party System,13.5.1859,"",12.3.1860,general_election
+5038663,3866,William Owen,House of Assembly,Port Adelaide,Pre-Party System,13.3.1860,"",22.3.1862,resigned
+5038671,3867,David Packham,House of Assembly,East Torrens,"",19.5.1894,"",24.4.1896,general_election_standing
+5038681,3868,Friedrich Paech,House of Assembly,Light,"",29.4.1899,"",2.5.1902,general_election
+5038683,3868,Friedrich Paech,House of Assembly,Wooroora,"",3.5.1902,"",29.12.1908,died
+5038691,3869,William Paltridge,House of Assembly,Victoria,Pre-Party System,14.4.1870,"",28.7.1871,resigned
+5038701,3870,Maurice Parish,House of Assembly,Murray,"",27.3.1915,"",5.4.1918,general_election_standing
+5038711,3871,Sir Angas Parsons,House of Assembly,Torrens,Liberal Union,10.2.1912,"",27.3.1915,general_election
+5038713,3871,Sir Angas Parsons,House of Assembly,Murray,Liberal Union,6.4.1918,"",5.1.1921,resigned
+5038721,3872,Sir Baden Pattinson,House of Assembly,Yorke Peninsula,Liberal Federation,5.4.1930,"",8.6.1932,changed_party
+5038723,3872,Sir Baden Pattinson,House of Assembly,Yorke Peninsula,Liberal and Country League,9.6.1932,changed_party,18.3.1938,retired
+5038724,3872,Sir Baden Pattinson,House of Assembly,Glenelg,Liberal and Country League,8.3.1947,"",5.3.1965,general_election_standing
+5038731,3873,Caleb Peacock,House of Assembly,North Adelaide,Pre-Party System,16.12.1878,"",7.4.1881,general_election_standing
+5038741,3874,Joseph Peacock,House of Assembly,The Sturt,Pre-Party System,23.3.1860,"",25.7.1867,died
+5038751,3875,John Jenkins,House of Assembly,Sturt,Pre-Party System,2.4.1887,"",2.5.1902,general_election
+5038753,3875,John Jenkins,House of Assembly,Torrens,Pre-Party System,3.5.1902,"",26.5.1905,general_election_standing
+5038761,3876,William Jenkins,House of Assembly,Stirling,LCL,18.10.1952,"",30.8.1963,died
+5038771,3877,Francis Jettner,House of Assembly,Burra Burra,"",26.3.1927,"",4.4.1930,general_election_standing
+5038781,3878,Frank Johnson,House of Assembly,Onkaparinga,"",8.4.1884,"",24.4.1896,general_election_standing
+5038791,3879,Thomas Johnson,House of Assembly,West Adelaide,Pre-Party System,10.2.1875,"",1.4.1878,general_election_standing
+5038793,3879,Thomas Johnson,House of Assembly,East Adelaide,Pre-Party System,17.6.1881,"",7.4.1884,general_election_standing
+5038801,3880,John Jonas,House of Assembly,Port Adelaide,"",26.3.1927,"",7.4.1933,general_election_standing
+5038811,3881,William Kay,House of Assembly,East Adelaide,Pre-Party System,10.2.1875,"",1.4.1878,general_election_standing
+5038821,3882,Beasley Kearney,House of Assembly,East Torrens,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5038823,3882,Beasley Kearney,House of Assembly,East Torrens,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5038831,3883,Hugh Kelly,House of Assembly,Wooroora,"",23.4.1890,"",13.1.1891,died
+5038841,3884,John Kelly,House of Assembly,Encounter Bay,"",23.4.1890,"",24.4.1896,general_election_standing
+5038851,3885,Robert Kelly,House of Assembly,Wooroora,"",25.2.1891,"",14.4.1893,general_election_standing
+5038861,3886,Francis Keogh,House of Assembly,West Adelaide,"",1.6.1901,"",2.5.1902,general_election_standing
+5038871,3887,Charles Kimber,House of Assembly,Stanley,"",6.4.1887,"",22.4.1890,general_election_standing
+5038881,3888,Harold King,House of Assembly,Chaffey,Liberal and Country League,3.3.1956,"",2.3.1962,general_election_standing
+5038891,3889,Thomas King,House of Assembly,Sturt,Pre-Party System,10.4.1876,"",7.4.1881,general_election_standing
+5038893,3889,Thomas King,House of Assembly,Sturt,Pre-Party System,13.11.1882,"",6.7.1885,resigned
+5038901,3890,Henry Kneebone,House of Assembly,East Torrens,Australian Labor Party,5.4.1924,"",30.9.1925,resigned
+5038911,3891,Andrew Lacey,House of Assembly,Port Pirie,Australian Labor Party,9.3.1933,"",24.8.1946,died
+5038921,3892,George Laffer,House of Assembly,Alexandra,Liberal Union,20.12.1913,"",15.10.1923,changed_party
+5038923,3892,George Laffer,House of Assembly,Alexandra,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5038924,3892,George Laffer,House of Assembly,Alexandra,Liberal and Country League,9.6.1932,changed_party,7.12.1933,died
+5038931,3893,George Lake,House of Assembly,Burra,"",9.4.1890,"",24.4.1896,general_election_standing
+5038941,3894,James Lake,House of Assembly,Barossa,Pre-Party System,14.12.1871,"",21.2.1875,general_election_standing
+5038951,3895,Henry Lamshed,House of Assembly,Yorke Peninsula,"",23.4.1890,"",14.4.1893,general_election_standing
+5038961,3896,Albert Landseer,House of Assembly,Mount Barker,"",22.2.1875,"",28.4.1899,general_election_standing
+5038971,3897,Jules Langdon,House of Assembly,Thebarton,"",19.3.1938,"",2.11.1941,died
+5038981,3898,Park Laurie,House of Assembly,Victoria,Pre-Party System,14.4.1870,"",6.12.1871,general_election_standing
+5038983,3898,Park Laurie,House of Assembly,Victoria,Pre-Party System,29.5.1873,"",21.2.1875,general_election_standing
+5038991,3899,Samuel Lawn,House of Assembly,Adelaide,Australian Labor Party,4.3.1950,"",25.5.1971,died
+5039001,3900,Robert Leake,House of Assembly,Victoria,Pre-Party System,23.2.1857,"",8.12.1857,resigned
+5039011,3901,William Lennon,House of Assembly,The Burra and Clare,Pre-Party System,23.3.1860,"",28.3.1861,declared_void
+5039021,3902,William Lewis,House of Assembly,Light,Pre-Party System,4.5.1868,"",4.4.1870,general_election_standing
+5039031,3903,Arthur Lindsay,House of Assembly,Encounter Bay,Pre-Party System,9.3.1857,"",2.4.1860,general_election_standing
+5039033,3903,Arthur Lindsay,House of Assembly,Encounter Bay,Pre-Party System,5.4.1870,"",13.12.1871,general_election_standing
+5039034,3903,Arthur Lindsay,House of Assembly,Encounter Bay,Pre-Party System,5.9.1873,"",4.4.1878,general_election_standing
+5039041,3904,Charles Lindsay,House of Assembly,Flinders,Pre-Party System,28.11.1862,"",28.2.1865,general_election_standing
+5039051,3905,John Lindsay,House of Assembly,Encounter Bay,Pre-Party System,3.4.1860,"",5.3.1865,general_election_standing
+5039053,3905,John Lindsay,House of Assembly,The Sturt,Pre-Party System,28.3.1870,"",13.12.1871,general_election_standing
+5039061,3906,William Mortlock,House of Assembly,Flinders,Pre-Party System,7.5.1868,"",20.4.1870,general_election_standing
+5039063,3906,William Mortlock,House of Assembly,Flinders,Pre-Party System,27.12.1871,"",28.2.1875,general_election_standing
+5039064,3906,William Mortlock,House of Assembly,Flinders,Pre-Party System,30.4.1878,"",22.4.1884,general_election_standing
+5039071,3907,William Mortlock,House of Assembly,Flinders,"",25.4.1896,"",28.4.1899,general_election_standing
+5039073,3907,William Mortlock,House of Assembly,Flinders,"",8.6.1901,"",2.5.1902,general_election_standing
+5039081,3908,James Moseley,House of Assembly,Flinders,Liberal Union,2.4.1910,"",15.10.1923,changed_party
+5039083,3908,James Moseley,House of Assembly,Flinders,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5039084,3908,James Moseley,House of Assembly,Flinders,Liberal and Country League,9.6.1932,changed_party,7.4.1933,retired
+5039091,3909,John Moule,House of Assembly,Flinders,"",23.4.1884,"",24.4.1896,general_election_standing
+5039101,3910,Simpson Newland,House of Assembly,Encounter Bay,Pre-Party System,27.4.1881,"",21.3.1887,general_election_standing
+5039111,3911,Victor Marra Newland,House of Assembly,North Adelaide,Liberal and Country League,8.4.1933,"",18.3.1938,general_election_standing
+5039121,3912,Sir Robert Nicholls,House of Assembly,Stanley,Liberal Union,27.3.1915,"",15.10.1923,changed_party
+5039123,3912,Sir Robert Nicholls,House of Assembly,Stanley,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5039124,3912,Sir Robert Nicholls,House of Assembly,Stanley,Liberal and Country League,9.6.1932,changed_party,18.3.1938,general_election
+5039125,3912,Sir Robert Nicholls,House of Assembly,Young,Liberal and Country League,19.3.1938,"",2.3.1956,general_election
+5039131,3913,Archibald Peake,House of Assembly,Albert,Ministerialist,22.5.1897,"",3.7.1897,declared_void
+5039133,3913,Archibald Peake,House of Assembly,Albert,Pre-Party System,31.7.1897,"",2.5.1902,general_election
+5039134,3913,Archibald Peake,House of Assembly,Victoria and Albert,Liberal & Democratic Union,3.11.1906,"",1.4.1910,changed_party
+5039135,3913,Archibald Peake,House of Assembly,Victoria and Albert,Liberal Union,2.4.1910,changed_party,26.3.1915,general_election_standing
+5039136,3913,Archibald Peake,House of Assembly,Alexandra,Community Leadership Independence Coalition,19.6.1915,"",6.4.1920,died
+5039141,3914,Luther Scammell,House of Assembly,West Torrens,Pre-Party System,9.3.1857,"",12.3.1860,general_election_standing
+5039151,3915,Theodor Scherk,House of Assembly,East Adelaide,Pre-Party System,30.5.1886,"",2.5.1902,general_election
+5039153,3915,Theodor Scherk,House of Assembly,Adelaide,Pre-Party System,3.5.1902,"",26.5.1905,general_election_standing
+5039161,3916,James Sellar,House of Assembly,Adelaide,"",27.5.1905,"",20.12.1906,died
+5039171,3917,William Senior,House of Assembly,Victoria and Albert,Australian Labor Party,25.6.1904,"",9.2.1912,general_election_standing
+5039181,3918,David Shannon,House of Assembly,Light,Pre-Party System,9.9.1858,"",18.3.1860,general_election_standing
+5039191,3919,Howard Shannon,House of Assembly,Murray,"",8.4.1933,"",18.3.1938,general_election
+5039193,3919,Howard Shannon,House of Assembly,Onkaparinga,"",19.3.1938,"",1.3.1968,general_election_standing
+5039201,3920,James Shannon,House of Assembly,Light,Pre-Party System,16.4.1878,"",24.4.1881,general_election_standing
+5039211,3921,John Shannon,House of Assembly,Yorke Peninsula,Pre-Party System,25.4.1896,"",2.5.1902,general_election
+5039213,3921,John Shannon,House of Assembly,Wallaroo,Pre-Party System,3.5.1902,"",26.5.1905,general_election_standing
+5039221,3922,"Eric ""Jack"" Shepherd",House of Assembly,Victoria,Australian Labor Party,5.4.1924,"",13.8.1931,changed_party
+5039223,3922,"Eric ""Jack"" Shepherd",House of Assembly,Victoria,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5039231,3923,Arthur Short,House of Assembly,Yorke Peninsula,"",15.4.1893,"",24.4.1896,general_election_standing
+5039241,3924,Donald Simmons,House of Assembly,Peake,Australian Labor Party,30.5.1970,"",14.9.1979,general_election_standing
+5039252,3925,Thomas English,Legislative Council,The Province,Pre-Party System,1.3.1865,"",1.8.1878,resigned
+5039253,3925,Thomas English,Legislative Council,The Province,Pre-Party System,29.5.1882,"",17.12.1884,died
+5039262,3926,Charles Everard,Legislative Council,The Province,Pre-Party System,9.3.1857,"",18.3.1869,""
+5039272,3927,Arthur Addison,Legislative Council,Northern District,"",11.7.1888,"",21.5.1897,""
+5039273,3927,Arthur Addison,Legislative Council,Northern District,"",22.5.1897,"",29.7.1915,died
+5039282,3928,Thomas Strangeways,Legislative Council,Unknown,Pre-Party System,22.8.1837,"",12.7.1838,""
+5039292,3929,Charles Sturt,Legislative Council,The State,Pre-Party System,31.1.1839,"",27.4.1847,""
+5039293,3929,Charles Sturt,Legislative Council,The State,Pre-Party System,24.8.1849,"",20.2.1851,""
+5039302,3930,Alfred Styles,Legislative Council,Central District No 1,"",2.4.1910,"",5.4.1918,""
+5039312,3931,Robert Tarlton,Legislative Council,Unknown,Pre-Party System,3.4.1873,"",18.5.1888,""
+5039322,3932,Henry Tassie,Legislative Council,Central District No 2,"",6.4.1918,"",18.3.1938,""
+5039332,3933,William Tuxford,Legislative Council,The Province,Pre-Party System,1.3.1865,"",2.4.1873,""
+5039341,3934,Frank Smith,House of Assembly,Glenelg,Liberal and Country League,29.3.1941,"",7.3.1947,general_election_standing
+5039351,3935,Jacob Smith,House of Assembly,Port Adelaide,Pre-Party System,29.6.1866,"",3.5.1868,general_election_standing
+5039361,3936,Saul Solomon,House of Assembly,East Torrens,"",19.3.1887,"",18.4.1890,general_election_standing
+5039371,3937,Vaiben Solomon,House of Assembly,Northern Territory,Pre-Party System,18.4.1890,"",5.3.1891,resigned
+5039373,3937,Vaiben Solomon,House of Assembly,Northern Territory,Pre-Party System,25.5.1891,"",9.5.1901,resigned
+5039374,3937,Vaiben Solomon,House of Assembly,Northern Territory,National Defence League,27.5.1905,"",27.5.1908,died
+5039381,3938,Thomas Playford,House of Assembly,Onkaparinga,Pre-Party System,21.4.1868,"",13.12.1871,general_election_standing
+5039383,3938,Thomas Playford,House of Assembly,East Torrens,Pre-Party System,10.2.1875,"",5.4.1887,general_election
+5039384,3938,Thomas Playford,House of Assembly,Newcastle,Pre-Party System,6.4.1887,"",18.4.1890,general_election
+5039385,3938,Thomas Playford,House of Assembly,East Torrens,Pre-Party System,19.4.1890,"",17.4.1894,resigned
+5039386,3938,Thomas Playford,House of Assembly,Gumeracha,Pre-Party System,29.4.1899,"",8.5.1901,resigned
+5039391,3939,William Ponder,House of Assembly,Adelaide,"",27.5.1905,"",26.3.1915,general_election
+5039393,3939,William Ponder,House of Assembly,North Adelaide,"",27.3.1915,"",8.4.1921,general_election_standing
+5039401,3940,Alexander Poynton,House of Assembly,Flinders,Independent Labor,19.4.1893,"",9.5.1901,resigned
+5039411,3941,Jack Price,House of Assembly,Port Adelaide,United Labor Party,12.3.1915,"",13.9.1917,changed_party
+5039413,3941,Jack Price,House of Assembly,Port Adelaide,Australian Labor Party,14.9.1917,changed_party,21.4.1925,resigned
+5039421,3942,Tom Price,House of Assembly,Sturt,United Labor Party,14.4.1893,"",2.5.1902,general_election
+5039423,3942,Tom Price,House of Assembly,Torrens,United Labor Party,3.5.1902,"",31.5.1909,died
+5039431,3943,William Quin,House of Assembly,Port Adelaide,Pre-Party System,5.4.1870,"",13.12.1871,general_election_standing
+5039433,3943,William Quin,House of Assembly,Port Adelaide,Pre-Party System,22.2.1875,"",17.7.1880,resigned
+5039441,3944,Ronald Ralston,House of Assembly,Mount Gambier,Australian Labor Party,12.7.1958,"",30.10.1962,died
+5039451,3945,John Randell,House of Assembly,Murray,Liberal Union,9.4.1921,"",15.10.1923,changed_party
+5039453,3945,John Randell,House of Assembly,Murray,Liberal Federation,16.10.1923,changed_party,4.4.1924,general_election_standing
+5039461,3946,William Randell,House of Assembly,Gumeracha,"",15.4.1893,"",24.4.1896,general_election_standing
+5039463,3946,William Randell,House of Assembly,Gumeracha,"",10.7.1896,"",28.4.1899,general_election_standing
+5039471,3947,Rowland Rees,House of Assembly,The Burra,Pre-Party System,3.4.1873,"",15.2.1875,general_election
+5039473,3947,Rowland Rees,House of Assembly,Burra,Pre-Party System,16.2.1875,"",10.4.1881,general_election_standing
+5039474,3947,Rowland Rees,House of Assembly,Onkaparinga,"",15.6.1882,"",22.4.1890,general_election_standing
+5039481,3948,Peter Reidy,House of Assembly,Victoria,"",27.3.1915,"",17.1.1932,died
+5039491,3949,Herbert Richards,House of Assembly,Sturt,"",9.4.1921,"",4.4.1930,general_election_standing
+5039501,3950,John Richards,House of Assembly,Wallaroo,Pre-Party System,22.2.1875,"",4.4.1878,general_election_standing
+5039511,3951,Robert Richards,House of Assembly,Wallaroo,Australian Labor Party,6.4.1918,"",13.8.1931,changed_party
+5039513,3951,Robert Richards,House of Assembly,Wallaroo,Premiers Plan Labor,14.8.1931,changed_party,22.6.1934,changed_party
+5039514,3951,Robert Richards,House of Assembly,Wallaroo,Australian Labor Party,23.6.1934,changed_party,22.11.1949,resigned
+5039521,3952,Ernest Roberts,House of Assembly,Gladstone,Australian Labor Party,25.4.1896,"",2.5.1902,general_election_standing
+5039523,3952,Ernest Roberts,House of Assembly,Adelaide,Australian Labor Party,27.5.1905,"",15.5.1908,resigned
+5039531,3953,Allan Robertson,House of Assembly,Wooroora,"",6.4.1918,"",8.4.1921,general_election_standing
+5039533,3953,Allan Robertson,House of Assembly,Wooroora,"",5.4.1924,"",25.3.1927,general_election_standing
+5039541,3954,Derek Robertson,House of Assembly,Bright,Australian Labor Party,7.12.1985,"",25.11.1989,general_election_standing
+5039551,3955,Albert Robinson,House of Assembly,Wooroora,Liberal Union,27.3.1915,"",15.10.1923,changed_party
+5039553,3955,Albert Robinson,House of Assembly,Wooroora,Liberal Federation,16.10.1923,changed_party,4.4.1924,general_election_standing
+5039554,3955,Albert Robinson,House of Assembly,Gouger,Liberal and Country League,29.9.1934,"",25.5.1943,died
+5039561,3956,William Rogers,House of Assembly,Mount Barker,Pre-Party System,16.9.1858,"",22.3.1860,general_election_standing
+5039563,3956,William Rogers,House of Assembly,Mount Barker,Pre-Party System,8.6.1864,"",12.3.1865,general_election_standing
+5039564,3956,William Rogers,House of Assembly,Mount Barker,Pre-Party System,4.5.1868,"",11.8.1868,declared_void
+5039565,3956,William Rogers,House of Assembly,Mount Barker,Pre-Party System,5.11.1868,"",4.4.1870,general_election_standing
+5039566,3956,William Rogers,House of Assembly,Encounter Bay,Pre-Party System,29.2.1872,"",21.2.1875,general_election_standing
+5039571,3957,Sir Robert Ross,House of Assembly,Wallaroo,Pre-Party System,4.6.1875,"",7.4.1884,general_election
+5039573,3957,Sir Robert Ross,House of Assembly,Gumeracha,Pre-Party System,8.4.1884,"",27.12.1887,died
+5039581,3958,John Williams,House of Assembly,Barossa,Pre-Party System,8.6.1864,"",28.2.1865,general_election
+5039583,3958,John Williams,House of Assembly,Flinders,Pre-Party System,1.3.1865,"",6.5.1868,general_election_standing
+5039584,3958,John Williams,House of Assembly,Flinders,Pre-Party System,1.3.1875,"",29.4.1878,general_election_standing
+5039591,3959,Wharton White,House of Assembly,Light,"",23.4.1890,"",24.4.1896,general_election_standing
+5039601,3960,Alfred Winter,House of Assembly,Wallaroo,"",27.5.1905,"",9.2.1912,general_election_standing
+5039611,3961,Frank Walsh,House of Assembly,Goodwood,Australian Labor Party,29.3.1941,"",2.3.1956,general_election
+5039613,3961,Frank Walsh,House of Assembly,Edwardstown,Australian Labor Party,3.3.1956,"",1.3.1968,retired
+5039621,3962,Fred Walsh,House of Assembly,Thebarton,Australian Labor Party,12.12.1942,"",2.3.1956,general_election
+5039623,3962,Fred Walsh,House of Assembly,West Torrens,Australian Labor Party,3.3.1956,"",5.3.1965,general_election_standing
+5039631,3963,Richard Wood,House of Assembly,North Adelaide,United Labor Party,15.4.1893,"",11.11.1897,changed_party
+5039641,3964,Jack Wright,House of Assembly,Adelaide,Australian Labor Party,3.7.1971,"",6.12.1985,retired
+5039651,3965,James Umpherston,House of Assembly,Victoria,Pre-Party System,13.12.1866,"",6.5.1868,general_election_standing
+5039661,3966,Murray Vandepeer,House of Assembly,Millicent,"",12.7.1975,"",16.9.1977,general_election_standing
+5039671,3967,Edward Vardon,House of Assembly,Sturt,Liberal Union,6.4.1918,"",15.2.1921,resigned
+5039673,3967,Edward Vardon,House of Assembly,Sturt,Liberal Federation,5.4.1924,"",4.4.1930,general_election_standing
+5039681,3968,Crawford Vaughan,House of Assembly,Torrens,United Labor Party,27.5.1905,"",26.3.1915,general_election
+5039683,3968,Crawford Vaughan,House of Assembly,Sturt,United Labor Party,27.3.1915,"",26.6.1917,changed_party
+5039684,3968,Crawford Vaughan,House of Assembly,Sturt,National Party,27.6.1917,changed_party,6.4.1918,general_election_standing
+5039691,3969,James Verco,House of Assembly,West Adelaide,Pre-Party System,10.11.1862,"",8.3.1865,general_election_standing
+5039701,3970,John Verran,House of Assembly,Wallaroo,Australian Labor Party,22.6.1901,"",27.6.1917,changed_party
+5039703,3970,John Verran,House of Assembly,Wallaroo,National Party,28.6.1917,changed_party,5.4.1918,general_election_standing
+5039711,3971,John Verran,House of Assembly,Port Adelaide,Australian Labor Party,6.4.1918,"",4.4.1924,general_election_standing
+5039713,3971,John Verran,House of Assembly,Port Adelaide,Australian Labor Party,20.6.1925,"",25.3.1927,general_election_standing
+5039722,3972,Frederick Wallis,Legislative Council,Central District No 1,"",2.3.1907,"",8.4.1921,""
+5039731,3973,Sir Frederick Young,House of Assembly,Stanley,National Defence League,3.5.1902,"",26.5.1905,general_election_standing
+5039733,3973,Sir Frederick Young,House of Assembly,Wooroora,Farmers and Producers Political Union,13.2.1909,"",1.4.1910,changed_party
+5039734,3973,Sir Frederick Young,House of Assembly,Wooroora,Liberal Union,2.4.1910,changed_party,26.3.1915,general_election_standing
+5039741,3974,George Young,House of Assembly,Stanley,Pre-Party System,25.11.1862,"",28.2.1865,general_election_standing
+5039751,3975,Thomas Young,House of Assembly,Noarlunga,Pre-Party System,9.3.1857,"",22.3.1860,general_election_standing
+5039761,3976,Samuel Rudall,House of Assembly,Barossa,"",3.11.1906,"",26.3.1915,general_election_standing
+5039771,3977,John Ryan,House of Assembly,Port Adelaide,Australian Labor Party,7.3.1959,"",29.5.1970,general_election
+5039773,3977,John Ryan,House of Assembly,Price,Australian Labor Party,30.5.1970,"",11.7.1975,general_election_standing
+5039781,3978,Thomas Ryan,House of Assembly,Torrens,United Labor Party,3.7.1909,"",9.2.1912,general_election_standing
+5039783,3978,Thomas Ryan,House of Assembly,Sturt,United Labor Party,27.3.1915,"",26.6.1917,changed_party
+5039784,3978,Thomas Ryan,House of Assembly,Sturt,National Party,27.6.1917,changed_party,16.11.1917,resigned
+5039791,3979,John Southwood,House of Assembly,Wallaroo,"",10.2.1912,"",26.3.1915,general_election
+5039793,3979,John Southwood,House of Assembly,East Torrens,"",27.3.1915,"",8.4.1921,general_election_standing
+5039801,3980,George Soward,House of Assembly,Torrens,"",3.5.1902,"",26.5.1905,general_election_standing
+5039811,3981,Frederick Spicer,House of Assembly,The Sturt,Pre-Party System,10.2.1870,"",27.3.1870,general_election_standing
+5039821,3982,Frank Staniford,House of Assembly,Murray,Australian Labor Party,5.4.1924,"",25.3.1927,general_election_standing
+5039823,3982,Frank Staniford,House of Assembly,Murray,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5039824,3982,Frank Staniford,House of Assembly,Murray,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5039831,3983,Henry Strangways,House of Assembly,Encounter Bay,Pre-Party System,15.1.1858,"",16.11.1862,general_election
+5039833,3983,Henry Strangways,House of Assembly,West Torrens,Pre-Party System,17.11.1862,"",28.7.1871,resigned
+5039841,3984,Percy Quirke,House of Assembly,Stanley,Independent,19.8.1948,"",2.3.1956,general_election
+5039843,3984,Percy Quirke,House of Assembly,Burra,Liberal and Country League,8.1.1963,"",1.3.1968,retired
+5039851,3985,Tom Stott,House of Assembly,Albert,Independent,8.4.1933,"",18.3.1938,general_election
+5039853,3985,Tom Stott,House of Assembly,Ridley,Independent,19.3.1938,"",29.5.1970,retired
+5039861,3986,Randolph Stow,House of Assembly,West Torrens,Pre-Party System,30.4.1861,"",11.11.1862,""
+5039863,3986,Randolph Stow,House of Assembly,Victoria,Pre-Party System,12.11.1862,"",28.2.1865,general_election_standing
+5039864,3986,Randolph Stow,House of Assembly,East Torrens,Pre-Party System,3.12.1866,"",3.5.1868,general_election_standing
+5039865,3986,Randolph Stow,House of Assembly,Light,Pre-Party System,18.9.1873,"",6.5.1875,resigned
+5039871,3987,Johann Sudholz,House of Assembly,Barossa,Pre-Party System,22.2.1875,"",22.5.1875,declared_void
+5039881,3988,David Sutherland,House of Assembly,Noarlunga,Pre-Party System,23.3.1860,"",23.11.1862,general_election
+5039883,3988,David Sutherland,House of Assembly,Encounter Bay,Pre-Party System,24.11.1862,"",14.4.1868,general_election_standing
+5039891,3989,Albert Sutton,House of Assembly,East Torrens,"",26.3.1927,"",4.4.1930,general_election_standing
+5039901,3990,Sir Josiah Symon,House of Assembly,Sturt,Pre-Party System,8.4.1881,"",1.4.1887,general_election_standing
+5039911,3991,Harold Tapping,House of Assembly,Semaphore,Australian Labor Party,5.10.1946,"",6.9.1964,died
+5039921,3992,Benjamin Taylor,House of Assembly,West Torrens,Pre-Party System,10.2.1875,"",19.9.1876,resigned
+5039931,3993,Albert Thompson,House of Assembly,Port Adelaide,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5039933,3993,Albert Thompson,House of Assembly,Port Adelaide,Premiers Plan Labor,14.8.1931,changed_party,22.6.1934,changed_party
+5039934,3993,Albert Thompson,House of Assembly,Port Adelaide,Australian Labor Party,23.6.1934,changed_party,18.3.1938,general_election
+5039935,3993,Albert Thompson,House of Assembly,Semaphore,Australian Labor Party,19.3.1938,"",19.8.1946,resigned
+5039941,3994,Thomas Thompson,House of Assembly,Port Adelaide,Independent Labor,26.3.1927,"",30.5.1927,""
+5039943,3994,Thomas Thompson,House of Assembly,Port Adelaide,Independent Labor,2.7.1927,"",4.4.1930,general_election_standing
+5039951,3995,William Threadgold,House of Assembly,Port Pirie,"",3.3.1937,"",22.2.1938,general_election_standing
+5039961,3996,Henry Tossell,House of Assembly,Yorke Peninsula,"",27.3.1915,"",4.4.1930,general_election_standing
+5039971,3997,William Townsend,House of Assembly,Onkaparinga,Pre-Party System,23.12.1857,"",27.3.1870,general_election
+5039973,3997,William Townsend,House of Assembly,The Sturt,Pre-Party System,28.3.1870,"",9.2.1875,general_election
+5039974,3997,William Townsend,House of Assembly,Sturt,Pre-Party System,10.2.1875,"",25.10.1882,died
+5039981,3998,John Travers,House of Assembly,Flinders,"",3.11.1906,"",1.4.1910,general_election_standing
+5039983,3998,John Travers,House of Assembly,Flinders,"",10.2.1912,"",5.4.1918,general_election_standing
+5039991,3999,John Travers,House of Assembly,Torrens,Liberal and Country League,7.3.1953,"",2.3.1956,general_election_standing
+5040001,4000,William Trimmer,House of Assembly,Noarlunga,Pre-Party System,9.3.1865,"",31.3.1865,resigned
+5040011,4001,Charles Tucker,House of Assembly,Encounter Bay,Pre-Party System,29.4.1899,"",6.7.1899,declared_void
+5040013,4001,Charles Tucker,House of Assembly,Encounter Bay,Pre-Party System,29.7.1899,"",2.5.1902,general_election
+5040014,4001,Charles Tucker,House of Assembly,Alexandra,National Defence League,3.5.1902,"",2.11.1906,general_election_standing
+5040021,4002,Edward Twopeny,House of Assembly,Newcastle,Liberal Union,12.5.1917,"",5.4.1918,general_election_standing
+5040031,4003,David Wark,House of Assembly,The Murray,Pre-Party System,23.2.1857,"",3.3.1862,died
+5040041,4004,Walter Warne,House of Assembly,North Adelaide,Australian Labor Party,5.4.1930,"",13.8.1931,changed_party
+5040043,4004,Walter Warne,House of Assembly,North Adelaide,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,general_election_standing
+5040051,4005,Edgar Warren,House of Assembly,Flinders,"",18.5.1907,"",1.4.1910,general_election_standing
+5040061,4006,Sir Samuel Way Bt,House of Assembly,Sturt,Pre-Party System,10.2.1875,"",20.3.1876,resigned
+5040071,4007,Charles Wells,House of Assembly,Florey,Australian Labor Party,30.5.1970,"",14.9.1979,general_election_standing
+5040081,4008,Emil Wentzel,House of Assembly,Encounter Bay,Pre-Party System,5.4.1870,"",13.12.1871,retired
+5040091,4009,William Whinham,House of Assembly,Victoria,Pre-Party System,15.6.1883,"",7.4.1884,general_election_standing
+5040101,4010,Hector White,House of Assembly,Murray,LCL,7.3.1953,"",2.3.1956,general_election_standing
+5040111,4011,James White,House of Assembly,Light,Pre-Party System,12.8.1871,"",13.12.1871,general_election_standing
+5040113,4011,James White,House of Assembly,Light,Pre-Party System,12.2.1875,"",24.4.1881,general_election_standing
+5040122,4012,Sir Robert Torrens,Legislative Council,Unknown,Pre-Party System,21.2.1851,"",2.2.1857,dissolution
+5040121,4012,Sir Robert Torrens,House of Assembly,City of Adelaide,Pre-Party System,9.3.1857,"",1.7.1858,disqualified
+5040131,4013,Louis Von Doussa,House of Assembly,Mount Barker,National Defence League,29.4.1899,"",2.5.1902,general_election_standing
+5040132,4013,Louis Von Doussa,Legislative Council,Southern District,"",14.12.1903,"",26.5.1905,""
+5040141,4014,Edward Anstey,House of Assembly,Adelaide,Labor Party (Senate),20.6.1908,"",26.3.1915,general_election
+5040143,4014,Edward Anstey,House of Assembly,North Adelaide,Nationalist Party,27.3.1915,"",8.4.1921,general_election_standing
+5040151,4015,William Archibald,House of Assembly,Port Adelaide,Australian Labor Party,15.4.1893,"",1.4.1910,general_election_standing
+5040161,4016,Herbert Dunn,House of Assembly,Stirling,Independent,19.3.1938,"",11.9.1952,died
+5040171,4017,John Fletcher,House of Assembly,Mount Gambier,Independent,19.3.1938,"",5.6.1958,died
+5040181,4018,William Macgillivray,House of Assembly,Chaffey,Independent,19.3.1938,"",2.3.1956,general_election_standing
+5040191,4019,Richard McKenzie,House of Assembly,Murray,Independent,19.3.1938,"",6.3.1953,general_election_standing
+5040202,4020,Joseph Anderson,Legislative Council,Central District No 1,Independent,24.10.1931,"",3.4.1944,""
+5040212,4021,George Anstey,Legislative Council,Unknown,Pre-Party System,17.12.1851,"",25.8.1852,""
+5040222,4022,Sir Henry Ayers,Legislative Council,The Province,Pre-Party System,9.3.1857,"",11.5.1888,general_election
+5040223,4022,Sir Henry Ayers,Legislative Council,North-Eastern District,Pre-Party System,12.5.1888,"",19.12.1893,resigned
+5040232,4023,Charles Hervey Bagot,Legislative Council,Light,Pre-Party System,1.7.1844,"",21.2.1851,resigned
+5040233,4023,Charles Hervey Bagot,Legislative Council,Light,Pre-Party System,12.7.1851,"",7.7.1853,resigned
+5040234,4023,Charles Hervey Bagot,Legislative Council,The Province,Pre-Party System,9.3.1857,"",27.3.1861,resigned
+5040235,4023,Charles Hervey Bagot,Legislative Council,The Province,Pre-Party System,1.3.1865,"",29.1.1869,resigned
+5040242,4024,Henry Kemp,Legislative Council,Southern District,Liberal and Country League,19.6.1964,"",29.6.1973,died
+5040252,4025,Ernest Klauer,Legislative Council,Central District No 1,"",2.4.1910,"",6.8.1915,died
+5040262,4026,Robert Melrose,Legislative Council,Southern District,"",6.4.1921,"",28.2.1927,""
+5040272,4027,William Mills,Legislative Council,Northern District,"",6.4.1918,"",8.3.1933,""
+5040282,4028,Sir William Morgan,Legislative Council,The Province,Pre-Party System,6.8.1867,"",2.11.1883,died
+5040292,4029,Sir John Morphett,Legislative Council,The Province,Pre-Party System,15.6.1843,"",30.10.1855,""
+5040293,4029,Sir John Morphett,Legislative Council,The Province,Pre-Party System,9.3.1857,"",2.4.1873,""
+5040301,4030,Sir Lancelot Stirling,House of Assembly,Mount Barker,Pre-Party System,5.4.1881,"",5.4.1887,general_election_standing
+5040303,4030,Sir Lancelot Stirling,House of Assembly,Gumeracha,Pre-Party System,12.5.1888,"",22.4.1890,general_election_standing
+5040302,4030,Sir Lancelot Stirling,Legislative Council,Southern District,Pre-Party System,11.7.1891,"",2.6.1910,changed_party
+5040304,4030,Sir Lancelot Stirling,Legislative Council,Southern District,Liberal Union,3.6.1910,changed_party,15.10.1923,changed_party
+5040305,4030,Sir Lancelot Stirling,Legislative Council,Southern District,Liberal Federation,16.10.1923,changed_party,24.5.1932,died
+5040311,4031,Augustine Stow,House of Assembly,West Torrens,Pre-Party System,17.11.1862,"",8.3.1865,general_election_standing
+5040313,4031,Augustine Stow,House of Assembly,Flinders,Pre-Party System,20.10.1866,"",6.5.1868,general_election_standing
+5040312,4031,Augustine Stow,Legislative Council,The Province,Pre-Party System,19.3.1869,"",7.9.1871,resigned
+5040321,4032,Andrew Tennant,House of Assembly,Flinders,Pre-Party System,20.4.1881,"",20.4.1887,general_election_standing
+5040322,4032,Andrew Tennant,Legislative Council,Northern District,"",26.11.1898,"",2.5.1902,disqualified
+5040331,4033,Samuel Tomkinson,House of Assembly,Gumeracha,Pre-Party System,25.4.1881,"",7.4.1884,general_election_standing
+5040332,4033,Samuel Tomkinson,Legislative Council,Southern District,"",7.7.1885,"",18.5.1894,""
+5040333,4033,Samuel Tomkinson,Legislative Council,Central District No 1,"",22.5.1897,"",30.8.1900,died
+5040342,4034,Joseph Botterill,Legislative Council,Southern District,Liberal Union,16.8.1915,"",17.8.1920,died
+5040352,4035,Sir George Brookman,Legislative Council,Central District No 1,Pre-Party System,1.6.1901,"",1.4.1910,""
+5040362,4036,Norman Brookman,Legislative Council,Southern District,Liberal and Country League,29.3.1941,"",26.4.1949,died
+5040372,4037,Theodore Bruce,Legislative Council,Central District No 1,Pre-Party System,15.5.1909,"",1.7.1911,died
+5040382,4038,William Buik,Legislative Council,Member,Pre-Party System,19.4.1881,"",3.5.1888,""
+5040392,4039,William Haslam,Legislative Council,North-Eastern District,"",16.5.1891,"",7.5.1898,died
+5040402,4040,Hartley Hawkins,Legislative Council,Northern District,"",9.3.1933,"",9.7.1939,died
+5040412,4041,Henry Thompson,Legislative Council,Central District No 1,"",3.5.1902,"",21.9.1906,died
+5040422,4042,George Tinline,Legislative Council,The Province,Pre-Party System,3.4.1860,"",6.8.1863,disqualified
+5040432,4043,William Robinson,Legislative Council,Central District No 1,"",15.4.1893,"",18.5.1900,""
+5040442,4044,William Robinson,Legislative Council,Northern District,Liberal and Country League,8.3.1947,"",5.3.1965,retired
+5040452,4045,Colin Rowe,Legislative Council,Midland District,Liberal and Country League,1.11.1948,"",2.8.1970,died
+5040462,4046,John Hodgkiss,Legislative Council,The Province,Pre-Party System,26.9.1866,"",2.4.1873,""
+5040463,4046,John Hodgkiss,Legislative Council,The Province,Pre-Party System,10.9.1878,"",14.5.1885,""
+5040472,4047,Thomas Hogarth,Legislative Council,The Province,Pre-Party System,26.9.1866,"",7.5.1885,""
+5040482,4048,Allan Campbell,Legislative Council,The Province,Pre-Party System,9.9.1878,"",30.10.1898,died
+5040492,4049,Norman Campbell,Legislative Council,The State,Pre-Party System,20.2.1851,"",15.12.1851,resigned
+5040502,4050,John Carr,Legislative Council,Central District No 1,Australian Labor Party,12.3.1915,"",6.6.1929,died
+5040512,4051,Ernest Castine,Legislative Council,Midland District,"",9.3.1933,"",7.3.1947,""
+5040522,4052,David Charleston,Legislative Council,Central District No 1,Free Trade,9.5.1891,"",18.8.1897,resigned
+5040532,4053,Allan Hookings,Legislative Council,Southern District,LCL,17.2.1959,"",31.10.1962,died
+5040542,4054,Sir Walter Duncan,Legislative Council,Midland District,Liberal Union,6.4.1918,"",15.10.1923,changed_party
+5040543,4054,Sir Walter Duncan,Legislative Council,Midland District,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5040544,4054,Sir Walter Duncan,Legislative Council,Midland District,Liberal and Country League,9.6.1932,changed_party,2.3.1962,retired
+5040552,4055,James Dunford,Legislative Council,The State,Australian Labor Party,12.7.1975,"",12.5.1982,died
+5040562,4056,Frederick Dutton,Legislative Council,Unknown,Pre-Party System,25.8.1852,"",14.7.1853,resigned
+5040572,4057,Harry Edmonds,Legislative Council,Northern District,"",29.4.1944,"",2.3.1962,""
+5040582,4058,Alexander Elder,Legislative Council,West Adelaide,Pre-Party System,2.7.1851,"",30.3.1853,resigned
+5040592,4059,Sir Thomas Elder,Legislative Council,The Province,Pre-Party System,7.8.1863,"",18.3.1869,resigned
+5040593,4059,Sir Thomas Elder,Legislative Council,The Province,Pre-Party System,4.10.1871,"",1.8.1878,resigned
+5040602,4060,John Ellis,Legislative Council,Flinders,Pre-Party System,24.7.1851,"",10.10.1855,""
+5040612,4061,John Baker,Legislative Council,Mount Barker,Pre-Party System,8.7.1851,"",2.2.1857,dissolution
+5040613,4061,John Baker,Legislative Council,The Province,Pre-Party System,9.3.1857,"",27.3.1861,general_election_standing
+5040614,4061,John Baker,Legislative Council,The Province,Pre-Party System,7.8.1863,"",18.5.1872,died
+5040622,4062,Kenneth Bardolph,Legislative Council,Central District No 1,Australian Labor Party,29.3.1941,"",9.11.1964,died
+5040632,4063,William Bartley,Legislative Council,The State,Pre-Party System,6.1.1849,"",6.5.1849,resigned
+5040642,4064,Robert Bernard,Legislative Council,Unknown,Pre-Party System,18.7.1838,"",27.3.1840,""
+5040652,4065,Stanley Bevan,Legislative Council,Central District No 1,Australian Labor Party,24.10.1951,"",14.5.1970,""
+5040662,4066,Sir John Bice,Legislative Council,Northern District,Pre-Party System,25.5.1894,"",1.4.1910,changed_party
+5040663,4066,Sir John Bice,Legislative Council,Northern District,Liberal Union,2.4.1910,changed_party,15.10.1923,changed_party
+5040664,4066,Sir John Bice,Legislative Council,Northern District,Liberal Federation,16.10.1923,changed_party,9.11.1923,died
+5040672,4067,Jack Bice,Legislative Council,Southern District,Liberal and Country League,29.3.1941,"",16.2.1959,""
+5040682,4068,Percy Blesing,Legislative Council,Northern District,Country Party,5.4.1924,"",8.6.1932,changed_party
+5040683,4068,Percy Blesing,Legislative Council,Northern District,Liberal and Country League,9.6.1932,changed_party,2.3.1949,died
+5040692,4069,George Cotton,Legislative Council,The Province,Pre-Party System,29.5.1882,"",27.6.1886,resigned
+5040693,4069,George Cotton,Legislative Council,Central District No 1,"",5.5.1888,"",15.12.1892,died
+5040702,4070,Sir John Cowan,Legislative Council,Southern District,Liberal Union,2.4.1910,"",15.10.1923,changed_party
+5040703,4070,Sir John Cowan,Legislative Council,Southern District,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5040704,4070,Sir John Cowan,Legislative Council,Southern District,Liberal and Country League,9.6.1932,changed_party,28.4.1944,retired
+5040712,4071,John Cowan,Legislative Council,Southern District,LCL,26.5.1949,"",6.3.1959,""
+5040722,4072,John Crozier,Legislative Council,Central District No 1,Pre-Party System,6.8.1867,"",21.4.1887,died
+5040732,4073,Sir Collier Cudmore,Legislative Council,Central District No 2,Liberal and Country League,9.3.1933,"",6.3.1959,retired
+5040742,4074,George Dashwood,Legislative Council,The State,Pre-Party System,15.6.1843,"",30.6.1844,resigned
+5040752,4075,Robert Davenport,Legislative Council,Hindmarsh,Pre-Party System,9.7.1851,"",29.6.1854,resigned
+5040762,4076,Sir Samuel Davenport,Legislative Council,Unknown,Pre-Party System,5.5.1846,"",1.7.1848,""
+5040763,4076,Sir Samuel Davenport,Legislative Council,Unknown,Pre-Party System,25.10.1855,"",19.8.1856,resigned
+5040764,4076,Sir Samuel Davenport,Legislative Council,The Province,Pre-Party System,9.3.1857,"",25.9.1866,resigned
+5040772,4077,Charles Davies,Legislative Council,The Province,Pre-Party System,9.3.1857,"",28.2.1865,""
+5040782,4078,Leslie Densley,Legislative Council,Southern District,LCL,29.4.1944,"",1.6.1967,resigned
+5040792,4079,John Jackson,Legislative Council,Unknown,Pre-Party System,16.10.1841,"",14.6.1843,""
+5040802,4080,Sir John Jeffcott,Legislative Council,The Province,Pre-Party System,28.12.1836,"",12.12.1837,died
+5040812,4081,David Jelley,Legislative Council,Central District No 1,"",20.10.1906,"",27.1.1907,died
+5040822,4082,James Jelley,Legislative Council,Central District No 1,Australian Labor Party,10.2.1912,"",13.8.1931,changed_party
+5040823,4082,James Jelley,Legislative Council,Central District No 1,Premiers Plan Labor,14.8.1931,changed_party,7.4.1933,retired
+5040832,4083,Henry Jickling,Legislative Council,Unknown,Pre-Party System,21.11.1836,"",5.12.1838,""
+5040842,4084,Sir Norman Jude,Legislative Council,Southern District,Liberal and Country League,29.4.1944,"",17.6.1971,resigned
+5040852,4085,Sir Edward Lucas,Legislative Council,North-Eastern District,National Defence League,19.5.1900,"",1.4.1910,changed_party
+5040853,4085,Sir Edward Lucas,Legislative Council,North-Eastern District,Liberal Union,2.4.1910,changed_party,9.2.1912,general_election
+5040854,4085,Sir Edward Lucas,Legislative Council,Midland District,Liberal Union,10.2.1912,"",1.2.1918,resigned
+5040862,4086,Thomas McCallum,Legislative Council,Southern District,"",9.10.1920,"",20.4.1938,died
+5040872,4087,James MacDonald,Legislative Council,Unknown,Pre-Party System,1.7.1844,"",31.1.1846,""
+5040882,4088,Sir Lyell McEwin,Legislative Council,Northern District,Liberal and Country League,20.10.1934,"",21.7.1974,changed_party
+5040883,4088,Sir Lyell McEwin,Legislative Council,Northern District,Liberal Party,22.7.1974,changed_party,11.7.1975,retired
+5040892,4089,Gregor McGregor,Legislative Council,Southern District,Australian Labor Party,19.5.1894,"",8.5.1901,resigned
+5040902,4090,Charles Fenn,Legislative Council,East Torrens,Pre-Party System,27.6.1854,"",8.8.1855,resigned
+5040912,4091,Sir James Hurtle Fisher,Legislative Council,The Province,Pre-Party System,11.7.1836,"",17.10.1838,""
+5040913,4091,Sir James Hurtle Fisher,Legislative Council,West Adelaide,Pre-Party System,6.5.1853,"",24.10.1855,""
+5040914,4091,Sir James Hurtle Fisher,Legislative Council,The Province,Pre-Party System,25.10.1855,"",2.2.1857,dissolution
+5040915,4091,Sir James Hurtle Fisher,Legislative Council,The Province,Pre-Party System,9.3.1857,"",28.2.1865,""
+5040922,4092,Anthony Forster,Legislative Council,West Adelaide,Pre-Party System,20.9.1855,"",27.11.1855,""
+5040923,4092,Anthony Forster,Legislative Council,West Adelaide,Pre-Party System,1.1.1856,"",2.2.1857,dissolution
+5040924,4092,Anthony Forster,Legislative Council,The Province,Pre-Party System,9.3.1857,"",7.12.1864,resigned
+5040932,4093,Sir Arthur Freeling Bt,Legislative Council,The Province,Pre-Party System,24.10.1855,"",1.2.1857,dissolution
+5040933,4093,Sir Arthur Freeling Bt,Legislative Council,The Province,Pre-Party System,9.3.1857,"",30.8.1859,resigned
+5040942,4094,Edward Frome,Legislative Council,Unknown,Pre-Party System,2.10.1839,"",14.6.1843,""
+5040952,4095,Geoffrey Giles,Legislative Council,Southern District,Liberal and Country League,17.2.1959,"",13.5.1964,resigned
+5040962,4096,William Giles,Legislative Council,Yatala,Pre-Party System,9.8.1851,"",19.9.1855,""
+5040972,4097,Gordon Gilfillan,Legislative Council,Northern District,LCL,3.3.1962,"",11.7.1975,""
+5040982,4098,Thomas Gluyas,Legislative Council,Central District No 1,"",6.4.1918,"",3.9.1931,died
+5040992,4099,William Glyde,Legislative Council,The Province,Pre-Party System,29.5.1882,"",2.6.1887,resigned
+5041002,4100,Sir David Gordon,Legislative Council,Midland District,Liberal Union,15.11.1913,"",15.10.1923,changed_party
+5041003,4100,Sir David Gordon,Legislative Council,Midland District,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5041004,4100,Sir David Gordon,Legislative Council,Midland District,Liberal and Country League,9.6.1932,changed_party,28.4.1944,retired
+5041012,4101,Douglas Gordon,Legislative Council,Midland District,Liberal and Country League,8.3.1947,"",9.10.1948,died
+5041022,4102,Sir John Hannah Gordon,Legislative Council,Southern District,Pre-Party System,12.5.1888,"",16.12.1892,resigned
+5041023,4102,Sir John Hannah Gordon,Legislative Council,Southern District,Pre-Party System,15.4.1893,"",1.12.1903,resigned
+5041032,4103,Robert Gouger,Legislative Council,Unknown,Pre-Party System,28.12.1836,"",22.8.1837,""
+5041042,4104,John Grainger,Legislative Council,unknown,Pre-Party System,21.2.1851,"",18.12.1854,resigned
+5041052,4105,Robert Guthrie,Legislative Council,Central District No 1,United Labor Party,8.5.1891,"",10.11.1903,""
+5041062,4106,Albert Hoare,Legislative Council,Central District No 1,Australian Labor Party,4.4.1944,"",14.2.1956,died
+5041072,4107,Edward Gwynne,Legislative Council,Unknown,Pre-Party System,21.2.1851,"",24.10.1855,disqualified
+5041073,4107,Edward Gwynne,Legislative Council,The Province,Pre-Party System,9.3.1857,"",30.8.1859,disqualified
+5041082,4108,Jacob Hagen,Legislative Council,Unknown,Pre-Party System,22.9.1843,"",21.2.1851,""
+5041092,4109,George Hall,Legislative Council,Unknown,Pre-Party System,18.10.1838,"",16.5.1841,""
+5041093,4109,George Hall,Legislative Council,Port Adelaide,Pre-Party System,4.7.1851,"",7.7.1853,resigned
+5041094,4109,George Hall,Legislative Council,The Province,Pre-Party System,9.3.1857,"",28.1.1867,died
+5041102,4110,Frank Halleday,Legislative Council,Southern District,"",19.3.1938,"",14.7.1943,resigned
+5041112,4111,Walter Hannaford,Legislative Council,Midland District,"",24.1.1912,"",28.3.1941,""
+5041122,4112,Leslie Hart,Legislative Council,Midland District,LCL,20.10.1962,"",9.3.1973,""
+5041132,4113,William Harvey,Legislative Council,Central District No 2,"",20.8.1915,"",6.11.1935,died
+5041142,4114,Sir Edward Holden,Legislative Council,Central District No 2,Liberal and Country League,14.12.1935,"",8.1.1947,resigned
+5041152,4115,Sylvanus Magarey,Legislative Council,Central District No 1,Pre-Party System,4.5.1888,"",21.5.1897,""
+5041172,4117,Charles Morris,Legislative Council,Central District No 1,"",5.8.1911,"",16.1.1912,retired
+5041182,4118,William Morrow,Legislative Council,Northern District,"",16.8.1915,"",3.7.1934,died
+5041192,4119,Reuben Mowbray,Legislative Council,Southern District,"",17.6.1932,"",18.3.1938,""
+5041202,4120,Hugo Muecke,Legislative Council,Central District No 1,"",19.9.1903,"",1.4.1910,""
+5041212,4121,Alfred Mundy,Legislative Council,Unknown,Pre-Party System,15.6.1843,"",14.5.1849,""
+5041222,4122,Richard Newland,Legislative Council,Unknown,Pre-Party System,15.1.1847,"",1.7.1847,""
+5041232,4123,Oscar Oates,Legislative Council,Central District No 1,Australian Labor Party,8.4.1933,"",2.9.1951,died
+5041242,4124,Dudley Octoman,Legislative Council,Northern District,Liberal and Country League,6.3.1965,"",11.9.1966,died
+5041252,4125,Thomas O'Halloran,Legislative Council,The Province,Pre-Party System,9.3.1857,"",9.6.1863,resigned
+5041262,4126,Thomas Pascoe,Legislative Council,North-Eastern District,"",19.5.1900,"",8.3.1933,""
+5041272,4127,William Peacock,Legislative Council,Noarlunga,Pre-Party System,5.7.1851,"",2.2.1857,dissolution
+5041273,4127,William Peacock,Legislative Council,The Province,Pre-Party System,28.3.1861,"",18.3.1869,""
+5041282,4128,Frank Potter,Legislative Council,Central District No 2,LCL,7.3.1959,"",26.2.1978,died
+5041292,4129,George Prosser,Legislative Council,Central District No 2,"",9.4.1921,"",8.3.1933,""
+5041302,4130,John Rankine,Legislative Council,Hindmarsh,Pre-Party System,31.7.1854,"",2.2.1857,retired
+5041312,4131,Oliver Richardson,Legislative Council,Unknown,Pre-Party System,21.12.1854,"",8.6.1855,""
+5041322,4132,Sir Arthur Rymill,Legislative Council,Central District No 2,Liberal and Country League,15.2.1956,"",21.7.1974,changed_party
+5041323,4132,Sir Arthur Rymill,Legislative Council,Central District No 2,Liberal Party,22.7.1974,changed_party,11.7.1975,retired
+5041332,4133,Alexander Sandford,Legislative Council,Southern District,"",22.5.1897,"",2.5.1902,""
+5041342,4134,Sir Wallace Sandford,Legislative Council,Central District No 2,Liberal and Country League,19.3.1938,"",14.2.1956,retired
+5041352,4135,Abraham Scott,Legislative Council,The Province,Pre-Party System,9.3.1857,"",9.8.1867,resigned
+5041362,4136,Henry Scott,Legislative Council,The Province,Pre-Party System,10.9.1878,"",6.5.1885,""
+5041363,4136,Henry Scott,Legislative Council,Central District No 1,Pre-Party System,7.5.1885,"",7.5.1891,""
+5041372,4137,William Scott,Legislative Council,Port Adelaide,Pre-Party System,26.7.1853,"",2.2.1857,dissolution
+5041373,4137,William Scott,Legislative Council,The Province,Pre-Party System,9.3.1857,"",10.6.1863,resigned
+5041382,4138,Alfred Simpson,Legislative Council,Central District No 1,"",25.6.1887,"",11.5.1894,""
+5041392,4139,William Smillie,Legislative Council,The State,Pre-Party System,28.3.1840,"",21.2.1851,resigned
+5041402,4140,John Spence,Legislative Council,Unknown,Pre-Party System,20.4.1881,"",25.6.1887,""
+5041412,4141,Victor Springett,Legislative Council,Southern District,Liberal and Country League,2.6.1967,"",11.7.1975,""
+5041422,4142,G. Milner Stephen,Legislative Council,Unknown,Pre-Party System,5.12.1838,"",8.7.1839,""
+5041432,4143,Edward Stephens,Legislative Council,Unknown,Pre-Party System,14.7.1853,"",24.10.1855,""
+5041442,4144,Edward Stirling,Legislative Council,Unknown,Pre-Party System,25.10.1855,"",2.2.1857,""
+5041443,4144,Edward Stirling,Legislative Council,The Province,Pre-Party System,9.3.1857,"",28.2.1865,""
+5041452,4145,William Storrie,Legislative Council,Unknown,Pre-Party System,4.10.1871,"",1.8.1878,resigned
+5041462,4146,Maurice Salom,Legislative Council,Northern District,"",29.5.1882,"",22.5.1891,""
+5041471,4147,Walter Duffield,House of Assembly,Barossa,Pre-Party System,9.3.1857,"",6.4.1868,general_election_standing
+5041473,4147,Walter Duffield,House of Assembly,Barossa,Pre-Party System,14.4.1870,"",13.12.1871,general_election_standing
+5041472,4147,Walter Duffield,Legislative Council,The Province,Pre-Party System,3.4.1873,"",27.5.1880,resigned
+5041481,4148,Sir John Duncan,House of Assembly,Port Adelaide,Pre-Party System,14.12.1871,"",21.2.1875,general_election_standing
+5041483,4148,Sir John Duncan,House of Assembly,Wallaroo,Pre-Party System,22.2.1875,"",4.4.1878,general_election_standing
+5041484,4148,Sir John Duncan,House of Assembly,Wooroora,"",23.4.1884,"",22.4.1890,general_election_standing
+5041482,4148,Sir John Duncan,Legislative Council,North-Eastern District,National Defence League,16.5.1891,"",18.12.1896,resigned
+5041485,4148,Sir John Duncan,Legislative Council,North-Eastern District,National Defence League,3.3.1900,"",31.3.1902,disqualified
+5041486,4148,Sir John Duncan,Legislative Council,North-Eastern District,National Defence League,3.5.1902,"",1.4.1910,changed_party
+5041487,4148,Sir John Duncan,Legislative Council,North-Eastern District,Liberal Union,2.4.1910,changed_party,8.10.1913,died
+5041492,4149,Kossuth Duncan,Legislative Council,Northern District,"",19.5.1900,"",2.5.1902,disqualified
+5041491,4149,Kossuth Duncan,House of Assembly,Stanley,"",13.4.1907,"",1.4.1910,general_election_standing
+5041501,4150,John Dunn Jnr,House of Assembly,Barossa,Pre-Party System,9.6.1875,"",10.4.1878,general_election_standing
+5041502,4150,John Dunn Jnr,Legislative Council,The Province,Pre-Party System,7.7.1880,"",4.5.1888,""
+5041511,4151,John Dunn Snr,House of Assembly,Mount Barker,Pre-Party System,9.3.1857,"",3.5.1868,general_election_standing
+5041513,4151,John Dunn Snr,House of Assembly,Mount Barker,Pre-Party System,3.9.1868,"",9.10.1868,""
+5041512,4151,John Dunn Snr,Legislative Council,The Province,Pre-Party System,19.3.1869,"",4.4.1877,""
+5041522,4152,Thomas Williams,Legislative Council,Unknown,Pre-Party System,15.6.1843,"",21.9.1843,""
+5041532,4153,James Wilson,Legislative Council,Central District No 1,"",3.11.1906,"",5.4.1918,""
+5041542,4154,Robert Wilson,Legislative Council,Northern District,LCL,14.5.1949,"",5.3.1965,retired
+5041552,4155,Charles Young,Legislative Council,The State,Pre-Party System,9.9.1878,"",31.5.1880,resigned
+5041562,4156,William Younghusband,Legislative Council,Stanley,Pre-Party System,11.7.1851,"",2.2.1857,""
+5041563,4156,William Younghusband,Legislative Council,The Province,Pre-Party System,9.3.1857,"",2.2.1861,""
+5041572,4157,Henry Adams,Legislative Council,Central District No 1,Labor Party (Senate),12.5.1894,"",2.5.1902,""
+5041582,4158,Francis Dutton,Legislative Council,East Adelaide,Pre-Party System,2.7.1851,"",2.2.1857,general_election_standing
+5041581,4158,Francis Dutton,House of Assembly,City of Adelaide,Pre-Party System,9.3.1857,"",18.3.1860,general_election
+5041583,4158,Francis Dutton,House of Assembly,Light,Pre-Party System,19.3.1860,"",22.4.1862,resigned
+5041584,4158,Francis Dutton,House of Assembly,Light,Pre-Party System,17.11.1862,"",28.9.1865,disqualified
+5041591,4159,William Everard,House of Assembly,Encounter Bay,Pre-Party System,6.3.1865,"",4.4.1870,general_election_standing
+5041593,4159,William Everard,House of Assembly,Encounter Bay,Pre-Party System,14.12.1871,"",2.2.1872,declared_void
+5041592,4159,William Everard,Legislative Council,The Province,Pre-Party System,3.4.1873,"",1.8.1878,disqualified
+5041601,4160,Stanley Whitford,House of Assembly,North Adelaide,Australian Labor Party,9.4.1921,"",25.3.1927,general_election_standing
+5041602,4160,Stanley Whitford,Legislative Council,Central District No 1,Independent,23.6.1934,"",28.3.1941,general_election_standing
+5041611,4161,Charles Willcox,House of Assembly,Gumeracha,Pre-Party System,25.4.1896,"",18.6.1896,resigned
+5041612,4161,Charles Willcox,Legislative Council,North-Eastern District,Pre-Party System,22.5.1897,"",2.5.1902,disqualified
+5041621,4162,Harry Young,House of Assembly,Murray,"",23.11.1912,"",28.2.1927,general_election_standing
+5041622,4162,Harry Young,Legislative Council,Southern District,"",1.3.1927,"",28.3.1941,""
+5041631,4163,Charles Kingston,House of Assembly,West Adelaide,Pre-Party System,8.4.1881,"",7.2.1900,resigned
+5041632,4163,Charles Kingston,Legislative Council,Central District No 1,Pre-Party System,22.9.1900,"",31.12.1900,resigned
+5041641,4164,Alexander Hay,House of Assembly,Gumeracha,Pre-Party System,26.2.1857,"",30.12.1861,resigned
+5041643,4164,Alexander Hay,House of Assembly,Gumeracha,Pre-Party System,15.7.1867,"",27.3.1870,general_election
+5041644,4164,Alexander Hay,House of Assembly,East Torrens,Pre-Party System,28.3.1870,"",13.12.1871,general_election_standing
+5041642,4164,Alexander Hay,Legislative Council,The Province,Pre-Party System,3.4.1873,"",19.4.1881,""
+5041645,4164,Alexander Hay,Legislative Council,The Province,"",29.5.1882,"",22.5.1891,""
+5041651,4165,Hermann Homburg,House of Assembly,Murray,National Defence League,23.6.1906,"",1.4.1910,changed_party
+5041653,4165,Hermann Homburg,House of Assembly,Murray,Liberal Union,2.4.1910,changed_party,15.3.1915,general_election_standing
+5041654,4165,Hermann Homburg,House of Assembly,Murray,Liberal Federation,26.3.1927,"",4.4.1930,general_election_standing
+5041652,4165,Hermann Homburg,Legislative Council,Central District No 2,Liberal and Country League,9.3.1933,"",28.3.1941,retired
+5041661,4166,J. Langdon Parsons,House of Assembly,Encounter Bay,Pre-Party System,5.4.1878,"",7.4.1881,general_election_standing
+5041663,4166,J. Langdon Parsons,House of Assembly,North Adelaide,Pre-Party System,8.4.1881,"",7.4.1884,general_election_standing
+5041664,4166,J. Langdon Parsons,House of Assembly,Northern Territory,Pre-Party System,17.4.1890,"",4.5.1893,general_election_standing
+5041662,4166,J. Langdon Parsons,Legislative Council,Central District No 1,Pre-Party System,9.2.1901,"",21.8.1903,died
+5041671,4167,James Pearce,House of Assembly,Light,Pre-Party System,5.4.1870,"",10.2.1875,general_election
+5041673,4167,James Pearce,House of Assembly,Wooroora,Pre-Party System,11.2.1875,"",27.7.1875,resigned
+5041672,4167,James Pearce,Legislative Council,The Province,Pre-Party System,5.4.1877,"",7.5.1885,general_election_standing
+5041681,4168,Sir Frank Perry,House of Assembly,East Torrens,Liberal and Country League,8.4.1933,"",18.3.1938,general_election_standing
+5041682,4168,Sir Frank Perry,Legislative Council,Central District No 2,Liberal and Country League,8.3.1947,"",20.10.1965,died
+5041691,4169,John Pickering,House of Assembly,West Torrens,Pre-Party System,9.3.1865,"",20.4.1868,general_election_standing
+5041693,4169,John Pickering,House of Assembly,West Torrens,Pre-Party System,10.2.1870,"",27.3.1870,general_election_standing
+5041694,4169,John Pickering,House of Assembly,West Torrens,Pre-Party System,14.12.1871,"",1.4.1878,general_election_standing
+5041692,4169,John Pickering,Legislative Council,The Province,Pre-Party System,20.4.1881,"",19.5.1888,""
+5041701,4170,James Ramsay,House of Assembly,Mount Barker,Pre-Party System,5.4.1870,"",21.2.1875,general_election_standing
+5041703,4170,James Ramsay,House of Assembly,Mount Barker,Pre-Party System,1.5.1876,"",15.4.1878,general_election_standing
+5041702,4170,James Ramsay,Legislative Council,The Province,Pre-Party System,7.7.1880,"",11.5.1888,""
+5041704,4170,James Ramsay,Legislative Council,Southern District,"",12.5.1888,"",5.6.1890,died
+5041711,4171,George Riddoch,House of Assembly,Victoria,National Defence League,14.4.1893,"",24.4.1896,general_election_standing
+5041712,4171,George Riddoch,Legislative Council,Southern District,National Defence League,8.6.1901,"",2.4.1910,retired
+5041721,4172,Sir George Ritchie,House of Assembly,Alexandra,Pre-Party System,3.5.1902,"",9.8.1904,changed_party
+5041723,4172,Sir George Ritchie,House of Assembly,Alexandra,Farmers and Producers Political Union,10.8.1904,changed_party,1.4.1910,changed_party
+5041724,4172,Sir George Ritchie,House of Assembly,Alexandra,Liberal Union,2.4.1910,changed_party,2.11.1922,resigned
+5041722,4172,Sir George Ritchie,Legislative Council,Northern District,Liberal Federation,5.4.1924,"",8.6.1932,changed_party
+5041725,4172,Sir George Ritchie,Legislative Council,Northern District,Liberal and Country League,9.6.1932,changed_party,28.4.1944,retired
+5041731,4173,James Howe,House of Assembly,Stanley,Pre-Party System,27.4.1881,"",1.4.1884,general_election
+5041733,4173,James Howe,House of Assembly,Gladstone,"",2.4.1884,"",24.4.1896,general_election_standing
+5041732,4173,James Howe,Legislative Council,Northern District,"",22.5.1897,"",5.4.1918,""
+5041741,4174,Henry Hughes,House of Assembly,Victoria,Pre-Party System,7.5.1868,"",4.4.1870,general_election
+5041743,4174,Henry Hughes,House of Assembly,Port Adelaide,Pre-Party System,5.4.1870,"",21.2.1875,general_election_standing
+5041742,4174,Henry Hughes,Legislative Council,The Province,Pre-Party System,5.4.1877,"",1.6.1880,died
+5041752,4175,John Hughes,Legislative Council,East Torrens,Pre-Party System,20.9.1855,"",2.2.1857,dissolution
+5041751,4175,John Hughes,House of Assembly,Port Adelaide,Pre-Party System,9.3.1857,"",24.9.1858,resigned
+5041762,4176,Sir George Kingston,Legislative Council,The Burra,Pre-Party System,10.7.1851,"",2.2.1857,dissolution
+5041761,4176,Sir George Kingston,House of Assembly,The Burra and Clare,Pre-Party System,9.3.1857,"",22.3.1860,general_election_standing
+5041763,4176,Sir George Kingston,House of Assembly,Stanley,Pre-Party System,6.5.1861,"",26.11.1880,died
+5041772,4177,Andrew Kirkpatrick,Legislative Council,Southern District,"",16.5.1891,"",21.5.1897,""
+5041773,4177,Andrew Kirkpatrick,Legislative Council,Central District No 1,"",19.5.1900,"",26.3.1909,resigned
+5041771,4177,Andrew Kirkpatrick,House of Assembly,Newcastle,"",27.3.1915,"",5.4.1918,resigned
+5041774,4177,Andrew Kirkpatrick,Legislative Council,Central District No 1,"",6.4.1918,"",19.8.1928,died
+5041781,4178,Friedrich Krichauff,House of Assembly,Mount Barker,Pre-Party System,9.3.1857,"",12.3.1858,resigned
+5041783,4178,Friedrich Krichauff,House of Assembly,Onkaparinga,Pre-Party System,5.4.1870,"",22.5.1882,resigned
+5041784,4178,Friedrich Krichauff,House of Assembly,Victoria,"",8.4.1884,"",22.4.1890,general_election_standing
+5041782,4178,Friedrich Krichauff,Legislative Council,Southern District,"",28.6.1890,"",18.5.1894,""
+5041792,4179,Marshall MacDermott,Legislative Council,Unknown,Pre-Party System,25.10.1855,"",2.2.1857,dissolution
+5041791,4179,Marshall MacDermott,House of Assembly,Flinders,Pre-Party System,23.2.1857,"",1.9.1859,disqualified
+5041801,4180,Edward McEllister,House of Assembly,The Burra and Clare,Pre-Party System,9.9.1858,"",22.3.1860,general_election
+5041803,4180,Edward McEllister,House of Assembly,Yatala,Pre-Party System,23.3.1860,"",16.11.1862,general_election_standing
+5041802,4180,Edward McEllister,Legislative Council,The Province,Pre-Party System,7.8.1863,"",13.5.1866,died
+5041811,4181,Thomas Magarey,House of Assembly,West Torrens,Pre-Party System,13.3.1860,"",16.11.1862,general_election_standing
+5041812,4181,Thomas Magarey,Legislative Council,The Province,Pre-Party System,1.3.1865,"",9.7.1867,resigned
+5041821,4182,James Martin,House of Assembly,Barossa,Pre-Party System,20.2.1865,"",6.4.1868,general_election_standing
+5041822,4182,James Martin,Legislative Council,North-Eastern District,"",8.5.1885,"",27.12.1899,died
+5041832,4183,William Maturin,Legislative Council,Unknown,Pre-Party System,14.5.1849,"",14.5.1849,resigned
+5041831,4183,William Maturin,House of Assembly,Light,Pre-Party System,8.2.1858,"",8.9.1858,disqualified
+5041841,4184,Alexander Melrose,House of Assembly,Burra Burra,LCL,8.4.1933,"",18.3.1938,general_election
+5041843,4184,Alexander Melrose,House of Assembly,Stanley,LCL,19.3.1938,"",28.3.1941,general_election
+5041842,4184,Alexander Melrose,Legislative Council,Midland District,LCL,29.3.1941,"",6.9.1962,died
+5041851,4185,Henry Mildred,House of Assembly,Noarlunga,Pre-Party System,9.3.1857,"",12.3.1860,general_election
+5041853,4185,Henry Mildred,House of Assembly,East Torrens,Pre-Party System,13.3.1860,"",28.2.1865,general_election_standing
+5041852,4185,Henry Mildred,Legislative Council,The Province,Pre-Party System,26.9.1866,"",2.4.1873,""
+5041862,4186,Joseph Vardon,Legislative Council,Central District,Anti-Socialist Party,19.5.1900,"",11.10.1906,resigned
+5041872,4187,Howard Vaughan,Legislative Council,Central District No 1,United Labor Party,10.2.1912,"",26.6.1917,changed_party
+5041873,4187,Howard Vaughan,Legislative Council,Central District No 1,National Party,27.6.1917,changed_party,5.4.1918,general_election_standing
+5041882,4188,Alfred Von Doussa,Legislative Council,Southern District,Liberal Union,8.6.1901,"",8.4.1921,general_election_standing
+5041892,4189,William Wadham,Legislative Council,Northern District,Pre-Party System,15.5.1885,"",10.7.1888,resigned
+5041902,4190,John Warren,Legislative Council,North-Eastern District,"",12.5.1888,"",24.1.1912,""
+5041911,4191,Sir John Downer,House of Assembly,Barossa,Pre-Party System,11.4.1878,"",21.7.1891,changed_party
+5041913,4191,Sir John Downer,House of Assembly,Barossa,National Defence League,22.7.1891,changed_party,9.5.1901,resigned
+5041912,4191,Sir John Downer,Legislative Council,Southern District,National Defence League,27.5.1905,"",1.4.1910,changed_party
+5041914,4191,Sir John Downer,Legislative Council,Southern District,Liberal Union,2.4.1910,changed_party,2.8.1915,died
+5041922,4192,Alec Bagot,Legislative Council,Southern District,Independent,18.6.1938,"",28.3.1941,""
+5041931,4193,John Angas,House of Assembly,Barossa,Pre-Party System,14.12.1871,"",10.5.1876,resigned
+5041932,4193,John Angas,Legislative Council,Central District No 1,"",25.6.1887,"",11.5.1894,""
+5041941,4194,Ernest Anthoney,House of Assembly,Sturt,Liberal Union,9.4.1921,"",15.10.1923,changed_party
+5041943,4194,Ernest Anthoney,House of Assembly,Sturt,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5041944,4194,Ernest Anthoney,House of Assembly,Sturt,Liberal and Country League,9.6.1932,changed_party,18.3.1938,general_election_standing
+5041942,4194,Ernest Anthoney,Legislative Council,Central District No 2,Liberal and Country League,29.3.1941,"",6.3.1959,""
+5041952,4195,John Bagot,Legislative Council,Light,Pre-Party System,26.7.1853,"",2.2.1857,dissolution
+5041951,4195,John Bagot,House of Assembly,Light,Pre-Party System,26.2.1857,"",12.3.1865,general_election_standing
+5041953,4195,John Bagot,Legislative Council,The Province,Pre-Party System,26.9.1866,"",3.7.1870,resigned
+5041961,4196,Sir Richard Baker,House of Assembly,Barossa,Pre-Party System,7.4.1868,"",13.12.1871,general_election_standing
+5041962,4196,Sir Richard Baker,Legislative Council,The Province,Pre-Party System,4.4.1877,"",6.5.1885,general_election
+5041963,4196,Sir Richard Baker,Legislative Council,Southern District,Pre-Party System,7.5.1885,"",31.7.1891,changed_party
+5041964,4196,Sir Richard Baker,Legislative Council,Southern District,National Defence League,1.8.1891,changed_party,17.12.1893,changed_party
+5041965,4196,Sir Richard Baker,Legislative Council,Southern District,Pre-Party System,18.12.1893,changed_party,9.5.1901,resigned
+5041971,4197,John Barrow,House of Assembly,East Torrens,Pre-Party System,6.4.1858,"",12.3.1860,general_election_standing
+5041972,4197,John Barrow,Legislative Council,The Province,Pre-Party System,28.3.1861,"",7.9.1871,resigned
+5041973,4197,John Barrow,House of Assembly,The Sturt,Pre-Party System,14.12.1871,"",22.8.1874,died
+5041981,4198,Martin Basedow,House of Assembly,Barossa,Pre-Party System,19.5.1876,"",21.4.1890,general_election_standing
+5041982,4198,Martin Basedow,Legislative Council,North-Eastern District,"",19.5.1894,"",18.5.1900,""
+5041991,4199,James Beerworth,House of Assembly,Newcastle,"",8.4.1933,"",18.3.1938,general_election_standing
+5041992,4199,James Beerworth,Legislative Council,Northern District,"",2.9.1939,"",7.3.1947,general_election_standing
+5042002,4200,Sir Arthur Blyth,Legislative Council,Yatala,Pre-Party System,21.9.1855,"",2.2.1857,general_election_standing
+5042001,4200,Sir Arthur Blyth,House of Assembly,Gumeracha,Pre-Party System,26.2.1857,"",20.4.1868,general_election_standing
+5042003,4200,Sir Arthur Blyth,House of Assembly,Gumeracha,Pre-Party System,5.4.1870,"",9.2.1875,general_election_standing
+5042004,4200,Sir Arthur Blyth,House of Assembly,North Adelaide,Pre-Party System,10.2.1875,"",21.2.1877,disqualified
+5042011,4201,Charles Bonney,House of Assembly,East Torrens,Pre-Party System,26.2.1857,"",26.1.1858,resigned
+5042012,4201,Charles Bonney,Legislative Council,The Province,Pre-Party System,1.3.1865,"",25.11.1866,resigned
+5042021,4202,John Bosworth,House of Assembly,Wooroora,Pre-Party System,7.8.1875,"",22.4.1884,general_election_standing
+5042022,4202,John Bosworth,Legislative Council,North-Eastern District,Pre-Party System,27.6.1886,"",17.5.1894,""
+5042031,4203,Henry Bright,House of Assembly,Stanley,Pre-Party System,1.3.1865,"",10.2.1875,general_election
+5042033,4203,Henry Bright,House of Assembly,Wooroora,Pre-Party System,11.2.1875,"",22.4.1884,general_election_standing
+5042032,4203,Henry Bright,Legislative Council,North-Eastern District,Pre-Party System,7.5.1885,"",14.5.1891,""
+5042041,4204,Frank Condon,House of Assembly,Port Adelaide,Australian Labor Party,5.4.1924,"",25.3.1927,general_election_standing
+5042042,4204,Frank Condon,Legislative Council,Central District No 1,Australian Labor Party,27.10.1928,"",15.7.1961,died
+5042051,4205,William Copley,House of Assembly,Frome,Pre-Party System,23.4.1884,"",5.4.1887,general_election_standing
+5042052,4205,William Copley,Legislative Council,Northern District,"",6.7.1887,"",25.5.1894,general_election_standing
+5042053,4205,William Copley,House of Assembly,Yorke Peninsula,"",25.4.1896,"",2.5.1902,general_election_standing
+5042061,4206,John Darling Snr,House of Assembly,West Adelaide,Pre-Party System,28.3.1870,"",13.12.1871,general_election_standing
+5042063,4206,John Darling Snr,House of Assembly,West Adelaide,Pre-Party System,21.6.1876,"",15.4.1878,general_election
+5042064,4206,John Darling Snr,House of Assembly,Yatala,Pre-Party System,16.4.1878,"",24.4.1881,general_election_standing
+5042065,4206,John Darling Snr,House of Assembly,Stanley,Pre-Party System,15.5.1885,"",5.4.1887,general_election
+5042062,4206,John Darling Snr,Legislative Council,Northern District,"",19.5.1888,"",21.5.1897,""
+5042071,4207,Sir William Milne,House of Assembly,Onkaparinga,Pre-Party System,9.3.1857,"",20.4.1868,general_election_standing
+5042072,4207,Sir William Milne,Legislative Council,The Province,Pre-Party System,19.3.1869,"",19.4.1881,general_election_standing
+5042081,4208,Beaumont Moulden,House of Assembly,Albert,"",6.4.1887,"",8.4.1890,general_election_standing
+5042082,4208,Beaumont Moulden,Legislative Council,Central District No 1,"",19.12.1903,"",16.1.1912,retired
+5042091,4209,Alexander Murray,House of Assembly,Gumeracha,Pre-Party System,8.5.1862,"",27.6.1867,resigned
+5042092,4209,Alexander Murray,Legislative Council,The Province,Pre-Party System,19.3.1869,"",4.4.1877,""
+5042093,4209,Alexander Murray,Legislative Council,The Province,Pre-Party System,7.7.1880,"",11.5.1888,""
+5042101,4210,David Murray,House of Assembly,East Adelaide,Pre-Party System,28.3.1870,"",13.12.1871,general_election_standing
+5042103,4210,David Murray,House of Assembly,East Torrens,Pre-Party System,27.3.1877,"",1.4.1878,general_election_standing
+5042104,4210,David Murray,House of Assembly,Yatala,Pre-Party System,25.4.1881,"",28.6.1881,declared_void
+5042105,4210,David Murray,House of Assembly,Yatala,Pre-Party System,13.7.1881,"",18.8.1881,resigned
+5042102,4210,David Murray,Legislative Council,The Province,"",29.5.1882,"",14.4.1891,retired
+5042112,4211,John Neales,Legislative Council,North Adelaide,Pre-Party System,2.7.1851,"",2.2.1857,dissolution
+5042111,4211,John Neales,House of Assembly,City of Adelaide,Pre-Party System,9.3.1857,"",12.3.1860,general_election_standing
+5042113,4211,John Neales,House of Assembly,The Burra,Pre-Party System,8.5.1862,"",13.4.1870,general_election_standing
+5042114,4211,John Neales,Legislative Council,The Province,Pre-Party System,4.7.1870,"",31.7.1873,died
+5042122,4212,James O'Loghlin,Legislative Council,Northern District,Australian Labor Party,19.5.1888,"",2.5.1902,""
+5042121,4212,James O'Loghlin,House of Assembly,Flinders,Australian Labor Party,2.4.1910,"",9.2.1912,general_election_standing
+5042131,4213,William Parkin,House of Assembly,City of Adelaide,Pre-Party System,13.3.1860,"",9.11.1862,general_election_standing
+5042132,4213,William Parkin,Legislative Council,The Province,Pre-Party System,26.11.1866,"",4.4.1877,""
+5042142,4214,B.T. Finniss,Legislative Council,Unknown,Pre-Party System,1.5.1847,"",8.3.1857,""
+5042141,4214,B.T. Finniss,House of Assembly,City of Adelaide,Pre-Party System,9.3.1857,"",22.3.1860,general_election
+5042143,4214,B.T. Finniss,House of Assembly,Mount Barker,Pre-Party System,23.3.1860,"",23.11.1862,general_election_standing
+5042151,4215,Joseph Fisher,House of Assembly,The Sturt,Pre-Party System,6.4.1868,"",27.3.1870,general_election_standing
+5042152,4215,Joseph Fisher,Legislative Council,The Province,Pre-Party System,3.4.1873,"",19.4.1881,general_election_standing
+5042161,4216,Henry Fuller,House of Assembly,West Adelaide,Pre-Party System,9.3.1865,"",27.3.1870,general_election_standing
+5042162,4216,Henry Fuller,Legislative Council,Central District No 1,Pre-Party System,11.5.1894,"",18.5.1900,""
+5042172,4217,Charles Hare,Legislative Council,West Torrens,Pre-Party System,4.7.1851,"",22.6.1854,resigned
+5042171,4217,Charles Hare,House of Assembly,Yatala,Pre-Party System,9.3.1857,"",12.5.1857,resigned
+5042173,4217,Charles Hare,House of Assembly,Wallaroo,Pre-Party System,5.4.1878,"",10.4.1881,general_election_standing
+5042182,4218,John Hart,Legislative Council,Victoria,Pre-Party System,12.7.1851,"",7.7.1853,resigned
+5042183,4218,John Hart,Legislative Council,Victoria,Pre-Party System,7.7.1854,"",2.2.1857,dissolution
+5042181,4218,John Hart,House of Assembly,Port Adelaide,Pre-Party System,9.3.1857,"",23.8.1859,disqualified
+5042184,4218,John Hart,House of Assembly,Port Adelaide,Pre-Party System,8.5.1862,"",28.3.1866,resigned
+5042185,4218,John Hart,House of Assembly,Light,Pre-Party System,4.5.1868,"",13.4.1870,general_election
+5042186,4218,John Hart,House of Assembly,The Burra,Pre-Party System,14.4.1870,"",28.1.1873,died
+5042192,4219,Alfred Watts,Legislative Council,Flinders,Pre-Party System,11.10.1855,"",2.2.1857,dissolution
+5042191,4219,Alfred Watts,House of Assembly,Flinders,Pre-Party System,28.11.1862,"",15.9.1866,resigned
+5042193,4219,Alfred Watts,House of Assembly,Flinders,Pre-Party System,7.5.1868,"",28.2.1875,general_election_standing
+5042201,4220,William West-Erskine,House of Assembly,Mount Barker,Pre-Party System,14.12.1871,"",21.4.1876,resigned
+5042203,4220,William West-Erskine,House of Assembly,Encounter Bay,Pre-Party System,10.10.1878,"",26.4.1881,general_election_standing
+5042202,4220,William West-Erskine,Legislative Council,Southern District,"",8.5.1885,"",4.6.1891,resigned
+5042211,4221,Reginald Rudall,House of Assembly,Barossa,Liberal and Country League,8.7.1933,"",18.3.1938,general_election
+5042213,4221,Reginald Rudall,House of Assembly,Angas,Liberal and Country League,19.3.1938,"",28.4.1944,general_election
+5042212,4221,Reginald Rudall,Legislative Council,Midland District,Liberal and Country League,29.4.1944,"",1.1.1955,died
+5042222,4222,William Russell,Legislative Council,North-Eastern District,advanced' Liberal,19.5.1894,"",14.4.1900,resigned
+5042221,4222,William Russell,House of Assembly,Burra,Australian Labor Party,8.6.1901,"",2.5.1902,general_election_standing
+5042231,4223,William Sandover,House of Assembly,Gumeracha,Pre-Party System,21.4.1868,"",4.4.1870,general_election_standing
+5042232,4223,William Sandover,Legislative Council,The Province,Pre-Party System,22.9.1873,"",7.5.1885,""
+5042241,4224,Philip Santo,House of Assembly,City of Adelaide,Pre-Party System,13.3.1860,"",9.11.1862,general_election
+5042243,4224,Philip Santo,House of Assembly,East Adelaide,Pre-Party System,10.11.1862,"",5.4.1868,general_election_standing
+5042244,4224,Philip Santo,House of Assembly,Barossa,Pre-Party System,7.4.1868,"",13.4.1870,general_election_standing
+5042242,4224,Philip Santo,Legislative Council,The Province,Pre-Party System,4.10.1871,"",19.4.1881,""
+5042251,4225,William Simms,House of Assembly,West Adelaide,Pre-Party System,6.4.1868,"",27.3.1870,general_election_standing
+5042252,4225,William Simms,Legislative Council,Central District No 1,Pre-Party System,14.12.1871,"",13.6.1876,resigned
+5042253,4225,William Simms,House of Assembly,West Adelaide,Pre-Party System,2.4.1878,"",7.4.1881,general_election_standing
+5042254,4225,William Simms,Legislative Council,Central District No 1,"",28.2.1884,"",8.5.1891,""
+5042261,4226,Sir Edwin Smith,House of Assembly,East Torrens,Pre-Party System,14.12.1871,"",21.3.1893,resigned
+5042262,4226,Sir Edwin Smith,Legislative Council,Southern District,Pre-Party System,19.5.1894,"",2.5.1902,disqualified
+5042271,4227,Emanuel Solomon,House of Assembly,West Adelaide,Pre-Party System,10.11.1862,"",8.3.1865,general_election_standing
+5042272,4227,Emanuel Solomon,Legislative Council,The Province,Pre-Party System,6.8.1867,"",3.10.1871,resigned
+5042281,4228,J. M. Solomon,House of Assembly,City of Adelaide,Conservative,16.9.1858,"",12.3.1860,general_election_standing
+5042282,4228,J. M. Solomon,Legislative Council,The Province,Conservative,28.3.1861,"",28.8.1866,resigned
+5042283,4228,J. M. Solomon,House of Assembly,West Adelaide,Conservative,14.12.1871,"",9.2.1875,general_election_standing
+5042291,4229,Ebenezer Ward,House of Assembly,Gumeracha,Pre-Party System,5.4.1870,"",5.4.1880,resigned
+5042293,4229,Ebenezer Ward,House of Assembly,Burra,Pre-Party System,11.4.1881,"",22.4.1884,general_election
+5042294,4229,Ebenezer Ward,House of Assembly,Frome,"",23.4.1884,"",10.4.1890,general_election_standing
+5042292,4229,Ebenezer Ward,Legislative Council,Northern District,"",23.5.1891,"",14.4.1900,retired
+5042302,4230,George Waterhouse,Legislative Council,East Torrens,Pre-Party System,3.7.1851,"",3.6.1854,resigned
+5042301,4230,George Waterhouse,House of Assembly,East Torrens,Pre-Party System,26.2.1857,"",8.9.1857,resigned
+5042303,4230,George Waterhouse,Legislative Council,The Province,Pre-Party System,3.4.1860,"",7.12.1864,resigned
+5042311,4231,James Rankine,House of Assembly,Mount Barker,Pre-Party System,13.3.1865,"",3.5.1868,general_election_standing
+5042312,4231,James Rankine,Legislative Council,The Province,Pre-Party System,20.4.1881,"",11.5.1888,""
+5042322,4232,Thomas Reynolds,Legislative Council,West Torrens,Pre-Party System,2.7.1854,"",2.2.1857,dissolution
+5042321,4232,Thomas Reynolds,House of Assembly,The Sturt,Pre-Party System,9.3.1857,"",12.3.1860,general_election
+5042323,4232,Thomas Reynolds,House of Assembly,City of Adelaide,Pre-Party System,13.3.1860,"",17.2.1862,resigned
+5042324,4232,Thomas Reynolds,House of Assembly,City of Adelaide,Pre-Party System,2.5.1862,"",9.11.1862,general_election_standing
+5042325,4232,Thomas Reynolds,House of Assembly,East Adelaide,Pre-Party System,5.11.1864,"",27.3.1870,general_election_standing
+5042326,4232,Thomas Reynolds,House of Assembly,Encounter Bay,Pre-Party System,14.12.1871,"",2.2.1872,declared_void
+5042327,4232,Thomas Reynolds,House of Assembly,Encounter Bay,Pre-Party System,29.2.1872,"",28.8.1873,resigned
+5042332,4233,George Fife Angas,Legislative Council,Barossa,Pre-Party System,8.7.1851,"",2.2.1857,dissolution
+5042333,4233,George Fife Angas,Legislative Council,The Province,Pre-Party System,9.3.1857,"",28.8.1866,resigned
+5042342,4234,J. Herbert Cooke,Legislative Council,Central District No 2,Liberal Union,27.3.1915,"",15.10.1923,changed_party
+5042343,4234,J. Herbert Cooke,Legislative Council,Central District No 2,Liberal Federation,16.10.1923,changed_party,8.6.1932,changed_party
+5042344,4234,J. Herbert Cooke,Legislative Council,Central District No 2,Liberal and Country League,9.6.1932,changed_party,8.3.1933,general_election_standing
+5042351,4235,James Corcoran,House of Assembly,Victoria,Australian Labor Party,29.9.1945,"",7.3.1947,general_election_standing
+5042353,4235,James Corcoran,House of Assembly,Victoria,Australian Labor Party,7.3.1953,"",2.3.1956,general_election
+5042354,4235,James Corcoran,House of Assembly,Millicent,Australian Labor Party,3.3.1956,"",2.3.1962,general_election_standing
+5042362,4236,John Lewis,Legislative Council,North-Eastern District,Pre-Party System,4.6.1898,"",2.5.1902,general_election
+5042363,4236,John Lewis,Legislative Council,Northern District,Pre-Party System,3.5.1902,"",1.4.1910,changed_party
+5042364,4236,John Lewis,Legislative Council,Northern District,Liberal Union,2.4.1910,changed_party,25.8.1923,died
+5042752,4275,Andrew Evans,Legislative Council,The State (LC),Family First Party,9.2.2002,"",3.7.2008,resigned
+5043351,4335,Lee Odenwalder,House of Assembly,Little Para,Australian Labor Party,20.3.2010,"",16.3.2018,general_election
+5043353,4335,Lee Odenwalder,House of Assembly,Elizabeth,Australian Labor Party,17.3.2018,"",20.3.2026,retired
+5043361,4336,Leesa Vlahos,House of Assembly,Taylor,Australian Labor Party,20.3.2010,"",16.3.2018,retired
+5043371,4337,Alan Sibbons,House of Assembly,Mitchell,Australian Labor Party,20.3.2010,"",14.3.2014,general_election_standing
+5043381,4338,Steven Marshall,House of Assembly,Norwood,Liberal Party,20.3.2010,"",14.3.2014,general_election
+5043383,4338,Steven Marshall,House of Assembly,Dunstan,Liberal Party,15.3.2014,"",6.2.2024,resigned
+5043391,4339,Tim Whetstone,House of Assembly,Chaffey,Liberal Party,20.3.2010,"","",""
+5043401,4340,Rachel Sanderson,House of Assembly,Adelaide,Liberal Party,20.3.2010,"",19.3.2022,general_election_standing
+5043411,4341,Peter Treloar,House of Assembly,Flinders,Liberal Party,20.3.2010,"",19.3.2022,retired
+5043421,4342,Dan van Holst Pellekaan,House of Assembly,Stuart,Liberal Party,20.3.2010,"",19.3.2022,general_election_standing
+5043431,4343,John Gardner,House of Assembly,Morialta,Liberal Party,20.3.2010,"",20.3.2026,retired
+5043441,4344,Don Pegler,House of Assembly,Member for Mount Gambier,Independent,20.3.2010,"",14.3.2014,general_election_standing
+5043622,4362,Jing Lee,Legislative Council,Member,Liberal Party,20.3.2010,"",9.1.2025,changed_party
+5043623,4362,Jing Lee,Legislative Council,Member,Independent,10.1.2025,changed_party,21.5.2025,changed_party
+5043624,4362,Jing Lee,Legislative Council,Member,Jing Lee – Better Community,22.5.2025,changed_party,20.3.2026,general_election_standing
+5043632,4363,Tammy Franks,Legislative Council,Member,Greens SA,20.3.2010,"",12.5.2025,changed_party
+5043633,4363,Tammy Franks,Legislative Council,Member,Independent,13.5.2025,changed_party,20.3.2026,general_election_standing
+5043642,4364,Kelly Vincent,Legislative Council,Member,Dignity for Disability,20.3.2010,"",17.3.2018,general_election_standing
+5045642,4564,Gerry Kandelaars,Legislative Council,Member,Australian Labor Party,13.9.2011,"",17.2.2017,resigned
+5046221,4622,Susan Close,House of Assembly,Port Adelaide,Australian Labor Party,11.2.2012,"",23.1.2026,resigned
+5046231,4623,Zoe Bettison,House of Assembly,Ramsay,Australian Labor Party,11.2.2012,"","",""
+5046972,4697,Kyam Maher,Legislative Council,Member,Australian Labor Party,17.10.2012,"","",""
+5048371,4837,David Speirs,House of Assembly,Bright,Liberal Party,15.3.2014,"",16.3.2018,general_election
+5048373,4837,David Speirs,House of Assembly,Black,Liberal Party,17.3.2018,"",15.10.2024,resigned
+5048381,4838,Annabel Digance,House of Assembly,Elder,Australian Labor Party,15.3.2014,"",16.3.2018,general_election_standing
+5048391,4839,Eddie Hughes,House of Assembly,Giles,Australian Labor Party,15.3.2014,"","",""
+5048401,4840,Vincent Tarzia,House of Assembly,Hartley,Liberal Party,15.3.2014,"",20.3.2026,general_election_standing
+5048411,4841,Chris Picton,House of Assembly,Kaurna,Australian Labor Party,15.3.2014,"","",""
+5048421,4842,Stephen Mullighan,House of Assembly,Lee,Australian Labor Party,15.3.2014,"",20.3.2026,retired
+5048431,4843,Corey Wingard,House of Assembly,Mitchell,Liberal Party,15.3.2014,"",16.3.2018,general_election
+5048433,4843,Corey Wingard,House of Assembly,Gibson,Liberal Party,17.3.2018,"",19.3.2022,general_election_standing
+5048441,4844,Troy Bell,House of Assembly,Mount Gambier,Liberal Party,15.3.2014,"",17.8.2017,changed_party
+5048443,4844,Troy Bell,House of Assembly,Mount Gambier,Independent,18.8.2017,changed_party,2.9.2025,resigned
+5048451,4845,Jon Gee,House of Assembly,Napier,Australian Labor Party,15.3.2014,"",16.3.2018,general_election
+5048453,4845,Jon Gee,House of Assembly,Taylor,Australian Labor Party,17.3.2018,"",19.3.2022,retired
+5048461,4846,Katrine Hildyard,House of Assembly,Reynell,Australian Labor Party,15.3.2014,"","",""
+5048471,4847,Stephan Knoll,House of Assembly,Schubert,Liberal Party,15.3.2014,"",19.3.2022,retired
+5048481,4848,Dana Wortley,House of Assembly,Torrens,Australian Labor Party,15.3.2014,"",20.3.2026,retired
+5048662,4866,Andrew McLachlan,Legislative Council,The State (LC),Liberal Party,15.3.2014,"",6.2.2020,resigned
+5048672,4867,Tung Ngo,Legislative Council,Member,Australian Labor Party,15.3.2014,"","",""
+5049781,4978,Nat Cook,House of Assembly,Fisher,Australian Labor Party,16.12.2014,"",16.3.2018,general_election
+5049783,4978,Nat Cook,House of Assembly,Hurtle Vale,Australian Labor Party,17.3.2018,"",4.5.2026,changed_party
+5049784,4978,Nat Cook,House of Assembly,Hurtle Vale,Independent,5.5.2026,changed_party,"",""
+5049911,4991,Sam Duluk,House of Assembly,Davenport,Liberal Party,31.1.2015,"",16.3.2018,general_election
+5049913,4991,Sam Duluk,House of Assembly,Waite,Liberal Party,17.3.2018,"",13.2.2020,changed_party
+5049914,4991,Sam Duluk,House of Assembly,Waite,Independent,14.2.2020,changed_party,19.3.2022,general_election_standing
+5050842,5084,Peter Malinauskas,Legislative Council,Member,Australian Labor Party,1.12.2015,"",16.2.2018,general_election
+5050841,5084,Peter Malinauskas,House of Assembly,Croydon,Australian Labor Party,17.3.2018,"","",""
+5052442,5244,Justin Hanson,Legislative Council,Member,Australian Labor Party,28.2.2017,"","",""
+5053761,5376,Jayne Stinson,House of Assembly,Badcoe,Australian Labor Party,17.3.2018,"","",""
+5053771,5377,Matt Cowdrey,House of Assembly,Colton,Liberal Party,17.3.2018,"",20.3.2026,retired
+5053781,5378,Steve Murray,House of Assembly,Davenport,Liberal Party,17.3.2018,"",19.3.2022,general_election_standing
+5053791,5379,Carolyn Power,House of Assembly,Elder,Liberal Party,17.3.2018,"",19.3.2022,general_election_standing
+5053801,5380,David Basham,House of Assembly,Finniss,Liberal Party,17.3.2018,"",20.3.2026,general_election_standing
+5053811,5381,Josh Teague,House of Assembly,Heysen,Liberal Party,17.3.2018,"","",""
+5053821,5382,Dan Cregan,House of Assembly,Kavel,Liberal Party,17.3.2018,"",7.10.2021,changed_party
+5053823,5382,Dan Cregan,House of Assembly,Kavel,Independent,8.10.2021,changed_party,20.3.2026,retired
+5053831,5383,Nick McBride,House of Assembly,MacKillop,Liberal Party,17.3.2018,"",5.7.2023,changed_party
+5053833,5383,Nick McBride,House of Assembly,MacKillop,Independent,6.7.2023,changed_party,20.3.2026,general_election_standing
+5053841,5384,Stephen Patterson,House of Assembly,Morphett,Liberal Party,17.3.2018,"",20.3.2026,general_election_standing
+5053851,5385,Fraser Ellis,House of Assembly,Narungga,Liberal Party,17.3.2018,"",17.2.2021,changed_party
+5053853,5385,Fraser Ellis,House of Assembly,Narungga,Independent,18.2.2021,changed_party,20.3.2026,general_election_standing
+5053861,5386,Richard Harvey,House of Assembly,Newland,Liberal Party,17.3.2018,"",19.3.2022,general_election_standing
+5053871,5387,Michael Brown,House of Assembly,Playford,Australian Labor Party,17.3.2018,"",18.3.2022,general_election
+5053873,5387,Michael Brown,House of Assembly,Florey,Australian Labor Party,19.3.2022,"","",""
+5053881,5388,Paula Luethen,House of Assembly,King,Liberal Party,17.3.2018,"",19.3.2022,general_election_standing
+5053891,5389,Blair Boyer,House of Assembly,Wright,Australian Labor Party,17.3.2018,"","",""
+5054122,5412,Clare Scriven,Legislative Council,Member of the Legislative Council,Australian Labor Party,18.3.2018,"","",""
+5054132,5413,Emily Bourke,Legislative Council,Member,Australian Labor Party,17.3.2018,"","",""
+5054142,5414,Irene Pnevmatikos,Legislative Council,The State,Australian Labor Party,17.3.2018,"",10.10.2023,resigned
+5054182,5418,Connie Bonaros,Legislative Council,Member,SA-BEST,17.3.2018,"",20.3.2026,general_election_standing
+5054192,5419,Frank Pangallo,Legislative Council,Member,SA-BEST,18.3.2018,"",29.11.2023,changed_party
+5054193,5419,Frank Pangallo,Legislative Council,Member,Independent,30.11.2023,changed_party,16.8.2025,changed_party
+5054194,5419,Frank Pangallo,Legislative Council,Member,Liberal Party,17.8.2025,changed_party,20.3.2026,""
+5055711,5571,Joe Szakacs,House of Assembly,Cheltenham,Australian Labor Party,9.2.2019,"","",""
+5055721,5572,Andrea Michaels,House of Assembly,Enfield,Australian Labor Party,9.2.2019,"",20.3.2026,retired
+5067062,6706,Nicola Centofanti,Legislative Council,Member,Liberal Party,7.4.2020,"","",""
+5068022,6802,Robert Simms,Legislative Council,Member,Greens SA,4.5.2021,"","",""
+5068272,6827,Heidi Girolamo,Legislative Council,Member,Liberal Party,24.8.2021,"","",""
+5068871,6887,Ashton Hurn,House of Assembly,Schubert,Liberal Party,19.3.2022,"","",""
+5068881,6888,Sam Telfer,House of Assembly,Flinders,Liberal Party,19.3.2022,"","",""
+5068891,6889,Nick Champion,House of Assembly,Taylor,Australian Labor Party,19.3.2022,"","",""
+5068901,6890,Olivia Savvas,House of Assembly,Newland,Australian Labor Party,19.3.2022,"","",""
+5068911,6891,Nadia Clancy,House of Assembly,Elder,Australian Labor Party,19.3.2022,"","",""
+5068921,6892,Sarah Andrews,House of Assembly,Gibson,Australian Labor Party,19.3.2022,"","",""
+5068931,6893,Erin Thompson,House of Assembly,Davenport,Australian Labor Party,19.3.2022,"","",""
+5068941,6894,Rhiannon Pearce,House of Assembly,King,Australian Labor Party,19.3.2022,"","",""
+5068951,6895,Lucy Hood,House of Assembly,Adelaide,Australian Labor Party,19.3.2022,"","",""
+5068961,6896,Catherine Hutchesson,House of Assembly,Waite,Australian Labor Party,19.3.2022,"","",""
+5068971,6897,Penny Pratt,House of Assembly,Frome,Liberal Party,19.3.2022,"",20.3.2026,general_election_standing
+5068981,6898,John Fulbrook,House of Assembly,Playford,Australian Labor Party,19.3.2022,"","",""
+5069272,6927,Reggie Martin,Legislative Council,Member,Australian Labor Party,19.3.2022,"",4.5.2026,""
+5069273,6927,Reggie Martin,Legislative Council,President,Australian Labor Party,5.5.2026,"","",""
+5069282,6928,Laura Henderson,Legislative Council,Member,Liberal Party,19.3.2022,"","",""
+5069292,6929,Sarah Game,Legislative Council,Member,Pauline Hanson's One Nation,19.3.2022,"",16.5.2025,changed_party
+5069293,6929,Sarah Game,Legislative Council,Member,Independent,17.5.2025,changed_party,23.7.2025,changed_party
+5069294,6929,Sarah Game,Legislative Council,Member,Sarah Game Fair Go for Australians,24.7.2025,changed_party,30.8.2026,changed_party
+5069295,6929,Sarah Game,Legislative Council,Member,Family First Party,31.8.2026,changed_party,"",changed_party
+5069821,6982,Jack Batty,House of Assembly,Bragg,Liberal Party,2.7.2022,"","",""
+5070562,7056,Ben Hood,Legislative Council,Member,Liberal Party,7.3.2023,"","",""
+5071222,7122,Mira El Dannawi,Legislative Council,Member,Australian Labor Party,17.10.2023,"","",""
+5071711,7171,Cressida O'Hanlon,House of Assembly,Dunstan,Australian Labor Party,23.3.2024,"","",""
+5072351,7235,Alex Dighton,House of Assembly,Black,Australian Labor Party,16.11.2024,"","",""
+5073361,7336,Cheyne Rich,House of Assembly,Port Adelaide,Australian Labor Party,21.3.2026,"","",""
+5073381,7338,Toby Priest,House of Assembly,Morphett,Australian Labor Party,21.3.2026,"","",""
+5073391,7339,Matthew Marozzi,House of Assembly,Morialta,Australian Labor Party,21.3.2026,"","",""
+5073401,7340,James Agness,House of Assembly,Light,Australian Labor Party,21.3.2026,"","",""
+5073411,7341,Lou Nicholson,House of Assembly,Finniss,Independent,21.3.2026,"","",""
+5073421,7342,Jenn Roberts,House of Assembly,Hartley,Australian Labor Party,21.3.2026,"","",""
+5073431,7343,Alice Rolls,House of Assembly,Unley,Australian Labor Party,21.3.2026,"","",""
+5073441,7344,Matt Schultz,House of Assembly,Kavel,Independent,21.3.2026,"","",""
+5073451,7345,Meagan Spencer,House of Assembly,Torrens,Australian Labor Party,21.3.2026,"","",""
+5073491,7349,David Paton,House of Assembly,Ngadjuri,Pauline Hanson's One Nation,21.3.2026,"","",""
+5073501,7350,Lawrence Ben,House of Assembly,Enfield,Australian Labor Party,21.3.2026,"","",""
+5073511,7351,Robert Roylance,House of Assembly,Hammond,Pauline Hanson's One Nation,21.3.2026,"","",""
+5073521,7352,Jason Virgo,House of Assembly,MacKillop,Pauline Hanson's One Nation,21.3.2026,"","",""
+5073531,7353,Chantelle Thomas,House of Assembly,Narungga,Pauline Hanson's One Nation,21.3.2026,"","",""
+5073541,7354,Travis Fatchen,House of Assembly,Mt Gambier,Independent,21.3.2026,"","",""
+5073551,7355,Aria Bolkus,House of Assembly,Colton,Australian Labor Party,21.3.2026,"","",""
+5073561,7356,David Wilkins,House of Assembly,Lee,Australian Labor Party,21.3.2026,"","",""
+5073591,7359,Ella Shaw,House of Assembly,Elizabeth,Australian Labor Party,21.3.2026,"","",""
+5073601,7360,Jenni Mitton,House of Assembly,Mawson,Australian Labor Party,21.3.2026,"","",""
+5073762,7376,Rebecca Hewett,Legislative Council,Member,Pauline Hanson's One Nation,21.3.2026,"","",""
+5073772,7377,Cory Bernardi,Legislative Council,Member,Pauline Hanson's One Nation,21.3.2026,"","",""
+5073782,7378,Melanie Selwood,Legislative Council,Member,Greens SA,21.3.2026,"","",""
+5073792,7379,Carlos Quaremba,Legislative Council,Member,Pauline Hanson's One Nation,21.3.2026,"","",""
+5073802,7380,Hilton Gumbys,Legislative Council,Member,Australian Labor Party,21.3.2026,"","",""

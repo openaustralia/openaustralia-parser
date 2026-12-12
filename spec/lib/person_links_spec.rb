@@ -4,7 +4,7 @@ require "spec_helper"
 require "csv"
 
 # Each state's folder under data, and where twfy starts its person ids.
-PERSON_LINK_STATES = { "NSW" => ["nsw", 3_000_000], "VIC" => ["vic", 4_000_000] }.freeze
+PERSON_LINK_STATES = { "NSW" => ["nsw", 3_000_000], "VIC" => ["vic", 4_000_000], "SA" => ["sa", 5_000_000] }.freeze
 
 RSpec.describe "data/person-links.csv" do # rubocop:disable RSpec/DescribeClass
   let(:data) { File.expand_path("../../data", __dir__) }

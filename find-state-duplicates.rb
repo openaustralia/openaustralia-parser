@@ -9,7 +9,7 @@ require "optparse"
 class StateDuplicates
   HONORIFICS = %w[the hon mr mrs ms miss dr prof professor senator sir dame ac ao am oam mp mlc mla rev].freeze
   # Each state's person ids start here, as twfy numbers them.
-  ID_OFFSETS = { "nsw" => 3_000_000, "vic" => 4_000_000 }.freeze
+  ID_OFFSETS = { "nsw" => 3_000_000, "vic" => 4_000_000, "sa" => 5_000_000 }.freeze
 
   Match = Struct.new(:kind, :state_id, :state_name, :other, :other_id, :person_id, :other_name, :linked, :state_service,
                      :other_service, keyword_init: true)
@@ -155,7 +155,7 @@ def find_state_duplicates(args)
   options = { data_dir: File.join(__dir__, "data"), state: "nsw", kinds: ["full name", "middle name"], all: false }
   OptionParser.new do |opts|
     opts.banner = "Usage: find-state-duplicates.rb [options]"
-    opts.on("--state=STATE", StateDuplicates::ID_OFFSETS.keys, "The state to check: nsw (default) or vic") { |state| options[:state] = state }
+    opts.on("--state=STATE", StateDuplicates::ID_OFFSETS.keys, "The state to check: nsw (default), vic or sa") { |state| options[:state] = state }
     opts.on("--data-dir=PATH", "Folder holding people.csv, the state folders and person-links.csv (default data)") { |path| options[:data_dir] = path }
     opts.on("--surnames", "Also list people with the same surname and first initial") { options[:kinds] << "surname only" }
     opts.on("--linked", "Also list pairs already in person-links.csv") { options[:all] = true }

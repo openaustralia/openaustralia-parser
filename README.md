@@ -184,6 +184,27 @@ bundle exec ./fetch-vic-members.rb tmp/vic-data
 
 In twfy, `make docker-load-vic-members` then `make docker-load-vic` load them into the dev database.
 
+### South Australian Hansard and members
+
+The Parliament of South Australia publishes a [Hansard Public API](https://hansardsearch.parliament.sa.gov.au/docs/api/index.html),
+but its firewall answers anything that can't run its JavaScript check with a 403. `fetch-sa.rb` therefore asks the API
+through a headless Chrome, using the Ferrum gem, and saves each sitting day's table of contents and subjects, as XML,
+under `orig/sa_*_debates`. It needs Chrome or Chromium installed; set `BROWSER_PATH` if Ferrum can't find it.
+
+```
+bundle exec ./fetch-sa.rb 2026-11-01 2026-11-30
+```
+
+The members list and pages are not behind that firewall. `fetch-sa-members.rb` builds `people.csv` and `members.csv`
+into a folder of its own, keeping the fetched list and pages in `tmp/sa-members`. See `docs/data-updates.md` for the
+files.
+
+```
+bundle exec ./fetch-sa-members.rb tmp/sa-data
+```
+
+In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into the dev database.
+
 ## Backfilling a real local dev database
 
 The steps above (`make services-up` + `bundle exec rspec`) get you a working *test* database, but that's

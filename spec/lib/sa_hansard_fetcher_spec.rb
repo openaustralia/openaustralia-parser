@@ -1,0 +1,218 @@
+# frozen_string_literal: true
+
+require "spec_helper"
+require "tmpdir"
+require "sa_hansard_fetcher"
+
+RSpec.describe SaHansardFetcher do
+  subject(:fetcher) do
+    described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil),
+                        sleeper: ->(seconds) { waits << seconds })
+  end
+
+  let(:output_dir) { Dir.mktmpdir }
+  let(:waits) { [] }
+  let(:answers) { {} }
+  let(:requests) { [] }
+  let(:client) do
+    double = Object.new
+    asked = requests
+    known = answers
+    double.define_singleton_method(:get) do |url|
+      asked << url
+      answer = known.fetch(url.sub(/\?.*/, "")) { [404, '{"message":"not found"}'] }
+      answer.respond_to?(:call) ? answer.call : answer
+    end
+    double
+  end
+
+  def api
+    "https://hansardsearch.parliament.sa.gov.au/api/hansard"
+  end
+
+  def event(house_code, date = "2026-11-26")
+    { "houseCode" => house_code, "date" => date, "subjectCount" => 99 }
+  end
+
+  def toc(*indices)
+    subjects = indices.map { |index| { "type" => "subject", "names" => ["Topic #{index}"], "index" => index } }
+    JSON.generate("date" => "2026-11-26", "proceedings" => [{ "name" => "Business", "subjects" => subjects }])
+  end
+
+  # A fictional subject.
+  def subject_xml(index)
+    %(<hansard schemaVersion="4.0"><proceeding><subject><name>Topic #{index}</name></subject></proceeding></hansard>)
+  end
+
+  def answer_day(house_code, *indices)
+    answers["#{api}/#{house_code}/2026-11-26/toc"] = [200, toc(*indices)]
+    indices.each { |index| answers["#{api}/#{house_code}/2026-11-26/subject/#{index}"] = [200, subject_xml(index)] }
+  end
+
+  def assembly_day
+    File.join(output_dir, "orig", "sa_house_of_assembly_debates", "2026-11-26")
+  end
+
+  def council_day
+    File.join(output_dir, "orig", "sa_legislative_council_debates", "2026-11-26")
+  end
+
+  def fetch_day
+    fetcher.fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
+  end
+
+  before do
+    events = [event("lh"), event("uh"), event("eca"), event("lh", "2026-11-25")]
+    answers["#{api}/events/2026"] = [200, JSON.generate("events" => events, "total" => events.size)]
+    answer_day("lh", 1, 2)
+    answer_day("uh", 1)
+  end
+
+  after { FileUtils.rm_rf(output_dir) }
+
+  describe "#fetch" do
+    context "with a day not saved yet" do
+      it "counts both chambers as fetched" do
+        expect(fetch_day).to eq(fetched: 2, skipped: 0)
+      end
+
+      it "saves each subject as the API sent it" do
+        fetch_day
+        expect(File.read(File.join(assembly_day, "subjects", "2.xml"))).to eq(subject_xml(2))
+      end
+
+      it "saves the table of contents" do
+        fetch_day
+        expect(File.read(File.join(council_day, "toc.json"))).to eq(toc(1))
+      end
+
+      it "saves the day's event" do
+        fetch_day
+        expect(JSON.parse(File.read(File.join(assembly_day, "event.json")))).to eq(event("lh"))
+      end
+
+      it "asks for each subject as XML" do
+        fetch_day
+        expect(requests).to include("#{api}/lh/2026-11-26/subject/1?contentType=text%2Fxml&api-version=1.0")
+      end
+
+      it "fetches no estimates committee" do
+        fetch_day
+        expect(requests.grep(/eca/)).to be_empty
+      end
+
+      it "fetches no day outside the dates" do
+        fetch_day
+        expect(requests.grep(/2026-11-25/)).to be_empty
+      end
+
+      it "leaves no staging folder behind" do
+        fetch_day
+        expect(Dir.children(File.dirname(assembly_day))).to eq(["2026-11-26"])
+      end
+    end
+
+    context "with a day saved and unchanged" do
+      before { fetch_day }
+
+      it "skips it" do
+        expect(fetch_day).to eq(fetched: 0, skipped: 2)
+      end
+
+      it "asks for no subject again" do
+        requests.clear
+        fetch_day
+        expect(requests.grep(/subject/)).to be_empty
+      end
+    end
+
+    context "with a day whose contents changed" do
+      before do
+        fetch_day
+        answer_day("lh", 1, 3)
+      end
+
+      it "fetches it again" do
+        expect(fetch_day).to eq(fetched: 1, skipped: 1)
+      end
+
+      it "drops a subject no longer listed" do
+        fetch_day
+        expect(Dir.children(File.join(assembly_day, "subjects")).sort).to eq(%w[1.xml 3.xml])
+      end
+    end
+
+    context "with a subject that answers 404" do
+      before { answers.delete("#{api}/lh/2026-11-26/subject/2") }
+
+      it "raises an error" do
+        expect { fetch_day }.to raise_error(SaHansardFetcher::Error, /returned 404/)
+      end
+
+      it "doesn't try again" do
+        begin
+          fetch_day
+        rescue SaHansardFetcher::Error
+          nil
+        end
+        expect(waits).to be_empty
+      end
+    end
+
+    context "with a server error that passes" do
+      before do
+        tries = 0
+        answers["#{api}/lh/2026-11-26/subject/2"] = lambda {
+          tries += 1
+          tries == 1 ? [503, "busy"] : [200, subject_xml(2)]
+        }
+      end
+
+      it "tries again" do
+        expect(fetch_day).to eq(fetched: 2, skipped: 0)
+      end
+
+      it "waits before trying again" do
+        fetch_day
+        expect(waits).to eq([2])
+      end
+    end
+
+    context "with a browser that fails once" do
+      before do
+        tries = 0
+        answers["#{api}/uh/2026-11-26/subject/1"] = lambda {
+          tries += 1
+          raise SaChromeClient::Error, "the browser stopped" if tries == 1
+
+          [200, subject_xml(1)]
+        }
+      end
+
+      it "tries again" do
+        expect(fetch_day).to eq(fetched: 2, skipped: 0)
+      end
+    end
+
+    context "with a subject that isn't Hansard" do
+      before { answers["#{api}/uh/2026-11-26/subject/1"] = [200, "<html>Maintenance</html>"] }
+
+      it "raises an error" do
+        expect { fetch_day }.to raise_error(SaHansardFetcher::Error, /not Hansard XML/)
+      end
+
+      it "saves none of the day" do
+        expect { fetch_day }.to raise_error(SaHansardFetcher::Error)
+        expect(File).not_to exist(council_day)
+      end
+    end
+
+    context "with contents that list no subjects" do
+      before { answers["#{api}/uh/2026-11-26/toc"] = [200, toc] }
+
+      it "raises an error" do
+        expect { fetch_day }.to raise_error(SaHansardFetcher::Error, /lists no subjects/)
+      end
+    end
+  end
+end
