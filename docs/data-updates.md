@@ -20,6 +20,8 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/nsw/members.csv` | period of service in a NSW chamber | `d.m.yyyy` |
 | `data/vic/people.csv` | Victorian member | |
 | `data/vic/members.csv` | period of service in a Victorian chamber | `d.m.yyyy` |
+| `data/sa/people.csv` | South Australian member | |
+| `data/sa/members.csv` | period of service in a South Australian chamber | `d.m.yyyy` |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
@@ -170,6 +172,34 @@ find:
 The Speaker and President speak under their own member number, so their rulings go to them once they are in the
 files.
 
+### data/sa/people.csv and data/sa/members.csv
+
+Members of the Parliament of South Australia, laid out as the Victorian files are, with an `sa id` column. Load them
+into twfy's database with `php artisan hansard:load-state-members sa ../openaustralia-parser/data/sa`, run in the
+twfy folder, or `make docker-load-sa-members`.
+
+- **sa id** - the member's number in the Parliament's members list (`pm_Id`). Its Hansard API names every speaker by
+  the same number, and their page is `https://www.parliament.sa.gov.au/Search/Member?type=member&id=<sa id>`. twfy
+  derives the person's id from it (5,000,000 plus the id).
+- **member id** - 5,000,000 plus the sa id times ten plus a digit from 1 to 9, as for NSW: 1 for a first period in the
+  House of Assembly, 2 for a first period in the Legislative Council, 3 to 9 for later periods.
+
+`fetch-sa-members.rb` builds both files from the Parliament's own members list and pages (see the README). What it
+can and cannot find:
+
+- **Periods** come from the "Electoral History" on each member's page, which has a row for each district, house and
+  party, with dates. A period that ends on the day the next starts ends the day before instead. Some pages end with a
+  row that has no house and the reason the last period ended in its district column: it gives that period its reason
+  and is left out. A row with no start date that ends with another row is a repeat, and is left out too.
+- **Parties** are as the page names them, except "Unknown", which is left blank.
+- **Reasons** come from the same rows, coded as twfy codes them: "Not Re-elected" is `general_election_standing`,
+  "Changed Party" is `changed_party`, which also starts the next period, and so on (`REASONS` in
+  `lib/sa_members_fetcher.rb`). Any other reason is left blank, which twfy reads as unknown.
+- **Names** are the list's first and last names, with "Hon" written `The Hon` and honours such as "AM" or "KC" left off
+  the last name.
+- **review.csv** lists the people it could not add: those whose page has no electoral history, a period with no start
+  date, a period in neither chamber, or more than nine periods.
+
 ### data/person-links.csv
 
 Marks people in different parliaments as the same person: a state member who was also federal, or who moved from one
@@ -179,7 +209,7 @@ state to another. One row per state member who is linked. Columns: `person id, s
   linked to. For someone who was ever federal, that is `10000` plus their `person count` in `data/people.csv`, so
   `person count` 555 is `10555`. For someone who only sat in states, pick the first state's own id, such as `3002085`
   (3,000,000 plus the NSW id), and give each later state's row that same id. Pick it once and never change it.
-- **state** - the state, `NSW` or `VIC`.
+- **state** - the state, `NSW`, `VIC` or `SA`.
 - **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
 
