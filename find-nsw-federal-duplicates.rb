@@ -65,19 +65,17 @@ class NswFederalDuplicates
     end
   end
 
+  # The strongest match over every name the person has, so an alternate name is not hidden by a weaker match on the first.
   def kind_of(nsw_tokens, federal)
     return "full name" if federal[:names].any? { |tokens| tokens == nsw_tokens }
     return nil if nsw_tokens.size < 2
 
     first = nsw_tokens.first
     last = nsw_tokens.last
-    federal[:names].each do |tokens|
-      next unless tokens.size >= 2 && tokens.last == last
+    candidates = federal[:names].select { |tokens| tokens.size >= 2 && tokens.last == last }
+    return "middle name" if candidates.any? { |tokens| tokens.first == first }
 
-      return "middle name" if tokens.first == first
-      return "surname only" if tokens.first[0] == first[0]
-    end
-    nil
+    "surname only" if candidates.any? { |tokens| tokens.first[0] == first[0] }
   end
 
   def kind_rank(kind)
@@ -101,7 +99,7 @@ class NswFederalDuplicates
     @federal_people ||= read("people.csv").filter_map do |row|
       next if row["name"].to_s.strip.empty?
 
-      names = [row["name"], row["alt name"]].compact.map { |name| tokens(name) }.reject(&:empty?)
+      names = [row["name"], *row.fields[4..]].compact.map { |name| tokens(name) }.reject(&:empty?)
       { id: 10_000 + row["person count"].to_i, name: row["name"], names: names }
     end
   end

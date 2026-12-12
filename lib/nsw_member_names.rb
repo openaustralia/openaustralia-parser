@@ -40,14 +40,21 @@ class NswMemberNames
       filled[row["nsw id"]] = name.compact.join(" ")
     end
 
+    # From every named person, not only those named in this run, so a run that stopped between the two saves can be finished.
+    members_changed = false
     members.each do |row|
+      next unless blank?(row["name"])
+
       person = people.find { |p| p["nsw id"] == row["nsw id"] }
-      row["name"] = "#{person['first name']} #{person['last name']}" if filled.key?(row["nsw id"]) && blank?(row["name"])
+      next if person.nil? || (blank?(person["first name"]) && blank?(person["last name"]))
+
+      row["name"] = "#{person['first name']} #{person['last name']}"
+      members_changed = true
     end
 
-    unless dry_run || filled.empty?
-      write(people_path, people)
-      write(members_path, members)
+    unless dry_run
+      write(people_path, people) unless filled.empty?
+      write(members_path, members) if members_changed
     end
     { filled: filled, missing: missing }
   end
