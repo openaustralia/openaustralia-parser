@@ -164,6 +164,26 @@ South Wales” when using the images and permission to modify them. The output i
 for staging, not automatic publication; ensure attribution and compliant
 presentation before using the images on the site.
 
+### Victorian Hansard and members
+
+The Parliament of Victoria has no documented API. `fetch-vic.rb` reads the same JSON its own Hansard pages use
+(`/api/search/debate`) and saves each sitting day's debate pages, gzipped, under `orig/vic_legislative_*_debates`.
+Days before 19 December 2018 are only published as PDF, so they are counted and skipped.
+
+```
+bundle exec ./fetch-vic.rb 2026-09-01 2026-09-30
+```
+
+`fetch-vic-members.rb` builds `people.csv` and `members.csv` from the Parliament's members list and member pages into
+a folder of its own, so the result can be compared with `data/vic` before copying anything over. Fetched pages are
+kept in `tmp/vic-members`, so a second run is quick. See `docs/data-updates.md` for the files.
+
+```
+bundle exec ./fetch-vic-members.rb tmp/vic-data
+```
+
+In twfy, `make docker-load-vic-members` then `make docker-load-vic` load them into the dev database.
+
 ## Backfilling a real local dev database
 
 The steps above (`make services-up` + `bundle exec rspec`) get you a working *test* database, but that's
