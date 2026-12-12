@@ -18,6 +18,8 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/shadow-ministers.csv` | person-portfolio period in the shadow ministry | `dd/mm/yyyy` |
 | `data/nsw/people.csv` | NSW member | |
 | `data/nsw/members.csv` | period of service in a NSW chamber | `d.m.yyyy` |
+| `data/vic/people.csv` | Victorian member | |
+| `data/vic/members.csv` | period of service in a Victorian chamber | `d.m.yyyy` |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
@@ -134,6 +136,40 @@ Parliament profile and resolve each entry before removing it.
 A speech read out in the other chamber is printed under the original member's id, so a person's rows are for the
 chamber they sit in, not wherever they were seen speaking.
 
+### data/vic/people.csv and data/vic/members.csv
+
+Members of the Parliament of Victoria, laid out as the NSW files are, with a `vic id` column in place of `nsw id`.
+Load them into twfy's database with `php artisan hansard:load-state-members vic ../openaustralia-parser/data/vic`,
+run in the twfy folder, or `make docker-load-vic-members`.
+
+- **vic id** - the member's number on the Parliament's website. Its Hansard links every speaker to
+  `/members/<vic id>`, and the same number names their photo in its members list. twfy derives the person's id from
+  it (4,000,000 plus the id).
+- **member id** - 4,000,000 plus the vic id times ten plus a digit from 1 to 9, as for NSW: 1 for a first period in
+  the Assembly, 2 for a first period in the Council, 3 to 9 for later periods.
+
+`fetch-vic-members.rb` builds both files from the Parliament's own pages (see the README). What it can and cannot
+find:
+
+- **Party** comes with dates on a current member's page, so their rows split where it changed. A former member's page
+  gives one party with no dates, which goes on each of their rows. Split those by hand with `changed_party`.
+- **Dates** come from each member's page, which lists every electorate they held with its dates. A former member's
+  page notes that start dates after 1900 are election dates and earlier ones are when the member was sworn in. The
+  type of election and reason are always blank. The pages often end a period on the day the next starts, and a few
+  overlap, so each period ends the day before the next one starts.
+- **House** is on a former member's page for each electorate, but a current member's page gives it only for their
+  current one. The house of an earlier electorate comes from the former members' pages, which name the house of each
+  electorate they list.
+- **Titles** are written as the NSW files have them: "Hon." becomes `The Hon`, and dots are dropped (`The Hon Dr`).
+- **Names** are split at the last word, keeping a "de" or "van" before it with the last name. Check names with
+  several words in the last name by hand.
+- **review.csv** lists the people it could not add: those with no photo in the members list, who have no number to
+  be found (all former members), those whose page gave no electorate, and those with an earlier electorate whose house
+  it could not find.
+
+The Speaker and President speak under their own member number, so their rulings go to them once they are in the
+files.
+
 ### data/person-links.csv
 
 Marks people in different parliaments as the same person: a state member who was also federal, or who moved from one
@@ -143,7 +179,7 @@ state to another. One row per state member who is linked. Columns: `person id, s
   linked to. For someone who was ever federal, that is `10000` plus their `person count` in `data/people.csv`, so
   `person count` 555 is `10555`. For someone who only sat in states, pick the first state's own id, such as `3002085`
   (3,000,000 plus the NSW id), and give each later state's row that same id. Pick it once and never change it.
-- **state** - the state, `NSW` so far.
+- **state** - the state, `NSW` or `VIC`.
 - **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
 
