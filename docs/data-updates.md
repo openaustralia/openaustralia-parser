@@ -183,11 +183,11 @@ state to another. One row per state member who is linked. Columns: `person id, s
 - **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
 
-Federal members need no row, because their id is already the one in **person id**. Load the NSW members again after
-changing this file (`hansard:load-nsw-members`), which re-points their rows.
+Federal members need no row, because their id is already the one in **person id**. Load the state's members again
+after changing this file (`hansard:load-nsw-members`, or `hansard:load-state-members vic`), which re-points their rows.
 
 The spec in `spec/lib/person_links_spec.rb` fails if a row names a person who is missing from the files, points at an
-id that no federal or NSW person has, has the wrong name, or lists a state person twice.
+id that no federal or state person has, has the wrong name, or lists a state person twice.
 
 Workflows, as for the federal files:
 - **Someone leaves:** fill in the end date and reason on their last row.
