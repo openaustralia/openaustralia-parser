@@ -4,6 +4,7 @@ require "date"
 require "fileutils"
 require "json"
 require "logger"
+require "nokogiri"
 require "sentry-ruby"
 require "uri"
 
@@ -137,9 +138,16 @@ class SaHansardFetcher
     return if File.exist?(path)
 
     body = get("#{house_code}/#{date}/subject/#{index}", content_type: "text/xml")
-    raise Error, "Subject #{index} of #{house_code} #{date} is not Hansard XML" unless body.include?("<hansard")
+    raise Error, "Subject #{index} of #{house_code} #{date} is not Hansard XML" unless hansard_xml?(body)
 
     save(path, body)
+  end
+
+  # Whether the body is a whole XML document with a hansard root, so a response cut short is never saved.
+  def hansard_xml?(body)
+    Nokogiri::XML(body, &:strict).root&.name == "hansard"
+  rescue Nokogiri::XML::SyntaxError
+    false
   end
 
   # Puts the finished folder in place of the day's folder, if it has one. The old folder is moved aside first and put

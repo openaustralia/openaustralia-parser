@@ -207,6 +207,23 @@ RSpec.describe SaHansardFetcher do
       end
     end
 
+    context "with a changed day whose subject is cut short" do
+      before do
+        fetch_day
+        answer_day("lh", 1, 3)
+        answers["#{api}/lh/2026-11-26/subject/3"] = [200, subject_xml(3)[0, 40]]
+      end
+
+      it "raises an error" do
+        expect { fetch_day }.to raise_error(SaHansardFetcher::Error, /not Hansard XML/)
+      end
+
+      it "keeps the day saved before" do
+        expect { fetch_day }.to raise_error(SaHansardFetcher::Error)
+        expect(Dir.children(File.join(assembly_day, "subjects")).sort).to eq(%w[1.xml 2.xml])
+      end
+    end
+
     context "with contents that list no subjects" do
       before { answers["#{api}/uh/2026-11-26/toc"] = [200, toc] }
 
