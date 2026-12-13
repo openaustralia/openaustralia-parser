@@ -14,10 +14,42 @@ class StateDuplicates
   Match = Struct.new(:kind, :state_id, :state_name, :other, :other_id, :person_id, :other_name, :linked, :state_service,
                      :other_service, keyword_init: true)
 
+  def self.parse_args(args)
+    options = { data_dir: File.join(__dir__, "data"), state: "nsw", kinds: ["full name", "middle name"], all: false }
+    OptionParser.new do |opts|
+      opts.banner = "Usage: find-state-duplicates.rb [options]"
+      opts.on("--state=STATE", ID_OFFSETS.keys, "The state to check: nsw (default) or vic") { |state| options[:state] = state }
+      opts.on("--data-dir=PATH", "Folder holding people.csv, the state folders and person-links.csv (default data)") { |path| options[:data_dir] = path }
+      opts.on("--surnames", "Also list people with the same surname and first initial") { options[:kinds] << "surname only" }
+      opts.on("--linked", "Also list pairs already in person-links.csv") { options[:all] = true }
+    end.parse!(args)
+    options
+  end
+
   # state: the state whose people are checked, such as "vic".
-  def initialize(data_dir:, state:)
+  def initialize(data_dir:, state:, kinds: ["full name", "middle name"], all: false)
     @data_dir = data_dir
     @state = state
+    @kinds = kinds
+    @all = all
+  end
+
+  def report
+    found = matches.select { |m| @kinds.include?(m.kind) }
+    found = found.reject(&:linked) unless @all
+    if found.empty?
+      puts "No unlinked duplicates found"
+      return
+    end
+
+    found.group_by(&:kind).each do |kind, group|
+      puts "#{kind} (#{group.size})"
+      group.each do |m|
+        puts "  #{@state} #{m.state_id} #{m.state_name} (#{m.state_service})"
+        other = m.other == "federal" ? "federal person #{m.person_id}" : "#{m.other} #{m.other_id} (person #{m.person_id})"
+        puts "    #{other} #{m.other_name} (#{m.other_service || "no #{m.other} service listed"})#{' [linked]' if m.linked}"
+      end
+    end
   end
 
   # Matches of three kinds, strongest first:
@@ -151,32 +183,4 @@ class StateDuplicates
   end
 end
 
-def find_state_duplicates(args)
-  options = { data_dir: File.join(__dir__, "data"), state: "nsw", kinds: ["full name", "middle name"], all: false }
-  OptionParser.new do |opts|
-    opts.banner = "Usage: find-state-duplicates.rb [options]"
-    opts.on("--state=STATE", StateDuplicates::ID_OFFSETS.keys, "The state to check: nsw (default) or vic") { |state| options[:state] = state }
-    opts.on("--data-dir=PATH", "Folder holding people.csv, the state folders and person-links.csv (default data)") { |path| options[:data_dir] = path }
-    opts.on("--surnames", "Also list people with the same surname and first initial") { options[:kinds] << "surname only" }
-    opts.on("--linked", "Also list pairs already in person-links.csv") { options[:all] = true }
-  end.parse!(args)
-
-  state = options[:state]
-  found = StateDuplicates.new(data_dir: options[:data_dir], state: state).matches.select { |m| options[:kinds].include?(m.kind) }
-  found = found.reject(&:linked) unless options[:all]
-  if found.empty?
-    puts "No unlinked duplicates found"
-    return
-  end
-
-  found.group_by(&:kind).each do |kind, group|
-    puts "#{kind} (#{group.size})"
-    group.each do |m|
-      puts "  #{state} #{m.state_id} #{m.state_name} (#{m.state_service})"
-      other = m.other == "federal" ? "federal person #{m.person_id}" : "#{m.other} #{m.other_id} (person #{m.person_id})"
-      puts "    #{other} #{m.other_name} (#{m.other_service || "no #{m.other} service listed"})#{' [linked]' if m.linked}"
-    end
-  end
-end
-
-find_state_duplicates(ARGV) if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
+StateDuplicates.new(**StateDuplicates.parse_args(ARGV)).report if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
