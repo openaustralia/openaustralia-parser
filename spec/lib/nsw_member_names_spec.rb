@@ -59,4 +59,11 @@ RSpec.describe NswMemberNames do
     described_class.new(directory: directory, lookup: ->(id) { asked.push(id) && nil }, delay: 0).fill
     expect(asked).to eq(%w[23 50 99])
   end
+
+  it "finishes the membership names when an earlier run saved people.csv and stopped" do
+    File.write(File.join(directory, "people.csv"), "nsw id,title,first name,last name\n23,The Hon,Shelley,Hancock\n")
+    File.write(File.join(directory, "members.csv"), "member id,nsw id,name,chamber\n3000231,23,,Legislative Assembly\n")
+    expect(names.fill).to eq(filled: {}, missing: [])
+    expect(read("members.csv")).to include("3000231,23,Shelley Hancock,")
+  end
 end

@@ -68,10 +68,11 @@ class HansardRewriter
     text.gsub(%r{\{/italic\}}, "</inline>")
   end
 
-  # Nokogiri has no #append, so do what the Hpricot monkey patch in the old
-  # lib/hpricot_additions.rb did and add the markup to the end of the node
+  # Add the markup to the end of the node. Only the new markup is parsed: reading
+  # node.inner_html and setting it back re-parses the whole node on every call, which
+  # made long days quadratic (see issue #1090).
   def append(node, str)
-    node.inner_html = xml_safe_html(node.inner_html + str)
+    node.add_child(xml_safe_html(str))
   end
 
   def lookup_aph_id(aph_id, name)
@@ -153,7 +154,9 @@ XML
     text_node = nil
     amendment_node = nil
 
-    new_xml = Nokogiri::XML("")
+    # A fragment, not a Document: a Document can only take one root node, and this
+    # collects many (speech, para, ...) side by side.
+    new_xml = Nokogiri::XML::DocumentFragment.new(Nokogiri::XML::Document.new)
     # Relative to input_text_node (e.g. <talk.text><body>...<p>...）; a leading "/"
     # here would be an absolute path requiring <body> to be the document root, which
     # it never is, so it silently matched nothing and process_textnode always
@@ -252,7 +255,7 @@ XML
               <para>#{restore_tags(text)}</para>
             </speech>
           XML
-          new_xml.inner_html += new_node.to_s
+          append(new_xml, new_node.to_s)
           speech_node = new_xml.search("speech")[-1]
           text_node = speech_node
           amendment_node = nil
@@ -318,8 +321,7 @@ XML
               <para>#{restore_tags(text)}</para>
             </#{type}>
           XML
-          speech_node.inner_html += new_node.to_s
-          text_node = speech_node.search(type)[-1]
+          text_node = append(speech_node, new_node.to_s).find_all(&:element?).last
         end
 
       elsif !ahref.nil? && ahref["type"].match(/^Bill/)
@@ -363,8 +365,7 @@ XML
               <para>#{restore_tags(text)}</para>
             </interjection>
           XML
-          speech_node.inner_html += new_node.to_s
-          text_node = speech_node.search("interjection")[-1]
+          text_node = append(speech_node, new_node.to_s).find_all(&:element?).last
           next
         end
 
