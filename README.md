@@ -110,6 +110,9 @@ mkdir -p ../openaustralia/twfy/www/docs/images/mpsXL
 bundle exec ./member-images.rb
 # 3 images per person in ../openaustralia/twfy/www/docs/images/{mps,mpsL,mpsXL}
 
+# Stage original NSW member photos from a browser export (see below)
+bundle exec ruby nsw-photos.rb --input=/path/to/nsw-photos.json --output-dir=/path/to/empty-directory
+
 # Crontab runs:
 bundle exec parse-member-links.rb
 bundle exec parse-speeches.rb previous-working-day
@@ -122,6 +125,44 @@ bundle exec sitemap.rb
 # (The pdfs do not exist on production or staging)
 bundle exec ruby register-split.rb
 ```
+
+### NSW member photos
+
+The NSW Parliament listing may only be accessible in a browser. On its
+[current members page](https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/all-members),
+run this in the browser's developer console to save a JSON export. Check the
+exported count against the page's result count; the request is limited to 200.
+
+```javascript
+(async () => {
+  const response = await fetch('?num_ranks=200');
+  if (!response.ok) throw new Error(`Member listing: HTTP ${response.status}`);
+  const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
+  const items = [...doc.querySelectorAll('img[alt="Photo of member"]')].map(img => {
+    const link = img.closest('a');
+    const target = new URL(new URL(link.href).searchParams.get('url'));
+    return { id: target.searchParams.get('memberId'), name: link.querySelector('h2').textContent.trim(), src: img.getAttribute('src') };
+  });
+  if (!items.length) throw new Error('No member photos found');
+  const url = URL.createObjectURL(new Blob([JSON.stringify(items)], { type: 'application/json' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'nsw-photos.json';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  console.log(`Exported ${items.length} member photos`);
+})();
+```
+
+Run `nsw-photos.rb` with that export and an existing empty output directory.
+It validates but does not crop or resize the originals, and names them by
+OpenAustralia person ID (including cross-parliament links). It also accepts
+the saved output of a browser tool that returns the same JSON array.
+The [NSW Parliament's conditions](https://www.parliament.nsw.gov.au/copyright)
+require the notice “© State of New South Wales through the Parliament of New
+South Wales” when using the images and permission to modify them. The output is
+for staging, not automatic publication; ensure attribution and compliant
+presentation before using the images on the site.
 
 ## Backfilling a real local dev database
 

@@ -5,6 +5,9 @@ class SitemapGenerator
 
     has_many :comments, foreign_key: "epobject_id"
 
+    # The House of Representatives and the Senate. State debates have no sitemap URLs yet.
+    scope :federal, -> { where(major: [1, 101]) }
+
     # Return all dates for which there are speeches on that day in the given house
     def self.find_all_dates_for_house(house)
       select("hdate").where(major: house_to_major(house)).group("hdate").map(&:hdate)
@@ -26,7 +29,7 @@ class SitemapGenerator
     end
 
     def self.most_recent
-      order("hdate DESC, htime DESC").first
+      federal.order("hdate DESC, htime DESC").first
     end
 
     def self.find_all_sections_by_date_and_house(date, house)

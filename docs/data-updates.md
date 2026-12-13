@@ -18,6 +18,7 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/shadow-ministers.csv` | person-portfolio period in the shadow ministry | `dd/mm/yyyy` |
 | `data/nsw/people.csv` | NSW member | |
 | `data/nsw/members.csv` | period of service in a NSW chamber | `d.m.yyyy` |
+| `data/person-links.csv` | state member who is also someone in another parliament | |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
 (`13/05/2025`). Always use 4-digit years: the date parser accepts `14.2.18` silently and produces the year 18
@@ -84,6 +85,11 @@ them. Load them into twfy's database with `php artisan hansard:load-nsw-members 
 the twfy folder, and run it again after any edit. It checks both files first and saves nothing if a line is wrong,
 naming the file and line.
 
+The Parliament publishes spreadsheets of current and former members, ministers and office holders on its
+[downloadable lists](https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/downloadable-lists)
+page. Use them as the source for the party, dates and offices in these files. The page is behind a browser check, so
+download the files by hand; the parser can't fetch them.
+
 `data/nsw/people.csv` has one row per person. Columns: `nsw id, title, first name, last name`.
 
 - **nsw id** - the number in `data-value` on the speaker's name in the saved Hansard (`MemberSpeech-H`). It never
@@ -92,12 +98,17 @@ naming the file and line.
 - **title, first name, last name** - as Hansard prints them, with the case fixed (`The Hon`, `Mr`, `Ms`, `Dr`). Split
   the name by hand where the last name has several words, such as `Di Pasqua`.
 
+Hansard prints the Speaker and the President by office, not by name. `bundle exec ./fill-nsw-names.rb` fills each
+blank name in both files from the Parliament's Hansard "by speaker" search, which gives the preferred first name, last
+name and title for a member id. It never changes a name already there. Add `--dry-run` to see the names first.
+
 `data/nsw/members.csv` has one row for each period of service, as the federal chamber files do. Columns: `member id,
 nsw id, name, chamber, electorate, party, date of election, type of election, date ceased to be a member, reason`.
 
-- **member id** - the row's permanent id in twfy's database, like the federal `member count`. Append-only: give a new row
-  the next number, starting from 3100001, and never reuse one. The first 137 rows keep the ids twfy had already given
-  them, which are 3,000,000 plus the NSW id times ten plus 1 for the Assembly or 2 for the Council.
+- **member id** - the row's permanent id in twfy's database, like the federal `member count`. It is 3,000,000 plus the
+  NSW id times ten plus a digit from 1 to 9: 1 for a first period in the Assembly, 2 for a first period in the
+  Council, and 3 to 9 for later periods, such as after a change of party. Never reuse one. twfy finds a person's rows
+  by this range, so the load refuses an id outside it for the person.
 - **nsw id** - links the row to a person in `people.csv`.
 - **name** - the person's first and last name, written beside the id so the file can be read and checked by eye. The
   load stops, naming the line, if the name is not the one `people.csv` has for that id, which catches a mistyped id.
@@ -114,8 +125,33 @@ nsw id, name, chamber, electorate, party, date of election, type of election, da
 A person can have several rows, but never two at once. The load refuses rows for one person that overlap. A period
 ending on a date and the next one starting the same date is fine, and on that day Hansard speeches go to the later row.
 
+For former members, adjacent terms in the same electorate may be combined. Where electorate dates leave gaps within
+a chamber period, rows with a blank electorate record the chamber service without assigning a seat. Unknown party
+affiliations are left blank. `data/nsw/former-members-review.csv` lists profiles not imported because their chamber
+periods conflict or are missing, and imported profiles whose electorate histories were omitted. Check the linked
+Parliament profile and resolve each entry before removing it.
+
 A speech read out in the other chamber is printed under the original member's id, so a person's rows are for the
 chamber they sit in, not wherever they were seen speaking.
+
+### data/person-links.csv
+
+Marks people in different parliaments as the same person: a state member who was also federal, or who moved from one
+state to another. One row per state member who is linked. Columns: `person id, state, state id, name`.
+
+- **person id** - the id the person keeps on the site (`member.person_id`), which is the id of the person they are
+  linked to. For someone who was ever federal, that is `10000` plus their `person count` in `data/people.csv`, so
+  `person count` 555 is `10555`. For someone who only sat in states, pick the first state's own id, such as `3002085`
+  (3,000,000 plus the NSW id), and give each later state's row that same id. Pick it once and never change it.
+- **state** - the state, `NSW` so far.
+- **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
+- **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
+
+Federal members need no row, because their id is already the one in **person id**. Load the NSW members again after
+changing this file (`hansard:load-nsw-members`), which re-points their rows.
+
+The spec in `spec/lib/person_links_spec.rb` fails if a row names a person who is missing from the files, points at an
+id that no federal or NSW person has, has the wrong name, or lists a state person twice.
 
 Workflows, as for the federal files:
 - **Someone leaves:** fill in the end date and reason on their last row.
