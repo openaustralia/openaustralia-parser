@@ -104,5 +104,52 @@ RSpec.describe "sitemap.rb", :integration do
       gz_files = Dir.glob("#{sitemaps_dir}/*.xml.gz")
       expect(gz_files).not_to be_empty
     end
+
+    context "with state rows" do
+      let(:urls) do
+        capture_stdout_and_stderr { SitemapGenerator.new(args).run }
+        Dir.glob(File.join(output_dir, "sitemaps", "*.xml.gz")).flat_map do |path|
+          Nokogiri::XML(Zlib::GzipReader.open(path, &:read)).remove_namespaces!.xpath("//url/loc").map(&:text)
+        end
+      end
+
+      before do
+        # Keeps the generator on this transaction's connection, so it sees the rows below.
+        allow(ActiveRecord::Base).to receive(:establish_connection)
+        conn = ActiveRecord::Base.connection
+        conn.execute(<<~SQL)
+          INSERT INTO `hansard` (`epobject_id`, `gid`, `htype`, `speaker_id`, `major`, `section_id`, `subsection_id`, `hpos`,
+                                 `hdate`, `htime`, `source_url`, `minor`, `created`, `modified`)
+          VALUES (9900001, 'uk.org.publicwhip/nsw/2030-03-05.1.1', 12, 0, 301, 0, 0, 1,
+                  '2030-03-05', '10:00:00', '', 0, '2030-03-05 10:00:00', '2030-03-05 10:00:00')
+        SQL
+        conn.execute(<<~SQL)
+          INSERT INTO `member` (`member_id`, `house`, `first_name`, `last_name`, `constituency`, `party`, `entered_house`,
+                                `left_house`, `entered_reason`, `left_reason`, `person_id`, `title`, `lastupdate`)
+          VALUES (3000011, 3, 'Sam', 'Sample', 'Exampletown', 'Example Party', '2030-01-01', '9999-12-31',
+                  'general_election', 'still_in_office', 3000001, '', '2030-01-01 00:00:00'),
+                 (9900001, 1, 'Pat', 'Placeholder', 'Fictional', 'Example Party', '2001-01-01', '2004-01-01',
+                  'general_election', 'retired', 19999, '', '2004-01-01 00:00:00'),
+                 (3000021, 3, 'Pat', 'Placeholder', 'Exampleville', 'Example Party', '2030-01-01', '9999-12-31',
+                  'general_election', 'still_in_office', 19999, '', '2030-01-01 00:00:00')
+        SQL
+      end
+
+      it "finishes the sitemap" do
+        expect(capture_stdout_and_stderr { SitemapGenerator.new(args).run }).to include("Done! sitemap generated under")
+      end
+
+      it "leaves out state debates" do
+        expect(urls.grep(/9900001|2030-03-05/)).to be_empty
+      end
+
+      it "leaves out state-only members" do
+        expect(urls.grep(/sam_sample/)).to be_empty
+      end
+
+      it "gives a linked person their federal page" do
+        expect(urls).to include(a_string_ending_with("/mp/pat_placeholder/fictional"))
+      end
+    end
   end
 end
