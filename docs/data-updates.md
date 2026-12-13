@@ -240,7 +240,7 @@ state to another. One row per state member who is linked. Columns: `person id, s
   linked to. For someone who was ever federal, that is `10000` plus their `person count` in `data/people.csv`, so
   `person count` 555 is `10555`. For someone who only sat in states, pick the first state's own id, such as `3002085`
   (3,000,000 plus the NSW id), and give each later state's row that same id. Pick it once and never change it.
-- **state** - the state, `NSW`, `VIC` or `SA`.
+- **state** - the state, `NSW`, `VIC`, `SA` or `NT`.
 - **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
 
