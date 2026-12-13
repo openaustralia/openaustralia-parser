@@ -95,6 +95,20 @@ RSpec.describe VicMembersFetcher do
       expect(people[1].stints[0].left).to eq(Date.new(2014, 11, 28))
     end
 
+    context "when a seat and a party change on the same day" do
+      before do
+        page = current_page.sub("29 November 2014 - 30 June 2024", "29 November 2014 - 26 November 2022")
+                           .sub("since 1 July 2024", "since 26 November 2022")
+        stub_request(:get, "https://www.parliament.vic.gov.au/members/pat/").to_return(body: page)
+      end
+
+      it "keeps only the new party's period" do
+        expect(people[0].stints.map { |s| [s.electorate, s.party, s.entered.to_s, s.left.to_s] }).to eq(
+          [["Testville", "Other Party", "2014-11-29", "2022-11-25"], ["Exampleton", "Sample Party", "2022-11-26", ""]]
+        )
+      end
+    end
+
     it "reads a former member's dates" do
       expect(people[1].stints[1].to_h.slice(:entered, :left)).to eq(entered: Date.new(2014, 11, 29), left: Date.new(2022, 11, 26))
     end
