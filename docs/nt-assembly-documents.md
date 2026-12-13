@@ -5,6 +5,41 @@ links to the former ministry and shadow ministry PDFs. Some PDFs cover several a
 than expecting one file per assembly. The page also links to a **Members Suspended** spreadsheet; it is an XLSX,
 not a PDF.
 
+## Debates
+
+Northern Territory debates are available through Territory Stories, separately from the Parliament's members and
+ministry documents:
+
+- [15th Assembly (2024 onwards)](https://territorystories.nt.gov.au/?collection=15th%20assembly%202024%20-)
+
+Run from the parser checkout:
+
+```sh
+ruby fetch-nt-pdfs.rb ../nt-assembly-documents/nt-debates
+```
+
+This script needs only Ruby's standard library, not a browser or Copilot. It downloads the entire collection,
+including daily debates, drafts, indexes and minutes of proceedings. On 13 December 2026 it listed 168 PDFs.
+Use `--collection='NAME'` for another Territory Stories collection and `--delay=SECONDS` to change the default
+half-second pause between requests.
+
+The script uses Territory Stories' own `/api/search` and `/api/full_record` endpoints and the PDF download paths
+they provide. It checks that the listing is complete, checks each record's licence, and rejects non-PDF responses.
+Rerunning it checks the current records, adds new files and downloads replacements when the source metadata changes.
+It retains files removed from the collection; `manifest.json` describes the last successful run.
+
+Each PDF uses its numeric handle as the filename, with matching `.json` source metadata and `.citation.txt`
+attribution, licence and source links. Titles in the metadata and manifest identify drafts and indexes. Keep these
+sidecars with the PDFs and carry their attribution and licence links into any parsed or published output.
+`collection.json` saves the original listing, `manifest.json` includes download URLs and SHA-256 checksums, and
+`LICENSE-CC-BY-4.0.txt` saves the licence terms.
+
+The citations follow the Territory Stories acknowledgement format, which the site says may need modification.
+The script preserves the original metadata rather than treating a generated citation as authoritative. Some records
+name CC BY 4.0 but omit its URL; the citation identifies when it supplies the canonical URL from that explicit label.
+The script stops for review if a record does not specify CC BY 4.0. Indicate changes when publishing adapted material and check
+the site's [copyright and cultural protocols](https://lant.nt.gov.au/copyright-and-northern-territory-library-content).
+
 ## Downloading
 
 Open the page in a browser and save each PDF link into a folder, along with the Members Suspended spreadsheet if it is

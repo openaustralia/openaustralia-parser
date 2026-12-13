@@ -208,7 +208,12 @@ In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into
 ### Northern Territory Assembly documents
 
 See [Northern Territory Assembly documents](docs/nt-assembly-documents.md) for downloading the ministry and shadow
-ministry PDFs and the suspended-members spreadsheet, including the browser-assisted approach.
+ministry PDFs and the suspended-members spreadsheet, including the browser-assisted approach. Download Territory
+Stories debate PDFs with their source metadata, CC BY terms and citations using:
+
+```sh
+ruby fetch-nt-pdfs.rb ../nt-assembly-documents/nt-debates
+```
 
 ## Backfilling a real local dev database
 
