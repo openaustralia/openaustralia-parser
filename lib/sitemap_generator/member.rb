@@ -2,17 +2,20 @@ class SitemapGenerator
   class Member < ActiveRecord::Base
     self.table_name = "member"
 
+    # Representatives and senators. State members have no sitemap URLs yet.
+    scope :federal, -> { where(house: [1, 2]) }
+
     def full_name
       "#{first_name} #{last_name}"
     end
 
     def self.find_all_person_ids
-      Member.select(:person_id).group("person_id").map(&:person_id)
+      Member.federal.select(:person_id).group("person_id").map(&:person_id)
     end
 
-    # Find the most recent member for the given person_id
+    # Find the most recent federal member for the given person_id
     def self.find_most_recent_by_person_id(person_id)
-      Member.where(person_id: person_id).order("entered_house DESC").first
+      Member.federal.where(person_id: person_id).order("entered_house DESC").first
     end
 
     # Returns the unique url for this member.
