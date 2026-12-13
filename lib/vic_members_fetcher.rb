@@ -77,6 +77,21 @@ class VicMembersFetcher
     [people.sort_by(&:id), review]
   end
 
+  # The address of each member's photo in the members list, by their number. The address leaves out the list's
+  # resizing, so it gives the Parliament's original.
+  def photos
+    listing.each_value.filter_map do |entry|
+      path = entry.dig("image", "src").to_s.sub(/\?.*/, "")
+      id = path[%r{member-photo/(\d+)\.}, 1]
+      [id.to_i, path] if id
+    end.to_h
+  end
+
+  # A photo's bytes.
+  def photo(path)
+    get(path).b
+  end
+
   # Writes people.csv, members.csv and review.csv into a folder.
   def self.write(directory, people, review)
     FileUtils.mkdir_p(directory)
