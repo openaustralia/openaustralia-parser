@@ -59,6 +59,10 @@ RSpec.describe VicPhotos do
     expect { run }.to output(/Wrote 0 photos/).to_stdout
   end
 
+  it "logs what it did with each member" do
+    expect { run }.to output(/4000001 Pat Placeholder: wrote.*19999 Alex Example: kept the federal photo/m).to_stdout
+  end
+
   it "skips anyone not in data/vic" do
     expect { run }.to output(/skipped 1 people not in data/).to_stdout
   end

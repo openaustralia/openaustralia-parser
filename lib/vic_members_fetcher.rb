@@ -326,6 +326,7 @@ class VicMembersFetcher
   def get(path, redirects = 3)
     @sleeper.call(@delay) if @delay.positive?
     uri = URI(path.start_with?("http") ? path : BASE_URL + path)
+    @logger.info "Fetching #{uri}"
     response = request(uri)
     return get(URI.join(uri, response["location"]).to_s, redirects - 1) if response.is_a?(Net::HTTPRedirection) && redirects.positive?
 

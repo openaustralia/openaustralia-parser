@@ -4,6 +4,7 @@
 require "bundler/setup"
 require "csv"
 require "fileutils"
+require "logger"
 require "optparse"
 require "rmagick"
 require_relative "lib/configuration"
@@ -27,32 +28,48 @@ class VicPhotos
   end
 
   def initialize(output: nil, fetcher: VicMembersFetcher.new(cache_dir: File.join(__dir__, "tmp", "vic-members")),
-                 data_dir: File.join(__dir__, "data"))
+                 data_dir: File.join(__dir__, "data"), logger: Logger.new($stdout))
     @output = output || Configuration.new.file_image_path
     @fetcher = fetcher
     @data_dir = data_dir
+    @logger = logger
   end
 
   def run
     SIZES.each_key { |size| FileUtils.mkdir_p(File.join(@output, size)) }
     counts = Hash.new(0)
     @fetcher.photos.sort.each do |vic_id, path|
-      next counts[:not_in_data] += 1 unless names.key?(vic_id)
-
-      linked = links[vic_id]
-      next counts[:kept_federal] += 1 if linked && photo?(linked)
-
-      person_id = linked || (VicMembersFetcher::ID_OFFSET + vic_id)
-      next counts[:already] += 1 if every_size?(person_id)
-
-      write(person_id, @fetcher.photo(path))
-      counts[:written] += 1
+      outcome = place(vic_id, path)
+      counts[outcome] += 1
     end
     puts "Wrote #{counts[:written]} photos, kept #{counts[:already]} already there and #{counts[:kept_federal]} " \
          "federal photos, skipped #{counts[:not_in_data]} people not in data/vic"
   end
 
   private
+
+  def place(vic_id, path)
+    unless names.key?(vic_id)
+      @logger.info "Member #{vic_id}: not in data/vic, skipped"
+      return :not_in_data
+    end
+
+    linked = links[vic_id]
+    person_id = linked || (VicMembersFetcher::ID_OFFSET + vic_id)
+    label = "#{person_id} #{names[vic_id]}"
+    if linked && photo?(linked)
+      @logger.info "#{label}: kept the federal photo"
+      return :kept_federal
+    end
+    if every_size?(person_id)
+      @logger.info "#{label}: already there"
+      return :already
+    end
+
+    write(person_id, @fetcher.photo(path))
+    @logger.info "#{label}: wrote"
+    :written
+  end
 
   def names
     @names ||= CSV.read(File.join(@data_dir, "vic/people.csv"), headers: true)
