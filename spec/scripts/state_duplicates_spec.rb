@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
 require_relative "../spec_helper"
-require_relative "../../find-nsw-federal-duplicates"
+require_relative "../../find-state-duplicates"
 require "tmpdir"
 
-RSpec.describe NswFederalDuplicates do
+RSpec.describe StateDuplicates do
   let(:directory) { Dir.mktmpdir }
   let(:federal_people) do
     <<~CSV
@@ -14,7 +14,7 @@ RSpec.describe NswFederalDuplicates do
     CSV
   end
 
-  let(:kinds) { described_class.new(data_dir: directory).matches.to_h { |m| [m.nsw_id, m.kind] } }
+  let(:kinds) { described_class.new(data_dir: directory, state: "nsw").matches.to_h { |m| [m.state_id, m.kind] } }
 
   before do
     FileUtils.mkdir_p(File.join(directory, "nsw"))
