@@ -127,6 +127,13 @@ RSpec.describe VicMembersFetcher do
     end
   end
 
+  describe "#photos" do
+    it "gives each numbered member's photo without the list's resizing" do
+      expect(fetcher.photos).to eq(9001 => "/4a0000/contentassets/abc/member-photo/9001.jpg",
+                                   9002 => "/4a0000/contentassets/abc/member-photo/9002.jpg")
+    end
+  end
+
   describe "#split_name" do
     it "writes Hon. as The Hon" do
       expect(fetcher.send(:split_name, "Hon. Pat Placeholder")).to eq(["The Hon", "Pat", "Placeholder"])
