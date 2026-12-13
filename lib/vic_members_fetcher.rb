@@ -208,10 +208,16 @@ class VicMembersFetcher
   # The pages often end a period on the day the next starts, and a few overlap, so each period ends the day before the
   # next one starts, as no one can be a member twice on one day.
   def end_before_next(person)
-    person.stints = person.stints.sort_by { |stint| stint.entered || Date.new(9999) }
+    person.stints = person.stints.sort_by { |stint| [stint.entered || Date.new(9999), stint.left || Date.new(9999)] }
+    emptied = []
     person.stints.each_cons(2) do |earlier, later|
-      earlier.left = later.entered - 1 if later.entered && (earlier.left.nil? || earlier.left >= later.entered)
+      next unless later.entered && (earlier.left.nil? || earlier.left >= later.entered)
+
+      earlier.left = later.entered - 1
+      emptied << earlier if earlier.entered && earlier.left < earlier.entered
     end
+    # A period that started the day the next one did has no days left.
+    person.stints -= emptied
   end
 
   # A current member's periods, from the dated electorates and parties on their page, split where either changes. Only
