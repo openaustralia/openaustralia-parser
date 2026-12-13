@@ -13,8 +13,8 @@ RSpec.describe VicPhotos do
                                                    3 => "/members/alex/", 99 => "/members/someone/" })
   end
 
-  def run
-    described_class.new(output: output_dir, fetcher: fetcher, data_dir: data_dir).run
+  def run(force: false)
+    described_class.new(output: output_dir, fetcher: fetcher, data_dir: data_dir, force: force).run
   end
 
   def size_of(size, person_id)
@@ -72,6 +72,16 @@ RSpec.describe VicPhotos do
     expect { run }.to output.to_stdout
     expect { run }.to output.to_stdout
     expect(fetcher).to have_received(:profile_photo).twice
+  end
+
+  it "fetches a photo already there again with force" do
+    expect { run }.to output.to_stdout
+    expect { run(force: true) }.to output(/Wrote 1 photos/).to_stdout
+  end
+
+  it "keeps a linked person's federal photo with force" do
+    expect { run(force: true) }.to output.to_stdout
+    expect(File.read(File.join(output_dir, "mps", "19999.jpg"))).to eq("federal")
   end
 
   it "skips anyone not in data/vic" do

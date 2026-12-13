@@ -19,20 +19,24 @@ class VicPhotos
   def self.parse_args(args)
     options = {}
     OptionParser.new do |opts|
-      opts.banner = "Usage: bundle exec ./vic-photos.rb [--output-dir=PATH]"
+      opts.banner = "Usage: bundle exec ./vic-photos.rb [--output-dir=PATH] [--force]"
       opts.on("--output-dir=PATH", "Write into PATH/{mps,mpsL,mpsXL} instead of twfy's FILEIMAGEPATH") do |path|
         options[:output] = path
+      end
+      opts.on("--force", "Fetch every photo again, even one already there; a linked person's federal photo is still kept") do
+        options[:force] = true
       end
     end.parse!(args)
     options
   end
 
   def initialize(output: nil, fetcher: VicMembersFetcher.new(cache_dir: File.join(__dir__, "tmp", "vic-members")),
-                 data_dir: File.join(__dir__, "data"), logger: Logger.new($stdout))
+                 data_dir: File.join(__dir__, "data"), logger: Logger.new($stdout), force: false)
     @output = output || Configuration.new.file_image_path
     @fetcher = fetcher
     @data_dir = data_dir
     @logger = logger
+    @force = force
   end
 
   def run
@@ -62,7 +66,7 @@ class VicPhotos
       @logger.info "#{label}: kept the federal photo"
       return :kept_federal
     end
-    if every_size?(person_id)
+    if !@force && every_size?(person_id)
       @logger.info "#{label}: already there"
       return :already
     end
