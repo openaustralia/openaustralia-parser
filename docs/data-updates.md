@@ -22,6 +22,8 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/vic/members.csv` | period of service in a Victorian chamber | `d.m.yyyy` |
 | `data/sa/people.csv` | South Australian member | |
 | `data/sa/members.csv` | period of service in a South Australian chamber | `d.m.yyyy` |
+| `data/nt/people.csv` | Northern Territory member | |
+| `data/nt/members.csv` | period of service in the Northern Territory Legislative Assembly | `d.m.yyyy` |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
@@ -199,6 +201,35 @@ can and cannot find:
   the last name.
 - **review.csv** lists the people it could not add: those whose page has no electoral history, a period with no start
   date, a period in neither chamber, or more than nine periods.
+
+### data/nt/people.csv and data/nt/members.csv
+
+Members of the Legislative Assembly of the Northern Territory, laid out as the South Australian files are, with an
+`nt id` column and an empty `title` column.
+
+- **nt id** - our own number. The Parliament gives no one an id, so `build-nt-members.rb` numbers people in the order
+  they first appear, and keeps the numbers already in `people.csv` when it is run again. twfy derives the person's id
+  from it (6,000,000 plus the id).
+- **member id** - 6,000,000 plus the nt id times ten plus a digit: 1 for a first period, 3 to 9 for later periods.
+
+`build-nt-members.rb` builds both files from the Parliament's members workbook, which has to be downloaded by hand
+(see `docs/nt-assembly-documents.md`):
+
+```
+bundle exec ./build-nt-members.rb path/to/MASTER-Members-of-the-1st-to-15th-Assemblies.xlsx
+```
+
+- **Periods**: a row for each member in each Assembly. Rows for the same division and party in consecutive Assemblies
+  join into one period, and a period ends the day before the next one starts.
+- **People** are matched across Assemblies by last name and first name (see `docs/nt-assembly-documents.md`).
+- **Parties** are the workbook's abbreviations, written out. A row with two or more parties ("ALP / IND / TA") keeps
+  the first and goes to `review.csv`, as the dates of the change are only in the remarks.
+- **Reasons** come from the remarks: "Resigned" (but not "Resigned as Speaker" or "Resigned from CLP"), "Passed away",
+  "Retired" and "Defeated"; a period ending at an Assembly's end is otherwise `general_election`. Anything else is left
+  blank.
+- **review.csv** lists party changes to split by hand, rows that end before they start, divisions held by two people
+  on the same days, periods that end with no reason, and anyone with more than nine periods. The workbook has some of
+  these mistakes itself (see `docs/nt-assembly-documents.md`).
 
 ### data/person-links.csv
 

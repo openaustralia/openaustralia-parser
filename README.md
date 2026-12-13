@@ -205,6 +205,11 @@ bundle exec ./fetch-sa-members.rb tmp/sa-data
 
 In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into the dev database.
 
+### Northern Territory Assembly documents
+
+See [Northern Territory Assembly documents](docs/nt-assembly-documents.md) for downloading the ministry and shadow
+ministry PDFs and the suspended-members spreadsheet, including the browser-assisted approach.
+
 ## Backfilling a real local dev database
 
 The steps above (`make services-up` + `bundle exec rspec`) get you a working *test* database, but that's
