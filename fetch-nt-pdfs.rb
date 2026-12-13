@@ -20,10 +20,36 @@ class FetchNtPdfs
   LICENCE = "https://creativecommons.org/licenses/by/4.0/"
   USER_AGENT = "OpenAustralia.org.au (https://github.com/openaustralia/openaustralia-parser)"
 
+  def self.parse_args(args)
+    options = { collection: COLLECTION, delay: 0.5 }
+    parser = OptionParser.new do |opts|
+      opts.banner = "Usage: ruby fetch-nt-pdfs.rb [options] <output-dir>"
+      opts.on("--collection=NAME", "Territory Stories collection (default 15th assembly 2024 -)") do |name|
+        options[:collection] = name
+      end
+      opts.on("--delay=SECONDS", Float, "Delay between requests (default 0.5)") { |seconds| options[:delay] = seconds }
+    end
+    begin
+      parser.parse!(args)
+    rescue OptionParser::ParseError => e
+      abort "#{e.class}: #{e.message}"
+    end
+    abort parser.banner unless args.size == 1
+    abort "Delay must be non-negative" if options[:delay].negative?
+    options.merge(output_dir: args.first)
+  end
+
   def initialize(output_dir:, collection: COLLECTION, delay: 0.5)
     @output_dir = output_dir
     @collection = collection
     @delay = delay
+  end
+
+  def run
+    fetch
+  rescue Error, JSON::ParserError, IndexError, TypeError, Date::Error,
+         Net::OpenTimeout, Net::ReadTimeout, SocketError, SystemCallError, OpenSSL::SSL::SSLError => e
+    abort "#{e.class}: #{e.message}"
   end
 
   def fetch
@@ -154,23 +180,4 @@ class FetchNtPdfs
   end
 end
 
-if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
-  options = { collection: FetchNtPdfs::COLLECTION, delay: 0.5 }
-  parser = OptionParser.new do |opts|
-    opts.banner = "Usage: ruby fetch-nt-pdfs.rb [options] <output-dir>"
-    opts.on("--collection=NAME", "Territory Stories collection (default 15th assembly 2024 -)") do |name|
-      options[:collection] = name
-    end
-    opts.on("--delay=SECONDS", Float, "Delay between requests (default 0.5)") { |seconds| options[:delay] = seconds }
-  end
-  begin
-    parser.parse!(ARGV)
-    abort parser.banner unless ARGV.size == 1
-    abort "Delay must be non-negative" if options[:delay].negative?
-    FetchNtPdfs.new(output_dir: ARGV.first, **options).fetch
-  rescue FetchNtPdfs::Error, JSON::ParserError, IndexError, TypeError, Date::Error,
-         Net::OpenTimeout, Net::ReadTimeout, SocketError, SystemCallError, OpenSSL::SSL::SSLError,
-         OptionParser::ParseError => e
-    abort "#{e.class}: #{e.message}"
-  end
-end
+FetchNtPdfs.new(**FetchNtPdfs.parse_args(ARGV)).run if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
