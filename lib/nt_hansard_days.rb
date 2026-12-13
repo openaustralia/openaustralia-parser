@@ -1,0 +1,134 @@
+# frozen_string_literal: true
+
+require "date"
+require "fileutils"
+require "json"
+require "nokogiri"
+require "open3"
+require "uri"
+require_relative "nt_hansard_parser"
+require_relative "nt_speakers"
+
+# Turns the Hansard PDFs fetch-nt-pdfs.rb saved from Territory Stories into one folder per sitting day, under
+# nt_legislative_assembly_debates/, holding event.json (the day's details and source) and day.xml (its headings,
+# speeches, procedural text and divisions, with each speaker's nt id where one fits).
+#
+# A day published in its final form ("Debates and Questions") replaces its draft ("Draft Daily Hansard").
+class NtHansardDays
+  HOUSE_FOLDER = "nt_legislative_assembly_debates"
+  STORAGE = "https://ntdl-territorystories.s3.amazonaws.com/"
+  FINAL = "Debates and Questions"
+  DRAFT = "Draft Daily Hansard"
+
+  Day = Struct.new(:date, :draft, :record, :pdf, keyword_init: true)
+
+  class Error < StandardError; end
+
+  # pdftohtml makes the XML NtHansardParser reads from a PDF; it is passed in so specs need no PDFs.
+  def initialize(pdf_dir:, output_dir:, speakers:, pdftohtml: method(:pdftohtml))
+    @pdf_dir = pdf_dir
+    @output_dir = output_dir
+    @speakers = speakers
+    @pdftohtml = pdftohtml
+  end
+
+  # The sitting days among the saved records, oldest first, each in its final form where there is one.
+  def days
+    Dir.glob(File.join(@pdf_dir, "[0-9]*.json")).filter_map { |path| day(path) }
+       .group_by(&:date).map { |_, versions| versions.min_by { |d| d.draft ? 1 : 0 } }
+       .sort_by(&:date)
+  end
+
+  # Writes one day's folder, and returns the names it couldn't match to a member.
+  def write(day)
+    parser = NtHansardParser.new(@pdftohtml.call(day.pdf))
+    unmatched = Hash.new(0)
+    document = build(day, parser.items, parser.chair, unmatched)
+    folder = File.join(@output_dir, HOUSE_FOLDER, day.date.iso8601)
+    FileUtils.mkdir_p(folder)
+    File.write(File.join(folder, "day.xml"), document.to_xml)
+    File.write(File.join(folder, "event.json"), "#{JSON.pretty_generate(event(day))}\n")
+    unmatched
+  end
+
+  private
+
+  def day(path)
+    record = JSON.parse(File.read(path))
+    title = record["title"].to_s
+    return unless title.start_with?(FINAL, DRAFT)
+
+    pdf = path.sub(/\.json\z/, ".pdf")
+    raise Error, "#{File.basename(path)}: its PDF was not saved" unless File.exist?(pdf)
+
+    Day.new(date: Date.iso8601(record.fetch("start_date")[0, 10]), draft: title.start_with?(DRAFT), record: record, pdf: pdf)
+  end
+
+  def pdftohtml(pdf)
+    out, err, status = Open3.capture3("pdftohtml", "-xml", "-i", "-q", "-nodrm", "-stdout", pdf)
+    raise Error, "pdftohtml failed on #{File.basename(pdf)}: #{err.strip}" unless status.success?
+
+    out
+  end
+
+  def event(day)
+    record = day.record
+    metadata = JSON.parse(record.fetch("metadata", "{}"))
+    {
+      date: day.date.iso8601,
+      draft: day.draft,
+      title: record["title"],
+      handle: record["handle"],
+      pdf: STORAGE + record.fetch("pdfpath").split("/").map { |part| URI.encode_www_form_component(part).gsub("+", "%20") }.join("/"),
+      rights: metadata["Copyright owner"],
+      licence: metadata["License"]
+    }
+  end
+
+  def build(day, items, chair, unmatched)
+    Nokogiri::XML::Builder.new(encoding: "UTF-8") do |xml|
+      xml.day(date: day.date.iso8601, draft: day.draft) do
+        items.each { |item| item(xml, item, day.date, chair, unmatched) }
+      end
+    end
+  end
+
+  def item(xml, item, date, chair, unmatched)
+    case item[:type]
+    when :major, :minor
+      xml.send(item[:type], item[:text])
+    when :procedural
+      xml.procedural { paragraphs(xml, item) }
+    when :division
+      xml.division do
+        xml.ayes { item[:ayes].each { |name| member(xml, name, date, chair, unmatched) } }
+        xml.noes { item[:noes].each { |name| member(xml, name, date, chair, unmatched) } }
+      end
+    when :speech
+      speech(xml, item, date, chair, unmatched)
+    end
+  end
+
+  def speech(xml, item, date, chair, unmatched)
+    attributes = { kind: item[:kind], label: item[:label] }
+    attributes[:name] = item[:name] if item[:name]
+    attributes[:role] = item[:role] if item[:role].to_s != ""
+    attributes[:to] = item[:to] if item[:to]
+    attributes[:portfolio] = item[:portfolio] if item[:portfolio]
+    id = @speakers.find(item[:name], date, role: item[:role].to_s, chair: chair)
+    attributes[:ntid] = id if id
+    unmatched[item[:name]] += 1 if item[:name] && id.nil? && !office?(item[:name])
+    xml.speech(attributes) { paragraphs(xml, item) }
+  end
+
+  def member(xml, name, date, chair, unmatched)
+    id = @speakers.find(name, date, chair: chair)
+    unmatched[name] += 1 unless id
+    id ? xml.member(name, ntid: id) : xml.member(name)
+  end
+
+  def paragraphs(xml, item) = item[:paragraphs].each { |text| xml.p(text) }
+
+  # Names that are an office, not a member: the Speaker when the day doesn't say who, the Clerks and so on.
+  def office?(name) = name.match?(/SPEAKER|CLERK|CHAIR|ADMINISTRATOR|\A(?:Members|A member|Honourable members)\z/)
+end
