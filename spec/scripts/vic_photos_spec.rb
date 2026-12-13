@@ -9,8 +9,8 @@ RSpec.describe VicPhotos do
   let(:data_dir) { Dir.mktmpdir }
   let(:output_dir) { Dir.mktmpdir }
   let(:fetcher) do
-    instance_double(VicMembersFetcher, photos: { 1 => "/a/member-photo/1.jpg", 2 => "/b/member-photo/2.jpg",
-                                                 3 => "/c/member-photo/3.jpg", 99 => "/d/member-photo/99.jpg" })
+    instance_double(VicMembersFetcher, profiles: { 1 => "/members/pat/", 2 => "/members/sam/",
+                                                   3 => "/members/alex/", 99 => "/members/someone/" })
   end
 
   def run
@@ -29,7 +29,7 @@ RSpec.describe VicPhotos do
                "person id,state,state id,name\n19998,VIC,2,Sam Sample\n19999,VIC,3,Alex Example\n")
     FileUtils.mkdir_p(File.join(output_dir, "mps"))
     File.write(File.join(output_dir, "mps", "19999.jpg"), "federal")
-    allow(fetcher).to receive(:photo).and_return(image)
+    allow(fetcher).to receive_messages(profile_photo: "/a/member-photo/1.jpg", photo: image)
   end
 
   after { [data_dir, output_dir].each { |dir| FileUtils.remove_entry(dir) } }
@@ -61,6 +61,17 @@ RSpec.describe VicPhotos do
 
   it "logs what it did with each member" do
     expect { run }.to output(/4000001 Pat Placeholder: wrote.*19999 Alex Example: kept the federal photo/m).to_stdout
+  end
+
+  it "counts a member whose profile page has no photo" do
+    allow(fetcher).to receive(:profile_photo).and_return(nil)
+    expect { run }.to output(/found no photo for 2/).to_stdout
+  end
+
+  it "doesn't fetch the profile page of someone with a photo already" do
+    expect { run }.to output.to_stdout
+    expect { run }.to output.to_stdout
+    expect(fetcher).to have_received(:profile_photo).twice
   end
 
   it "skips anyone not in data/vic" do

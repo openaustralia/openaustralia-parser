@@ -10,7 +10,7 @@ require "rmagick"
 require_relative "lib/configuration"
 require_relative "lib/vic_members_fetcher"
 
-# Puts the Parliament of Victoria's photo of each member in data/vic into twfy's images folder, in the three sizes the
+# Puts the photo on the Parliament of Victoria's profile page of each member in data/vic into twfy's images folder, in the three sizes the
 # federal photos come in, named by their OpenAustralia person id. A linked person's federal photo is kept.
 class VicPhotos
   # Width and height of each size, as member-images.rb makes them for federal members.
@@ -38,17 +38,18 @@ class VicPhotos
   def run
     SIZES.each_key { |size| FileUtils.mkdir_p(File.join(@output, size)) }
     counts = Hash.new(0)
-    @fetcher.photos.sort.each do |vic_id, path|
-      outcome = place(vic_id, path)
+    @fetcher.profiles.sort.each do |vic_id, profile|
+      outcome = place(vic_id, profile)
       counts[outcome] += 1
     end
     puts "Wrote #{counts[:written]} photos, kept #{counts[:already]} already there and #{counts[:kept_federal]} " \
-         "federal photos, skipped #{counts[:not_in_data]} people not in data/vic"
+         "federal photos, found no photo for #{counts[:no_photo]}, " \
+         "skipped #{counts[:not_in_data]} people not in data/vic"
   end
 
   private
 
-  def place(vic_id, path)
+  def place(vic_id, profile)
     unless names.key?(vic_id)
       @logger.info "Member #{vic_id}: not in data/vic, skipped"
       return :not_in_data
@@ -64,6 +65,12 @@ class VicPhotos
     if every_size?(person_id)
       @logger.info "#{label}: already there"
       return :already
+    end
+
+    path = @fetcher.profile_photo(vic_id, profile)
+    unless path
+      @logger.info "#{label}: no photo on the profile page"
+      return :no_photo
     end
 
     write(person_id, @fetcher.photo(path))
