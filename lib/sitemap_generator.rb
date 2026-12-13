@@ -85,7 +85,7 @@ class SitemapGenerator
 
     puts "\nAdding all the Hansard urls (for both House of Representatives and the Senate)..."
     puts "[Outputs dot (.) every 100 records, a line is 10,000 records]"
-    Hansard.find_each.with_index do |h, index|
+    Hansard.federal.find_each.with_index do |h, index|
       show_process(index)
       # Skip section urls that just would get redirected to subsection urls
       unless h.section? && h.speeches.size == 1
