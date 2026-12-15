@@ -29,8 +29,9 @@ period of service, with the party the Record gives) and `nsw_members_all.csv`
    another, such as `Trade` for `Free Trade`.
 
 The service history was then checked by hand against Wikipedia's lists of
-members before its parties went into `data/nsw/members.csv`. The rows left
-blank, and why, are in `nsw-missing-party.md` at the top of this repository.
+members before its parties went into `data/nsw/members.csv`, for the rows
+that end in 1991 or later. The Record gives a party only at each election,
+so it can't date a change of party on its own.
 
 The Parliament's site sits behind Cloudflare, so the downloads can be refused
 from a server. Run them from your own computer.
