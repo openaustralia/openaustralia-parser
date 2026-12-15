@@ -7,7 +7,7 @@ whole row. These are the cases worth checking first.
 
 The NSW Parliamentary Record gives a member's party at each election, so where
 a member's party differs between two elections in one row, the change happened
-some time in between. 259 rows like this are left blank rather than split on an
+some time in between. 253 rows like this are left blank rather than split on an
 election day. Where Wikipedia gives the day of a change, that day is used. They
 include:
 
@@ -24,7 +24,7 @@ include:
   Party (1917), Nationalist Party to United Australia Party (1931), and United
   Australia Party to Democratic Party and Liberal Party (1943 to 1945).
 
-A renamed party (Free Trade to Liberal Reform, Country to National Country to
+A renamed party (Free Trade to Liberal Reform, Progressive to Country, Country to National Country to
 National Party to The Nationals, Shooters to Shooters, Fishers and Farmers,
 Call to Australia to Christian Democratic, Liberal Democrats to Libertarian)
 is not a change of party: the row takes the name the party had when it ended.
