@@ -224,7 +224,7 @@ class HansardSpeech
   end
 
   def self.clean_content_entry(node, override_type = nil)
-    attributes = 'valign="top"'
+    attributes = +'valign="top"'
     if node["colspan"] && node["colspan"] != ""
       attributes << " colspan=\"#{node['colspan']}\""
     end
