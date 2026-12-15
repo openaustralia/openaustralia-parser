@@ -7,7 +7,7 @@ whole row. These are the cases worth checking first.
 
 The NSW Parliamentary Record gives a member's party at each election, so where
 a member's party differs between two elections in one row, the change happened
-some time in between. 304 rows like this are left blank rather than split on an
+some time in between. 268 rows like this are left blank rather than split on an
 election day. They include:
 
 - Gareth Ward (Kiama), Liberal Party to Independent in May 2021. Reports from
@@ -20,10 +20,14 @@ election day. They include:
   19 February 2014 that he had withdrawn from the party.
 - Members who left Labor for the Nationalist Party after the 1916 conscription
   split.
-- Renamed parties, such as Country Party, National Country Party and National
-  Party, or Robert Borsak's Shooters Party, Shooters and Fishers Party, and
-  Shooters, Fishers and Farmers Party. The Record dates each rename to an
-  election day, not the day the party changed its name.
+- Mergers rather than renames, such as Liberal Reform Party to Nationalist
+  Party (1917), Nationalist Party to United Australia Party (1931), and United
+  Australia Party to Democratic Party and Liberal Party (1943 to 1945).
+
+A renamed party (Free Trade to Liberal Reform, Country to National Country to
+National Party to The Nationals, Shooters to Shooters, Fishers and Farmers,
+Call to Australia to Christian Democratic, Liberal Democrats to Libertarian)
+is not a change of party: the row takes the name the party had when it ended.
 
 Each one needs a `changed_party` row with a date from a primary source.
 
