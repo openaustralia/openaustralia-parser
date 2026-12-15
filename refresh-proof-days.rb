@@ -66,21 +66,25 @@ class RefreshProofDays
 
     refreshed = []
     failed = []
+    # load_days appends a date here when xml2db.pl fails, so the summary and the exit status include it.
+    @failed = failed
     blocked = false
     days.each do |date, house|
       path = "#{scraped_root}/#{parser.house_directory_name(house)}/#{date}.xml"
-      if parser.cached_proof(date, house) == false
-        # Final already, so there is nothing to ask APH for
-        parser.parse_date_house(date, path, house)
-      else
-        parser.parse_date_house_only_in_proof(date, path, house)
-      end
+      changed = if parser.cached_proof(date, house) == false
+                  # Final already, so there is nothing to ask APH for. Re-parsing is the change.
+                  parser.parse_date_house(date, path, house)
+                  true
+                else
+                  # :replaced is a new copy. A failed fetch (:kept) or the same copy (:unchanged) is not loaded again.
+                  parser.parse_date_house_only_in_proof(date, path, house) == :replaced
+                end
       if parser.aph_blocked?
         # Asking again now would only make it worse, so leave this day and the rest for the next run
         blocked = true
         break
       end
-      refreshed << date
+      refreshed << date if changed
     rescue StandardError => e
       # One bad day must not stop the rest of the batch
       puts "ERROR While processing #{house.name} #{date}: #{e.message}"
@@ -91,7 +95,7 @@ class RefreshProofDays
 
     puts "aph.gov.au is refusing requests (403 or 429), so stopping. The days not yet done will be tried again next run." if blocked
     puts "Refreshed #{refreshed.size} of #{days.size} days, #{failed.size} failed"
-    exit 1 if failed.any?
+    exit 1 if failed.any? || blocked
   end
 
   private
@@ -102,7 +106,10 @@ class RefreshProofDays
       # Starts with 'perl' to be friendly with Windows, as in parse-speeches.rb
       command = "#{conf.web_root}/twfy/bin/run scripts/xml2db.pl --from=#{date} --to=#{date} --debates --senatedebates"
       if load_database
-        system(command)
+        unless system(command)
+          puts "ERROR While loading #{date}: xml2db.pl failed"
+          @failed << [date]
+        end
       else
         puts "No-load option has disabled: #{command}"
       end

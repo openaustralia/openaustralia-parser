@@ -170,6 +170,8 @@ class HansardParser
   PROOF_TAG = %r{<proof>\s*1\s*</proof>}
   FINAL_TAG = %r{<proof>\s*0\s*</proof>}
   DEBATES_TAG = /<debates\b[^>]*>/
+  # <proof> is in <session.header>, near the start of origxml. The rest of the file is the transcript.
+  ORIGXML_HEADER_BYTES = 2000
 
   # The alert mailer skips anything dated more than 8 weeks ago (AlertMaxAge::MAX_AGE in twfy), so loading a day
   # that is older than that again cannot email anyone. One more week covers the time between a run and the next
@@ -180,7 +182,7 @@ class HansardParser
   # around, and only those old enough to load again without emailing anyone. Reads only the local cache, so it
   # never calls aph.
   def proof_days(limit:, around:, today: Date.today)
-    days = cached_origxml_days(today: today).select { |_date, _house, filename| File.read(filename).match?(PROOF_TAG) }
+    days = cached_origxml_days(today: today).select { |_date, _house, filename| origxml_header(filename).match?(PROOF_TAG) }
     outward_from(days, around, limit)
   end
 
@@ -191,7 +193,7 @@ class HansardParser
   # only the local cache.
   def days_without_proof_flag(limit:, around:, today: Date.today)
     days = cached_origxml_days(today: today).select do |date, house, filename|
-      text = File.read(filename)
+      text = origxml_header(filename)
       (text.match?(PROOF_TAG) || text.match?(FINAL_TAG)) && scrapedxml_without_proof_flag?(date, house)
     end
     outward_from(days, around, limit)
@@ -217,6 +219,11 @@ class HansardParser
         [date, house, filename] if date < cutoff
       end
     end
+  end
+
+  def origxml_header(filename)
+    # An empty file reads as nil when a length is given. It has no proof tag.
+    File.read(filename, ORIGXML_HEADER_BYTES) || ""
   end
 
   # False when there is no scrapedxml for the day (it has not been parsed, which is a different problem).
@@ -255,8 +262,10 @@ class HansardParser
     day = hansard_day_on_date(date, house)
     return unless day&.in_proof?
 
-    refresh_origxml(date, house) unless just_fetched
+    # :replaced, :unchanged or :kept. A day this run has just fetched is new, so it counts as replaced.
+    status = just_fetched ? :replaced : refresh_origxml(date, house)
     parse_date_house(date, xml_filename, house)
+    status
   end
 
   # Downloads a fresh copy of a day and puts it in place as origxml only if it is valid and has changed.
