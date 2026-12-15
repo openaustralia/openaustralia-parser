@@ -7,25 +7,41 @@ whole row. These are the cases worth checking first.
 
 The NSW Parliamentary Record gives a member's party at each election, so where
 a member's party differs between two elections in one row, the change happened
-some time in between. 307 rows like this are left blank rather than split on an
+some time in between. 304 rows like this are left blank rather than split on an
 election day. They include:
 
-- Gareth Ward (Kiama), Liberal Party to Independent. Wikipedia gives 14 May
-  2021.
-- Leslie Williams (Port Macquarie), The Nationals to Liberal Party. Wikipedia
-  gives 20 September 2020.
+- Gareth Ward (Kiama), Liberal Party to Independent in May 2021. Reports from
+  13 and 14 May 2021 differ on the day, and say he left the party room rather
+  than the party.
+- Rob Oakeshott (Port Macquarie), National Party to Independent in March 2002.
+  Only Wikipedia gives a day.
+- Helen Sham-Ho (Legislative Council), Liberal Party to Independent in 1998.
+- Chris Hartcher (Terrigal), Liberal Party to Independent. SBS reported on
+  19 February 2014 that he had withdrawn from the party.
 - Members who left Labor for the Nationalist Party after the 1916 conscription
   split.
-- Renamed parties, such as Robert Borsak's Shooters Party, Shooters and
-  Fishers Party, and Shooters, Fishers and Farmers Party.
+- Renamed parties, such as Country Party, National Country Party and National
+  Party, or Robert Borsak's Shooters Party, Shooters and Fishers Party, and
+  Shooters, Fishers and Farmers Party. The Record dates each rename to an
+  election day, not the day the party changed its name.
 
 Each one needs a `changed_party` row with a date from a primary source.
 
 ## Sources that disagree
 
 - Chris Spence (The Entrance) and Darren Webber (Wyong): the Parliament's
-  profiles have them leaving the Liberal Party on 1 September 2014, and
-  Wikipedia has February 2014.
+  profiles have them leaving the Liberal Party on 1 September 2014, but SBS
+  reported on 19 February 2014 that they had withdrawn from it.
+- Richard Jones (Legislative Council, 1988 to 2003) is listed as Christian
+  Democratic Party, then Independent, and Ernest Page (1981 to 2003) as
+  Australian Labor Party, then National Party. Both look like errors in the
+  compiled list.
+
+## A period with no party
+
+- Evelyn Barron (Legislative Council, 1963 to 1976) and Charles Waddell
+  (Legislative Council, 1934 to 1943) have a party only for the later part of
+  their term, so their rows stay blank.
 
 ## Not enough member ids
 

@@ -379,8 +379,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3018738,1873,Gordon Arthur Barnier,Legislative Assembly,Blacktown,Australian Labor Party,7.10.1978,,28.8.1981,
 3020281,2028,David Barr,Legislative Assembly,Manly,Independent,27.3.1999,,2.3.2007,
 3018591,1859,Lindley John Forbes Barraclough,Legislative Assembly,,Liberal Party,24.2.1968,,28.8.1981,
-3016072,1607,Evelyn Barron,Legislative Council,,,21.11.1963,,23.4.1964,changed_party
-3016073,1607,Evelyn Barron,Legislative Council,,Australian Labor Party,23.4.1964,changed_party,22.4.1976,
+3016072,1607,Evelyn Barron,Legislative Council,"","",21.11.1963,"",22.4.1976,""
 3019721,1972,John Richard Bartlett,Legislative Assembly,Port Stephens,Australian Labor Party,27.3.1999,,2.3.2007,
 3009201,920,Edmund Barton,Legislative Assembly,"","",26.8.1879,"",26.1.1887,""
 3009202,920,Edmund Barton,Legislative Council,"","",8.3.1887,"",12.6.1891,""
@@ -405,7 +404,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3016687,1668,Henry Jefferson Percival Bate,Legislative Assembly,,Democratic Party,29.3.1947,,3.5.1947,
 3016688,1668,Henry Jefferson Percival Bate,Legislative Assembly,Wollondilly,Liberal Party,3.5.1947,,28.10.1949,
 3013581,1358,Henry John Bate,Legislative Assembly,"","",21.1.1926,"",18.4.1941,""
-3021861,2186,Craig Asbjorn Baumann,Legislative Assembly,Port Stephens,"",24.3.2007,"",6.3.2015,""
+3021861,2186,Craig Asbjorn Baumann,Legislative Assembly,Port Stephens,Liberal Party,24.3.2007,,12.9.2014,changed_party
+3021863,2186,Craig Asbjorn Baumann,Legislative Assembly,Port Stephens,Independent,12.9.2014,changed_party,6.3.2015,
 3012621,1262,Thomas Rainsford Bavin,Legislative Assembly,Gordon,Nationalist Party,31.3.1917,,18.2.1920,
 3012623,1262,Thomas Rainsford Bavin,Legislative Assembly,,Nationalist Party,18.2.1920,,20.3.1920,
 3012624,1262,Thomas Rainsford Bavin,Legislative Assembly,Ryde,"",20.3.1920,"",7.9.1927,""
@@ -1602,7 +1602,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3021231,2123,Marie Ann Ficarra,Legislative Assembly,Georges River,Liberal Party,25.3.1995,,5.3.1999,
 3021232,2123,Marie Ann Ficarra,Legislative Council,,Liberal Party,24.3.2007,,1.1.2014,changed_party
 3021233,2123,Marie Ann Ficarra,Legislative Council,,Independent,1.1.2014,changed_party,6.3.2015,
-3022232,2223,Justin Robert Field,Legislative Council,"","",24.8.2016,"",3.3.2023,""
+3022232,2223,Justin Robert Field,Legislative Council,,The Greens,24.8.2016,,5.4.2019,changed_party
+3022233,2223,Justin Robert Field,Legislative Council,,Independent,5.4.2019,changed_party,3.3.2023,
 3018901,1890,Wallace Clyde Fife,Legislative Assembly,,Liberal Party,14.12.1957,,15.10.1975,
 3003382,338,Charles Wray Finch,Legislative Council,"","",1.4.1853,"",29.2.1856,""
 3013031,1303,James Fingleton,Legislative Assembly,Waverley,Australian Labor Party,13.12.1913,,21.2.1917,
@@ -4615,8 +4616,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3002011,201,Walter Hussey Vivian,Legislative Assembly,Hastings and Manning,Free Trade Party,5.4.1890,,6.6.1891,
 3009751,975,Thomas Waddell,Legislative Assembly,"","",22.2.1887,"",21.1.1917,""
 3009752,975,Thomas Waddell,Legislative Council,"","",17.7.1917,"",22.4.1934,""
-3013062,1306,Charles Graham Waddell,Legislative Council,,,23.4.1934,,23.4.1937,changed_party
-3013063,1306,Charles Graham Waddell,Legislative Council,,Country Party,23.4.1937,changed_party,22.4.1943,
+3013062,1306,Charles Graham Waddell,Legislative Council,"","",23.4.1934,"",22.4.1943,""
 3015161,1516,John William Waddell,Legislative Assembly,Waverley,United Australia Party,11.6.1932,,12.4.1935,
 3015163,1516,John William Waddell,Legislative Assembly,,United Australia Party,12.4.1935,,11.5.1935,
 3015164,1516,John William Waddell,Legislative Assembly,Waverley,United Australia Party,11.5.1935,,24.2.1938,
@@ -4822,7 +4822,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3011175,1117,William Henry Wilks,Legislative Assembly,,Free Trade Party,8.7.1898,,27.7.1898,
 3011176,1117,William Henry Wilks,Legislative Assembly,Balmain North,Free Trade Party,27.7.1898,,11.6.1901,
 3010211,1021,John Willard,Legislative Assembly,Tweed,Australian Labor Party,17.7.1894,,15.11.1894,
-3000791,79,Leslie Gladys Williams,Legislative Assembly,Port Macquarie,"",26.3.2011,"",31.1.2025,""
+3000791,79,Leslie Gladys Williams,Legislative Assembly,Port Macquarie,The Nationals,26.3.2011,,20.9.2020,changed_party
+3000793,79,Leslie Gladys Williams,Legislative Assembly,Port Macquarie,Liberal Party,20.9.2020,changed_party,31.1.2025,
 3021931,2193,John Douglas Williams,Legislative Assembly,Murray-Darling,The Nationals,24.3.2007,,6.3.2015,
 3005102,510,John Williams,Legislative Council,"","",13.5.1861,"",13.5.1861,""
 3013182,1318,Samuel Connell Williams,Legislative Council,,Australian Labor Party,9.12.1943,,12.10.1962,
