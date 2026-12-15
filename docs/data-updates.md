@@ -122,7 +122,8 @@ nsw id, name, chamber, electorate, party, date of election, type of election, da
 - **party** - the party, which the Hansard doesn't carry. Current members' parties are as the Parliament's members
   list prints them. Former members' parties come from the
   [NSW Parliamentary Record](https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/nsw-parliamentary-record)
-  and the members' profiles on the Parliament's site, checked against Wikipedia's lists of members. A party that was renamed during a row,
+  and the members' profiles on the Parliament's site (compiled by `tools/nsw-members/`), checked against Wikipedia's lists
+  of members. A party that was renamed during a row,
   such as `Country Party` to `National Party`, is the same party and takes the name it had at the end of the row, as
   in the federal files. A change of party closes the row with `changed_party` and starts a new one on the same day. Blank means unknown, including where a source puts a
   change of party on an election day rather than on the day it happened (see `nsw-missing-party.md`).
