@@ -28,7 +28,11 @@ is not a change of party: the row takes the name the party had when it ended.
 
 Each one needs a `changed_party` row with a dated source.
 
-## Not enough member ids
+## Legislative Council rows of three members with many Assembly rows
 
-Louis Heydon, Broughton O'Conor and Charles Roberts changed party more times
-than their member id range (3 to 9) allows, so their rows aren't split.
+Louis Heydon (1889 to 1918), Broughton O'Conor (1908 to 1934) and Charles
+Roberts (1890 to 1925) already use all of their member ids (3 to 9) on their
+Assembly rows, so their Council rows couldn't be split even with dates. They
+would stay blank anyway: each changes party only through the 1917 and 1931
+mergers, which have no dated source, and Heydon and Roberts have no party for
+their first years in the Council.
