@@ -28,12 +28,6 @@ is not a change of party: the row takes the name the party had when it ended.
 
 Each one needs a `changed_party` row with a dated source.
 
-## A period with no party
-
-- Evelyn Barron (Legislative Council, 1963 to 1976) and Charles Waddell
-  (Legislative Council, 1934 to 1943) have a party only for the later part of
-  their term, so their rows stay blank.
-
 ## Not enough member ids
 
 Louis Heydon, Broughton O'Conor and Charles Roberts changed party more times

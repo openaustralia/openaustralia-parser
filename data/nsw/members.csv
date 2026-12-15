@@ -379,7 +379,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3018738,1873,Gordon Arthur Barnier,Legislative Assembly,Blacktown,Australian Labor Party,7.10.1978,,28.8.1981,
 3020281,2028,David Barr,Legislative Assembly,Manly,Independent,27.3.1999,,2.3.2007,
 3018591,1859,Lindley John Forbes Barraclough,Legislative Assembly,,Liberal Party,24.2.1968,,28.8.1981,
-3016072,1607,Evelyn Barron,Legislative Council,"","",21.11.1963,"",22.4.1976,""
+3016072,1607,Evelyn Barron,Legislative Council,"",Australian Labor Party,21.11.1963,"",22.4.1976,""
 3019721,1972,John Richard Bartlett,Legislative Assembly,Port Stephens,Australian Labor Party,27.3.1999,,2.3.2007,
 3009201,920,Edmund Barton,Legislative Assembly,"","",26.8.1879,"",26.1.1887,""
 3009202,920,Edmund Barton,Legislative Council,"","",8.3.1887,"",12.6.1891,""
@@ -4612,7 +4612,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3002011,201,Walter Hussey Vivian,Legislative Assembly,Hastings and Manning,Free Trade Party,5.4.1890,,6.6.1891,
 3009751,975,Thomas Waddell,Legislative Assembly,"","",22.2.1887,"",21.1.1917,""
 3009752,975,Thomas Waddell,Legislative Council,"","",17.7.1917,"",22.4.1934,""
-3013062,1306,Charles Graham Waddell,Legislative Council,"","",23.4.1934,"",22.4.1943,""
+3013062,1306,Charles Graham Waddell,Legislative Council,"",Country Party,23.4.1934,"",22.4.1943,""
 3015161,1516,John William Waddell,Legislative Assembly,Waverley,United Australia Party,11.6.1932,,12.4.1935,
 3015163,1516,John William Waddell,Legislative Assembly,,United Australia Party,12.4.1935,,11.5.1935,
 3015164,1516,John William Waddell,Legislative Assembly,Waverley,United Australia Party,11.5.1935,,24.2.1938,
