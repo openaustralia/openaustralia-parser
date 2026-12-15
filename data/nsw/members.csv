@@ -4669,7 +4669,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3008781,878,John Henry Want,Legislative Assembly,,Free Trade Party,22.10.1885,,25.6.1894,
 3008782,878,John Henry Want,Legislative Council,"","",18.12.1894,"",22.11.1905,""
 3003712,371,Randolph John Want,Legislative Council,"","",22.5.1856,"",10.5.1861,""
-3000771,77,Gareth James Ward,Legislative Assembly,Kiama,"",26.3.2011,"",8.8.2025,""
+3000771,77,Gareth James Ward,Legislative Assembly,Kiama,Liberal Party,26.3.2011,,14.5.2021,changed_party
+3000773,77,Gareth James Ward,Legislative Assembly,Kiama,Independent,14.5.2021,changed_party,8.8.2025,
 3005342,534,Edward Wolstenholme Ward,Legislative Council,"","",28.5.1855,"",29.2.1856,""
 3005343,534,Edward Wolstenholme Ward,Legislative Council,"","",3.9.1861,"",12.4.1865,""
 3005001,500,James Warden,Legislative Assembly,Shoalhaven,"",21.8.1871,"",3.2.1872,""
