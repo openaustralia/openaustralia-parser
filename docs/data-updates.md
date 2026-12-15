@@ -119,8 +119,9 @@ nsw id, name, chamber, electorate, party, date of election, type of election, da
   Leave it blank only for someone `people.csv` has no name for.
 - **chamber** - `Legislative Assembly` or `Legislative Council`.
 - **electorate** - blank for the Council.
-- **party** - the party, which the Hansard doesn't carry. It is filled in for every row that ends in 1991 or later
-  (or hasn't ended), as the Parliament's structured Hansard starts in September 1991; earlier rows are mostly blank.
+- **party** - the party, which the Hansard doesn't carry. It is filled in for everyone who sat in 1991 or later,
+  including their earlier periods, as the Parliament's structured Hansard starts in September 1991 (the federal files
+  cover their era the same way). Rows for people who left before 1991 are mostly blank.
   Current members' parties are as the Parliament's members list prints them. Former members' parties come from the
   [NSW Parliamentary Record](https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/nsw-parliamentary-record)
   and the members' profiles on the Parliament's site (compiled by `tools/nsw-members/`), checked against Wikipedia.
