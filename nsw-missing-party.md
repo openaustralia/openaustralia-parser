@@ -7,7 +7,7 @@ whole row. These are the cases worth checking first.
 
 The NSW Parliamentary Record gives a member's party at each election, so where
 a member's party differs between two elections in one row, the change happened
-some time in between. 252 rows like this are left blank rather than split on an
+some time in between. 251 rows like this are left blank rather than split on an
 election day. Where Wikipedia gives the day of a change, that day is used. They
 include:
 
@@ -27,11 +27,6 @@ Call to Australia to Christian Democratic, Liberal Democrats to Libertarian)
 is not a change of party: the row takes the name the party had when it ended.
 
 Each one needs a `changed_party` row with a dated source.
-
-## A probable error
-
-- Ernest Page (1981 to 2003) is listed as Australian Labor Party, then National
-  Party.
 
 ## A period with no party
 
