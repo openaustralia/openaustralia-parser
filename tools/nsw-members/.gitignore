@@ -1,0 +1,8 @@
+# Downloaded sources and generated outputs
+members_xml/
+current_xml/
+record/
+member_ids.json
+record_*_unmatched.json
+nsw_members_*.csv
+nsw_historical_members.xlsx
