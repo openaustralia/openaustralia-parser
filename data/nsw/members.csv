@@ -726,7 +726,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3015281,1528,Walter James Butler,Legislative Assembly,Hurstville,Australian Labor Party,8.10.1927,,18.9.1930,
 3015283,1528,Walter James Butler,Legislative Assembly,,Australian Labor Party,18.9.1930,,25.10.1930,
 3015284,1528,Walter James Butler,Legislative Assembly,Hurstville,Australian Labor Party,25.10.1930,,18.5.1932,
-3012961,1296,Ernest Albert Buttenshaw,Legislative Assembly,"","",24.3.1917,"",24.2.1938,""
+3012961,1296,Ernest Albert Buttenshaw,Legislative Assembly,,Country Party,24.3.1917,,24.2.1938,
 3011662,1166,Nicholas James Buzacott,Legislative Council,"","",18.4.1899,"",10.6.1933,""
 3007081,708,Francis Arthur Byrne,Legislative Assembly,Hay,Free Trade Party,27.7.1898,,11.6.1901,
 3007083,708,Francis Arthur Byrne,Legislative Assembly,,Free Trade Party,11.6.1901,,22.6.1901,
@@ -1432,7 +1432,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3021771,2177,Peter Ross Draper,Legislative Assembly,Tamworth,Independent,22.3.2003,,4.3.2011,
 3015791,1579,Edgar Percy Dring,Legislative Assembly,,Australian Labor Party,10.5.1941,,17.12.1955,
 3006061,606,Richard Driver,Legislative Assembly,"","",10.12.1860,"",7.7.1880,""
-3014981,1498,David Henry Drummond,Legislative Assembly,"","",20.3.1920,"",28.10.1949,""
+3014981,1498,David Henry Drummond,Legislative Assembly,,Country Party,20.3.1920,,28.10.1949,
 3019092,1909,John Patrick Ducker,Legislative Council,,Australian Labor Party,29.2.1972,,5.9.1979,
 3002452,245,William John Dumaresq,Legislative Council,"","",1.6.1843,"",20.6.1848,""
 3002453,245,William John Dumaresq,Legislative Council,"","",1.9.1851,"",29.2.1856,""
@@ -2189,7 +2189,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3011524,1152,Leslie Thomas Hollis,Legislative Assembly,Goulburn,Free Trade Party,17.7.1894,,5.7.1895,
 3011525,1152,Leslie Thomas Hollis,Legislative Assembly,,Free Trade Party,5.7.1895,,24.7.1895,
 3011526,1152,Leslie Thomas Hollis,Legislative Assembly,Goulburn,Free Trade Party,24.7.1895,,8.7.1898,
-3012311,1231,William Arthur Holman,Legislative Assembly,"","",27.7.1898,"",18.2.1920,""
+3012311,1231,William Arthur Holman,Legislative Assembly,,Australian Labor Party,27.7.1898,,15.11.1916,changed_party
+3012313,1231,William Arthur Holman,Legislative Assembly,,Nationalist Party,15.11.1916,changed_party,18.2.1920,
 3003192,319,Arthur Todd Holroyd,Legislative Council,"","",1.9.1851,"",29.2.1856,""
 3003191,319,Arthur Todd Holroyd,Legislative Assembly,Western Boroughs,"",29.3.1856,"",19.12.1857,""
 3003193,319,Arthur Todd Holroyd,Legislative Assembly,"","",19.12.1857,"",10.4.1861,""
@@ -2480,7 +2481,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3019102,1910,James Kaldis,Legislative Council,,Australian Labor Party,6.11.1978,,22.2.1988,
 3019103,1910,James Kaldis,Legislative Council,,Australian Labor Party,19.3.1988,,5.3.1999,
 3007812,781,Henry Edward Kater,Legislative Council,"","",27.2.1889,"",23.9.1924,""
-3012702,1270,Norman William Kater,Legislative Council,"","",22.8.1923,"",22.4.1934,""
+3012702,1270,Norman William Kater,Legislative Council,,Country Party,22.8.1923,,22.4.1934,
 3012703,1270,Norman William Kater,Legislative Council,,Country Party,23.4.1934,,22.4.1955,
 3012342,1234,Edward John Kavanagh,Legislative Council,,Australian Labor Party,23.7.1912,,22.4.1934,
 3014071,1407,Alick Dudley Kay,Legislative Assembly,North Shore,Independent,30.5.1925,,28.7.1926,
@@ -2551,7 +2552,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3007361,736,John Kidd,Legislative Assembly,,Protectionist Party,20.11.1880,,16.7.1904,
 3012992,1299,John Kilburn,Legislative Council,,Australian Labor Party,24.11.1931,,22.4.1934,
 3018942,1894,Richard Weir Killen,Legislative Council,,National Party,27.10.1981,,3.5.1991,
-3012871,1287,Matthew Kilpatrick,Legislative Assembly,"","",15.12.1920,"",18.4.1941,""
+3012871,1287,Matthew Kilpatrick,Legislative Assembly,,Country Party,15.12.1920,,18.4.1941,
 3002132,213,John Kinchela,Legislative Council,"","",20.9.1831,"",19.4.1836,""
 3001721,172,Peter Maurice King,Legislative Assembly,Oxley,National Country Party,21.2.1981,,28.8.1981,
 3017842,1784,Norman Leo King,Legislative Council,,Australian Labor Party,6.11.1978,,22.2.1988,
@@ -3226,7 +3227,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3019831,1983,John Charles Mills,Legislative Assembly,Wallsend,Australian Labor Party,17.12.1988,,2.3.2007,
 3012392,1239,James Mark Minahan,Legislative Council,,Australian Labor Party,21.12.1925,,22.4.1934,
 3011691,1169,Patrick Joseph Minahan,Legislative Assembly,,Australian Labor Party,21.5.1910,,7.9.1927,
-3011981,1198,William Thomas Missingham,Legislative Assembly,"","",25.3.1922,"",1.2.1933,""
+3011981,1198,William Thomas Missingham,Legislative Assembly,,Country Party,25.3.1922,,1.2.1933,
 3007701,770,Joseph Earl Cherry Mitchell,Legislative Assembly,Newtown,"",1.12.1881,"",23.11.1882,""
 3007703,770,Joseph Earl Cherry Mitchell,Legislative Assembly,"","",23.11.1882,"",13.1.1883,""
 3007704,770,Joseph Earl Cherry Mitchell,Legislative Assembly,Newtown,"",13.1.1883,"",7.10.1885,""
@@ -4818,8 +4819,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3011175,1117,William Henry Wilks,Legislative Assembly,,Free Trade Party,8.7.1898,,27.7.1898,
 3011176,1117,William Henry Wilks,Legislative Assembly,Balmain North,Free Trade Party,27.7.1898,,11.6.1901,
 3010211,1021,John Willard,Legislative Assembly,Tweed,Australian Labor Party,17.7.1894,,15.11.1894,
-3000791,79,Leslie Gladys Williams,Legislative Assembly,Port Macquarie,The Nationals,26.3.2011,,20.9.2020,changed_party
-3000793,79,Leslie Gladys Williams,Legislative Assembly,Port Macquarie,Liberal Party,20.9.2020,changed_party,31.1.2025,
+3000791,79,Leslie Gladys Williams,Legislative Assembly,Port Macquarie,The Nationals,26.3.2011,,21.9.2020,changed_party
+3000793,79,Leslie Gladys Williams,Legislative Assembly,Port Macquarie,Liberal Party,21.9.2020,changed_party,31.1.2025,
 3021931,2193,John Douglas Williams,Legislative Assembly,Murray-Darling,The Nationals,24.3.2007,,6.3.2015,
 3005102,510,John Williams,Legislative Council,"","",13.5.1861,"",13.5.1861,""
 3013182,1318,Samuel Connell Williams,Legislative Council,,Australian Labor Party,9.12.1943,,12.10.1962,
