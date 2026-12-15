@@ -2045,7 +2045,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3005481,548,James Hart,Legislative Assembly,"","",26.11.1858,"",3.2.1872,""
 3021251,2125,Christopher Peter Hartcher,Legislative Assembly,Gosford,Liberal Party,19.3.1988,,2.3.2007,
 3021253,2125,Christopher Peter Hartcher,Legislative Assembly,,Liberal Party,2.3.2007,,24.3.2007,
-3021254,2125,Christopher Peter Hartcher,Legislative Assembly,Terrigal,"",24.3.2007,"",6.3.2015,""
+3021254,2125,Christopher Peter Hartcher,Legislative Assembly,Terrigal,Liberal Party,24.3.2007,,1.9.2014,changed_party
+3021255,2125,Christopher Peter Hartcher,Legislative Assembly,Terrigal,Independent,1.9.2014,changed_party,6.3.2015,
 3001631,163,James Frederick Harvey,Legislative Assembly,Sydney-Bligh,Free Trade Party,24.7.1895,,8.7.1898,
 3000132,13,Donald Thomas Harwin,Legislative Council,,Liberal Party,27.3.1999,,22.3.2022,
 3007591,759,Thomas Henry Hassall,Legislative Assembly,,Protectionist Party,10.6.1886,,11.6.1901,
@@ -4297,8 +4298,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3002983,298,William Spain,Legislative Council,"","",31.10.1856,"",20.5.1858,""
 3014282,1428,Edmond John Clarke Speck,Legislative Council,"","",19.11.1940,"",22.4.1952,""
 3004661,466,William Speer,Legislative Assembly,West Sydney,"",9.12.1869,"",3.2.1872,""
-3022031,2203,Christopher Spence,Legislative Assembly,The Entrance,Liberal Party,26.3.2011,,19.2.2014,changed_party
-3022033,2203,Christopher Spence,Legislative Assembly,The Entrance,Independent,19.2.2014,changed_party,6.3.2015,
+3022031,2203,Christopher Spence,Legislative Assembly,The Entrance,Liberal Party,26.3.2011,,1.9.2014,changed_party
+3022033,2203,Christopher Spence,Legislative Assembly,The Entrance,Independent,1.9.2014,changed_party,6.3.2015,
 3008821,882,William Guthrie Spence,Legislative Assembly,Cobar,Australian Labor Party,27.7.1898,,11.6.1901,
 3015382,1538,Frank William Spicer,Legislative Council,,Australian Labor Party,21.12.1925,,22.4.1934,
 3015383,1538,Frank William Spicer,Legislative Council,"","",23.4.1934,"",22.4.1973,""
@@ -4738,8 +4739,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3014574,1457,James Eli Webb,Legislative Assembly,Hurstville,United Australia Party,11.5.1935,,24.2.1938,
 3014575,1457,James Eli Webb,Legislative Assembly,,United Australia Party,24.2.1938,,26.3.1938,
 3014576,1457,James Eli Webb,Legislative Assembly,Hurstville,United Australia Party,26.3.1938,,14.2.1939,
-3022061,2206,Darren James Webber,Legislative Assembly,Wyong,Liberal Party,26.3.2011,,19.2.2014,changed_party
-3022063,2206,Darren James Webber,Legislative Assembly,Wyong,Independent,19.2.2014,changed_party,6.3.2015,
+3022061,2206,Darren James Webber,Legislative Assembly,Wyong,Liberal Party,26.3.2011,,1.9.2014,changed_party
+3022063,2206,Darren James Webber,Legislative Assembly,Wyong,Independent,1.9.2014,changed_party,6.3.2015,
 3020711,2071,Robert James Webster,Legislative Assembly,Goulburn,National Party,24.3.1984,,22.2.1988,
 3020713,2071,Robert James Webster,Legislative Assembly,,National Party,22.2.1988,,19.3.1988,
 3020714,2071,Robert James Webster,Legislative Assembly,Goulburn,National Party,19.3.1988,,3.5.1991,
