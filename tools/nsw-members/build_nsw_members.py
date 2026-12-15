@@ -271,7 +271,7 @@ def parse_record_la():
     script = os.path.join(BASE, 'parse_record_la.py')
     group = os.path.join(BASE, 'build_record_la_terms.py')
     cwd = REC_DIR
-    subprocess.run([sys.executable, script, 'al.bbox', 'part-4-la-members-m-z.bbox'], cwd=cwd, check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, script, 'part-4-la-members-a-l.bbox', 'part-4-la-members-m-z.bbox'], cwd=cwd, check=True, stdout=subprocess.DEVNULL)
     subprocess.run([sys.executable, group], cwd=cwd, check=True, stdout=subprocess.DEVNULL)
     subprocess.run([sys.executable, os.path.join(BASE, 'clean_record_la_parties.py')], cwd=BASE, check=True, stdout=subprocess.DEVNULL)
     return json.load(open(os.path.join(REC_DIR, 'la_terms.json')))
