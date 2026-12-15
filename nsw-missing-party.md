@@ -36,3 +36,8 @@ Assembly rows, so their Council rows couldn't be split even with dates. They
 would stay blank anyway: each changes party only through the 1917 and 1931
 mergers, which have no dated source, and Heydon and Roberts have no party for
 their first years in the Council.
+
+If someone ever needs more than nine ids, twfy could give them a second block,
+such as 3,900,000 plus the NSW id times ten plus a digit, which leaves every
+existing id as it is. That means changing `StateMembers::memberIdRange` and the
+queries that use it.
