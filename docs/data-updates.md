@@ -119,7 +119,13 @@ nsw id, name, chamber, electorate, party, date of election, type of election, da
   Leave it blank only for someone `people.csv` has no name for.
 - **chamber** - `Legislative Assembly` or `Legislative Council`.
 - **electorate** - blank for the Council.
-- **party** - the party as the Parliament prints it. Still blank: the Hansard doesn't carry it.
+- **party** - the party, which the Hansard doesn't carry. Current members' parties are as the Parliament's members
+  list prints them. Former members' parties come from the
+  [NSW Parliamentary Record](https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/nsw-parliamentary-record)
+  and the members' profiles on the Parliament's site, checked against Wikipedia's lists of members, and are named as
+  the party was called at the time (`Country Party`, `National Party`, `The Nationals`). A change of party closes the
+  row with `changed_party` and starts a new one on the same day. Blank means unknown, including where a source puts a
+  change of party on an election day rather than on the day it happened (see `nsw-missing-party.md`).
 - **date of election, type of election** - when and how the period began. Dates are written `d.m.yyyy`. The type uses
   the values in twfy's `member` table (`general_election`, `by_election`, `changed_party`, ...). Unlike the federal
   files, a blank type means unknown, not a general election.
