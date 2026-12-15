@@ -7,16 +7,10 @@ whole row. These are the cases worth checking first.
 
 The NSW Parliamentary Record gives a member's party at each election, so where
 a member's party differs between two elections in one row, the change happened
-some time in between. 251 rows like this are left blank rather than split on an
+some time in between. 247 rows like this are left blank rather than split on an
 election day. Where Wikipedia gives the day of a change, that day is used. They
 include:
 
-- Robert Duncan (Lismore), National Party to Independent during the 1981 to
-  1984 parliament.
-- Members who left Labor for the Nationalist Party after the 1916 conscription
-  split. Wikipedia's members list says they were expelled on 7 November 1916,
-  James Arkins' article says 4 November, and the Nationalist Party was formed
-  in 1917.
 - Mergers rather than renames, such as Liberal Reform Party to Nationalist
   Party (1917), Nationalist Party to United Australia Party (1931), and United
   Australia Party to Democratic Party and Liberal Party (1943 to 1945).
