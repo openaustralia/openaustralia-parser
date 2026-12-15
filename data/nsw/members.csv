@@ -206,7 +206,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3012842,1284,William Ainsworth,Legislative Council,,Australian Labor Party,22.12.1925,,22.4.1934,
 3001362,136,John Moore Cole Airey,Legislative Council,"","",22.12.1847,"",20.6.1848,""
 3000452,45,John George Ajaka,Legislative Council,,Liberal Party,24.3.2007,,31.3.2021,
-3014372,1437,Carl Adrian Akhurst,Legislative Council,"","",21.12.1925,"",22.4.1934,""
+3014372,1437,Carl Adrian Akhurst,Legislative Council,,Australian Labor Party,21.12.1925,,10.4.1926,changed_party
+3014373,1437,Carl Adrian Akhurst,Legislative Council,,Independent,10.4.1926,changed_party,22.4.1934,
 3019481,1948,John Edward Akister,Legislative Assembly,Monaro,Australian Labor Party,1.5.1976,,12.9.1978,
 3019483,1948,John Edward Akister,Legislative Assembly,,Australian Labor Party,12.9.1978,,7.10.1978,
 3019484,1948,John Edward Akister,Legislative Assembly,Monaro,Australian Labor Party,7.10.1978,,28.8.1981,
@@ -2432,7 +2433,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3013464,1346,Valentine Carlysle Ross Wood Johnston,Legislative Assembly,Bathurst,Australian Labor Party,20.3.1920,,17.2.1922,
 3017511,1751,Lewis Albert Johnstone,Legislative Assembly,,Australian Labor Party,1.5.1965,,28.8.1981,
 3020292,2029,Malcolm Irving Jones,Legislative Council,,Outdoor Recreation,27.3.1999,,16.9.2003,
-3019672,1967,Richard Stanley Leigh Jones,Legislative Council,"","",19.3.1988,"",28.2.2003,""
+3019672,1967,Richard Stanley Leigh Jones,Legislative Council,,Australian Democrats,19.3.1988,,12.3.1996,changed_party
+3019673,1967,Richard Stanley Leigh Jones,Legislative Council,,Independent,12.3.1996,changed_party,28.2.2003,
 3018251,1825,Samuel Barry Jones,Legislative Assembly,,Australian Labor Party,1.5.1965,,5.3.1984,
 3009871,987,Llewellyn Charles Russell Jones,Legislative Assembly,Petersham,Independent Free Trade,17.7.1894,,5.7.1895,
 3009873,987,Llewellyn Charles Russell Jones,Legislative Assembly,,Independent Free Trade,5.7.1895,,24.7.1895,
@@ -2515,7 +2517,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3013875,1387,Lawrence Borthwick [1] Kelly,Legislative Assembly,,Australian Labor Party,14.1.1953,,14.2.1953,
 3013876,1387,Lawrence Borthwick [1] Kelly,Legislative Assembly,Bulli,Australian Labor Party,14.2.1953,,5.5.1955,
 3015472,1547,Francis Daniel Kelly,Legislative Council,,Australian Labor Party,20.11.1942,,15.10.1947,
-3012812,1281,William Patrick Kelly,Legislative Council,"","",21.12.1925,"",9.12.1932,""
+3012812,1281,William Patrick Kelly,Legislative Council,,Australian Labor Party,21.12.1925,,10.4.1926,changed_party
+3012813,1281,William Patrick Kelly,Legislative Council,,Independent,10.4.1926,changed_party,9.12.1932,
 3006611,661,James Ruthven Kemp,Legislative Assembly,Bathurst,"",21.12.1864,"",14.12.1866,""
 3003971,397,Charles Kemp,Legislative Assembly,Liverpool Plains,"",10.4.1860,"",10.11.1860,""
 3003972,397,Charles Kemp,Legislative Council,"","",3.9.1861,"",25.8.1864,""
@@ -2817,7 +2820,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3005661,566,Samuel Lyons,Legislative Assembly,Canterbury,"",18.6.1859,"",10.11.1860,""
 3005663,566,Samuel Lyons,Legislative Assembly,"","",10.11.1860,"",17.12.1868,""
 3005664,566,Samuel Lyons,Legislative Assembly,Central Cumberland,"",17.12.1868,"",15.11.1869,""
-3012792,1279,James Denis Lyons,Legislative Council,"","",21.12.1925,"",22.4.1934,""
+3012792,1279,James Denis Lyons,Legislative Council,,Australian Labor Party,21.12.1925,,10.4.1926,changed_party
+3012793,1279,James Denis Lyons,Legislative Council,,Independent,10.4.1926,changed_party,22.4.1934,
 3006551,655,Andrew Lysaght,Legislative Assembly,Illawarra,"",19.10.1885,"",26.1.1887,""
 3006553,655,Andrew Lysaght,Legislative Assembly,"","",26.1.1887,"",24.6.1891,""
 3006554,655,Andrew Lysaght,Legislative Assembly,Illawarra,Protectionist Party,24.6.1891,,16.9.1891,
@@ -3362,7 +3366,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3007623,762,Richard Lennon Murray,Legislative Assembly,"","",23.11.1882,"",9.12.1882,""
 3007624,762,Richard Lennon Murray,Legislative Assembly,Inverell,"",9.12.1882,"",7.10.1885,""
 3003052,305,James Fitzgerald Murray,Legislative Council,"","",4.6.1856,"",24.6.1856,""
-3014132,1413,Thomas George Murray,Legislative Council,"","",30.8.1921,"",22.4.1934,""
+3014132,1413,Thomas George Murray,Legislative Council,,Australian Labor Party,30.8.1921,,10.4.1926,changed_party
+3014134,1413,Thomas George Murray,Legislative Council,,Independent,10.4.1926,changed_party,22.4.1934,
 3014133,1413,Thomas George Murray,Legislative Council,,Independent,23.4.1934,,22.4.1958,
 3014151,1415,David Murray,Legislative Assembly,Newcastle,Australian Labor Party,30.8.1921,,17.2.1922,
 3014153,1415,David Murray,Legislative Assembly,,Australian Labor Party,17.2.1922,,25.3.1922,
@@ -3545,7 +3550,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3010811,1081,Charles William Oakes,Legislative Assembly,,Liberal Reform Party,3.7.1901,,14.9.1910,
 3010813,1081,Charles William Oakes,Legislative Assembly,,Liberal Reform Party,24.3.1917,,18.4.1925,
 3010812,1081,Charles William Oakes,Legislative Council,"","",24.6.1925,"",3.7.1928,""
-3021421,2142,Robert James Murray Oakeshott,Legislative Assembly,Port Macquarie,"",30.11.1996,"",13.8.2008,""
+3021421,2142,Robert James Murray Oakeshott,Legislative Assembly,Port Macquarie,National Party,30.11.1996,,9.3.2002,changed_party
+3021423,2142,Robert James Murray Oakeshott,Legislative Assembly,Port Macquarie,Independent,9.3.2002,changed_party,13.8.2008,
 3004571,457,James Oatley,Legislative Assembly,Canterbury,"",7.12.1864,"",15.11.1869,""
 3022152,2215,Edward Moses Obeid,Legislative Council,,Australian Labor Party,12.9.1991,,10.5.2011,
 3004112,411,Edward David Stuart Ogilvie,Legislative Council,"","",25.11.1863,"",27.2.1889,""
@@ -4124,7 +4130,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3016641,1664,John Wesley Seiffert,Legislative Assembly,,Australian Labor Party,10.5.1941,,10.1.1965,
 3018702,1870,Leroy Dudley Serisier,Legislative Council,,Australian Labor Party,23.4.1970,,5.11.1978,
 3012552,1255,Thomas Mitchell Shakespeare,Legislative Council,"","",7.8.1923,"",22.4.1934,""
-3020042,2004,Helen Wai-Har Sham-Ho,Legislative Council,"","",19.3.1988,"",28.2.2003,""
+3020042,2004,Helen Wai-Har Sham-Ho,Legislative Council,,Liberal Party,19.3.1988,,29.6.1998,changed_party
+3020043,2004,Helen Wai-Har Sham-Ho,Legislative Council,,Independent,29.6.1998,changed_party,28.2.2003,
 3012141,1214,James Barclay Shand,Legislative Assembly,"","",22.9.1926,"",21.12.1944,""
 3014111,1411,Thomas John Shannon,Legislative Assembly,,Australian Labor Party,8.10.1927,,9.6.1954,
 3008411,841,William Henry Sharp,Legislative Assembly,Redfern,Australian Labor Party,17.6.1891,,25.6.1894,
@@ -4289,7 +4296,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3002983,298,William Spain,Legislative Council,"","",31.10.1856,"",20.5.1858,""
 3014282,1428,Edmond John Clarke Speck,Legislative Council,"","",19.11.1940,"",22.4.1952,""
 3004661,466,William Speer,Legislative Assembly,West Sydney,"",9.12.1869,"",3.2.1872,""
-3022031,2203,Christopher Spence,Legislative Assembly,The Entrance,"",26.3.2011,"",6.3.2015,""
+3022031,2203,Christopher Spence,Legislative Assembly,The Entrance,Liberal Party,26.3.2011,,19.2.2014,changed_party
+3022033,2203,Christopher Spence,Legislative Assembly,The Entrance,Independent,19.2.2014,changed_party,6.3.2015,
 3008821,882,William Guthrie Spence,Legislative Assembly,Cobar,Australian Labor Party,27.7.1898,,11.6.1901,
 3015382,1538,Frank William Spicer,Legislative Council,,Australian Labor Party,21.12.1925,,22.4.1934,
 3015383,1538,Frank William Spicer,Legislative Council,"","",23.4.1934,"",22.4.1973,""
@@ -4729,7 +4737,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3014574,1457,James Eli Webb,Legislative Assembly,Hurstville,United Australia Party,11.5.1935,,24.2.1938,
 3014575,1457,James Eli Webb,Legislative Assembly,,United Australia Party,24.2.1938,,26.3.1938,
 3014576,1457,James Eli Webb,Legislative Assembly,Hurstville,United Australia Party,26.3.1938,,14.2.1939,
-3022061,2206,Darren James Webber,Legislative Assembly,Wyong,"",26.3.2011,"",6.3.2015,""
+3022061,2206,Darren James Webber,Legislative Assembly,Wyong,Liberal Party,26.3.2011,,19.2.2014,changed_party
+3022063,2206,Darren James Webber,Legislative Assembly,Wyong,Independent,19.2.2014,changed_party,6.3.2015,
 3020711,2071,Robert James Webster,Legislative Assembly,Goulburn,National Party,24.3.1984,,22.2.1988,
 3020713,2071,Robert James Webster,Legislative Assembly,,National Party,22.2.1988,,19.3.1988,
 3020714,2071,Robert James Webster,Legislative Assembly,Goulburn,National Party,19.3.1988,,3.5.1991,
