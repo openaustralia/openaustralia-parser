@@ -306,7 +306,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3019301,1930,Francis Neville Arkell,Legislative Assembly,Wollongong,Independent,24.3.1984,,22.2.1988,
 3019303,1930,Francis Neville Arkell,Legislative Assembly,,Independent,22.2.1988,,19.3.1988,
 3019304,1930,Francis Neville Arkell,Legislative Assembly,Wollongong,Independent,19.3.1988,,3.5.1991,
-3014721,1472,James Guy Dalley Arkins,Legislative Assembly,"","",20.2.1915,"",18.9.1930,""
+3014721,1472,James Guy Dalley Arkins,Legislative Assembly,,Australian Labor Party,20.2.1915,,7.11.1916,changed_party
+3014724,1472,James Guy Dalley Arkins,Legislative Assembly,,Nationalist Party,7.11.1916,changed_party,18.9.1930,
 3014723,1472,James Guy Dalley Arkins,Legislative Assembly,,United Australia Party,26.3.1938,,18.4.1941,
 3019451,1945,Ian Morton Armstrong,Legislative Assembly,Lachlan,The Nationals,19.9.1981,,2.3.2007,
 3017522,1752,Alexander Ewan Armstrong,Legislative Council,,Country Party,23.4.1952,,25.2.1969,
@@ -1634,7 +1635,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3014497,1449,Joseph John Fitzgerald,Legislative Assembly,,Australian Labor Party,7.9.1927,,25.10.1930,
 3014498,1449,Joseph John Fitzgerald,Legislative Assembly,Albury,Australian Labor Party,25.10.1930,,18.5.1932,
 3011061,1106,John Daniel Fitzgerald,Legislative Assembly,West Sydney,Australian Labor Party,17.6.1891,,25.6.1894,
-3011062,1106,John Daniel Fitzgerald,Legislative Council,"","",15.6.1915,"",4.7.1922,""
+3011062,1106,John Daniel Fitzgerald,Legislative Council,,Australian Labor Party,15.6.1915,,7.11.1916,changed_party
+3011063,1106,John Daniel Fitzgerald,Legislative Council,,Nationalist Party,7.11.1916,changed_party,4.7.1922,
 3006941,694,Thomas Fitzpatrick,Legislative Assembly,Murrumbidgee,Protectionist Party,17.7.1894,,5.7.1895,
 3006943,694,Thomas Fitzpatrick,Legislative Assembly,,Protectionist Party,5.7.1895,,24.7.1895,
 3006944,694,Thomas Fitzpatrick,Legislative Assembly,Murrumbidgee,Protectionist Party,24.7.1895,,8.7.1898,
@@ -2190,8 +2192,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3011524,1152,Leslie Thomas Hollis,Legislative Assembly,Goulburn,Free Trade Party,17.7.1894,,5.7.1895,
 3011525,1152,Leslie Thomas Hollis,Legislative Assembly,,Free Trade Party,5.7.1895,,24.7.1895,
 3011526,1152,Leslie Thomas Hollis,Legislative Assembly,Goulburn,Free Trade Party,24.7.1895,,8.7.1898,
-3012311,1231,William Arthur Holman,Legislative Assembly,,Australian Labor Party,27.7.1898,,15.11.1916,changed_party
-3012313,1231,William Arthur Holman,Legislative Assembly,,Nationalist Party,15.11.1916,changed_party,18.2.1920,
+3012311,1231,William Arthur Holman,Legislative Assembly,,Australian Labor Party,27.7.1898,,7.11.1916,changed_party
+3012313,1231,William Arthur Holman,Legislative Assembly,,Nationalist Party,7.11.1916,changed_party,18.2.1920,
 3003192,319,Arthur Todd Holroyd,Legislative Council,"","",1.9.1851,"",29.2.1856,""
 3003191,319,Arthur Todd Holroyd,Legislative Assembly,Western Boroughs,"",29.3.1856,"",19.12.1857,""
 3003193,319,Arthur Todd Holroyd,Legislative Assembly,"","",19.12.1857,"",10.4.1861,""
@@ -4094,7 +4096,8 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3019604,1960,Albert John Schultz,Legislative Assembly,Burrinjuck,Liberal Party,25.5.1991,,3.3.1995,
 3019605,1960,Albert John Schultz,Legislative Assembly,,Liberal Party,3.3.1995,,25.3.1995,
 3019606,1960,Albert John Schultz,Legislative Assembly,Burrinjuck,Liberal Party,25.3.1995,,31.8.1998,
-3009011,901,Robert (2) Scobie,Legislative Assembly,"","",3.7.1901,"",15.8.1917,""
+3009011,901,Robert (2) Scobie,Legislative Assembly,,Australian Labor Party,3.7.1901,,7.11.1916,changed_party
+3009013,901,Robert (2) Scobie,Legislative Assembly,,Nationalist Party,7.11.1916,changed_party,15.8.1917,
 3006411,641,Robert (1) Scobie,Legislative Assembly,Hunter,Free Trade Party,9.2.1889,,6.6.1891,
 3006413,641,Robert (1) Scobie,Legislative Assembly,,Free Trade Party,6.6.1891,,19.6.1891,
 3006414,641,Robert (1) Scobie,Legislative Assembly,Hunter,Free Trade Party,19.6.1891,,25.6.1894,
