@@ -163,6 +163,12 @@ RSpec.describe HansardSpeech, "should clean content" do
     expect(HansardSpeech.clean_content_table(Nokogiri::XML(content).at("table"))).to eq expected
   end
 
+  it "keeps a colspan on a table cell" do
+    content = '<table><tgroup><tbody><row><entry colspan="2"><para>across</para></entry></row></tbody></tgroup></table>'
+    expected = '<table border="0"><tr><td valign="top" colspan="2"><p>across</p></td></tr></table>'
+    expect(HansardSpeech.clean_content_table(Nokogiri::XML(content).at("table"))).to eq expected
+  end
+
   it "paragraph with non-breaking hyphen" do
     # Unicode Character 'Non-breaking hyphen' (U+2011)
     nbhyphen = [0x2011].pack("U")
