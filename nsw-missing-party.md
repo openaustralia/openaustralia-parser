@@ -7,12 +7,9 @@ whole row. These are the cases worth checking first.
 
 The NSW Parliamentary Record gives a member's party at each election, so where
 a member's party differs between two elections in one row, the change happened
-some time in between. 267 rows like this are left blank rather than split on an
+some time in between. 266 rows like this are left blank rather than split on an
 election day. They include:
 
-- Gareth Ward (Kiama), Liberal Party to Independent in May 2021. Reports from
-  13 and 14 May 2021 differ on the day, and say he left the party room rather
-  than the party.
 - Rob Oakeshott (Port Macquarie), National Party to Independent in March 2002.
   Only Wikipedia gives a day.
 - Helen Sham-Ho (Legislative Council), Liberal Party to Independent in 1998.
