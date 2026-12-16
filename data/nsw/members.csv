@@ -27,7 +27,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3000601,60,Clayton Barr,Legislative Assembly,Cessnock,Australian Labor Party,26.3.2011,general_election,,
 3000621,62,Paul Toole,Legislative Assembly,Bathurst,The Nationals,26.3.2011,general_election,,
 3000631,63,Mark Speakman,Legislative Assembly,Cronulla,Liberal Party,26.3.2011,general_election,,
-3000672,67,Tania Mihailuk,Legislative Council,,One Nation,,,20.12.2024,changed_party
+3000672,67,Tania Mihailuk,Legislative Council,,One Nation,25.3.2023,general_election,20.12.2024,changed_party
 3000673,67,Tania Mihailuk,Legislative Council,,Independent,20.12.2024,changed_party,,
 3000721,72,Anna Watson,Legislative Assembly,Shellharbour,Australian Labor Party,26.3.2011,general_election,,
 3000811,81,Kevin Anderson,Legislative Assembly,Tamworth,The Nationals,26.3.2011,general_election,,
@@ -83,12 +83,12 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3021983,2198,Cate Faehrmann,Legislative Council,,The Greens,7.9.2010,,18.6.2013,
 3022242,2224,John Graham,Legislative Council,,Australian Labor Party,12.10.2016,,,
 3022251,2225,Paul Scully,Legislative Assembly,Wollongong,Australian Labor Party,12.11.2016,,,
-3022261,2226,Philip Donato,Legislative Assembly,Orange,"Shooters, Fishers and Farmers Party",,,12.12.2022,changed_party
+3022261,2226,Philip Donato,Legislative Assembly,Orange,"Shooters, Fishers and Farmers Party",12.11.2016,by_election,12.12.2022,changed_party
 3022263,2226,Philip Donato,Legislative Assembly,Orange,Independent,12.12.2022,changed_party,,
 3022281,2228,Liesl Tesch,Legislative Assembly,Gosford,Australian Labor Party,8.4.2017,,,
 3022291,2229,James Griffin,Legislative Assembly,Manly,Liberal Party,8.4.2017,,,
 3022301,2230,Felicity Wilson,Legislative Assembly,North Shore,Liberal Party,8.4.2017,,,
-3022312,2231,Taylor Martin,Legislative Council,,Liberal Party,,,19.4.2024,changed_party
+3022312,2231,Taylor Martin,Legislative Council,,Liberal Party,3.5.2017,appointed,19.4.2024,changed_party
 3022313,2231,Taylor Martin,Legislative Council,,Independent,19.4.2024,changed_party,,
 3022322,2232,Wes Fang,Legislative Council,,The Nationals,9.8.2017,,,
 3022331,2233,Stephen Bali,Legislative Assembly,Blacktown,Australian Labor Party,14.10.2017,,,
@@ -96,12 +96,12 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3022362,2236,Natalie Ward,Legislative Council,,Liberal Party,16.11.2017,,,
 3022371,2237,Joe McGirr,Legislative Assembly,Wagga Wagga,Independent,8.9.2018,,,
 3022381,2238,Justin Clancy,Legislative Assembly,Albury,Liberal Party,23.3.2019,general_election,,
-3022391,2239,Roy Butler,Legislative Assembly,Barwon,"Shooters, Fishers and Farmers Party",,,12.12.2022,changed_party
+3022391,2239,Roy Butler,Legislative Assembly,Barwon,"Shooters, Fishers and Farmers Party",23.3.2019,general_election,12.12.2022,changed_party
 3022393,2239,Roy Butler,Legislative Assembly,Barwon,Independent,12.12.2022,changed_party,,
 3022401,2240,Wendy Tuckerman,Legislative Assembly,Goulburn,Liberal Party,23.3.2019,general_election,,
 3022421,2242,Dugald Saunders,Legislative Assembly,Dubbo,The Nationals,23.3.2019,general_election,,
 3022441,2244,Gurmesh Singh,Legislative Assembly,Coffs Harbour,The Nationals,23.3.2019,general_election,,
-3022451,2245,Helen Dalton,Legislative Assembly,Murray,"Shooters, Fishers and Farmers Party",,,3.3.2022,changed_party
+3022451,2245,Helen Dalton,Legislative Assembly,Murray,"Shooters, Fishers and Farmers Party",23.3.2019,general_election,3.3.2022,changed_party
 3022453,2245,Helen Dalton,Legislative Assembly,Murray,Independent,3.3.2022,changed_party,,
 3022461,2246,Marjorie O'Neill,Legislative Assembly,Coogee,Australian Labor Party,23.3.2019,general_election,,
 3022491,2249,Robyn Preston,Legislative Assembly,Hawkesbury,Liberal Party,23.3.2019,general_election,,
@@ -112,7 +112,7 @@ member id,nsw id,name,chamber,electorate,party,date of election,type of election
 3022522,2252,Anthony D'Adam,Legislative Council,,Australian Labor Party,23.3.2019,general_election,,
 3022532,2253,Mark Buttigieg,Legislative Council,,Australian Labor Party,23.3.2019,general_election,,
 3022542,2254,Emma Hurst,Legislative Council,,Animal Justice Party,23.3.2019,general_election,,
-3022552,2255,Rod Roberts,Legislative Council,,One Nation,,,22.8.2023,changed_party
+3022552,2255,Rod Roberts,Legislative Council,,One Nation,23.3.2019,general_election,22.8.2023,changed_party
 3022553,2255,Rod Roberts,Legislative Council,,Independent,22.8.2023,changed_party,,
 3022562,2256,Mark Banasiak,Legislative Council,,"Shooters, Fishers and Farmers Party",23.3.2019,general_election,,
 3022572,2257,Abigail Boyd,Legislative Council,,The Greens,23.3.2019,general_election,,
