@@ -22,6 +22,9 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/vic/members.csv` | period of service in a Victorian chamber | `d.m.yyyy` |
 | `data/sa/people.csv` | South Australian member | |
 | `data/sa/members.csv` | period of service in a South Australian chamber | `d.m.yyyy` |
+| `data/tas/people.csv` | Tasmanian member | |
+| `data/tas/members.csv` | period of service in a Tasmanian chamber | `d.m.yyyy` |
+| `data/tas/tec-results.txt` | Tasmanian Electoral Commission result page already used | |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
@@ -200,6 +203,70 @@ can and cannot find:
 - **review.csv** lists the people it could not add: those whose page has no electoral history, a period with no start
   date, a period in neither chamber, or more than nine periods.
 
+### data/tas/people.csv and data/tas/members.csv
+
+Keep verified oaths and affirmations in `swearing-in.csv`, separately from the service dates used by
+the loader. Each row gives the ceremony date (`d.m.yyyy`), chamber, space-separated member ids from
+`members.csv` and a parliamentary source. A returning member can appear several times under one id.
+Include only people covered by the record, excluding absentees. A missing entry means the date has
+yet to be verified. Never infer a date from the sitting calendar alone.
+
+Members of the House of Assembly from the 29 August 1998 election and members of the Legislative Council
+who sat on or after 1 January 1998 follow the South Australian layout with a `tas id` column.
+The files use the Tasmanian Electoral Commission's Parliamentary Election Reports, recount sheets and
+Council results, supplemented by parliamentary biographies and secondary accounts of earlier departures
+and party changes.
+
+For the 1998 to 2014 openings the source links lead to [Parliament's Hansard search](https://search.parliament.tas.gov.au/).
+Open the first House of Assembly document for the sitting date and check the list under **Members sworn**.
+For Council oaths, distinguish a ceremony recorded that day, such as
+[24 May 2022](https://www.parliament.tas.gov.au/__data/assets/pdf_file/0023/55931/lc20tuesday202420may202022.pdf),
+from a report of a previous ceremony without a date.
+
+Leave reasons blank for recounts, redistributions, abolished seats and renamings when the loader has no
+corresponding value. A seat abolished in the 1999 transition does not establish a resignation or retirement.
+
+- **tas id** - our own number, given in order of first election. Add a new person with the next number, and never
+  reuse one. twfy derives the person's id from it (9,000,000 plus the id).
+- **member id** - 9,000,000 plus the tas id times ten plus a digit from 1 to 9, as for NSW: 1 for a first period in the
+  House of Assembly, 2 for a first period in the Legislative Council, 3 to 9 for later periods.
+- **party** - as the Commission prints it. Before 2005 it printed no party for the Council, so those come from
+  Wikipedia and parliamentary biographies. [Raymond Bailey](https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/baileyr683)
+  was Independent in both Cornwall and Rosevears.
+- Peter McKay's change from Independent to Liberal in Pembroke is dated 19 March 1991 on both rows.
+  [Parliament](https://www.parliament.tas.gov.au/resources/about-parliament/historyindex/members/lc_leaders_table)
+  records the announcement in March. The [University of Tasmania's Council list](https://www.utas.edu.au/library/companion_to_tasmanian_history/Images/MLCs.htm)
+  gives the day.
+  Use `retired` on 28 August 1999 as recorded in [McKay's parliamentary biography](https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/mckayp606).
+  The [election report](https://www.tec.tas.gov.au/info/Publications/ElectionReports/1999-2002.pdf#page=10) gives 2 August as the writ date.
+- **type of election** - blank for a House of Assembly casual vacancy filled by recount, which twfy has no value for.
+  The date is the day the member was elected by the recount. Also blank, with a blank reason on the row before, where
+  a redistribution moved a Council member to a new division (1 May 1997, 1 July 1999, 14 June 2008 and 5 August 2017).
+- **electorate** - Denison was renamed Clark on 28 September 2018, so a period across that day is split there, with no
+  reason.
+- The [1995–97 report](https://www.tec.tas.gov.au/info/Publications/ElectionReports/1995-1997.pdf)
+  distinguishes the Mersey periodic election from the Leven by-election on 31 May 1997.
+  [Geoff Squibb resigned from the new division of Leven](https://australianelectionarchive.com/elecdetail.php?HoRID=1233)
+  to contest Mersey. Keep his two Mersey periods separate. The first ends on 1 May 1997,
+  the [writ date](https://www.tec.tas.gov.au/info/Publications/ElectionReports/1995-1997.pdf#page=9) used as an estimate because the
+  resignation day is unknown. The second starts on 31 May. The duration of his Leven
+  assignment is unknown, so the files omit a separate Leven period.
+- The [Commission](https://www.tec.tas.gov.au/legislative-council/Redistribution/2007-08/index.html)
+  and its [election report](https://www.tec.tas.gov.au/info/Publications/ElectionReports/2007-2010ParlReport/2007-2010BlueBook.pdf)
+  date publication of the transition determination to 14 June 2008.
+- Section 30 of the [Constitution Act](https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1934-094)
+  requires members to swear or affirm before sitting. A report that a member was previously sworn gives no
+  ceremony date on its own.
+
+`bundle exec ./check-tas-results.rb` reads the Commission's House of Assembly and Legislative Council results pages and
+lists any election or recount results not in `data/tas/tec-results.txt`, exiting 1 if there are any. Update the files
+from them, then run it with `--remember` to record them. It makes three requests, a second apart.
+
+In twfy, `scripts/stateupdate tas` checks for new results and loads the full reviewed member history.
+A new result needs manual review and makes the job exit non-zero even if the import succeeds. There is no
+Tasmanian debate source in this job. To load the files alone, run `php artisan hansard:load-state-members tas ../openaustralia-parser/data/tas` or
+`make docker-load-tas-members`.
+
 ### data/person-links.csv
 
 Marks people in different parliaments as the same person: a state member who was also federal, or who moved from one
@@ -209,7 +276,7 @@ state to another. One row per state member who is linked. Columns: `person id, s
   linked to. For someone who was ever federal, that is `10000` plus their `person count` in `data/people.csv`, so
   `person count` 555 is `10555`. For someone who only sat in states, pick the first state's own id, such as `3002085`
   (3,000,000 plus the NSW id), and give each later state's row that same id. Pick it once and never change it.
-- **state** - the state, `NSW`, `VIC` or `SA`.
+- **state** - the upper-case code for the corresponding data folder.
 - **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
 
