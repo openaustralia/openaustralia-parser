@@ -22,6 +22,10 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/vic/members.csv` | period of service in a Victorian chamber | `d.m.yyyy` |
 | `data/sa/people.csv` | South Australian member | |
 | `data/sa/members.csv` | period of service in a South Australian chamber | `d.m.yyyy` |
+| `data/wa/people.csv` | Western Australian member | |
+| `data/wa/members.csv` | period of service in a Western Australian chamber | `d.m.yyyy` |
+| `data/wa/sources.csv` | supplementary sources for a period of service | |
+| `data/wa/review.csv` | Western Australian record or party history to check | |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
@@ -200,6 +204,106 @@ can and cannot find:
 - **review.csv** lists the people it could not add: those whose page has no electoral history, a period with no start
   date, a period in neither chamber, or more than nine periods.
 
+### data/wa/people.csv, data/wa/members.csv and data/wa/review.csv
+
+Keep verified oaths and affirmations in `swearing-in.csv`, separately from the service dates used by
+the loader. Each row gives the ceremony date (`d.m.yyyy`), chamber, space-separated member ids from
+`members.csv` and a parliamentary source. A returning member can appear several times under one id.
+Include only people covered by the record, excluding absentees. A missing entry means the date has
+yet to be verified. Never infer a date from the sitting calendar alone.
+
+Run `bundle exec ./fetch-wa-members.rb --cache-dir=tmp/wa-refresh tmp/wa-output` with Chrome or Chromium installed.
+Use a new cache folder for each update. Reuse the same folder to resume an interrupted download.
+Compare the three files with `data/wa/` and merge individual changes. The exporter refuses to overwrite
+a directory containing `sources.csv`. Keep the reviewed service periods, original ids and sources.
+In particular Percy Ferguson's second seat is outside the register's list of service periods, and
+Patrick Lynch's retirement year refers to federal service. Use the dated state service in their biographies.
+
+- **wa id** comes from the [Biographical Register](https://www.parliament.wa.gov.au/Parliament/Library/MPHistoricalData.nsf/ScreenMemberBios).
+  Its `viewMemberFMID` list supplies the FileMaker member number and name. Each biography gives the service history.
+  The [Assembly](https://www.parliament.wa.gov.au/parliament/memblist.nsf/WebCurrentMembLA) and
+  [Council](https://www.parliament.wa.gov.au/parliament/memblist.nsf/WebCurrentMembLC) lists give current names, seats and parties.
+  Their profile pages link back to the register.
+- **person id** is 8,000,000 plus the wa id unless `data/person-links.csv` links the person to another parliament.
+  Check candidates with `bundle exec ./find-state-duplicates.rb --state=wa`.
+- **member id** is 8,000,000 plus the wa id plus a digit. The register numbers end in zero and can have six digits.
+  Use 1 for the first Assembly period, 2 for the first Council period and 3 to 9 for later periods in either house.
+  For example, WA id 500010 has member id 8500012 for its first Council period.
+- **Dates** describe service. For a Council election the term can start months after polling day.
+  The statewide Council replaced the regions on 22 May 2025. A change of house, seat or party starts a new period.
+- **review.csv** gives the name, source URL and reason. A party-only review keeps
+  the dated service with the party blank. Other entries stay out of both import files, including duplicate ids,
+  incomplete dates and conflicting Assembly seat histories. twfy reads only `people.csv` and `members.csv`.
+- **sources.csv** records supplementary evidence by member id. The register supplies the identity.
+  Where its history is incomplete, check the linked Wikipedia biography or term list, including notes
+  on defections, recounts and vacancies. Match the chamber, seat and dates as well as the surname.
+  Keep the original member id on the first part of a split period. New periods use unused digits.
+  Compare each new register export against these rows before importing. A blank historical party is
+  unknown or undated and must never be treated as Independent.
+- **Party coverage** includes every period in either house that overlaps 1 January 1970 or later.
+  Include members elected earlier, such as Earl Douglas (Doug) Cash, MLA for Mirrabooka from 1968 to 1971.
+  His register entry (740) lacks a usable service period. Keep his manually sourced row on refresh.
+- Keep the register's explicit party changes on refresh. Walter McPharlin joined the National Party
+  on 3 November 1978 and Sam Piantadosi became Independent on 21 April 1996. See the biographies
+  linked in `sources.csv`. The Council lists in the 1977, 1978 and 1979 Parliamentary Digests place
+  Thomas McNeil in National Country, then Independent, then National Party.
+  Preserve the Independent period (8501734) before the existing Nationals WA period (8501733).
+- For disputed party changes, check the Speaker's or Council President's statement about the
+  member's recorded affiliation. Use any explicit effective date, otherwise use the date of the
+  formal acknowledgement. Cite the statement and note any conflicting evidence. For example,
+  the [Speaker acknowledged Dadour's Independent status on 13 October 1983](https://www.parliament.wa.gov.au/hansard/daily/lh/1983-10-13/pdf/download#page=69)
+  after his suspension on 12 October. The register gives 1984.
+- Preserve Hendy Cowan's Independent period (8000996) in Merredin. The Speaker's
+  [23 August ruling](https://www.parliament.wa.gov.au/hansard/daily/lh/1978-08-23/pdf/download#page=1) gives
+  28 August 1978 as his effective resignation from National Country and directs the Assembly to
+  record him as Independent. The [12 October statement](https://www.parliament.wa.gov.au/hansard/daily/lh/1978-10-12/pdf/download#page=1)
+  records the National Party designation. These dates track the Assembly's records.
+- The same rulings cover Matt Stephens in Stirling. Use the Speaker's 23 August 1978 designation
+  for the start of his Independent period (8005005). The Speaker did not give the date of Stephens's
+  resignation letter. The Assembly recorded him as National Party on 12 October 1978.
+- The 1988 Council list and the 15 December farewell identify Sandy Lewis as Liberal.
+  Keep his final period (8002964) through 21 May 1989. Leave the withdrawn id 8002965 unused.
+- Retain the official term start even if an oath was taken later. For example, check the
+  [Council terms](https://www.parliament.wa.gov.au/WebCMS/WebCMS.nsf/resources/file-mlc-list/%24file/MLC%20List%205%20September%202025.pdf)
+  separately from the proceedings. Multi-day volumes and later reports can give earlier ceremony dates.
+- Check the parliamentary affiliation when a resignation and admission fall on different dates.
+  The Council's 2007–08 annual report dates Shelley Archer's Independent service to 21 November,
+  after the 15 November announcement.
+- Keep 27 July 2000 for Tom Helm's move to Independent. The register's party field gives
+  27 June, but the electoral history and end of his shadow ministry both give 27 July.
+  [Helm's June speech](https://www.parliament.wa.gov.au/hansard/daily/uh/2000-06-29/pdf/download#page=34) and
+  [August confirmation](https://www.parliament.wa.gov.au/hansard/daily/uh/2000-08-16/pdf/download#page=35) support that sequence.
+- **Entry and departure reasons** follow the individual terms in the
+  [WA Parliamentary Handbook, 26th edition](https://www.parliament.wa.gov.au/WebCMS/webcms.nsf/resources/file-parliamentary-handbook/%24file/Parliamentary%20Handbook%2026th%20Edition.pdf)
+  and the register. Check the election tables on pages 404–405, including northern districts and
+  periodic Council elections. Check asterisks on Council entries. One marks a by-election and two
+  mark a recount. Leave recounts and administrative boundary changes blank where the loader has
+  no matching reason. An explicit appointment to a new province uses `appointed`.
+  Use `general_election_standing` for a recorded defeat, `retired` for retirement and
+  `general_election` when only the election boundary is established.
+- Document uncertain dates and their supporting evidence in the pull request. When correcting
+  a party change, end the preceding period on the previous day and update `sources.csv`.
+- **Country Party history** records the organisation to which a member belonged. National Alliance
+  was the electoral alliance with the DLP in 1974. Keep the Country Party label for its members until
+  the WA organisation became National Country on [28 July 1974](https://www.page.org.au/wp-content/uploads/2017/07/History-Brochure-September-2006.pdf#page=6).
+  This dates the state name change, not individual defections. The federal change came in 1975.
+  Some term lists apply a single label to the entire term and Gayfer's biography gives 1975.
+  The breakaway party formed in 1978 uses the existing Nationals WA label. The organisations reunited in
+  October 1984, but the parliamentary National Country Party dissolved on 29 January 1985.
+  Crane, Jones and Old joined the Liberals that day and Gayfer joined the Nationals.
+- **Conflicting dates** include John Bowler's departure from Labor. Use 27 February 2007 from the
+  Carpenter Ministry chronology. The 2006 date in the Assembly list predates his service as a Labor
+  minister later that year.
+- **Current membership** follows Parliament when secondary sources lag. For example, Jonathan Huston
+  is listed as Independent from 25 June 2026. Ben Dawkins and Austin Letts Trump share WA id 100060.
+  Keep former names available to match debates without creating a second person.
+- **Corrections made by hand**, to carry over when the files are made again: Robin Chapple (100380), Rick Mazza
+  (100450) and Charles Smith (100490), whose entries give no period the fetcher can read; Adele Farina (100420),
+  whose entry ends her term on 22 May 2021 instead of 21 May; and Paul Brown (100540), whose entry ends his term on
+  22 May 2017 although it says he resigned on 6 February 2017.
+
+In twfy run `php artisan hansard:load-state-members wa ../openaustralia-parser/data/wa` or `make docker-load-wa-members`.
+
 ### data/person-links.csv
 
 Marks people in different parliaments as the same person: a state member who was also federal, or who moved from one
@@ -209,7 +313,7 @@ state to another. One row per state member who is linked. Columns: `person id, s
   linked to. For someone who was ever federal, that is `10000` plus their `person count` in `data/people.csv`, so
   `person count` 555 is `10555`. For someone who only sat in states, pick the first state's own id, such as `3002085`
   (3,000,000 plus the NSW id), and give each later state's row that same id. Pick it once and never change it.
-- **state** - the state, `NSW`, `VIC` or `SA`.
+- **state** - the state, `NSW`, `VIC`, `SA` or `WA`.
 - **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
 

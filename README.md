@@ -216,6 +216,54 @@ bundle exec ./fetch-sa-members.rb tmp/sa-data
 
 In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into the dev database.
 
+### Western Australian Hansard
+
+The Parliament of Western Australia publishes each chamber's sitting day as one XML file, from April 2021 on (earlier
+days are PDFs only). Its whole site is behind the same kind of firewall as South Australia's, and sends the XML as a
+download, so `fetch-wa.rb` opens a page in a headless Chrome to pass the firewall's check and asks for each file from
+inside it. It saves the day, with the sitting calendar's entry for it, under `orig/wa_*_debates`. A day saved in its
+final form is not fetched again unless you pass `--refetch`; one saved as a draft is fetched again until it is final.
+
+```
+bundle exec ./fetch-wa.rb 2026-11-01 2026-11-30
+```
+
+For historical imports, use the shared update from the twfy checkout. The command above only fetches XML.
+The update requests annual calendars from 1870 for the Council and admits Assembly sittings from
+30 December 1890. XML takes priority. For earlier dates it looks for full-day PDFs. Availability varies by
+year. The [historical archive](https://www.parliament.wa.gov.au/hansard/hansard1870to1995.nsf/)
+and the modern calendar are separate systems. An empty calendar does not establish that the house did not sit.
+A December 2026 calendar check found 7,400 PDF-only Council days from 5 December 1870 and 7,695
+PDF-only Assembly days from 20 January 1891. The 1890 calendar was empty. Both houses first listed XML
+on 29 April 2021. The calendar still has PDF-only days in 2024. Fetch those at
+`/hansard/daily/{houseCode}/{date}`. A listing does not guarantee readable text or accurate OCR.
+
+```sh
+DRY_RUN=1 scripts/stateupdate wa
+STATE_BACKFILL_LIMIT=3 scripts/stateupdate wa
+WA_OFFLINE=1 WA_ARCHIVE_DIR=/absolute/path/to/full-days scripts/stateupdate wa
+```
+
+For offline imports, save complete original sitting days as `YYYYMMDD_Council.pdf` or
+`YYYYMMDD_Assembly.pdf`, one per chamber and date. Session filenames such as
+`A38 S1 20100223 All.pdf` are also recognised. The directory can have subdirectories. Omit
+`WA_OFFLINE` to supplement the live index. The update needs Poppler's `pdftotext` and `pdfimages`. It keeps each PDF,
+writes page headings, recognises named speeches and preserves unrecognised text without assigning it
+to a speaker. Check scans and multi-column pages against the originals before publishing. Scans without
+a usable text layer need OCR and review before import. Never substitute a single speech or a proof for a day.
+
+In twfy, `make docker-load-wa-members` then `make docker-load-wa` load the members and Hansard into the dev database.
+
+`wa-photos.rb` puts the photo each member's Biographical Register entry shows into twfy's images folder
+(`FILEIMAGEPATH`), as `vic-photos.rb` does for Victoria, for each person in `data/wa`. It reads the entries
+`fetch-wa-members.rb` kept in `tmp/wa-members` and fetches only those missing, a second apart. A linked person's
+federal photo is kept, and a photo already there in every size isn't read again. Pass `--output-dir` to write
+somewhere else.
+
+```
+bundle exec ./wa-photos.rb
+```
+
 ## Backfilling a real local dev database
 
 The steps above (`make services-up` + `bundle exec rspec`) get you a working *test* database, but that's
