@@ -82,6 +82,8 @@ Called from the OpenAustralia.org web application (twfy - another git submodule 
   * `bundle exec parse-member-links.rb`
 * 9:05am Mon-Fri — morningupdate (staging + production) — this is the one that calls parse-speeches.rb
   * `bundle exec parse-speeches.rb previous-working-day`
+  * twfy's `scripts/stateupdate` loads reviewed member files and runs `sync-state.rb` for each enabled
+    debate source. It compares the whole supported listing with the database by chamber and date.
   * `bundle exec sitemap.rb`
 * These do not appear to call the parser
   * 4:23am Sunday — weeklyupdate (staging + production)

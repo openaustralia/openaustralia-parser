@@ -9,7 +9,8 @@ The OpenAustralia Hansard parser: Ruby scripts that parse Hansard from the Austr
 the OpenAustralia.org.au database. It is consumed as a git submodule of
 [`openaustralia/openaustralia`](https://github.com/openaustralia/openaustralia) (the umbrella repository), and in
 production is driven by the `twfy` app's cron scripts (`dailyupdate` runs `parse-member-links.rb` nightly;
-`morningupdate` runs `parse-speeches.rb previous-working-day` then `sitemap.rb` on weekdays).
+`morningupdate` runs `parse-speeches.rb previous-working-day`, twfy's `stateupdate` (which calls
+`sync-state.rb` for debate sources), then `sitemap.rb` on weekdays).
 
 ## Setup
 

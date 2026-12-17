@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "spec_helper"
+require "state_backfill"
 require "tmpdir"
 require "sa_hansard_fetcher"
 
@@ -69,6 +70,18 @@ RSpec.describe SaHansardFetcher do
   end
 
   after { FileUtils.rm_rf(output_dir) }
+
+  it "offers both houses to the backfill without fetching unsupported days" do
+    loaded = []
+    plan = StateBackfill.new(root: output_dir, inventory: { "assembly" => {}, "council" => {} },
+                             load_day: lambda { |path, _day|
+                               loaded << path
+                               3
+                             }, limit: 2, today: Date.new(2026, 12, 31))
+    fetcher.offer_year(plan, 2026)
+    expect { plan.run }.to output(/3 chamber days pending/).to_stdout
+    expect(loaded.map { |path| File.basename(File.dirname(path)) }).to contain_exactly("sa_house_of_assembly_debates", "sa_legislative_council_debates")
+  end
 
   describe "#fetch" do
     context "with a day not saved yet" do

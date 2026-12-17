@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "spec_helper"
+require "state_backfill"
 require "tmpdir"
 require "webmock/rspec"
 require "vic_hansard_fetcher"
@@ -64,6 +65,18 @@ RSpec.describe VicHansardFetcher do
   end
 
   after { FileUtils.remove_entry(output_dir) }
+
+  it "offers both houses to the backfill without fetching unsupported days" do
+    loaded = []
+    plan = StateBackfill.new(root: output_dir, inventory: { "assembly" => {}, "council" => {} },
+                             load_day: lambda { |path, _day|
+                               loaded << path
+                               3
+                             }, limit: 2, today: Date.new(2026, 12, 31))
+    fetcher.offer_month(plan, Date.new(2026, 9, 1), Date.new(2026, 9, 30))
+    expect { plan.run }.to output(/2 chamber days pending/).to_stdout
+    expect(loaded.map { |path| File.basename(File.dirname(path)) }).to contain_exactly("vic_legislative_assembly_debates", "vic_legislative_council_debates")
+  end
 
   describe "#fetch" do
     context "with a month holding sitting days" do
