@@ -127,10 +127,22 @@ RSpec.describe VicMembersFetcher do
     end
   end
 
-  describe "#photos" do
-    it "gives each numbered member's photo without the list's resizing" do
-      expect(fetcher.photos).to eq(9001 => "/4a0000/contentassets/abc/member-photo/9001.jpg",
-                                   9002 => "/4a0000/contentassets/abc/member-photo/9002.jpg")
+  describe "#profiles" do
+    it "gives each numbered member's profile page" do
+      expect(fetcher.profiles).to eq(9001 => "/members/pat/", 9002 => "/members/sam/")
+    end
+  end
+
+  describe "#profile_photo" do
+    it "gives the photo the profile page shows" do
+      stub_request(:get, "https://www.parliament.vic.gov.au/members/pat/").to_return(
+        body: '<meta property="og:image" content="https://www.parliament.vic.gov.au/4a0001/contentassets/def/member-photo/9001.jpg" />'
+      )
+      expect(fetcher.profile_photo(9001, "/members/pat/")).to eq("/4a0001/contentassets/def/member-photo/9001.jpg")
+    end
+
+    it "gives nil when the profile page has no photo" do
+      expect(fetcher.profile_photo(9001, "/members/pat/")).to be_nil
     end
   end
 

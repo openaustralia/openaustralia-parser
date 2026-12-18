@@ -184,10 +184,11 @@ bundle exec ./fetch-vic-members.rb tmp/vic-data
 
 In twfy, `make docker-load-vic-members` then `make docker-load-vic` load them into the dev database.
 
-`vic-photos.rb` puts the Parliament's photo of each person in `data/vic` into twfy's images folder (`FILEIMAGEPATH`),
-in the three sizes `member-images.rb` makes for federal members, named by their OpenAustralia person id. A linked
-person's federal photo is kept, and, as for federal members, a photo already there in every size isn't fetched again.
-Pass `--output-dir` to write somewhere else.
+`vic-photos.rb` puts the photo from each `data/vic` person's profile page on the Parliament's site into twfy's images
+folder (`FILEIMAGEPATH`), in the three sizes `member-images.rb` makes for federal members, named by their OpenAustralia
+person id. A linked person's federal photo is kept, and, as for federal members, a photo already there in every size
+isn't fetched again, so a rerun on the server only fetches the missing ones. Pass `--force` to fetch every photo again,
+and `--output-dir` to write somewhere else.
 
 ```
 bundle exec ./vic-photos.rb
@@ -213,6 +214,16 @@ bundle exec ./fetch-sa-members.rb tmp/sa-data
 ```
 
 In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into the dev database.
+
+### Northern Territory Assembly documents
+
+See [Northern Territory Assembly documents](docs/nt-assembly-documents.md) for downloading the ministry and shadow
+ministry PDFs and the suspended-members spreadsheet, including the browser-assisted approach. Download Territory
+Stories debate PDFs with their source metadata, CC BY terms and citations using:
+
+```sh
+ruby fetch-nt-pdfs.rb ../nt-assembly-documents/nt-debates
+```
 
 ## Backfilling a real local dev database
 
