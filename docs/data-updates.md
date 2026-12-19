@@ -85,8 +85,8 @@ Columns: `Name, From, To, Position`.
 
 New South Wales members, kept apart from the federal files. NSW Hansard prints the Parliament's own member id with
 every speech, so these files link that id to a person and need no name matching. `parse-members.rb` does not read
-them. Load them into twfy's database with `php artisan hansard:load-nsw-members ../openaustralia-parser/data/nsw`, run in
-the twfy folder, and run it again after any edit. It checks both files first and saves nothing if a line is wrong,
+them. Load them into twfy's database with `php artisan hansard:load-state-members nsw ../openaustralia-parser/data/nsw`,
+run in the twfy folder, and run it again after any edit. It checks both files first and saves nothing if a line is wrong,
 naming the file and line.
 
 The Parliament publishes spreadsheets of current and former members, ministers and office holders on its
@@ -223,7 +223,7 @@ state to another. One row per state member who is linked. Columns: `person id, s
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
 
 Federal members need no row, because their id is already the one in **person id**. Load the state's members again
-after changing this file (`hansard:load-nsw-members`, or `hansard:load-state-members vic`), which re-points their rows.
+after changing this file (`hansard:load-state-members` with the state, such as `nsw`), which re-points their rows.
 
 The spec in `spec/lib/person_links_spec.rb` fails if a row names a person who is missing from the files, points at an
 id that no federal or state person has, has the wrong name, or lists a state person twice.
