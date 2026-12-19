@@ -66,6 +66,17 @@ class SaHansardFetcher
     result
   end
 
+  # Only download a listed day if the shared update selects it.
+  def offer_year(plan, year)
+    events(year).each do |event|
+      folder = HOUSE_DIRECTORIES[event["houseCode"]]
+      next unless folder
+
+      date = event_date(event)
+      plan.offer(date, folder, event) { fetch_chamber_day(date, event, refresh: true) }
+    end
+  end
+
   private
 
   def events(year)
@@ -85,11 +96,11 @@ class SaHansardFetcher
   end
 
   # Returns :fetched or :skipped.
-  def fetch_chamber_day(date, event)
+  def fetch_chamber_day(date, event, refresh: false)
     directory = day_directory(date, event)
     toc = get("#{event['houseCode']}/#{date}/toc")
     saved = File.join(directory, "toc.json")
-    return :skipped if File.exist?(saved) && File.read(saved) == toc
+    return :skipped if !refresh && File.exist?(saved) && File.read(saved) == toc
 
     @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: fetching#{' again, its contents changed' if File.exist?(saved)}"
     Sentry.with_child_span(op: "sa.fetch_day", description: "#{date} #{event['houseCode']}") do |span|

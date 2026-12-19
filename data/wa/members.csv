@@ -1,0 +1,1398 @@
+member id,wa id,name,chamber,electorate,party,date of election,type of election,date ceased to be a member,reason
+8000011,10,Arthur Valentine Rutherford Abbott,Legislative Assembly,North Perth,,18.3.1939,general_election,24.3.1950,general_election
+8000013,10,Arthur Valentine Rutherford Abbott,Legislative Assembly,Mt Lawley,Liberal,25.3.1950,general_election,7.4.1956,general_election_standing
+8000021,20,Peter Abetz,Legislative Assembly,Southern River,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8000031,30,John Hugh Ackland,Legislative Assembly,Irwin–Moore,Country Party,15.3.1947,general_election,24.3.1950,general_election
+8000033,30,John Hugh Ackland,Legislative Assembly,Moore,Country Party,25.3.1950,general_election,29.7.1958,died
+8000041,40,Ross Andrew Ainsworth,Legislative Assembly,Roe,Nationals WA,4.2.1989,general_election,26.2.2005,retired
+8000051,50,Francesco Angelo Alban,Legislative Assembly,Swan Hills,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8000061,60,Ian Christopher Alexander,Legislative Assembly,Perth,Labor,9.5.1987,by_election,4.3.1991,changed_party
+8000063,60,Ian Christopher Alexander,Legislative Assembly,Perth,Independent Labor,5.3.1991,changed_party,6.2.1993,retired
+8000071,70,Ebenezer Allen,Legislative Assembly,West Perth,Liberal,3.10.1911,general_election,29.9.1917,general_election_standing
+8000081,80,Hugh David Andrew,Legislative Assembly,Victoria Park,Labor,14.2.1953,general_election,1.7.1961,died
+8000091,90,Paul William Andrews,Legislative Assembly,Southern River,Labor,10.2.2001,general_election,6.9.2008,general_election_standing
+8000101,100,Edward Houghton Angelo,Legislative Assembly,Gascoyne,,29.9.1917,general_election,8.4.1933,general_election_standing
+8000102,100,Edward Houghton Angelo,Legislative Council,North Province,Nationalist,22.5.1934,general_election,21.5.1940,retired
+8000121,120,Megan Irene Anwyl,Legislative Assembly,Kalgoorlie,Labor,16.3.1996,by_election,10.2.2001,general_election_standing
+8000131,130,William Atkins,Legislative Assembly,Murray,Independent,16.7.1902,by_election,28.6.1904,general_election_standing
+8000141,140,Christopher John Baker,Legislative Assembly,Joondalup,Liberal,14.12.1996,general_election,10.2.2001,general_election_standing
+8000151,150,Lisa Loraine Baker,Legislative Assembly,Maylands,Labor,6.9.2008,general_election,8.3.2025,retired
+8000161,160,William Leonard Baker,Legislative Assembly,East Kimberley,,20.12.1890,general_election,7.1.1893,died
+8000171,170,Claude Osmonde Barker,Legislative Assembly,Irwin-Moore,Independent,18.3.1939,general_election,2.8.1939,resigned
+8000181,180,George William Barnard,Legislative Assembly,Sussex,Nationalist,22.3.1924,general_election,8.4.1933,general_election_standing
+8000191,190,Colin James Barnett,Legislative Assembly,Cottesloe,Liberal,11.8.1990,by_election,5.2.2018,resigned
+8000201,200,Edward Charles Barnett,Legislative Assembly,Albany,Ministerial,27.10.1905,general_election,30.8.1909,resigned
+8000211,210,Michael Barnett,Legislative Assembly,Rockingham,Labor,30.3.1974,general_election,14.12.1996,retired
+8000221,220,Daniel Frank Barron-Sullivan,Legislative Assembly,Mitchell,Liberal,14.12.1996,general_election,25.2.2005,general_election
+8000223,220,Daniel Frank Barron-Sullivan,Legislative Assembly,Leschenault,Liberal,26.2.2005,general_election,21.2.2008,changed_party
+8000224,220,Daniel Frank Barron-Sullivan,Legislative Assembly,Leschenault,Independent,22.2.2008,changed_party,19.6.2008,changed_party
+8000225,220,Daniel Frank Barron-Sullivan,Legislative Assembly,Leschenault,Family First,20.6.2008,changed_party,6.9.2008,general_election
+8000231,230,Thomas Henry Bateman,Legislative Assembly,Canning,Labor,23.3.1968,general_election,8.2.1986,retired
+8000251,250,Pamela Anne Beggs,Legislative Assembly,Whitford,Labor,19.2.1983,general_election,6.2.1993,general_election_standing
+8000261,260,Horace Thurston Berry,Legislative Assembly,Irwin-Moore,Independent,9.9.1939,by_election,15.3.1947,general_election_standing
+8000271,270,Ronald Edward Bertram,Legislative Assembly,Mt Hawthorn,Labor,23.3.1968,general_election,18.2.1983,general_election
+8000273,270,Ronald Edward Bertram,Legislative Assembly,Balcatta,Labor,19.2.1983,general_election,4.2.1989,retired
+8000281,280,Arthur William Bickerton,Legislative Assembly,Pilbara,Labor,24.4.1958,by_election,30.3.1974,general_election_standing
+8000291,290,Matthew John Birney,Legislative Assembly,Kalgoorlie,Liberal,10.2.2001,general_election,6.9.2008,retired
+8000301,300,Barry Roy Blaikie,Legislative Assembly,Vasse,Liberal,20.2.1971,general_election,14.12.1996,retired
+8000311,310,Ian Charles Blayney,Legislative Assembly,Geraldton,Liberal,6.9.2008,general_election,23.7.2019,changed_party
+8000313,310,Ian Charles Blayney,Legislative Assembly,Geraldton,Independent,24.7.2019,changed_party,16.8.2019,changed_party
+8000314,310,Ian Charles Blayney,Legislative Assembly,Geraldton,Nationals WA,17.8.2019,changed_party,13.3.2021,general_election_standing
+8000321,320,Robert Clyde Bloffwitch,Legislative Assembly,Geraldton,Liberal,13.4.1991,by_election,10.2.2001,general_election_standing
+8000331,330,Michael Francis Board,Legislative Assembly,Jandakot,Liberal,6.2.1993,general_election,13.12.1996,general_election
+8000333,330,Michael Francis Board,Legislative Assembly,Murdoch,Liberal,14.12.1996,general_election,26.2.2005,retired
+8000351,350,William Stewart Bovell,Legislative Assembly,Sussex,Liberal,7.6.1947,by_election,24.3.1950,general_election
+8000353,350,William Stewart Bovell,Legislative Assembly,Vasse,Liberal,25.3.1950,general_election,20.2.1971,retired
+8000361,360,John James Mansell Bowler,Legislative Assembly,Eyre,Labor,10.2.2001,general_election,25.2.2005,general_election
+8000363,360,John James Mansell Bowler,Legislative Assembly,Murchison-Eyre,Labor,26.2.2005,general_election,27.2.2007,changed_party
+8000365,360,John James Mansell Bowler,Legislative Assembly,Murchison-Eyre,Independent,28.2.2007,changed_party,5.9.2008,general_election
+8000364,360,John James Mansell Bowler,Legislative Assembly,Kalgoorlie,Independent,6.9.2008,general_election,9.3.2013,retired
+8000371,370,John Boyland,Legislative Assembly,Kalgoorlie,Independent Nationalist,12.3.1921,general_election,14.12.1922,died
+8000381,380,Ignatius George Boyle,Legislative Assembly,Avon,Country Party,4.5.1935,by_election,20.11.1943,general_election_standing
+8000391,390,John Leslie Bradshaw,Legislative Assembly,Murray–Wellington,Liberal,19.2.1983,general_election,3.2.1989,general_election
+8000393,390,John Leslie Bradshaw,Legislative Assembly,Wellington,Liberal,4.2.1989,general_election,13.12.1996,general_election
+8000394,390,John Leslie Bradshaw,Legislative Assembly,Murray–Wellington,Liberal,14.12.1996,general_election,26.2.2005,retired
+8000401,400,John Joseph Brady,Legislative Assembly,Guildford–Midland,Labor,13.3.1948,by_election,30.3.1962,general_election
+8000403,400,John Joseph Brady,Legislative Assembly,Swan,Labor,31.3.1962,general_election,30.3.1974,retired
+8000411,410,David Brand,Legislative Assembly,Greenough,Liberal,27.10.1945,by_election,21.8.1975,resigned
+8000421,420,James Brebber,Legislative Assembly,North Perth,Ministerial,27.10.1905,general_election,11.9.1908,general_election
+8000431,430,Ernest Francis Bridge,Legislative Assembly,Kimberley,Labor,23.2.1980,general_election,26.7.1996,changed_party
+8000433,430,Ernest Francis Bridge,Legislative Assembly,Kimberley,Independent,27.7.1996,changed_party,10.2.2001,retired
+8000441,440,Ian Maxwell Britza,Legislative Assembly,Morley,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8000451,450,Edmund Vernon Brockman,Legislative Assembly,Sussex,Nationalist,8.4.1933,general_election,4.1.1938,died
+8000471,470,Clive Morris Brown,Legislative Assembly,Morley,Labor,6.2.1993,general_election,13.12.1996,general_election
+8000473,470,Clive Morris Brown,Legislative Assembly,Bassendean,Labor,14.12.1996,general_election,26.2.2005,retired
+8000481,480,Harry Brown,Legislative Assembly,Perth,Ministerial,28.6.1904,general_election,3.10.1911,general_election_standing
+8000491,490,Henry James Brown,Legislative Assembly,Pingelly,Country Party,22.3.1924,general_election,11.2.1933,died
+8000501,500,James McMillan Brown,Legislative Assembly,Merredin–Yilgarn,Labor,20.2.1971,general_election,30.3.1974,general_election_standing
+8000502,500,James McMillan Brown,Legislative Council,South East Province,Labor,22.5.1980,general_election,21.5.1989,general_election
+8000503,500,James McMillan Brown,Legislative Council,Agricultural Region,Labor,22.5.1989,general_election,3.3.1992,resigned
+8000511,510,Samuel McConnell Brown,Legislative Assembly,Subiaco,Nationalist,10.11.1917,by_election,12.3.1921,general_election_standing
+8000521,520,Thomas Leishman Brown,Legislative Assembly,Geraldton,Labor,21.11.1906,by_election,11.9.1908,general_election_standing
+8000531,530,Malcolm John Bryce,Legislative Assembly,Ascot,Labor,13.11.1971,by_election,18.2.1988,resigned
+8000541,540,Pamela Ann Buchanan,Legislative Assembly,Pilbara,Labor,19.2.1983,general_election,3.2.1989,general_election
+8000543,540,Pamela Ann Buchanan,Legislative Assembly,Ashburton,Labor,4.2.1989,general_election,31.1.1991,changed_party
+8000544,540,Pamela Ann Buchanan,Legislative Assembly,Ashburton,Independent,1.2.1991,changed_party,3.3.1992,resigned
+8000561,560,Brian Thomas Burke,Legislative Assembly,Balcatta,Labor,28.7.1973,by_election,29.3.1974,general_election
+8000563,560,Brian Thomas Burke,Legislative Assembly,Balga,Labor,30.3.1974,general_election,18.2.1977,general_election
+8000564,560,Brian Thomas Burke,Legislative Assembly,Balcatta,Labor,19.2.1977,general_election,18.2.1983,general_election
+8000565,560,Brian Thomas Burke,Legislative Assembly,Balga,Labor,19.2.1983,general_election,18.2.1988,resigned
+8000571,570,Terence Joseph Burke,Legislative Assembly,Perth,Labor,23.3.1968,general_election,18.3.1987,resigned
+8000581,580,Graham John Burkett,Legislative Assembly,Scarborough,Labor,19.2.1983,general_election,4.2.1989,general_election_standing
+8000591,590,Richard Paull Septimus Burt,Legislative Assembly,Murchison,Liberal,21.3.1959,general_election,22.3.1968,general_election
+8000593,590,Richard Paull Septimus Burt,Legislative Assembly,Murchison–Eyre,Liberal,23.3.1968,general_election,20.2.1971,retired
+8000611,610,Troy Raymond Buswell,Legislative Assembly,Vasse,Liberal,26.2.2005,general_election,3.9.2014,resigned
+8000621,620,Noel Albert Butcher,Legislative Assembly,Gascoyne,Independent Liberal,13.10.1951,by_election,14.2.1953,general_election_standing
+8000631,630,William James Butcher,Legislative Assembly,Gascoyne,,24.4.1901,general_election,3.10.1911,general_election_standing
+8000633,630,William James Butcher,Legislative Assembly,Roebourne,Liberal,12.11.1915,by_election,18.10.1917,retired
+8000641,640,Tony Buti,Legislative Assembly,Armadale,Labor,2.10.2010,by_election,,
+8000651,650,Richard Buzacott,Legislative Assembly,Menzies,Labor,11.9.1908,general_election,2.11.1908,declared_void
+8000661,660,Marinus Frederick Alfred Canning,Legislative Assembly,East Perth,,19.12.1890,general_election,15.6.1894,general_election_standing
+8000671,670,Florence Gillies Cardell-Oliver,Legislative Assembly,Subiaco,,15.2.1936,general_election,7.4.1956,retired
+8000681,680,Adele Simone Carles,Legislative Assembly,Fremantle,Greens (WA),16.5.2009,by_election,5.5.2010,changed_party
+8000683,680,Adele Simone Carles,Legislative Assembly,Fremantle,Independent,6.5.2010,changed_party,9.3.2013,general_election_standing
+8000691,690,Alan John Carpenter,Legislative Assembly,Willagee,Labor,14.12.1996,general_election,2.10.2009,resigned
+8000711,710,Jeffrey Phillip Carr,Legislative Assembly,Geraldton,Labor,30.3.1974,general_election,28.2.1991,resigned
+8000731,730,Lionel Lewin Carter,Legislative Assembly,Leederville,Nationalist,12.3.1921,general_election,22.3.1924,general_election_standing
+8000741,740,Earl Douglas Cash,Legislative Assembly,Mirrabooka,Liberal,23.3.1968,general_election,20.2.1971,general_election_standing
+8000751,750,Samuel Ernest Cash,Legislative Assembly,Mt Lawley,Liberal,17.11.1984,by_election,4.2.1989,retired
+8000752,750,Samuel Ernest Cash,Legislative Council,North Metropolitan Region,Liberal,22.5.1989,general_election,21.5.2009,retired
+8000761,760,Giovanni Mario Castrilli,Legislative Assembly,Bunbury,Liberal,26.2.2005,general_election,11.3.2017,retired
+8000771,770,Nicholas Mark Catania,Legislative Assembly,Balcatta,Labor,4.2.1989,general_election,14.12.1996,general_election_standing
+8000782,780,Vincent Alexander Catania,Legislative Council,Mining and Pastoral Region,Labor,22.5.2005,general_election,12.8.2008,resigned
+8000781,780,Vincent Alexander Catania,Legislative Assembly,North West,Labor,6.9.2008,general_election,19.7.2009,changed_party
+8000785,780,Vincent Alexander Catania,Legislative Assembly,North West,Independent,20.7.2009,changed_party,28.8.2009,changed_party
+8000784,780,Vincent Alexander Catania,Legislative Assembly,North West,Nationals WA,29.8.2009,changed_party,8.3.2013,general_election
+8000783,780,Vincent Alexander Catania,Legislative Assembly,North West Central,Nationals WA,9.3.2013,general_election,8.8.2022,resigned
+8000791,790,Thomas Chesson,Legislative Assembly,Cue,Labor,12.11.1913,by_election,12.4.1930,retired
+8000801,800,John Herbert Church,Legislative Assembly,Roebourne,Nationalist,6.2.1932,by_election,8.4.1933,general_election_standing
+8000811,810,James George Clarko,Legislative Assembly,Karrinyup,Liberal,30.3.1974,general_election,3.2.1989,general_election
+8000813,810,James George Clarko,Legislative Assembly,Marmion,Liberal,4.2.1989,general_election,14.12.1996,retired
+8000821,820,Barnard Drummond Clarkson,Legislative Assembly,Toodyay,Forrest Party,19.12.1890,general_election,28.4.1897,general_election_standing
+8000831,830,Robert Ernest Clothier,Legislative Assembly,Maylands,Labor,8.4.1933,general_election,15.2.1936,general_election_standing
+8000841,840,Alexander McAllister Clydesdale,Legislative Assembly,Canning,Labor,12.3.1921,general_election,12.4.1930,general_election_standing
+8000842,840,Alexander McAllister Clydesdale,Legislative Council,Metropolitan–Suburban Province,Labor,22.5.1932,general_election,21.5.1938,general_election_standing
+8000851,850,Philip Collier,Legislative Assembly,Boulder,Labor,27.10.1905,general_election,18.10.1948,died
+8000871,870,Francis Connor,Legislative Assembly,East Kimberley,Independent,20.4.1893,by_election,27.6.1904,general_election
+8000873,870,Francis Connor,Legislative Assembly,Kimberley,Independent,28.6.1904,general_election,13.11.1905,general_election_standing
+8000872,870,Francis Connor,Legislative Council,North Province,Independent,4.6.1906,general_election,24.8.1916,died
+8000881,880,John Richard Arthur Conolly,Legislative Assembly,Dundas,Independent Ministerial,7.5.1897,general_election,26.4.1901,retired
+8000891,890,Elizabeth Constable,Legislative Assembly,Floreat,Independent,20.7.1991,by_election,13.12.1996,general_election
+8000893,890,Elizabeth Constable,Legislative Assembly,Churchlands,Independent,14.12.1996,general_election,9.3.2013,retired
+8000901,900,Roger Cook,Legislative Assembly,Kwinana,Labor,6.9.2008,general_election,,
+8000911,910,Wyndham Truran Cook,Legislative Assembly,Albany,Labor,6.6.1970,by_election,30.3.1974,general_election_standing
+8000921,920,Joseph Cookworthy,Legislative Assembly,Sussex,,12.12.1890,general_election,3.5.1897,general_election_standing
+8000931,930,Edwin Wilkie Corboy,Legislative Assembly,Yilgarn,Labor,12.3.1921,general_election,11.4.1930,general_election
+8000933,930,Edwin Wilkie Corboy,Legislative Assembly,Yilgarn–Coolgardie,Labor,12.4.1930,general_election,8.4.1933,retired
+8000941,940,George Meredith Cornell,Legislative Assembly,Avon,Country Party,15.3.1947,general_election,2.3.1950,general_election
+8000943,940,George Meredith Cornell,Legislative Assembly,Mt Marshall,Country Party,3.3.1950,general_election,6.7.1967,died
+8000951,950,Richard Fairfax Court,Legislative Assembly,Nedlands,Liberal,13.3.1982,by_election,27.4.2001,resigned
+8000961,960,Charles Walter Michael Court,Legislative Assembly,Nedlands,Liberal,14.2.1953,general_election,31.1.1982,resigned
+8000971,970,Aubrey Augustus Michael Coverley,Legislative Assembly,Kimberley,Labor,5.4.1924,general_election,19.3.1953,died
+8000981,980,Edith Dircksey Cowan,Legislative Assembly,West Perth,Nationalist,12.3.1921,general_election,22.3.1924,general_election_standing
+8000991,990,Hendy John Cowan,Legislative Assembly,Merredin-Yilgarn,Country Party,30.3.1974,general_election,27.7.1974,changed_party
+8000995,990,Hendy John Cowan,Legislative Assembly,Merredin-Yilgarn,National Country,28.7.1974,changed_party,18.2.1977,general_election
+8000993,990,Hendy John Cowan,Legislative Assembly,Merredin,National Country,19.2.1977,general_election,27.8.1978,changed_party
+8000996,990,Hendy John Cowan,Legislative Assembly,Merredin,Independent,28.8.1978,changed_party,11.10.1978,changed_party
+8000994,990,Hendy John Cowan,Legislative Assembly,Merredin,Nationals WA,12.10.1978,changed_party,16.10.2001,resigned
+8001001,1000,Peter Ernest Cowan,Legislative Assembly,Mt Leonora,Labor,7.11.1928,by_election,12.4.1930,general_election_standing
+8001011,1010,George Stanyford Francis Cowcher,Legislative Assembly,Williams,Liberal,28.6.1904,general_election,3.10.1911,general_election_standing
+8001021,1020,Murray John Cowper,Legislative Assembly,Murray,Liberal,26.2.2005,general_election,5.9.2008,general_election
+8001023,1020,Murray John Cowper,Legislative Assembly,Murray-Wellington,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8001031,1030,Peter Joseph Aloysius Coyne,Legislative Assembly,Murchison Eyre,Liberal,20.2.1971,general_election,8.2.1986,retired
+8001041,1040,James Frederick Craig,Legislative Assembly,Toodyay,Country Party,21.3.1959,general_election,20.2.1971,retired
+8001051,1050,Margaret June Craig,Legislative Assembly,Wellington,Liberal,30.3.1974,general_election,19.2.1983,general_election_standing
+8001061,1060,Albert Victor Crane,Legislative Assembly,Moore,Country Party,30.3.1974,general_election,27.7.1974,changed_party
+8001064,1060,Albert Victor Crane,Legislative Assembly,Moore,National Country,28.7.1974,changed_party,28.1.1985,changed_party
+8001063,1060,Albert Victor Crane,Legislative Assembly,Moore,Liberal,29.1.1985,changed_party,4.2.1989,retired
+8001071,1070,Harold William Crommelin,Legislative Assembly,Claremont,Liberal,7.4.1956,general_election,23.3.1968,retired
+8001081,1080,Charles Cross,Legislative Assembly,Canning,Labor,8.4.1933,general_election,15.3.1947,general_election_standing
+8001091,1090,Edward Joseph Cunningham,Legislative Assembly,Balga,Labor,19.3.1988,by_election,3.2.1989,general_election
+8001093,1090,Edward Joseph Cunningham,Legislative Assembly,Marangaroo,Labor,4.2.1989,general_election,13.12.1996,general_election
+8001094,1090,Edward Joseph Cunningham,Legislative Assembly,Girrawheen,Labor,14.12.1996,general_election,10.2.2001,retired
+8001102,1100,James Cunningham,Legislative Council,North East Province,Labor,7.7.1916,by_election,21.5.1922,general_election_standing
+8001101,1100,James Cunningham,Legislative Assembly,Kalgoorlie,Labor,13.1.1923,by_election,15.2.1936,retired
+8001111,1110,John Cunningham,Legislative Assembly,Greenough,Country Party,21.10.1914,general_election,26.9.1917,general_election_standing
+8001121,1120,Henry Curran,Legislative Assembly,South Fremantle,Labor,12.3.1960,by_election,30.3.1962,general_election
+8001123,1120,Henry Curran,Legislative Assembly,Cockburn,Labor,31.3.1962,general_election,23.3.1968,retired
+8001131,1130,Gabriel Thomas Dadour,Legislative Assembly,Subiaco,Liberal,20.2.1971,general_election,12.10.1983,changed_party
+8001133,1130,Gabriel Thomas Dadour,Legislative Assembly,Subiaco,Independent,13.10.1983,changed_party,8.2.1986,general_election
+8001141,1140,Henry Daglish,Legislative Assembly,Subiaco,,24.4.1901,general_election,3.10.1911,general_election_standing
+8001151,1150,Everard Firebrace Darlot,Legislative Assembly,Murchison,Forrest Party,29.11.1890,general_election,18.9.1894,resigned
+8001161,1160,Leonard Hawthorn Darlot,Legislative Assembly,De Grey,Ministerial,28.5.1900,by_election,24.4.1901,retired
+8001171,1170,Arthur Elvin Davies,Legislative Assembly,South Fremantle,Liberal,21.7.1906,by_election,3.10.1911,retired
+8001181,1180,Joseph Thomas Davies,Legislative Assembly,Guildford,National Labor,29.9.1917,general_election,22.3.1924,general_election_standing
+8001192,1190,Mia Jane Davies,Legislative Council,Agricultural Region,Nationals WA,22.5.2009,general_election,12.2.2013,resigned
+8001191,1190,Mia Jane Davies,Legislative Assembly,Central Wheatbelt,Nationals WA,9.3.2013,general_election,8.3.2025,retired
+8001201,1200,Ronald Davies,Legislative Assembly,Victoria Park,Labor,26.8.1961,by_election,16.4.1986,resigned
+8001212,1210,John Sydney Davis,Legislative Council,Geraldton,,12.3.1884,by_election,27.10.1884,retired
+8001221,1220,John Howard Dadley Day,Legislative Assembly,Darling Range,Liberal,6.2.1993,general_election,5.9.2008,general_election
+8001223,1220,John Howard Dadley Day,Legislative Assembly,Kalamunda,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8001232,1230,Lancel Victor De Hamel,Legislative Council,Albany,,4.2.1889,general_election,21.10.1890,dissolution
+8001231,1230,Lancel Victor De Hamel,Legislative Assembly,Albany,Oppositionist,9.12.1890,general_election,22.6.1894,general_election
+8001241,1240,Anthony James Dean,Legislative Assembly,Bunbury,Labor,10.2.2001,general_election,26.2.2005,general_election_standing
+8001251,1250,James Samuel Denton,Legislative Assembly,Moore,,12.3.1921,general_election,26.3.1927,general_election_standing
+8001261,1260,Arthur James Diamond,Legislative Assembly,South Fremantle,,24.4.1901,general_election,22.6.1906,died
+8001281,1280,Victor Doney,Legislative Assembly,Williams–Narrogin,Country Party,7.11.1928,by_election,2.3.1950,general_election
+8001283,1280,Victor Doney,Legislative Assembly,Narrogin,Country Party,3.3.1950,general_election,7.4.1956,retired
+8001291,1290,Francis Anthony Donovan,Legislative Assembly,Morley–Swan,Labor,9.5.1987,by_election,3.2.1989,general_election
+8001293,1290,Francis Anthony Donovan,Legislative Assembly,Morley,Labor,4.2.1989,general_election,6.10.1991,changed_party
+8001294,1290,Francis Anthony Donovan,Legislative Assembly,Morley,Independent Labor,7.10.1991,changed_party,6.2.1993,retired
+8001301,1300,Bronterre Washington Dooley,Legislative Assembly,Geraldton,Labor,3.10.1911,general_election,19.10.1913,died
+8001311,1310,John Biase D'Orazio,Legislative Assembly,Ballajura,Labor,10.2.2001,general_election,28.8.2006,changed_party
+8001313,1310,John Biase D'Orazio,Legislative Assembly,Ballajura,Independent Labor,29.8.2006,changed_party,14.4.2008,changed_party
+8001314,1310,John Biase D'Orazio,Legislative Assembly,Ballajura,Labor,15.4.2008,changed_party,25.6.2008,changed_party
+8001315,1310,John Biase D'Orazio,Legislative Assembly,Ballajura,Independent,26.6.2008,changed_party,6.9.2008,general_election_standing
+8001321,1320,Clarence Isaac Doust,Legislative Assembly,Nelson,Independent,15.2.1936,general_election,18.3.1939,general_election_standing
+8001332,1330,Peter M'Callum Dowding,Legislative Council,North Province,Labor,22.5.1980,general_election,15.1.1986,resigned
+8001331,1330,Peter M'Callum Dowding,Legislative Assembly,Maylands,Labor,8.2.1986,general_election,26.4.1990,resigned
+8001341,1340,Thomas Percy Draper,Legislative Assembly,West Perth,Ministerial,2.9.1907,by_election,3.10.1911,retired
+8001343,1340,Thomas Percy Draper,Legislative Assembly,West Perth,Nationalist,29.9.1917,general_election,12.3.1921,general_election_standing
+8001351,1350,Thomas Duff,Legislative Assembly,Claremont,Nationalist,14.9.1918,by_election,12.3.1921,retired
+8001362,1360,Wendy Maxine Duncan,Legislative Council,Agricultural Region,Nationals WA,29.1.2008,,21.5.2009,resigned
+8001363,1360,Wendy Maxine Duncan,Legislative Council,Mining and Pastoral Region,Nationals WA,22.5.2009,general_election,12.2.2013,resigned
+8001361,1360,Wendy Maxine Duncan,Legislative Assembly,Kalgoorlie,Nationals WA,9.3.2013,general_election,11.3.2017,retired
+8001371,1370,Kenneth Wathen Dunn,Legislative Assembly,Darling Range,Liberal,31.3.1962,general_election,20.2.1971,retired
+8001381,1380,Michael Patrick Durack,Legislative Assembly,Kimberley,,9.11.1917,general_election,5.4.1924,retired
+8001391,1390,Peter Drew Durack,Legislative Assembly,Perth,Liberal,20.2.1965,general_election,23.3.1968,general_election_standing
+8001401,1400,Walter Dwyer,Legislative Assembly,Perth,Labor,3.10.1911,general_election,21.10.1914,general_election_standing
+8001411,1410,William Tresize Eddy,Legislative Assembly,Coolgardie,Liberal,27.10.1905,general_election,11.9.1908,general_election_standing
+8001421,1420,Cheryl Lynn Edwardes,Legislative Assembly,Kingsley,Liberal,4.2.1989,general_election,26.2.2005,retired
+8001431,1430,Judith Mary Edwards,Legislative Assembly,Maylands,Labor,26.5.1990,by_election,6.9.2008,retired
+8001441,1440,Jeremy Philip Dalhousie Edwards,Legislative Assembly,Greenough,Liberal,10.2.2001,general_election,26.2.2005,general_election_standing
+8001451,1450,Ross Mewburn Elliott,Legislative Assembly,Canning,Liberal,20.2.1965,general_election,23.3.1968,general_election_standing
+8001471,1470,Henry Augustus Ellis,Legislative Assembly,Coolgardie,,28.6.1904,general_election,27.10.1905,general_election_standing
+8001481,1480,Eleni Evangel,Legislative Assembly,Perth,Liberal,9.3.2013,general_election,11.3.2017,general_election_standing
+8001491,1490,Edward Thomas Evans,Legislative Assembly,Kalgoorlie,Labor,23.2.1980,general_election,30.4.1981,died
+8001501,1500,Hywel David Evans,Legislative Assembly,Warren,Labor,23.3.1968,general_election,4.2.1989,retired
+8001511,1510,Thomas Daniel Evans,Legislative Assembly,Kalgoorlie,Labor,7.4.1956,general_election,23.2.1980,retired
+8001521,1520,John Ewing,Legislative Assembly,South-West Mining District,Liberal,28.4.1901,general_election,24.6.1904,general_election_standing
+8001523,1520,John Ewing,Legislative Assembly,Collie,Ministerial,27.10.1905,general_election,11.9.1908,general_election_standing
+8001522,1520,John Ewing,Legislative Council,South West Province,,18.5.1916,by_election,30.11.1933,died
+8001541,1540,Josephine Farrer,Legislative Assembly,Kimberley,Labor,9.3.2013,general_election,13.3.2021,resigned
+8001551,1550,John Maxwell Ferguson,Legislative Assembly,North Fremantle,Liberal,22.8.1903,by_election,28.6.1904,general_election_standing
+8001561,1560,Percy Douglas Ferguson,Legislative Assembly,Moore,Country Party,26.3.1927,general_election,11.4.1930,general_election
+8001563,1560,Percy Douglas Ferguson,Legislative Assembly,Irwin-Moore,Country Party,12.4.1930,general_election,18.3.1939,general_election_standing
+8001571,1570,Harry Arthur Fletcher,Legislative Assembly,Fremantle,Labor,21.3.1959,general_election,19.2.1977,retired
+8001581,1580,George James Foley,Legislative Assembly,Mt Leonora,,3.10.1911,general_election,18.11.1920,resigned
+8001592,1590,Alexander Forrest,Legislative Council,Kimberley,,1.2.1887,election,21.10.1890,dissolution
+8001591,1590,Alexander Forrest,Legislative Assembly,West Kimberley,Ministerial,27.11.1890,general_election,20.6.1901,died
+8001601,1600,David Forrest,Legislative Assembly,Ashburton,Ministerial,24.4.1900,by_election,24.4.1901,retired
+8001622,1620,John Charles Griffiths Foulkes,Legislative Council,South West Province,Liberal,16.7.1894,general_election,27.7.1896,retired
+8001621,1620,John Charles Griffiths Foulkes,Legislative Assembly,Claremont,Liberal,11.6.1902,by_election,3.10.1911,retired
+8001631,1630,Thomas Fox,Legislative Assembly,South Fremantle,Labor,4.5.1935,by_election,20.4.1951,died
+8001641,1640,Joseph Michael Francis,Legislative Assembly,Jandakot,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8001651,1650,Janine Marie Freeman,Legislative Assembly,Nollamara,Labor,6.9.2008,general_election,8.3.2013,general_election
+8001653,1650,Janine Marie Freeman,Legislative Assembly,Mirrabooka,Labor,9.3.2013,general_election,13.3.2021,resigned
+8001661,1660,William James Gaffy,Legislative Assembly,Canning,Labor,7.4.1956,general_election,21.3.1959,general_election_standing
+8001671,1670,Geoffrey Ian Gallop,Legislative Assembly,Victoria Park,Labor,7.6.1986,by_election,25.1.2006,resigned
+8001681,1680,James Gardiner,Legislative Assembly,Albany,Opposition,24.4.1901,general_election,28.6.1904,retired
+8001683,1680,James Gardiner,Legislative Assembly,Irwin,Country Party,21.10.1914,general_election,12.3.1921,retired
+8001691,1690,Joseph Peter Gardiner,Legislative Assembly,Roebourne,Labor,31.10.1911,general_election,30.9.1915,disqualified
+8001701,1700,Harry Walter Gayfer,Legislative Assembly,Avon,Country Party,31.3.1962,general_election,30.3.1974,retired
+8001702,1700,Harry Walter Gayfer,Legislative Council,Central Province,Country Party,22.5.1974,general_election,27.7.1974,changed_party
+8001704,1700,Harry Walter Gayfer,Legislative Council,Central Province,National Country,28.7.1974,changed_party,28.1.1985,changed_party
+8001703,1700,Harry Walter Gayfer,Legislative Council,Central Province,Nationals WA,29.1.1985,changed_party,21.5.1989,retired
+8001711,1710,William James George,Legislative Assembly,Murray,Liberal,12.2.1895,by_election,1.7.1902,resigned
+8001713,1710,William James George,Legislative Assembly,Murray–Wellington,,3.10.1911,general_election,12.4.1930,retired
+8001731,1730,Archibald Gilchrist,Legislative Assembly,Gascoyne,Liberal,4.11.1914,general_election,29.9.1917,general_election_standing
+8001741,1740,Frederick Gill,Legislative Assembly,Balcatta,Labor,28.6.1904,general_election,27.10.1905,general_election_standing
+8001743,1740,Frederick Gill,Legislative Assembly,Balcatta,Labor,11.9.1908,general_election,2.10.1911,general_election
+8001744,1740,Frederick Gill,Legislative Assembly,Leederville,Labor,3.10.1911,general_election,21.10.1914,general_election_standing
+8001751,1750,Glenys Jenolan Godfrey,Legislative Assembly,Belmont,Liberal,9.3.2013,general_election,11.3.2017,general_election_standing
+8001761,1760,William Beattie Gordon,Legislative Assembly,South Perth,Ministerial,24.4.1901,general_election,27.6.1904,general_election
+8001763,1760,William Beattie Gordon,Legislative Assembly,Canning,Ministerial,28.6.1904,general_election,3.10.1911,general_election_standing
+8001771,1770,Hugh Alexander Gourley,Legislative Assembly,Leonora,Labor,11.9.1908,general_election,3.10.1911,retired
+8001781,1780,Herbert Ernst Graham,Legislative Assembly,East Perth,Labor,14.8.1943,by_election,30.3.1962,general_election
+8001783,1780,Herbert Ernst Graham,Legislative Assembly,Balcatta,Labor,31.3.1962,general_election,30.5.1973,resigned
+8001791,1790,Larry Graham,Legislative Assembly,Pilbara,Labor,4.2.1989,general_election,14.2.2000,changed_party
+8001793,1790,Larry Graham,Legislative Assembly,Pilbara,Independent,15.2.2000,changed_party,26.2.2005,retired
+8001801,1800,David Grayden,Legislative Assembly,Nedlands,Independent Liberal,25.3.1950,general_election,14.2.1953,general_election_standing
+8001811,1810,William Leonard Grayden,Legislative Assembly,Middle Swan,Liberal,15.3.1947,general_election,27.10.1949,resigned
+8001813,1810,William Leonard Grayden,Legislative Assembly,South Perth,Independent Liberal,7.4.1956,general_election,30.3.1962,changed_party
+8001814,1810,William Leonard Grayden,Legislative Assembly,South Perth,Liberal,31.3.1962,changed_party,6.2.1993,retired
+8001821,1820,Albert Ernest Green,Legislative Assembly,Kalgoorlie,Labor,3.10.1911,general_election,8.12.1913,resigned
+8001823,1820,Albert Ernest Green,Legislative Assembly,Kalgoorlie,Labor,21.10.1914,general_election,12.3.1921,general_election_standing
+8001841,1840,Robert William Greig,Legislative Assembly,Darling Range,Liberal,24.10.1987,by_election,4.2.1989,general_election_standing
+8001851,1850,Geoffrey Royden Grewar,Legislative Assembly,Roe,Liberal,30.3.1974,general_election,19.2.1983,general_election_standing
+8001861,1860,Arthur Frederick Griffith,Legislative Assembly,Canning,Liberal,25.3.1950,general_election,14.2.1953,general_election_standing
+8001862,1860,Arthur Frederick Griffith,Legislative Council,Suburban Province,Liberal,20.6.1953,by_election,21.5.1965,general_election
+8001863,1860,Arthur Frederick Griffith,Legislative Council,North Metropolitan Province,Liberal,22.5.1965,general_election,21.5.1977,retired
+8001871,1870,Harry Albert Griffiths,Legislative Assembly,York,Country Party,21.10.1914,general_election,12.3.1921,general_election
+8001873,1870,Harry Albert Griffiths,Legislative Assembly,Avon,Country Party,22.3.1924,general_election,23.3.1935,died
+8001881,1880,Julian Fletcher Grill,Legislative Assembly,Yilgarn–Dundas,Labor,19.2.1977,general_election,18.2.1983,general_election
+8001883,1880,Julian Fletcher Grill,Legislative Assembly,Esperance–Dundas,Labor,19.2.1983,general_election,3.2.1989,general_election
+8001884,1880,Julian Fletcher Grill,Legislative Assembly,Eyre,Labor,4.2.1989,general_election,10.2.2001,retired
+8001891,1890,Brendon John Grylls,Legislative Assembly,Merredin,Nationals WA,24.11.2001,by_election,5.9.2008,general_election
+8001893,1890,Brendon John Grylls,Legislative Assembly,Central Wheatbelt,Nationals WA,6.9.2008,general_election,8.3.2013,general_election
+8001894,1890,Brendon John Grylls,Legislative Assembly,Pilbara,Nationals WA,9.3.2013,general_election,11.3.2017,general_election_standing
+8001901,1900,Dianne Joy Guise,Legislative Assembly,Wanneroo,Labor,10.2.2001,general_election,6.9.2008,general_election_standing
+8001911,1910,Arthur Courthope Gull,Legislative Assembly,Swan,Ministerial,27.10.1905,general_election,11.9.1908,general_election_standing
+8001921,1920,Frank Guthrie,Legislative Assembly,Bunbury,Labor,25.3.1950,general_election,21.9.1955,died
+8001931,1930,Hugh Norman Guthrie,Legislative Assembly,Subiaco,Liberal,21.3.1959,general_election,20.2.1971,retired
+8001942,1940,Edmund Henry Hartley Hall,Legislative Council,Central Province,Country Party,22.5.1928,general_election,15.2.1947,resigned
+8001941,1940,Edmund Henry Hartley Hall,Legislative Assembly,Geraldton,Country Party,15.3.1947,general_election,25.3.1950,general_election_standing
+8001951,1950,Henry Lyall Hall,Legislative Assembly,Perth,Forrest Party,5.5.1897,general_election,24.4.1901,retired
+8001961,1960,Jack Hall,Legislative Assembly,Albany,Labor,7.4.1956,general_election,14.4.1970,resigned
+8001972,1970,Elsie Kay Hallahan,Legislative Council,South-East Metropolitan Province,Labor,22.5.1983,general_election,21.5.1989,general_election
+8001973,1970,Elsie Kay Hallahan,Legislative Council,East Metropolitan Region,Labor,22.5.1989,general_election,13.1.1993,resigned
+8001971,1970,Elsie Kay Hallahan,Legislative Assembly,Armadale,Labor,6.2.1993,general_election,14.12.1996,retired
+8001981,1980,Kim Desmond Hames,Legislative Assembly,Dianella,Liberal,6.2.1993,general_election,13.12.1996,general_election
+8001983,1980,Kim Desmond Hames,Legislative Assembly,Yokine,Liberal,14.12.1996,general_election,10.2.2001,general_election_standing
+8001984,1980,Kim Desmond Hames,Legislative Assembly,Dawesville,Liberal,26.2.2005,general_election,30.1.2017,retired
+8002001,2000,John Joseph Harman,Legislative Assembly,Maylands,Labor,23.3.1968,general_election,8.2.1986,retired
+8002012,2010,Charles Harper,Legislative Council,North District,Forrest Party,28.3.1878,by_election,12.3.1880,general_election
+8002013,2010,Charles Harper,Legislative Council,York,Forrest Party,27.10.1884,general_election,21.10.1890,dissolution
+8002011,2010,Charles Harper,Legislative Assembly,Beverley,Forrest Party,4.12.1890,general_election,27.10.1905,retired
+8002021,2020,Nathaniel White Harper,Legislative Assembly,Beverley,Liberal,16.8.1910,by_election,2.10.1911,general_election
+8002023,2020,Nathaniel White Harper,Legislative Assembly,Pingelly,Liberal,3.10.1911,general_election,21.10.1914,general_election_standing
+8002031,2030,Thomas Hamlet Harrison,Legislative Assembly,Avon,,21.10.1914,general_election,22.3.1924,general_election_standing
+8002041,2040,Thomas George Hart,Legislative Assembly,Roe,Country Party,31.3.1962,general_election,30.6.1967,resigned
+8002051,2050,Thomas Augustine Hartrey,Legislative Assembly,Boulder–Dundas,Labor,20.2.1971,general_election,19.2.1977,retired
+8002061,2060,Liza Mary Harvey,Legislative Assembly,Scarborough,Liberal,6.9.2008,general_election,13.3.2021,general_election_standing
+8002081,2080,William Ralph Boucher Hassell,Legislative Assembly,Cottesloe,Liberal,19.2.1977,general_election,28.6.1990,resigned
+8002101,2100,Robert Hastie,Legislative Assembly,Kanowna,Labor,24.4.1901,general_election,27.10.1905,retired
+8002111,2110,Christopher David Hatton,Legislative Assembly,Balcatta,Liberal,9.3.2013,general_election,11.3.2017,general_election_standing
+8002121,2120,Albert Redvers George Hawke,Legislative Assembly,Northam,Labor,8.4.1933,general_election,23.3.1968,retired
+8002131,2130,Thomas Hayward,Legislative Assembly,Bunbury,Liberal,24.4.1901,general_election,23.6.1904,general_election
+8002133,2130,Thomas Hayward,Legislative Assembly,Wellington,Liberal,24.6.1904,general_election,3.10.1911,retired
+8002141,2140,Stanley Heal,Legislative Assembly,West Perth,Labor,14.2.1953,general_election,30.3.1962,general_election
+8002143,2140,Stanley Heal,Legislative Assembly,Perth,Labor,31.3.1962,general_election,20.2.1965,general_election_standing
+8002151,2150,John Merrifield Hearman,Legislative Assembly,Blackwood,Liberal,25.3.1950,general_election,23.3.1968,general_election_standing
+8002161,2160,James Hegney,Legislative Assembly,Middle Swan,Labor,12.4.1930,general_election,15.3.1947,general_election_standing
+8002163,2160,James Hegney,Legislative Assembly,Middle Swan,Labor,25.3.1950,general_election,30.3.1962,general_election
+8002164,2160,James Hegney,Legislative Assembly,Belmont,Labor,31.3.1962,general_election,23.3.1968,retired
+8002171,2170,William Hegney,Legislative Assembly,Pilbara,Labor,18.3.1939,general_election,24.3.1950,general_election
+8002173,2170,William Hegney,Legislative Assembly,Mount Hawthorn,Labor,25.3.1950,general_election,23.3.1968,retired
+8002181,2180,Edward Ernest Heitmann,Legislative Assembly,Cue,Labor,24.6.1904,general_election,4.11.1913,resigned
+8002183,2180,Edward Ernest Heitmann,Legislative Assembly,Geraldton,Labor,21.10.1914,general_election,20.3.1917,resigned
+8002191,2190,Yvonne Daphne Henderson,Legislative Assembly,Gosnells,Labor,19.2.1983,general_election,3.2.1989,general_election
+8002193,2190,Yvonne Daphne Henderson,Legislative Assembly,Thornlie,Labor,4.2.1989,general_election,14.12.1996,retired
+8002201,2200,Guy Gavin Henn,Legislative Assembly,Leederville,Liberal,21.3.1959,general_election,28.2.1962,general_election
+8002203,2200,Guy Gavin Henn,Legislative Assembly,Wembley,Liberal,1.3.1962,general_election,20.2.1971,retired
+8002211,2210,Ernest Percival Henshaw,Legislative Assembly,Collie,Labor,24.6.1904,general_election,27.10.1905,general_election_standing
+8002221,2220,Thomas John Heron,Legislative Assembly,Mt Leonora,Labor,14.12.1920,by_election,3.10.1928,died
+8002231,2230,Thomas Alexander Albert Herzfeld,Legislative Assembly,Mundaring,Liberal,19.2.1977,general_election,19.2.1983,general_election_standing
+8002241,2240,Henry Edward Hickmott,Legislative Assembly,Pingelly,,21.10.1914,general_election,22.3.1924,general_election_standing
+8002261,2260,John Joseph Higham,Legislative Assembly,Fremantle,Liberal,18.7.1896,by_election,28.6.1904,retired
+8002271,2270,Gordon Leslie Hill,Legislative Assembly,Swan,Labor,13.3.1982,by_election,18.2.1983,general_election
+8002273,2270,Gordon Leslie Hill,Legislative Assembly,Helena,Labor,19.2.1983,general_election,4.8.1994,resigned
+8002281,2280,Leonard Louis Hill,Legislative Assembly,Albany,Country Party,15.2.1936,general_election,7.4.1956,general_election_standing
+8002291,2290,Shane Robin Hill,Legislative Assembly,Geraldton,Labor,10.2.2001,general_election,6.9.2008,general_election_standing
+8002301,2300,Ernest Knight Hoar,Legislative Assembly,Nelson,Labor,20.11.1943,general_election,2.3.1950,general_election
+8002303,2300,Ernest Knight Hoar,Legislative Assembly,Nelson,Labor,3.3.1950,general_election,17.12.1957,resigned
+8002311,2310,Barry James Hodge,Legislative Assembly,Melville,Labor,19.2.1977,general_election,4.2.1989,general_election_standing
+8002321,2320,Katina Hodson-Thomas,Legislative Assembly,Carine,Liberal,14.12.1996,general_election,6.9.2008,retired
+8002331,2330,Edward Joseph Frederick Holman,Legislative Assembly,Forrest,Labor,20.5.1939,by_election,15.3.1947,retired
+8002351,2350,Mary Alice Holman,Legislative Assembly,Forrest,Labor,3.4.1925,by_election,20.3.1939,died
+8002361,2360,Joseph John Holmes,Legislative Assembly,East Fremantle,Liberal,5.5.1897,general_election,28.6.1904,general_election_standing
+8002363,2360,Joseph John Holmes,Legislative Assembly,East Fremantle,Ministerial,27.10.1905,general_election,24.4.1906,declared_void
+8002362,2360,Joseph John Holmes,Legislative Council,North Province,,21.3.1914,by_election,25.4.1942,died
+8002371,2370,Monica Rose Holmes,Legislative Assembly,Southern River,Liberal,14.12.1996,general_election,10.2.2001,general_election_standing
+8002391,2390,John Marquis Hopkins,Legislative Assembly,Boulder,Liberal,24.4.1901,general_election,27.10.1905,general_election_standing
+8002393,2390,John Marquis Hopkins,Legislative Assembly,Beverley,Liberal,11.9.1908,general_election,28.7.1910,disqualified
+8002401,2400,Austin Alvis Horan,Legislative Assembly,Yilgarn,Labor,28.6.1904,general_election,3.10.1911,general_election_standing
+8002411,2410,Montague Grant House,Legislative Assembly,Katanning–Roe,Nationals WA,8.2.1986,general_election,3.2.1989,general_election
+8002413,2410,Montague Grant House,Legislative Assembly,Stirling,Nationals WA,4.2.1989,general_election,26.2.2005,retired
+8002421,2420,George Yorke Hubble,Legislative Assembly,Gascoyne,Ministerial,28.4.1897,general_election,24.4.1901,retired
+8002431,2430,Charles Arthur Hudson,Legislative Assembly,Dundas,Labor,20.11.1905,general_election,2.10.1911,general_election
+8002433,2430,Charles Arthur Hudson,Legislative Assembly,Yilgarn,,3.10.1911,general_election,12.3.1921,general_election_standing
+8002451,2450,Judith Hughes,Legislative Assembly,Kingsley,Labor,26.2.2005,general_election,6.9.2008,general_election_standing
+8002461,2460,"Thomas John ""Diver"" Hughes",Legislative Assembly,East Perth,,18.11.1922,by_election,26.3.1927,retired
+8002463,2460,"Thomas John ""Diver"" Hughes",Legislative Assembly,East Perth,,15.2.1936,general_election,15.7.1943,resigned
+8002471,2470,Robert David Hutchinson,Legislative Assembly,Geraldton,Opposition,24.7.1900,by_election,28.6.1904,retired
+8002481,2480,Ross Hutchinson,Legislative Assembly,Cottesloe,Liberal,25.3.1950,general_election,19.2.1977,retired
+8002491,2490,John Norman Hyde,Legislative Assembly,Perth,Labor,10.2.2001,general_election,9.3.2013,general_election_standing
+8002511,2510,James Isdell,Legislative Assembly,Pilbara,,18.3.1903,by_election,27.6.1906,resigned
+8002521,2520,Albert Paul Jacob,Legislative Assembly,Ocean Reef,Liberal,6.9.2008,general_election,11.3.2017,general_election
+8002531,2530,Graham Gibson Jacobs,Legislative Assembly,Roe,Liberal,26.2.2005,general_election,5.9.2008,general_election
+8002533,2530,Graham Gibson Jacobs,Legislative Assembly,Eyre,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8002541,2540,Mathieson Harry Jacoby,Legislative Assembly,Swan,,24.4.1901,general_election,27.10.1905,general_election_standing
+8002543,2540,Mathieson Harry Jacoby,Legislative Assembly,Swan,Ministerial,11.9.1908,general_election,3.10.1911,general_election_standing
+8002561,2560,Colin John Jamieson,Legislative Assembly,Canning,Labor,14.2.1953,general_election,6.4.1956,general_election
+8002563,2560,Colin John Jamieson,Legislative Assembly,Beeloo,Labor,7.4.1956,general_election,22.3.1968,general_election
+8002564,2560,Colin John Jamieson,Legislative Assembly,Belmont,Labor,23.3.1968,general_election,29.3.1974,general_election
+8002565,2560,Colin John Jamieson,Legislative Assembly,Welshpool,Labor,30.3.1974,general_election,8.2.1986,retired
+8002571,2570,Robert Frank Johnson,Legislative Assembly,Whitford,Liberal,6.2.1993,general_election,13.12.1996,general_election
+8002573,2570,Robert Frank Johnson,Legislative Assembly,Hillarys,Liberal,14.12.1996,general_election,11.3.2017,general_election_standing
+8002581,2580,Stephen Edward Ingram Johnson,Legislative Assembly,Leederville,Labor,9.2.1952,by_election,21.3.1959,general_election_standing
+8002591,2590,William Dartnell Johnson,Legislative Assembly,Kalgoorlie,Labor,24.4.1901,general_election,27.10.1905,general_election_standing
+8002593,2590,William Dartnell Johnson,Legislative Assembly,Guildford,Labor,16.7.1906,by_election,29.9.1917,general_election_standing
+8002594,2590,William Dartnell Johnson,Legislative Assembly,Guildford,Labor,22.3.1924,general_election,11.4.1930,general_election
+8002595,2590,William Dartnell Johnson,Legislative Assembly,Guildford-Midland,Labor,12.4.1930,general_election,26.1.1948,died
+8002601,2600,William Joseph Johnston,Legislative Assembly,Cannington,Labor,6.9.2008,general_election,8.3.2025,retired
+8002611,2610,Edward Bertram Johnston,Legislative Assembly,Williams Narrogin,,3.10.1911,general_election,3.10.1928,resigned
+8002631,2630,Peter Vernon Jones,Legislative Assembly,Narrogin,Country Party,30.3.1974,general_election,27.7.1974,changed_party
+8002634,2630,Peter Vernon Jones,Legislative Assembly,Narrogin,National Country,28.7.1974,changed_party,28.1.1985,changed_party
+8002633,2630,Peter Vernon Jones,Legislative Assembly,Narrogin,Liberal,29.1.1985,changed_party,8.2.1986,general_election_standing
+8002641,2640,Thomas Henry Jones,Legislative Assembly,Collie,Labor,23.3.1968,general_election,4.2.1989,retired
+8002651,2650,Walter Leonard Jones,Legislative Assembly,Fremantle,Labor,29.9.1917,general_election,12.3.1921,general_election_standing
+8002671,2670,Norbert Michael Keenan,Legislative Assembly,Kalgoorlie,Liberal,27.10.1905,general_election,3.10.1911,retired
+8002673,2670,Norbert Michael Keenan,Legislative Assembly,Nedlands,,12.4.1930,general_election,25.3.1950,general_election_standing
+8002681,2680,Henry Frederick Keep,Legislative Assembly,Pilbara,Forrest Party,26.6.1894,general_election,17.5.1897,retired
+8002691,2690,Dave Kelly,Legislative Assembly,Bassendean,Labor,9.3.2013,general_election,,
+8002701,2700,Lionel Francis Kelly,Legislative Assembly,Yilgarn–Coolgardie,,9.8.1941,by_election,24.3.1950,general_election
+8002703,2700,Lionel Francis Kelly,Legislative Assembly,Merredin–Yilgarn,Labor,25.3.1950,general_election,23.3.1968,retired
+8002711,2710,James Joseph Kenneally,Legislative Assembly,East Perth,Labor,26.3.1927,general_election,15.2.1936,general_election_standing
+8002721,2720,Maurice John Kennedy,Legislative Assembly,Greenough,Labor,22.3.1924,general_election,26.3.1930,general_election_standing
+8002731,2730,Henry Edward Kenny,Legislative Assembly,North Murchison,Independent,3.5.1897,general_election,25.8.1899,died
+8002741,2740,Charles Christopher Keyser,Legislative Assembly,Albany,Labor,28.6.1904,general_election,27.10.1905,general_election_standing
+8002751,2750,Graham Donald Kierath,Legislative Assembly,Riverton,Liberal,4.2.1989,general_election,10.1.2001,general_election_standing
+8002771,2770,Ronald Wilfred Kitney,Legislative Assembly,Blackwood,Country Party,23.3.1968,general_election,20.2.1971,retired
+8002781,2780,John Charles Kobelke,Legislative Assembly,Nollamara,Labor,4.2.1989,general_election,25.2.2005,general_election
+8002783,2780,John Charles Kobelke,Legislative Assembly,Balcatta,Labor,26.2.2005,general_election,9.3.2013,retired
+8002791,2790,Antonio Krsticevic,Legislative Assembly,Carine,Liberal,6.9.2008,general_election,13.3.2021,general_election_standing
+8002801,2800,Robert Charles Kucera,Legislative Assembly,Yokine,Labor,10.2.2001,general_election,18.5.2008,changed_party
+8002803,2800,Robert Charles Kucera,Legislative Assembly,Yokine,Independent,19.5.2008,changed_party,6.9.2008,retired
+8002811,2810,George James Lambert,Legislative Assembly,Coolgardie,Labor,15.8.1916,by_election,12.4.1930,general_election_standing
+8002813,2810,George James Lambert,Legislative Assembly,Yilgarn–Coolgardie,Labor,8.4.1933,general_election,30.6.1941,died
+8002821,2820,Alfred Lamond,Legislative Assembly,Pilbara,Labor,22.3.1924,general_election,8.4.1933,general_election_standing
+8002831,2830,Titus Lander,Legislative Assembly,East Perth,Labor,3.10.1911,general_election,21.10.1914,general_election_standing
+8002841,2840,Stanley Edward Lapham,Legislative Assembly,North Perth,Labor,14.2.1953,general_election,21.3.1959,general_election_standing
+8002843,2840,Stanley Edward Lapham,Legislative Assembly,Karrinyup,Labor,23.3.1968,general_election,30.3.1974,retired
+8002861,2860,Ian James Laurance,Legislative Assembly,Gascoyne,Liberal,30.3.1974,general_election,3.9.1987,resigned
+8002871,2870,Carmen Mary Lawrence,Legislative Assembly,Subiaco,Labor,8.2.1986,general_election,3.2.1989,general_election
+8002873,2870,Carmen Mary Lawrence,Legislative Assembly,Glendalough,Labor,4.2.1989,general_election,14.2.1994,resigned
+8002881,2880,Phillip Richard Lawrence,Legislative Assembly,South Fremantle,Labor,14.7.1951,by_election,25.1.1960,died
+8002891,2890,Charles Henry Layman,Legislative Assembly,Nelson,,28.6.1904,general_election,21.10.1914,retired
+8002901,2900,David Joseph Leahy,Legislative Assembly,Hannans,Labor,23.4.1938,by_election,19.12.1948,died
+8002911,2910,Kevin John Leahy,Legislative Assembly,Northern Rivers,Labor,4.2.1989,general_election,14.12.1996,general_election_standing
+8002912,2910,Kevin John Leahy,Legislative Council,Mining and Pastoral Region,Labor,28.9.2004,,21.5.2005,retired
+8002931,2930,Henry Bruce Lefroy,Legislative Assembly,Moore,Ministerial,2.8.1892,by_election,24.4.1901,retired
+8002933,2930,Henry Bruce Lefroy,Legislative Assembly,Moore,,3.10.1911,general_election,12.3.1921,retired
+8002941,2940,Hugh Alan Leslie,Legislative Assembly,Mt Marshall,Country Party,20.11.1943,general_election,30.10.1949,resigned
+8002951,2950,Sean Kimberley L'Estrange,Legislative Assembly,Churchlands,Liberal,9.3.2013,general_election,13.3.2021,general_election_standing
+8002961,2960,Alexander Ashley Lewis,Legislative Assembly,Blackwood,Liberal,16.12.1972,by_election,30.3.1974,retired
+8002962,2960,Alexander Ashley Lewis,Legislative Council,Lower Central Province,Liberal,22.5.1974,general_election,30.3.1986,changed_party
+8002963,2960,Alexander Ashley Lewis,Legislative Council,Lower Central Province,Independent,31.3.1986,changed_party,27.10.1986,changed_party
+8002964,2960,Alexander Ashley Lewis,Legislative Council,Lower Central Province,Liberal,28.10.1986,changed_party,21.5.1989,retired
+8002971,2970,Charles Joseph Moore Lewis,Legislative Assembly,Canning,Labor,3.10.1911,general_election,21.10.1914,general_election_standing
+8002981,2980,Edgar Henry Mead Lewis,Legislative Assembly,Moore,Country Party,20.9.1958,by_election,30.3.1974,retired
+8002991,2990,Kennon Richard Lewis,Legislative Assembly,East Melville,Liberal,8.2.1986,general_election,3.2.1989,general_election
+8002993,2990,Kennon Richard Lewis,Legislative Assembly,Applecross,Liberal,4.2.1989,general_election,14.12.1996,retired
+8003001,3000,Philip Ross Lightfoot,Legislative Assembly,Murchison–Eyre,Liberal,8.2.1986,general_election,4.2.1989,retired
+8003002,3000,Philip Ross Lightfoot,Legislative Council,North Metropolitan Region,Liberal,22.5.1993,general_election,16.5.1997,resigned
+8003011,3010,John Lindsay,Legislative Assembly,Toodyay,Country Party,22.3.1924,general_election,11.4.1930,general_election
+8003013,3010,John Lindsay,Legislative Assembly,Mt Marshall,Country Party,12.4.1930,general_election,8.4.1933,general_election_standing
+8003021,3020,Ernest Charles Bavage Locke,Legislative Assembly,Sussex,Forrest Party,3.5.1897,general_election,24.4.1901,general_election_standing
+8003031,3030,Francis Michael Logan,Legislative Assembly,Cockburn,Labor,10.2.2001,general_election,13.3.2021,retired
+8003051,3050,Shane Love,Legislative Assembly,Moore,Nationals WA,9.3.2013,general_election,7.3.2025,general_election
+8003053,3050,Shane Love,Legislative Assembly,Mid-West,Nationals WA,8.3.2025,general_election,,
+8003071,3070,Patrick Joseph Lynch,Legislative Assembly,Mt Leonora,Labor,24.6.1904,general_election,2.11.1906,resigned
+8003081,3080,Barry John MacKinnon,Legislative Assembly,Murdoch,Liberal,19.2.1977,general_election,3.2.1989,general_election
+8003083,3080,Barry John MacKinnon,Legislative Assembly,Jandakot,Liberal,4.2.1989,general_election,6.2.1993,retired
+8003092,3090,Iain Douglas MacLean,Legislative Council,North Metropolitan Region,Liberal,23.5.1994,,19.11.1996,resigned
+8003091,3090,Iain Douglas MacLean,Legislative Assembly,Wanneroo,Liberal,14.12.1996,general_election,10.2.2001,general_election_standing
+8003102,3100,Alannah Joan Geraldine MacTiernan,Legislative Council,East Metropolitan Region,Labor,22.5.1993,general_election,21.11.1996,resigned
+8003101,3100,Alannah Joan Geraldine MacTiernan,Legislative Assembly,Armadale,Labor,14.12.1996,general_election,20.7.2010,resigned
+8003103,3100,Alannah Joan Geraldine MacTiernan,Legislative Council,North Metropolitan Region,Labor,22.5.2017,general_election,21.5.2021,general_election
+8003104,3100,Alannah Joan Geraldine MacTiernan,Legislative Council,South West Region,Labor,22.5.2021,general_election,10.2.2023,retired
+8003111,3110,Arthur Male,Legislative Assembly,Kimberley,Liberal,13.11.1905,general_election,9.11.1917,retired
+8003121,3120,Charles Crowther Maley,Legislative Assembly,Irwin,,12.3.1921,general_election,15.10.1929,died
+8003131,3130,Henry Kennedy Maley,Legislative Assembly,Greenough,,29.9.1917,general_election,22.3.1924,general_election_standing
+8003133,3130,Henry Kennedy Maley,Legislative Assembly,Irwin,,9.11.1929,by_election,12.4.1930,general_election_standing
+8003151,3150,James Isaac Mann,Legislative Assembly,Beverley,,12.4.1930,general_election,24.3.1950,general_election
+8003153,3150,James Isaac Mann,Legislative Assembly,Avon Valley,Liberal,25.3.1950,general_election,31.3.1962,retired
+8003161,3160,Ivan Wemyss Manning,Legislative Assembly,Harvey,Liberal,25.3.1950,general_election,30.3.1962,general_election
+8003163,3160,Ivan Wemyss Manning,Legislative Assembly,Wellington,Liberal,31.3.1962,general_election,30.3.1974,retired
+8003171,3170,William Alan Manning,Legislative Assembly,Narrogin,Country Party,7.4.1956,general_election,30.3.1974,retired
+8003181,3180,Norman Richard Marlborough,Legislative Assembly,Cockburn,Labor,7.6.1986,by_election,3.2.1989,general_election
+8003183,3180,Norman Richard Marlborough,Legislative Assembly,Peel,Labor,4.2.1989,general_election,10.11.2006,resigned
+8003191,3190,William Richard Marmion,Legislative Assembly,Nedlands,Liberal,6.9.2008,general_election,13.3.2021,general_election_standing
+8003211,3210,Arthur Dix Marshall,Legislative Assembly,Murray,Liberal,6.2.1993,general_election,13.12.1996,general_election
+8003213,3210,Arthur Dix Marshall,Legislative Assembly,Dawesville,Liberal,14.12.1996,general_election,26.2.2005,retired
+8003221,3220,Frederick Marshall,Legislative Assembly,Wembley Beaches,Labor,7.4.1956,general_election,21.3.1959,general_election_standing
+8003231,3230,Robert James Percival Marshall,Legislative Assembly,Maylands,Liberal,20.2.1965,general_election,22.3.1968,general_election_standing
+8003241,3240,William Mortimer Marshall,Legislative Assembly,Murchison,Labor,12.3.1921,general_election,19.8.1952,died
+8003251,3250,Carol Anne Martin,Legislative Assembly,Kimberley,Labor,10.2.2001,general_election,9.3.2013,retired
+8003261,3260,Dudley John Maslen,Legislative Assembly,Gascoyne,Liberal,24.10.1987,by_election,4.2.1989,general_election_standing
+8003271,3270,Bernard Kent Masters,Legislative Assembly,Vasse,Liberal,14.12.1996,general_election,15.2.2004,changed_party
+8003273,3270,Bernard Kent Masters,Legislative Assembly,Vasse,Independent Liberal,16.2.2004,changed_party,26.2.2005,general_election_standing
+8003281,3280,Donald George May,Legislative Assembly,Canning,Labor,31.3.1962,general_election,20.2.1965,general_election_standing
+8003283,3280,Donald George May,Legislative Assembly,Clontarf,Labor,23.3.1968,general_election,19.2.1977,retired
+8003291,3290,Henry Thomas May,Legislative Assembly,Collie,Labor,17.2.1947,general_election,23.3.1968,retired
+8003301,3300,Alexander McCallum,Legislative Assembly,South Fremantle,Labor,12.3.1921,general_election,16.3.1935,resigned
+8003311,3310,Herbert Alexander McCulloch,Legislative Assembly,Hannans,Labor,26.2.1949,by_election,7.4.1956,retired
+8003321,3320,Francis McDonald,Legislative Assembly,Cockburn Sound,Opposition,24.4.1901,general_election,28.6.1904,general_election
+8003331,3330,John James McDonald,Legislative Assembly,Gascoyne,Labor,21.10.1911,general_election,4.11.1914,retired
+8003341,3340,Ross McDonald,Legislative Assembly,West Perth,,8.4.1933,general_election,25.3.1950,retired
+8003361,3360,James Andrew McGinty,Legislative Assembly,Fremantle,Labor,26.5.1990,by_election,3.4.2009,resigned
+8003371,3370,Mark McGowan,Legislative Assembly,Rockingham,Labor,14.12.1996,general_election,8.6.2023,resigned
+8003381,3380,John Edwin McGrath,Legislative Assembly,South Perth,Liberal,26.2.2005,general_election,13.3.2021,resigned
+8003391,3390,Simone McGurk,Legislative Assembly,Fremantle,Labor,9.3.2013,general_election,,
+8003401,3400,Sheila Margaret McHale,Legislative Assembly,Thornlie,Labor,14.12.1996,general_election,25.2.2005,general_election
+8003403,3400,Sheila Margaret McHale,Legislative Assembly,Kenwick,Labor,26.2.2005,general_election,6.9.2008,retired
+8003411,3410,Kenneth Finlay McIver,Legislative Assembly,Northam,Labor,23.3.1968,general_election,29.3.1974,general_election
+8003413,3410,Kenneth Finlay McIver,Legislative Assembly,Avon,Labor,30.3.1974,general_election,8.2.1986,general_election_standing
+8003421,3420,John Pollard McLarty,Legislative Assembly,Murray,Liberal,28.6.1904,general_election,7.1.1909,died
+8003431,3430,Duncan Ross McLarty,Legislative Assembly,Murray–Wellington,,12.4.1930,general_election,24.3.1950,general_election
+8003433,3430,Duncan Ross McLarty,Legislative Assembly,Murray,Liberal,25.3.1950,general_election,17.5.1962,resigned
+8003441,3440,George McLeod,Legislative Assembly,Kalgoorlie,Labor,4.2.1914,by_election,21.10.1914,retired
+8003451,3450,William John McNee,Legislative Assembly,Mt Marshall,Liberal,19.2.1983,general_election,8.2.1986,general_election_standing
+8003453,3450,William John McNee,Legislative Assembly,Moore,Liberal,4.2.1989,general_election,26.2.2005,retired
+8003461,3460,Walter Raymond McPharlin,Legislative Assembly,Mt Marshall,Country Party,2.9.1967,by_election,27.7.1974,changed_party
+8003463,3460,Walter Raymond McPharlin,Legislative Assembly,Mt Marshall,National Country,28.7.1974,changed_party,2.11.1978,changed_party
+8003464,3460,Walter Raymond McPharlin,Legislative Assembly,Mt Marshall,Nationals WA,3.11.1978,changed_party,11.5.1982,changed_party
+8003465,3460,Walter Raymond McPharlin,Legislative Assembly,Mt Marshall,National Country,12.5.1982,changed_party,19.2.1983,general_election_standing
+8003471,3470,Anthony David McRae,Legislative Assembly,Riverton,Labor,10.2.2001,general_election,6.9.2008,general_election_standing
+8003481,3480,George Frederick McWilliams,Legislative Assembly,North Perth,Opposition,5.10.1901,by_election,24.6.1904,retired
+8003491,3490,Andrew Mensaros,Legislative Assembly,Floreat,Liberal,23.3.1968,general_election,16.5.1991,resigned
+8003501,3500,Libby Mettam,Legislative Assembly,Vasse,Liberal,18.10.2014,by_election,,
+8003511,3510,Paul Terrance Miles,Legislative Assembly,Wanneroo,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8003522,3520,Harold Millington,Legislative Council,North-East Province,Labor,21.3.1914,by_election,21.5.1920,general_election_standing
+8003521,3520,Harold Millington,Legislative Assembly,Leederville,Labor,22.3.1924,general_election,11.4.1930,general_election
+8003524,3520,Harold Millington,Legislative Assembly,Mount Hawthorn,Labor,12.4.1930,general_election,15.3.1947,retired
+8003531,3530,Kevin John Minson,Legislative Assembly,Greenough,Liberal,4.2.1989,general_election,10.2.2001,retired
+8003541,3540,Andrea Ruth Mitchell,Legislative Assembly,Kingsley,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8003551,3550,Clayton Clealand Bickley Mitchell,Legislative Assembly,Stirling,Country Party,31.3.1962,general_election,20.2.1971,retired
+8003562,3560,Samuel Mitchell,Legislative Council,Geraldton,,27.10.1884,general_election,28.5.1885,resigned
+8003561,3560,Samuel Mitchell,Legislative Assembly,Murchison,Ministerial,26.5.1897,general_election,24.4.1901,general_election_standing
+8003581,3580,James Moiler,Legislative Assembly,Toodyay,Labor,20.2.1971,general_election,29.3.1974,general_election
+8003583,3580,James Moiler,Legislative Assembly,Mundaring,Labor,30.3.1974,general_election,19.2.1977,general_election_standing
+8003591,3590,Arthur McAlister Moir,Legislative Assembly,Boulder,Labor,14.9.1951,by_election,30.3.1962,general_election
+8003593,3590,Arthur McAlister Moir,Legislative Assembly,Boulder–Eyre,Labor,31.3.1962,general_election,22.3.1968,general_election
+8003594,3590,Arthur McAlister Moir,Legislative Assembly,Boulder–Dundas,Labor,23.3.1968,general_election,20.2.1971,retired
+8003601,3600,Thomas George Anstruther Molloy,Legislative Assembly,Perth,,13.1.1892,by_election,15.6.1894,general_election_standing
+8003611,3610,John Daniel Moloney,Legislative Assembly,Subiaco,Labor,8.4.1933,general_election,15.2.1936,general_election_standing
+8003621,3620,Griffin Cant Money,Legislative Assembly,Bunbury,Nationalist,29.9.1917,general_election,22.3.1924,general_election_standing
+8003631,3630,Frederick Charles Monger,Legislative Assembly,York,Ministerial,27.10.1892,by_election,24.3.1903,resigned
+8003633,3630,Frederick Charles Monger,Legislative Assembly,York,,27.10.1905,general_election,21.10.1914,general_election_standing
+8003661,3660,Newton James Moore,Legislative Assembly,Bunbury,Ministerial,28.6.1904,general_election,13.2.1911,resigned
+8003671,3670,Frederick William Moorhead,Legislative Assembly,North Murchison,Ministerial,13.10.1899,by_election,10.12.1901,general_election_standing
+8003681,3680,Charles John Moran,Legislative Assembly,Yilgarn,Ministerialist,9.7.1894,general_election,6.5.1897,general_election
+8003683,3680,Charles John Moran,Legislative Assembly,East Coolgardie,Ministerial,7.5.1897,general_election,24.4.1901,general_election_standing
+8003684,3680,Charles John Moran,Legislative Assembly,West Perth,Independent,14.7.1902,by_election,27.10.1905,general_election_standing
+8003691,3690,Alfred Edward Morgans,Legislative Assembly,Coolgardie,Independent,4.5.1897,general_election,28.6.1904,general_election
+8003701,3700,Nathan Wray Morton,Legislative Assembly,Forrestfield,Liberal,9.3.2013,general_election,11.3.2017,general_election_standing
+8003711,3710,Matthew Lewis Moss,Legislative Assembly,North Fremantle,Liberal,22.5.1895,by_election,4.5.1897,general_election_standing
+8003712,3710,Matthew Lewis Moss,Legislative Council,West Province,Liberal,22.5.1900,general_election,6.12.1901,general_election_standing
+8003713,3710,Matthew Lewis Moss,Legislative Council,West Province,Liberal,22.5.1902,general_election,21.5.1914,retired
+8003721,3720,John Francis Mullany,Legislative Assembly,Menzies,,3.10.1911,general_election,22.3.1924,general_election_standing
+8003731,3730,Selby Walter Munsie,Legislative Assembly,Hannans,Labor,3.10.1911,general_election,12.3.1938,died
+8003741,3740,William Alfred Murphy,Legislative Assembly,Fremantle,Liberal,9.6.1910,by_election,3.10.1911,general_election_standing
+8003751,3750,James Murray,Legislative Assembly,Bunbury,Liberal,15.3.1947,general_election,25.3.1950,general_election_standing
+8003752,3750,James Murray,Legislative Council,South-West Province,Liberal,2.6.1951,by_election,21.5.1965,retired
+8003761,3760,Michael Philip Murray,Legislative Assembly,Collie,Labor,10.2.2001,general_election,25.2.2005,general_election
+8003763,3760,Michael Philip Murray,Legislative Assembly,Collie-Wellington,Labor,26.2.2005,general_election,5.9.2008,general_election
+8003764,3760,Michael Philip Murray,Legislative Assembly,Collie-Preston,Labor,6.9.2008,general_election,29.1.2021,retired
+8003771,3770,Michael Dennis Nahan,Legislative Assembly,Riverton,Liberal,6.9.2008,general_election,13.3.2021,resigned
+8003781,3780,William Ralph Nairn,Legislative Assembly,Swan,,21.10.1914,general_election,12.3.1921,retired
+8003791,3790,Cambell Crawford Nalder,Legislative Assembly,Narrogin,Nationals WA,8.2.1986,general_election,14.3.1987,died
+8003801,3800,Dean Cambell Nalder,Legislative Assembly,Alfred Cove,Liberal,9.3.2013,general_election,10.3.2017,general_election
+8003803,3800,Dean Cambell Nalder,Legislative Assembly,Bateman,Liberal,11.3.2017,general_election,13.3.2021,resigned
+8003811,3810,Crawford David Nalder,Legislative Assembly,Wagin,Country Party,15.3.1947,general_election,24.3.1950,general_election
+8003813,3810,Crawford David Nalder,Legislative Assembly,Katanning,Country Party,25.3.1950,general_election,30.3.1974,retired
+8003821,3820,Michael Nanovich,Legislative Assembly,Toodyay,Liberal,30.3.1974,general_election,18.2.1977,general_election
+8003823,3820,Michael Nanovich,Legislative Assembly,Whitford,Liberal,19.2.1977,general_election,19.2.1983,general_election
+8003841,3840,Edward Needham,Legislative Assembly,Fremantle,Labor,28.6.1904,general_election,27.10.1905,general_election_standing
+8003843,3840,Edward Needham,Legislative Assembly,Perth,Labor,8.4.1933,general_election,24.3.1950,general_election
+8003844,3840,Edward Needham,Legislative Assembly,North Perth,Labor,25.3.1950,general_election,14.2.1953,retired
+8003851,3850,Wallace Alexander Nelson,Legislative Assembly,Hannans,Labor,24.6.1904,general_election,27.10.1905,retired
+8003861,3860,John Verdun Newton,Legislative Assembly,Greenough,Labor,20.11.1943,general_election,14.1.1944,died
+8003871,3870,Roger Keith Nicholls,Legislative Assembly,Mandurah,Liberal,4.2.1989,general_election,10.2.2001,general_election_standing
+8003881,3880,Leslie Charles Nimmo,Legislative Assembly,Mt Hawthorn,Liberal,15.3.1947,general_election,24.3.1950,general_election
+8003883,3880,Leslie Charles Nimmo,Legislative Assembly,Wembley Beaches,Liberal,25.3.1950,general_election,7.4.1956,general_election_standing
+8003884,3880,Leslie Charles Nimmo,Legislative Assembly,Wembley Beaches,Liberal,21.3.1959,general_election,30.3.1962,general_election
+8003885,3880,Leslie Charles Nimmo,Legislative Assembly,Karrinyup,Liberal,31.3.1962,general_election,23.3.1968,retired
+8003891,3890,Jan-Henrik Norberger,Legislative Assembly,Joondalup,Liberal,9.3.2013,general_election,11.3.2017,general_election_standing
+8003901,3900,Charles Frederic John North,Legislative Assembly,Claremont,,22.3.1924,general_election,7.4.1956,general_election_standing
+8003911,3910,Daniel Norton,Legislative Assembly,Gascoyne,Labor,14.2.1953,general_election,30.3.1974,retired
+8003921,3920,Emil Nulsen,Legislative Assembly,Kanowna,Labor,25.6.1932,by_election,24.3.1950,general_election
+8003923,3920,Emil Nulsen,Legislative Assembly,Eyre,Labor,25.3.1950,general_election,31.3.1962,retired
+8003941,3940,Everard McDonnell O'Brien,Legislative Assembly,Murchison,Labor,8.11.1952,by_election,21.3.1959,general_election_standing
+8003951,3950,Michael O'Connor,Legislative Assembly,Moore,Ministerial,24.4.1901,general_election,26.6.1904,retired
+8003961,3960,Raymond James O'Connor,Legislative Assembly,North Perth,Liberal,21.3.1959,general_election,30.3.1962,general_election
+8003963,3960,Raymond James O'Connor,Legislative Assembly,Mt Lawley,Liberal,31.3.1962,general_election,24.8.1984,resigned
+8003971,3970,Anthony Patrick O'Gorman,Legislative Assembly,Joondalup,Labor,10.2.2001,general_election,9.3.2013,general_election_standing
+8003981,3980,Richard Charles Old,Legislative Assembly,Katanning,Country Party,30.3.1974,general_election,27.7.1974,changed_party
+8003985,3980,Richard Charles Old,Legislative Assembly,Katanning,National Country,28.7.1974,changed_party,18.2.1983,general_election
+8003983,3980,Richard Charles Old,Legislative Assembly,Katanning–Roe,National Country,19.2.1983,general_election,28.1.1985,changed_party
+8003984,3980,Richard Charles Old,Legislative Assembly,Katanning–Roe,Liberal,29.1.1985,changed_party,8.2.1986,general_election_standing
+8003991,3990,Edward Peate Oldfield,Legislative Assembly,Maylands,Liberal,17.2.1951,by_election,6.4.1956,general_election
+8003993,3990,Edward Peate Oldfield,Legislative Assembly,Mt Lawley,,7.4.1956,general_election,30.3.1962,general_election
+8003994,3990,Edward Peate Oldfield,Legislative Assembly,Maylands,Labor,31.3.1962,general_election,20.2.1965,general_election_standing
+8004001,4000,Charles Henry Oldham,Legislative Assembly,North Perth,Labor,5.5.1897,general_election,16.10.1900,died
+8004011,4010,Cecil Thompson Oliver,Legislative Assembly,Boulder,Labor,4.12.1948,by_election,16.8.1951,resigned
+8004021,4020,Peter Laurence O'Loghlen,Legislative Assembly,Forrest,Labor,11.9.1908,general_election,13.11.1923,died
+8004031,4030,Paul Domenic Omodei,Legislative Assembly,Warren,Liberal,4.2.1989,general_election,13.12.1996,general_election
+8004033,4030,Paul Domenic Omodei,Legislative Assembly,Warren–Blackwood,Liberal,14.12.1996,general_election,18.6.2008,changed_party
+8004034,4030,Paul Domenic Omodei,Legislative Assembly,Warren–Blackwood,Independent,19.6.2008,changed_party,6.9.2008,retired
+8004041,4040,Desmond Henry O'Neil,Legislative Assembly,Canning,Liberal,21.3.1959,general_election,30.3.1962,general_election
+8004043,4040,Desmond Henry O'Neil,Legislative Assembly,East Melville,Liberal,31.3.1962,general_election,23.2.1980,retired
+8004051,4050,Henry Osborn,Legislative Assembly,Roebourne,Liberal,11.9.1908,general_election,31.10.1911,general_election_standing
+8004061,4060,Ian Frederick Osborne,Legislative Assembly,Bunbury,Liberal,6.2.1993,general_election,10.2.2001,general_election_standing
+8004071,4070,Raymond Cecil Owen,Legislative Assembly,Swan,Independent Country,29.4.1944,by_election,15.3.1947,general_election_standing
+8004073,4070,Raymond Cecil Owen,Legislative Assembly,Darling Range,Country Party,25.3.1950,general_election,31.3.1962,general_election_standing
+8004082,4080,Alexander Hugh Panton,Legislative Council,West Province,Labor,5.7.1919,by_election,21.5.1922,general_election_standing
+8004081,4080,Alexander Hugh Panton,Legislative Assembly,Menzies,Labor,22.3.1924,general_election,11.4.1930,general_election
+8004083,4080,Alexander Hugh Panton,Legislative Assembly,Leederville,Labor,12.4.1930,general_election,25.12.1951,died
+8004091,4090,Paul Papalia,Legislative Assembly,Peel,Labor,3.2.2007,by_election,5.9.2008,general_election
+8004093,4090,Paul Papalia,Legislative Assembly,Warnbro,Labor,6.9.2008,general_election,7.3.2025,general_election
+8004094,4090,Paul Papalia,Legislative Assembly,Secret Harbour,Labor,8.3.2025,general_election,13.8.2026,resigned
+8004101,4100,David Charles Parker,Legislative Assembly,Fremantle,Labor,23.2.1980,general_election,26.4.1990,resigned
+8004121,4120,Rhonda Kathleen Parker,Legislative Assembly,Helena,Liberal,10.9.1994,by_election,13.12.1996,general_election
+8004123,4120,Rhonda Kathleen Parker,Legislative Assembly,Ballajura,Liberal,14.12.1996,general_election,10.2.2001,general_election_standing
+8004152,4150,William Patrick,Legislative Council,Central Province,,30.5.1904,general_election,21.5.1916,general_election_standing
+8004161,4160,William Patrick,Legislative Assembly,Greenough,Country Party,12.4.1930,general_election,20.11.1943,general_election_standing
+8004182,4180,Phillip George Pendal,Legislative Council,South-East Metropolitan Province,Liberal,22.5.1980,general_election,21.5.1983,
+8004183,4180,Phillip George Pendal,Legislative Council,South Central Metropolitan Province,Liberal,22.5.1983,appointed,21.5.1989,general_election
+8004184,4180,Phillip George Pendal,Legislative Council,South Metropolitan Region,Liberal,22.5.1989,general_election,14.1.1993,resigned
+8004181,4180,Phillip George Pendal,Legislative Assembly,South Perth,Liberal,6.2.1993,general_election,29.3.1995,changed_party
+8004185,4180,Phillip George Pendal,Legislative Assembly,South Perth,Independent,30.3.1995,changed_party,26.2.2005,retired
+8004201,4200,Charles Collier Perkins,Legislative Assembly,York,Country Party,21.11.1942,by_election,24.3.1950,general_election
+8004203,4200,Charles Collier Perkins,Legislative Assembly,Roe,Country Party,25.3.1950,general_election,7.11.1961,died
+8004211,4210,Samuel James Phillips,Legislative Assembly,Irwin,Ministerial,27.11.1890,general_election,28.6.1904,retired
+8004221,4220,William George Pickering,Legislative Assembly,Sussex,Country Party,29.9.1917,general_election,22.3.1924,general_election_standing
+8004231,4230,Alfred Napoleon Piesse,Legislative Assembly,Toodyay,,3.10.1911,general_election,22.3.1924,general_election_standing
+8004241,4240,Arnold Edmund Piesse,Legislative Assembly,Katanning,Liberal,4.11.1909,by_election,21.10.1914,retired
+8004243,4240,Arnold Edmund Piesse,Legislative Assembly,Katanning,,12.4.1930,general_election,21.7.1935,died
+8004251,4250,Frederick Henry Piesse,Legislative Assembly,Williams,Ministerial,2.12.1890,general_election,29.5.1904,general_election
+8004253,4250,Frederick Henry Piesse,Legislative Assembly,Katanning,,30.5.1904,general_election,26.10.1909,resigned
+8004261,4260,Sydney Capel Pigott,Legislative Assembly,West Kimberley,Ministerial,23.7.1901,by_election,28.5.1904,general_election_standing
+8004271,4270,Robert Rivington Pilkington,Legislative Assembly,Perth,Nationalist,22.7.1917,by_election,12.3.1921,retired
+8004281,4280,Charles Christian Porter,Legislative Assembly,Murdoch,Liberal,23.2.2008,by_election,5.9.2008,general_election
+8004283,4280,Charles Christian Porter,Legislative Assembly,Bateman,Liberal,6.9.2008,general_election,9.3.2013,retired
+8004291,4290,Percival George Charles Potter,Legislative Assembly,Subiaco,Labor,7.4.1956,general_election,21.3.1959,general_election_standing
+8004301,4300,James Price,Legislative Assembly,Fremantle,Liberal,27.10.1905,general_election,21.5.1910,died
+8004311,4310,Richard William Price,Legislative Assembly,Albany,Labor,17.9.1909,by_election,29.9.1917,retired
+8004321,4320,Antony Royston Prince,Legislative Assembly,Albany,Liberal,6.2.1993,general_election,10.2.2001,general_election_standing
+8004331,4330,William Morton Purkiss,Legislative Assembly,Perth,Liberal,6.12.1901,by_election,28.6.1904,retired
+8004341,4340,John Robert Quigley,Legislative Assembly,Innaloo,Labor,10.2.2001,general_election,25.2.2005,general_election
+8004343,4340,John Robert Quigley,Legislative Assembly,Mindarie,Labor,26.2.2005,general_election,8.3.2013,general_election
+8004344,4340,John Robert Quigley,Legislative Assembly,Butler,Labor,9.3.2013,general_election,8.3.2025,retired
+8004351,4350,Timothy Francis Quinlan,Legislative Assembly,West Perth,,10.12.1890,general_election,14.6.1894,general_election_standing
+8004353,4350,Timothy Francis Quinlan,Legislative Assembly,Toodyay,Ministerial,28.4.1897,general_election,3.10.1911,general_election_standing
+8004361,4360,Margaret Mary Quirk,Legislative Assembly,Girrawheen,Labor,10.2.2001,general_election,12.3.2021,general_election
+8004363,4360,Margaret Mary Quirk,Legislative Assembly,Landsdale,Labor,13.3.2021,general_election,8.3.2025,retired
+8004371,4370,Jaye Amber Radisich,Legislative Assembly,Swan Hills,Labor,10.2.2001,general_election,6.9.2008,retired
+8004391,4390,Howard Stirling Raphael,Legislative Assembly,Victoria Park,Labor,12.4.1930,general_election,9.12.1944,died
+8004402,4400,Cornthwaite Hector Rason,Legislative Council,Swan,,30.1.1889,general_election,9.4.1890,resigned
+8004401,4400,Cornthwaite Hector Rason,Legislative Assembly,South Murchison,Ministerial,3.5.1897,general_election,23.4.1901,general_election
+8004403,4400,Cornthwaite Hector Rason,Legislative Assembly,Guildford,,24.4.1901,general_election,27.6.1906,resigned
+8004411,4410,John Bell Read,Legislative Assembly,Mandurah,Labor,19.2.1983,general_election,4.2.1989,general_election_standing
+8004421,4420,Keith John Read,Legislative Assembly,Murray,Labor,4.2.1989,general_election,6.2.1993,general_election_standing
+8004431,4430,William Raymond Read,Legislative Assembly,Victoria Park,Independent,10.2.1945,by_election,14.2.1953,retired
+8004441,4440,Donald Terrence Redman,Legislative Assembly,Stirling,Nationals WA,26.2.2005,general_election,5.9.2008,general_election
+8004443,4440,Donald Terrence Redman,Legislative Assembly,Blackwood-Stirling,Nationals WA,6.9.2008,general_election,8.3.2013,general_election
+8004444,4440,Donald Terrence Redman,Legislative Assembly,Warren-Blackwood,Nationals WA,9.3.2013,general_election,13.3.2021,general_election_standing
+8004451,4450,David Donald Reid,Legislative Assembly,Blackwood,Country Party,20.2.1971,general_election,26.10.1972,resigned
+8004461,4460,Fergie Reid,Legislative Assembly,Mount Burges,Labor,24.4.1901,general_election,28.6.1904,general_election
+8004471,4470,John Reside,Legislative Assembly,Hannans,Labor,24.4.1901,general_election,28.9.1902,died
+8004481,4480,Alfred George Reynolds,Legislative Assembly,Forrest,Labor,15.3.1947,general_election,25.3.1950,general_election_standing
+8004491,4490,John Joseph Rhatigan,Legislative Assembly,Kimberley,Labor,16.5.1953,by_election,23.3.1968,general_election_standing
+8004502,4500,Alexander Robert Richardson,Legislative Council,North,,14.6.1887,by_election,21.10.1890,dissolution
+8004501,4500,Alexander Robert Richardson,Legislative Assembly,de Grey,Forrest Party,4.12.1890,general_election,26.4.1897,retired
+8004511,4510,Walter Richardson,Legislative Assembly,Subiaco,Nationalist,12.3.1921,general_election,8.4.1933,general_election_standing
+8004521,4520,Keith Alan Ridge,Legislative Assembly,Kimberley,Liberal,23.3.1968,general_election,23.2.1980,general_election_standing
+8004531,4530,Fredrick Riebeling,Legislative Assembly,Ashburton,Labor,4.4.1992,by_election,13.12.1996,general_election
+8004533,4530,Fredrick Riebeling,Legislative Assembly,Burrup,Labor,14.12.1996,general_election,25.2.2005,general_election
+8004534,4530,Fredrick Riebeling,Legislative Assembly,North West Coastal,Labor,26.2.2005,general_election,6.9.2008,retired
+8004541,4540,Eric Stephen Ripper,Legislative Assembly,Ascot,Labor,19.3.1988,by_election,3.2.1989,general_election
+8004543,4540,Eric Stephen Ripper,Legislative Assembly,Belmont,Labor,4.2.1989,general_election,8.3.2013,retired
+8004551,4550,George Frederick Roberts,Legislative Assembly,Bunbury,Liberal,29.10.1955,by_election,22.7.1962,died
+8004561,4560,Michelle Hopkins Roberts,Legislative Assembly,Glendalough,Labor,19.3.1994,by_election,13.12.1996,general_election
+8004563,4560,Michelle Hopkins Roberts,Legislative Assembly,Midland,Labor,14.12.1996,general_election,8.3.2025,retired
+8004572,4570,Herbert Richard Robinson,Legislative Council,Suburban Province,Liberal,22.5.1962,general_election,21.5.1965,
+8004573,4570,Herbert Richard Robinson,Legislative Council,North Metropolitan Province,Liberal,22.5.1965,appointed,21.5.1968,general_election_standing
+8004581,4580,Robert Thomson Robinson,Legislative Assembly,Canning,,21.10.1914,general_election,12.3.1921,general_election_standing
+8004591,4590,Richard Robson,Legislative Assembly,Geraldton,Independent,12.7.1899,by_election,13.6.1900,resigned
+8004601,4600,Samuel Mathew Rocke,Legislative Assembly,South Fremantle,Independent Labor,29.9.1917,general_election,12.3.1921,general_election_standing
+8004611,4610,Aloysius Joseph Rodoreda,Legislative Assembly,Roebourne,Labor,8.4.1933,general_election,24.3.1950,general_election
+8004613,4610,Aloysius Joseph Rodoreda,Legislative Assembly,Pilbara,Labor,25.3.1950,general_election,11.3.1958,died
+8004621,4620,Joseph Neon Rowberry,Legislative Assembly,Warren,Labor,25.1.1958,by_election,23.3.1968,retired
+8004631,4630,Francis James Rowe,Legislative Assembly,North-East Fremantle,Labor,26.3.1927,general_election,12.4.1930,general_election_standing
+8004641,4640,Ewart Henry Runciman,Legislative Assembly,Murray,Liberal,23.6.1962,by_election,30.3.1974,retired
+8004651,4650,Edgar Cyril Rushton,Legislative Assembly,Dale,Liberal,8.5.1965,by_election,25.2.1988,resigned
+8004661,4660,Rita Saffioti,Legislative Assembly,West Swan,Labor,6.9.2008,general_election,,
+8004671,4670,Richard Stanley Sampson,Legislative Assembly,Swan,,12.3.1921,general_election,16.2.1944,died
+8004681,4680,William Frederic Sayer,Legislative Assembly,Claremont,Ministerial,24.4.1901,general_election,29.5.1902,resigned
+8004691,4690,John Scaddan,Legislative Assembly,Ivanhoe,Labor,24.6.1904,general_election,2.10.1911,general_election
+8004693,4690,John Scaddan,Legislative Assembly,Brown Hill-Ivanhoe,Labor,3.10.1911,general_election,8.8.1916,resigned
+8004694,4690,John Scaddan,Legislative Assembly,Albany,,31.5.1919,by_election,22.3.1924,retired
+8004695,4690,John Scaddan,Legislative Assembly,Maylands,Nationalist,12.4.1930,general_election,8.4.1933,general_election_standing
+8004701,4700,Morton William Schell,Legislative Assembly,Mt Marshall,Nationals WA,8.2.1986,general_election,4.2.1989,general_election_standing
+8004721,4720,Harrie Stephen Seward,Legislative Assembly,Pingelly,Country Party,8.4.1933,general_election,25.3.1950,general_election_standing
+8004731,4730,William Hawkins Sewell,Legislative Assembly,Geraldton,Labor,25.3.1950,general_election,30.3.1974,retired
+8004741,4740,Richard Steele Shalders,Legislative Assembly,Murray,Liberal,30.3.1974,general_election,19.2.1983,general_election_standing
+8004751,4750,Douglas James Shave,Legislative Assembly,Melville,Liberal,4.2.1989,general_election,13.12.1996,general_election
+8004753,4750,Douglas James Shave,Legislative Assembly,Alfred Cove,Liberal,14.12.1996,general_election,10.2.2001,general_election_standing
+8004761,4760,Harry Vivian Shearn,Legislative Assembly,Maylands,,15.2.1936,general_election,21.1.1951,died
+8004772,4770,Horace William Sholl,Legislative Council,North District,,14.4.1888,by_election,26.6.1888,resigned
+8004771,4770,Horace William Sholl,Legislative Assembly,Roebourne,Ministerial,9.1.1891,by_election,24.4.1901,retired
+8004782,4780,Robert Frederick Sholl,Legislative Council,Gascoyne,,20.5.1886,by_election,21.10.1890,dissolution
+8004781,4780,Robert Frederick Sholl,Legislative Assembly,Gascoyne,Oppositionist,27.11.1890,general_election,28.4.1897,retired
+8004783,4780,Robert Frederick Sholl,Legislative Council,North Province,,22.5.1904,general_election,4.12.1909,died
+8004791,4790,John Sibson,Legislative Assembly,Bunbury,Liberal,7.4.1973,by_election,19.2.1983,general_election_standing
+8004801,4800,John Joseph Simons,Legislative Assembly,East Perth,,12.3.1921,general_election,1.11.1922,resigned
+8004811,4810,George Thomas Simpson,Legislative Assembly,Geraldton,Opposition,10.12.1891,by_election,27.6.1899,resigned
+8004821,4820,Anthony James Simpson,Legislative Assembly,Serpentine–Jarrahdale,Liberal,26.2.2005,general_election,5.9.2008,general_election
+8004823,4820,Anthony James Simpson,Legislative Assembly,Darling Range,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8004831,4830,John Edward Skidmore,Legislative Assembly,Swan,Labor,30.3.1974,general_election,14.10.1981,changed_party
+8004833,4830,John Edward Skidmore,Legislative Assembly,Swan,Independent Labor,15.10.1981,changed_party,31.1.1982,resigned
+8004841,4840,Joseph Bertram Sleeman,Legislative Assembly,Fremantle,Labor,22.3.1924,general_election,21.3.1959,retired
+8004851,4850,John Henry Smith,Legislative Assembly,Nelson,,12.3.1921,general_election,15.2.1936,general_election_standing
+8004853,4850,John Henry Smith,Legislative Assembly,Nelson,Nationalist,18.3.1939,general_election,20.11.1943,general_election
+8004861,4860,David Lawrence Smith,Legislative Assembly,Mitchell,Labor,19.2.1983,general_election,14.12.1996,retired
+8004871,4870,Edmund Horace Smith,Legislative Assembly,Beverley,Liberal,27.10.1905,general_election,11.9.1908,general_election_standing
+8004881,4880,Frederick Charles Lee Smith,Legislative Assembly,Brown Hill-Ivanhoe,Labor,14.7.1932,by_election,25.3.1950,retired
+8004891,4890,Henry Teesdale Smith,Legislative Assembly,Wellington,Ministerial,24.4.1901,general_election,24.6.1904,retired
+8004911,4910,Philip John Smith,Legislative Assembly,Bunbury,Labor,19.2.1983,general_election,6.2.1993,general_election_standing
+8004921,4920,Wayde Shannon Smith,Legislative Assembly,Wanneroo,Liberal,6.2.1993,general_election,14.12.1996,retired
+8004931,4930,Gary Snook,Legislative Assembly,Moore,Liberal,26.2.2005,general_election,6.9.2008,general_election_standing
+8004941,4940,Brian Sodeman,Legislative Assembly,Pilbara,Liberal,30.3.1974,general_election,19.2.1983,retired
+8004961,4960,Richard Speight,Legislative Assembly,North Perth,Opposition,24.4.1901,general_election,19.9.1901,died
+8004971,4970,Trevor Raymond Sprigg,Legislative Assembly,Murdoch,Liberal,26.2.2005,general_election,17.1.2008,died
+8004981,4980,George Clarence Charles Spriggs,Legislative Assembly,Darling Range,Liberal,19.2.1977,general_election,3.9.1987,resigned
+8004992,4990,James George Lee Steere,Legislative Council,Wellington,,9.11.1870,general_election,13.2.1880,general_election_standing
+8004993,4990,James George Lee Steere,Legislative Council,Swan,,22.5.1880,by_election,24.10.1884,retired
+8004991,4990,James George Lee Steere,Legislative Assembly,Nelson,Ministerial,28.11.1890,general_election,1.12.1903,died
+8005001,5000,Matthew Ernest Stephens,Legislative Assembly,Stirling,Country Party,20.2.1971,general_election,27.7.1974,changed_party
+8005003,5000,Matthew Ernest Stephens,Legislative Assembly,Stirling,National Country,28.7.1974,changed_party,22.8.1978,changed_party
+8005005,5000,Matthew Ernest Stephens,Legislative Assembly,Stirling,Independent,23.8.1978,changed_party,11.10.1978,changed_party
+8005004,5000,Matthew Ernest Stephens,Legislative Assembly,Stirling,Nationals WA,12.10.1978,changed_party,4.2.1989,retired
+8005012,5010,Thomas Gregory Stephens,Legislative Council,North Province,Labor,31.7.1982,by_election,21.5.1989,general_election
+8005013,5010,Thomas Gregory Stephens,Legislative Council,Mining and Pastoral Region,Labor,22.5.1989,general_election,16.9.2004,resigned
+8005011,5010,Thomas Gregory Stephens,Legislative Assembly,Central–Kimberley–Pilbara,Labor,26.2.2005,general_election,5.9.2008,general_election
+8005014,5010,Thomas Gregory Stephens,Legislative Assembly,Pilbara,Labor,6.9.2008,general_election,9.3.2013,retired
+8005021,5020,Jack McKay Stewart,Legislative Assembly,Merredin-Yilgarn,Liberal,23.3.1968,general_election,20.2.1971,general_election_standing
+8005031,5030,John Stewart,Legislative Assembly,Claremont,Nationalist,29.9.1917,general_election,20.8.1918,resigned
+8005051,5050,George Joseph Strickland,Legislative Assembly,Scarborough,Liberal,4.2.1989,general_election,13.12.1996,general_election
+8005053,5050,George Joseph Strickland,Legislative Assembly,Innaloo,Liberal,14.12.1996,general_election,10.2.2001,retired
+8005071,5070,Bartholomew James Stubbs,Legislative Assembly,Subiaco,Labor,3.10.1911,general_election,26.9.1917,died
+8005082,5080,Sydney Stubbs,Legislative Council,Metropolitan-Suburban Province,Liberal,22.5.1908,general_election,20.9.1911,resigned
+8005081,5080,Sydney Stubbs,Legislative Assembly,Wagin,,3.10.1911,general_election,15.3.1947,retired
+8005091,5090,Herbert Henry Styants,Legislative Assembly,Kalgoorlie,Labor,15.2.1936,general_election,7.4.1956,retired
+8005101,5100,Michael William Sutherland,Legislative Assembly,Mount Lawley,Liberal,6.9.2008,general_election,11.3.2017,general_election_standing
+8005111,5110,Herbert Graham Swan,Legislative Assembly,North Perth,Labor,11.9.1908,general_election,21.10.1914,general_election_standing
+8005121,5120,Rodney Noel Sweetman,Legislative Assembly,Ningaloo,Liberal,14.12.1996,general_election,26.2.2005,retired
+8005131,5130,David Symon,Legislative Assembly,South Fremantle,,28.11.1890,general_election,13.9.1892,resigned
+8005141,5140,Christopher John Tallentire,Legislative Assembly,Gosnells,Labor,6.9.2008,general_election,10.3.2017,general_election
+8005143,5140,Christopher John Tallentire,Legislative Assembly,Thornlie,Labor,11.3.2017,general_election,8.3.2025,retired
+8005151,5150,Alexander Donald Taylor,Legislative Assembly,Cockburn,Labor,23.3.1968,general_election,31.8.1984,resigned
+8005161,5160,George Taylor,Legislative Assembly,Mount Margaret,,24.4.1901,general_election,12.4.1930,general_election_standing
+8005171,5170,Ian Frederick Taylor,Legislative Assembly,Kalgoorlie,Labor,20.6.1981,by_election,4.2.1996,resigned
+8005181,5180,Matthew Howard Taylor,Legislative Assembly,Bateman,Liberal,9.3.2013,general_election,11.3.2017,general_election_standing
+8005191,5190,Frederick William Teesdale,Legislative Assembly,Roebourne,Nationalist,18.10.1917,general_election,14.12.1931,died
+8005201,5200,William Francis Telfer,Legislative Assembly,Avon,Labor,20.11.1943,general_election,15.3.1947,general_election_standing
+8005211,5210,David Alan Templeman,Legislative Assembly,Mandurah,Labor,10.2.2001,general_election,8.3.2025,retired
+8005231,5230,Steve Thomas,Legislative Assembly,Capel,Liberal,26.2.2005,general_election,6.9.2008,general_election_standing
+8005232,5230,Steve Thomas,Legislative Council,South West Region,Liberal,22.5.2017,general_election,21.5.2025,general_election
+8005233,5230,Steve Thomas,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8005241,5240,William Ian Thomas,Legislative Assembly,Welshpool,Labor,8.2.1986,general_election,3.2.1989,general_election
+8005243,5240,William Ian Thomas,Legislative Assembly,Cockburn,Labor,4.2.1989,general_election,10.2.2001,retired
+8005251,5250,William Lemen Thomas,Legislative Assembly,Bunbury,,1.3.1911,by_election,29.9.1917,general_election_standing
+8005261,5260,Ian David Thompson,Legislative Assembly,Darling Range,Liberal,20.2.1971,general_election,29.3.1974,general_election
+8005263,5260,Ian David Thompson,Legislative Assembly,Kalamunda,Liberal,30.3.1974,general_election,3.2.1989,general_election
+8005264,5260,Ian David Thompson,Legislative Assembly,Darling Range,Liberal,4.2.1989,general_election,28.9.1989,changed_party
+8005265,5260,Ian David Thompson,Legislative Assembly,Darling Range,Independent,29.9.1989,changed_party,6.2.1993,retired
+8005281,5280,John Thomson,Legislative Assembly,Claremont,,12.3.1921,general_election,22.3.1924,general_election_standing
+8005291,5290,Lindsay Thorn,Legislative Assembly,Toodyay,Country Party,12.4.1930,general_election,21.3.1959,retired
+8005301,5300,George Throssell,Legislative Assembly,Northam,Forrest Party,2.12.1890,general_election,28.6.1904,retired
+8005302,5300,George Throssell,Legislative Council,East Province,Forrest Party,12.8.1907,by_election,30.8.1910,died
+8005311,5310,Peter Charles Tinley,Legislative Assembly,Willagee,Labor,28.11.2009,by_election,8.3.2025,retired
+8005321,5320,John Mervin Toms,Legislative Assembly,Maylands,Labor,7.4.1956,general_election,28.2.1962,general_election
+8005323,5320,John Mervin Toms,Legislative Assembly,Bayswater,Labor,1.3.1962,general_election,22.3.1968,general_election
+8005324,5320,John Mervin Toms,Legislative Assembly,Ascot,Labor,23.3.1968,general_election,8.10.1971,died
+8005341,5340,John Trezise Tonkin,Legislative Assembly,North-East Fremantle,Labor,8.4.1933,general_election,24.3.1950,general_election
+8005343,5340,John Trezise Tonkin,Legislative Assembly,Melville,Labor,25.3.1950,general_election,19.2.1977,retired
+8005351,5350,Joseph Totterdell,Legislative Assembly,West Perth,Liberal,25.3.1950,general_election,14.2.1953,general_election_standing
+8005361,5360,William Traylen,Legislative Assembly,Greenough,,29.11.1890,general_election,3.5.1897,general_election_standing
+8005371,5370,Maxwell Wayne Trenorden,Legislative Assembly,Avon,Nationals WA,8.2.1986,general_election,7.8.2008,general_election
+8005372,5370,Maxwell Wayne Trenorden,Legislative Council,Agricultural Region,Nationals WA,22.5.2009,general_election,29.11.2012,changed_party
+8005373,5370,Maxwell Wayne Trenorden,Legislative Council,Agricultural Region,Independent,30.11.2012,changed_party,21.5.2013,general_election_standing
+8005381,5380,Anthony Markham Trethowan,Legislative Assembly,East Melville,Liberal,23.2.1980,general_election,8.2.1986,retired
+8005391,5390,Lucien John Triat,Legislative Assembly,Mt Magnet,Labor,18.3.1939,general_election,25.3.1950,general_election_standing
+8005401,5400,Gavan John Troy,Legislative Assembly,Mundaring,Labor,19.2.1983,general_election,3.2.1989,general_election
+8005403,5400,Gavan John Troy,Legislative Assembly,Swan Hills,Labor,4.2.1989,general_election,6.2.1993,retired
+8005411,5410,John Robert Troy,Legislative Assembly,Fremantle,Labor,19.2.1977,general_election,23.2.1980,retired
+8005431,5430,Frederick Charles Tubby,Legislative Assembly,Dale,Liberal,7.5.1988,by_election,3.2.1989,general_election
+8005433,5430,Frederick Charles Tubby,Legislative Assembly,Roleystone,Liberal,4.2.1989,general_election,10.2.2001,general_election_standing
+8005441,5440,Reginald John Tubby,Legislative Assembly,Greenough,Liberal,1.11.1975,by_election,4.2.1989,retired
+8005451,5450,Hilda Margaret Turnbull,Legislative Assembly,Collie,Nationals WA,4.2.1989,general_election,10.2.2001,general_election_standing
+8005461,5460,Philip Joseph Turvey,Legislative Assembly,Swan,Labor,3.10.1911,general_election,21.10.1914,general_election_standing
+8005481,5480,June Dorothy Van De Klashorst,Legislative Assembly,Swan Hills,Liberal,6.2.1993,general_election,10.2.2001,general_election
+8005492,5490,Harry Whittall Venn,Legislative Council,Wellington,,13.2.1880,general_election,21.10.1890,dissolution
+8005491,5490,Harry Whittall Venn,Legislative Assembly,Wellington,Ministerial,2.12.1890,general_election,24.4.1901,retired
+8005511,5510,Frederick Charles Burleigh Vosper,Legislative Assembly,North-East Coolgardie,Oppositionist,4.5.1897,general_election,6.1.1901,died
+8005521,5520,Andrew John Waddell,Legislative Assembly,Forrestfield,Labor,6.9.2008,general_election,9.3.2013,general_election_standing
+8005531,5530,Terrence Keith Waldron,Legislative Assembly,Wagin,Nationals WA,10.2.2001,general_election,11.3.2017,retired
+8005541,5540,Susan Elizabeth Walker,Legislative Assembly,Nedlands,Liberal,9.6.2001,by_election,7.2.2008,changed_party
+8005543,5540,Susan Elizabeth Walker,Legislative Assembly,Nedlands,Independent,8.2.2008,changed_party,6.9.2008,general_election_standing
+8005551,5550,Thomas Walker,Legislative Assembly,Kanowna,Labor,27.10.1905,general_election,10.5.1932,died
+8005561,5560,Francis Patrick Wallace,Legislative Assembly,Yalgoo,Independent,3.5.1897,general_election,24.6.1904,retired
+8005571,5570,John Russell Walter,Legislative Assembly,Nelson,Forrest Party,11.12.1903,by_election,28.6.1904,retired
+8005581,5580,Arthur William Wansbrough,Legislative Assembly,Albany,Labor,22.3.1924,general_election,15.2.1936,general_election_standing
+8005591,5590,Charles Prangle Wansbrough,Legislative Assembly,Beverley,Country Party,21.10.1914,general_election,29.9.1917,retired
+8005593,5590,Charles Prangle Wansbrough,Legislative Assembly,Beverley,Country Party,22.3.1924,general_election,12.4.1930,general_election_standing
+8005601,5600,Francis John Ware,Legislative Assembly,Hannans,Labor,27.10.1905,general_election,3.10.1911,retired
+8005611,5610,Frederick Lytton Warner,Legislative Assembly,Mt Marshall,,8.4.1933,general_election,20.11.1943,retired
+8005621,5620,Diana Muriel Warnock,Legislative Assembly,Perth,Labor,6.2.1993,general_election,10.2.2001,retired
+8005631,5630,Jacqueline Patricia Watkins,Legislative Assembly,Joondalup,Labor,19.2.1983,general_election,3.2.1989,general_election
+8005633,5630,Jacqueline Patricia Watkins,Legislative Assembly,Wanneroo,Labor,4.2.1989,general_election,6.2.1993,general_election_standing
+8005641,5640,Judyth Watson,Legislative Assembly,Canning,Labor,8.2.1986,general_election,3.2.1989,general_election
+8005643,5640,Judyth Watson,Legislative Assembly,Kenwick,Labor,4.2.1989,general_election,14.12.1996,general_election_standing
+8005651,5650,Peter Bruce Watson,Legislative Assembly,Albany,Labor,10.2.2001,general_election,13.3.2021,retired
+8005661,5660,Leon Harold Watt,Legislative Assembly,Albany,Liberal,30.3.1974,general_election,6.2.1993,retired
+8005671,5670,Alfred John Henry Watts,Legislative Assembly,Northam,Labor,28.6.1904,general_election,27.10.1905,general_election_standing
+8005681,5680,Arthur Frederick Watts,Legislative Assembly,Katanning,Country Party,31.8.1935,by_election,24.3.1950,general_election
+8005683,5680,Arthur Frederick Watts,Legislative Assembly,Stirling,Country Party,25.3.1950,general_election,14.2.1962,resigned
+8005691,5690,Herbert Edward Wells,Legislative Assembly,Canning,Nationalist,12.4.1930,general_election,8.4.1933,general_election_standing
+8005701,5700,Frank Robert Welsh,Legislative Assembly,Pilbara,Nationalist,8.4.1933,general_election,18.3.1939,general_election_standing
+8005702,5700,Frank Robert Welsh,Legislative Council,North Province,,22.5.1940,general_election,21.5.1954,retired
+8005711,5710,Martin Paul Whitely,Legislative Assembly,Roleystone,Labor,10.2.2001,general_election,25.2.2005,general_election
+8005713,5710,Martin Paul Whitely,Legislative Assembly,Bassendean,Labor,26.2.2005,general_election,9.3.2013,retired
+8005721,5720,Robert Laurence Wiese,Legislative Assembly,Narrogin,Nationals WA,9.5.1987,by_election,3.2.1989,general_election
+8005723,5720,Robert Laurence Wiese,Legislative Assembly,Wagin,Nationals WA,4.2.1989,general_election,10.2.2001,retired
+8005731,5730,Gerald Percy Wild,Legislative Assembly,Swan,Liberal,15.3.1947,general_election,24.3.1950,general_election
+8005733,5730,Gerald Percy Wild,Legislative Assembly,Dale,Liberal,25.3.1950,general_election,16.3.1965,resigned
+8005741,5740,John Collings Willcock,Legislative Assembly,Geraldton,Labor,29.9.1917,general_election,15.3.1947,retired
+8005751,5750,Maurice Clifford Williams,Legislative Assembly,Bunbury,Liberal,1.9.1962,by_election,28.2.1973,resigned
+8005761,5760,Rex Geoffrey Williams,Legislative Assembly,Clontarf,Liberal,19.2.1977,general_election,4.2.1989,retired
+8005771,5770,Francis Edward Sykes Willmott,Legislative Assembly,Nelson,Country Party,21.10.1914,general_election,12.3.1921,general_election_standing
+8005772,5770,Francis Edward Sykes Willmott,Legislative Council,South-West Province,Country Party,11.5.1921,by_election,21.5.1926,general_election_standing
+8005781,5780,William Henry Francis Willmott,Legislative Assembly,Sussex,,12.2.1938,by_election,2.5.1947,died
+8005791,5790,Albert James Wilson,Legislative Assembly,Forrest,,24.6.1904,general_election,11.9.1908,general_election_standing
+8005801,5800,Arthur Alan Wilson,Legislative Assembly,Collie,Labor,11.9.1908,general_election,17.2.1947,retired
+8005811,5810,Francis Ford Wilson,Legislative Assembly,North Perth,Labor,28.6.1904,general_election,27.10.1905,general_election_standing
+8005831,5830,Keith James Wilson,Legislative Assembly,Dianella,Labor,19.2.1977,general_election,18.2.1983,general_election
+8005833,5830,Keith James Wilson,Legislative Assembly,Nollamara,Labor,19.2.1983,general_election,3.2.1989,general_election
+8005834,5830,Keith James Wilson,Legislative Assembly,Dianella,Labor,4.2.1989,general_election,6.2.1993,general_election_standing
+8005841,5840,Evan Alexander Wisdom,Legislative Assembly,Claremont,Liberal,3.10.1911,general_election,29.9.1917,retired
+8005851,5850,Frank Joseph Scott Wise,Legislative Assembly,Gascoyne,Labor,8.4.1933,general_election,9.7.1951,resigned
+8005852,5850,Frank Joseph Scott Wise,Legislative Council,North Province,Labor,22.9.1956,by_election,21.5.1971,retired
+8005871,5870,Barrington Clarke Wood,Legislative Assembly,West Perth,Ministerial,14.6.1894,general_election,24.4.1901,general_election_standing
+8005872,5870,Barrington Clarke Wood,Legislative Council,Metropolitan–Suburban Province,,12.5.1902,general_election,24.8.1903,died
+8005881,5880,Grant Allen Woodhams,Legislative Assembly,Greenough,Nationals WA,26.2.2005,general_election,5.9.2008,general_election
+8005883,5880,Grant Allen Woodhams,Legislative Assembly,Moore,Nationals WA,6.9.2008,general_election,9.3.2013,retired
+8005891,5890,Janet May Woollard,Legislative Assembly,Alfred Cove,Independent,10.2.2001,general_election,9.3.2013,general_election_standing
+8005901,5900,Benjamin Sana Wyatt,Legislative Assembly,Victoria Park,Labor,11.3.2006,by_election,13.3.2021,resigned
+8005911,5910,George Henry Yates,Legislative Assembly,Canning,Liberal,15.3.1947,general_election,24.3.1950,general_election
+8005913,5910,George Henry Yates,Legislative Assembly,South Perth,Liberal,25.3.1950,general_election,7.4.1956,retired
+8005921,5920,Henry John Yelverton,Legislative Assembly,Sussex,Liberal,24.4.1901,general_election,28.6.1904,retired
+8005931,5930,Raymond Laurence Young,Legislative Assembly,Wembley,Liberal,20.2.1971,general_election,29.3.1974,general_election
+8005933,5930,Raymond Laurence Young,Legislative Assembly,Scarborough,Liberal,30.3.1974,general_election,19.2.1983,general_election_standing
+8005941,5940,William Gordon Young,Legislative Assembly,Roe,Country Party,2.9.1967,by_election,30.3.1974,general_election_standing
+8006292,6290,Peter Charles Collier,Legislative Council,North Metropolitan Region,Liberal,22.5.2005,general_election,21.5.2025,retired
+8006372,6370,Kate Doust,Legislative Council,South Metropolitan Region,Labor,22.5.2001,general_election,21.5.2025,general_election
+8006373,6370,Kate Doust,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8006631,6630,David Michael,Legislative Assembly,Balcatta,Labor,11.3.2017,general_election,,
+8006641,6640,Reece Whitby,Legislative Assembly,Baldivis,Labor,11.3.2017,general_election,,
+8006651,6650,Cassie Rowe,Legislative Assembly,Belmont,Labor,11.3.2017,general_election,,
+8006661,6660,Lisa O'Malley,Legislative Assembly,Bicton,Labor,11.3.2017,general_election,,
+8006671,6670,Don Punch,Legislative Assembly,Bunbury,Labor,11.3.2017,general_election,,
+8006681,6680,Mark Folkard,Legislative Assembly,Burns Beach,Labor,11.3.2017,general_election,7.3.2025,general_election
+8006683,6680,Mark Folkard,Legislative Assembly,Mindarie,Labor,8.3.2025,general_election,,
+8006691,6690,Barry Urban,Legislative Assembly,Darling Range,Labor,11.3.2017,general_election,28.11.2017,changed_party
+8006693,6690,Barry Urban,Legislative Assembly,Darling Range,Independent,29.11.2017,changed_party,8.5.2018,resigned
+8006701,6700,Zak Richard Francis Kirkup,Legislative Assembly,Dawesville,Liberal,11.3.2017,general_election,13.3.2021,general_election_standing
+8006711,6710,Stephen Price,Legislative Assembly,Forrestfield,Labor,11.3.2017,general_election,,
+8006722,6720,Peter Argyris Katsambanis,Legislative Council,North Metropolitan Region,Liberal,22.5.2013,general_election,6.2.2017,resigned
+8006721,6720,Peter Argyris Katsambanis,Legislative Assembly,Hillarys,Liberal,11.3.2017,general_election,13.3.2021,general_election_standing
+8006731,6730,Yaz Mubarakai,Legislative Assembly,Jandakot,Labor,11.3.2017,general_election,7.3.2025,general_election
+8006733,6730,Yaz Mubarakai,Legislative Assembly,Oakford,Labor,8.3.2025,general_election,,
+8006741,6740,Emily Hamilton,Legislative Assembly,Joondalup,Labor,11.3.2017,general_election,,
+8006751,6750,Matthew Hughes,Legislative Assembly,Kalamunda,Labor,11.3.2017,general_election,8.3.2025,retired
+8006761,6760,Kyran Martin O'Donnell,Legislative Assembly,Kalgoorlie,Liberal,11.3.2017,general_election,13.3.2021,general_election_standing
+8006771,6770,Jessica Stojkovski,Legislative Assembly,Kingsley,Labor,11.3.2017,general_election,,
+8006782,6780,Amber-Jade Sanderson,Legislative Council,East Metropolitan Region,Labor,22.5.2013,general_election,5.2.2017,resigned
+8006781,6780,Amber-Jade Sanderson,Legislative Assembly,Morley,Labor,11.3.2017,general_election,,
+8006791,6790,Simon Alexander Millman,Legislative Assembly,Mount Lawley,Labor,11.3.2017,general_election,8.3.2025,retired
+8006801,6800,Robyn Marjorie Jane Clarke,Legislative Assembly,Murray-Wellington,Labor,11.3.2017,general_election,8.3.2025,general_election_standing
+8006811,6810,John Carey,Legislative Assembly,Perth,Labor,11.3.2017,general_election,,
+8006821,6820,Kevin Michel,Legislative Assembly,Pilbara,Labor,11.3.2017,general_election,,
+8006831,6830,Peter Rundle,Legislative Assembly,Roe,Nationals WA,11.3.2017,general_election,,
+8006841,6840,Terry Healy,Legislative Assembly,Southern River,Labor,11.3.2017,general_election,,
+8006851,6850,Jessica Jane Shaw,Legislative Assembly,Swan Hills,Labor,11.3.2017,general_election,8.3.2025,retired
+8006861,6860,Sabine Winton,Legislative Assembly,Wanneroo,Labor,11.3.2017,general_election,,
+8006871,6870,David John Honey,Legislative Assembly,Cottesloe,Liberal,17.3.2018,by_election,8.3.2025,retired
+8007192,7190,Suzanne Mary Ellery,Legislative Council,South Metropolitan Region,Labor,22.5.2001,general_election,21.5.2025,retired
+8007202,7200,Sally Elizabeth Talbot,Legislative Council,South West Region,Labor,22.5.2005,general_election,21.5.2025,retired
+8007222,7220,Donna Evelyn Mary Faragher,Legislative Council,East Metropolitan Region,Liberal,22.5.2005,general_election,21.5.2025,retired
+8007252,7250,Alyssa Kathleen Hayden,Legislative Council,East Metropolitan Region,Liberal,22.5.2009,general_election,21.5.2017,general_election_standing
+8007251,7250,Alyssa Kathleen Hayden,Legislative Assembly,Darling Range,Liberal,23.6.2018,by_election,13.3.2021,general_election_standing
+8007272,7270,Nick Goiran,Legislative Council,South Metropolitan Region,Liberal,22.5.2009,general_election,21.5.2025,general_election
+8007273,7270,Nick Goiran,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8007282,7280,Stephen Dawson,Legislative Council,Mining and Pastoral Region,Labor,22.5.2013,general_election,21.5.2025,general_election
+8007283,7280,Stephen Dawson,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8007292,7290,Alanna Clohesy,Legislative Council,East Metropolitan Region,Labor,22.5.2013,general_election,21.5.2025,general_election
+8007293,7290,Alanna Clohesy,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8007302,7300,Darren Legh West,Legislative Council,Agricultural Region,Labor,22.5.2013,general_election,21.5.2025,retired
+8007312,7310,Samantha Rowe,Legislative Council,East Metropolitan Region,Labor,22.5.2013,general_election,21.5.2025,general_election
+8007313,7310,Samantha Rowe,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8007671,7670,Rebecca Sue Stephens,Legislative Assembly,Albany,Labor,13.3.2021,general_election,8.3.2025,general_election_standing
+8007681,7680,Kim Giddens,Legislative Assembly,Bateman,Labor,13.3.2021,general_election,,
+8007691,7690,Paul Robert Lilburne,Legislative Assembly,Carine,Labor,13.3.2021,general_election,8.3.2025,general_election_standing
+8007701,7700,Christine Maelisa Tonkin,Legislative Assembly,Churchlands,Labor,13.3.2021,general_election,8.3.2025,general_election_standing
+8007711,7710,David Scaife,Legislative Assembly,Cockburn,Labor,13.3.2021,general_election,,
+8007721,7720,Jodie Hanns,Legislative Assembly,Collie-Preston,Labor,13.3.2021,general_election,,
+8007731,7730,Hugh Jones,Legislative Assembly,Darling Range,Labor,13.3.2021,general_election,,
+8007741,7740,Lisa Munday,Legislative Assembly,Dawesville,Labor,13.3.2021,general_election,,
+8007751,7750,Lara Dalton,Legislative Assembly,Geraldton,Labor,13.3.2021,general_election,8.3.2025,general_election_standing
+8007761,7760,Caitlin Collins,Legislative Assembly,Hillarys,Labor,13.3.2021,general_election,,
+8007771,7770,Ali Kent,Legislative Assembly,Kalgoorlie,Labor,13.3.2021,general_election,,
+8007781,7780,Divina D'Anna,Legislative Assembly,Kimberley,Labor,13.3.2021,general_election,,
+8007791,7790,Meredith Hammat,Legislative Assembly,Mirrabooka,Labor,13.3.2021,general_election,7.3.2025,general_election
+8007793,7790,Meredith Hammat,Legislative Assembly,Girrawheen,Labor,8.3.2025,general_election,,
+8007801,7800,Katrina Stratton,Legislative Assembly,Nedlands,Labor,13.3.2021,general_election,11.2.2025,resigned
+8007802,7800,Katrina Stratton,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8007811,7810,Jags Krishnan,Legislative Assembly,Riverton,Labor,13.3.2021,general_election,,
+8007821,7820,Stuart Aubrey,Legislative Assembly,Scarborough,Labor,13.3.2021,general_election,,
+8007831,7830,Geoff Baker,Legislative Assembly,South Perth,Labor,13.3.2021,general_election,,
+8007841,7840,Hannah Beazley,Legislative Assembly,Victoria Park,Labor,13.3.2021,general_election,,
+8007851,7850,Elizabeth Jane Kelsbie,Legislative Assembly,Warren-Blackwood,Labor,13.3.2021,general_election,8.3.2025,general_election_standing
+8007862,7860,Kyle Owen McGinn,Legislative Council,Mining and Pastoral Region,Labor,22.5.2017,general_election,21.5.2025,retired
+8007872,7870,Matthew Swinbourn,Legislative Council,East Metropolitan Region,Labor,22.5.2017,general_election,21.5.2025,general_election
+8007873,7870,Matthew Swinbourn,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8008512,8510,Steve Martin,Legislative Council,Agricultural Region,Liberal,22.5.2021,general_election,21.5.2025,general_election
+8008513,8510,Steve Martin,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8008582,8580,Pierre Yang,Legislative Council,South Metropolitan Region,Labor,22.5.2017,general_election,21.5.2021,general_election
+8008583,8580,Pierre Yang,Legislative Council,North Metropolitan Region,Labor,22.5.2021,general_election,21.5.2025,general_election
+8008584,8580,Pierre Yang,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8008791,8790,Merome Beard,Legislative Assembly,North West Central,Nationals WA,17.9.2022,by_election,30.10.2023,changed_party
+8008794,8790,Merome Beard,Legislative Assembly,North West Central,Independent,31.10.2023,changed_party,6.11.2023,changed_party
+8008793,8790,Merome Beard,Legislative Assembly,North West Central,Liberal,7.11.2023,changed_party,8.3.2025,general_election_standing
+8009092,9090,Jackie Jarvis,Legislative Council,South West Region,Labor,22.5.2021,general_election,21.5.2025,general_election
+8009093,9090,Jackie Jarvis,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8009191,9190,Magenta Marshall,Legislative Assembly,Rockingham,Labor,29.7.2023,by_election,,
+8009201,9200,David Bolt,Legislative Assembly,Murray-Wellington,Liberal,8.3.2025,general_election,,
+8009211,9210,Sandra Brewer,Legislative Assembly,Cottesloe,Liberal,8.3.2025,general_election,,
+8009221,9220,Dan Bull,Legislative Assembly,Maylands,Labor,8.3.2025,general_election,,
+8009231,9230,Steve Catania,Legislative Assembly,Midland,Labor,8.3.2025,general_election,,
+8009241,9240,Lorna Clarke,Legislative Assembly,Butler,Labor,8.3.2025,general_election,,
+8009251,9250,Bevan Eatts,Legislative Assembly,Warren-Blackwood,Nationals WA,8.3.2025,general_election,,
+8009261,9260,Colleen Egan,Legislative Assembly,Thornlie,Labor,8.3.2025,general_election,,
+8009271,9270,Lachlan Hunter,Legislative Assembly,Central Wheatbelt,Nationals WA,8.3.2025,general_election,,
+8009281,9280,Jonathan Huston,Legislative Assembly,Nedlands,Liberal,8.3.2025,general_election,24.6.2026,changed_party
+8009283,9280,Jonathan Huston,Legislative Assembly,Nedlands,Independent,25.6.2026,changed_party,,
+8009291,9290,Sook-Yee Lai,Legislative Assembly,Bibra Lake,Labor,8.3.2025,general_election,,
+8009301,9300,Scott Leary,Legislative Assembly,Albany,Nationals WA,8.3.2025,general_election,,
+8009311,9310,Michelle Maynard,Legislative Assembly,Swan Hills,Labor,8.3.2025,general_election,,
+8009321,9320,Frank Paolino,Legislative Assembly,Mount Lawley,Labor,8.3.2025,general_election,,
+8009331,9330,Daniel Pastorelli,Legislative Assembly,Landsdale,Labor,8.3.2025,general_election,,
+8009341,9340,Ron Sao,Legislative Assembly,Cannington,Labor,8.3.2025,general_election,,
+8009351,9350,Liam Staltari,Legislative Assembly,Carine,Liberal,8.3.2025,general_election,,
+8009361,9360,Kirrilee Warr,Legislative Assembly,Geraldton,Nationals WA,8.3.2025,general_election,,
+8009371,9370,Rhys Williams,Legislative Assembly,Mandurah,Labor,8.3.2025,general_election,,
+8009381,9380,Basil Zempilas,Legislative Assembly,Churchlands,Liberal,8.3.2025,general_election,,
+8009391,9390,Adam Hort,Legislative Assembly,Kalamunda,Liberal,8.3.2025,general_election,,
+8009401,9400,Luke Herdegen,Legislative Assembly,Secret Harbour,Pauline Hanson's One Nation,29.8.2026,by_election,,
+8100002,100000,Martin Aldridge,Legislative Council,Agricultural Region,Nationals WA,5.4.2013,,21.5.2025,retired
+8100012,100010,Klara Andric,Legislative Council,South Metropolitan Region,Labor,22.5.2021,general_election,21.5.2025,general_election
+8100013,100010,Klara Andric,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8100022,100020,Dan Caddy,Legislative Council,North Metropolitan Region,Labor,22.5.2021,general_election,21.5.2025,general_election
+8100023,100020,Dan Caddy,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8100032,100030,Sandra Carr,Legislative Council,Agricultural Region,Labor,22.5.2021,general_election,21.5.2025,general_election
+8100033,100030,Sandra Carr,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8100062,100060,Austin Letts Trump,Legislative Council,South West Region,Independent,20.3.2023,,8.10.2024,changed_party
+8100063,100060,Austin Letts Trump,Legislative Council,South West Region,Pauline Hanson's One Nation,9.10.2024,changed_party,16.12.2024,changed_party
+8100064,100060,Austin Letts Trump,Legislative Council,South West Region,Independent,17.12.2024,changed_party,21.5.2025,general_election_standing
+8100082,100080,Colin Stephen de Grussa,Legislative Council,Agricultural Region,Nationals WA,22.5.2017,general_election,21.5.2025,retired
+8100122,100120,Peter Foster,Legislative Council,Mining and Pastoral Region,Labor,22.5.2021,general_election,21.5.2025,general_election_standing
+8100142,100140,Lorna Harper,Legislative Council,East Metropolitan Region,Labor,22.5.2021,general_election,21.5.2025,general_election_standing
+8100152,100150,James Hayward,Legislative Council,South West Region,Nationals WA,22.5.2021,general_election,1.12.2021,changed_party
+8100153,100150,James Hayward,Legislative Council,South West Region,Independent,2.12.2021,changed_party,28.8.2023,disqualified
+8100172,100170,Louise Maree Kingston,Legislative Council,South West Region,Nationals WA,19.9.2023,,19.6.2024,changed_party
+8100173,100170,Louise Maree Kingston,Legislative Council,South West Region,Independent,20.6.2024,changed_party,21.5.2025,general_election_standing
+8100182,100180,Ayor Makur Chuot,Legislative Council,North Metropolitan Region,Labor,22.5.2021,general_election,21.5.2025,general_election
+8100183,100180,Ayor Makur Chuot,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8100212,100210,Sophia Moermond,Legislative Council,South West Region,Legalise Cannabis WA,22.5.2021,general_election,8.5.2024,changed_party
+8100213,100210,Sophia Moermond,Legislative Council,South West Region,Independent,9.5.2024,changed_party,21.5.2025,general_election_standing
+8100222,100220,Shelley Nicole Payne,Legislative Council,Agricultural Region,Labor,22.5.2021,general_election,21.5.2025,general_election_standing
+8100232,100230,Brad Pettitt,Legislative Council,South Metropolitan Region,Greens (WA),22.5.2021,general_election,21.5.2025,general_election
+8100233,100230,Brad Pettitt,Legislative Council,Western Australia,Greens (WA),22.5.2025,general_election,,
+8100242,100240,Stephen Pratt,Legislative Council,South Metropolitan Region,Labor,22.5.2021,general_election,11.2.2025,resigned
+8100241,100240,Stephen Pratt,Legislative Assembly,Jandakot,Labor,8.3.2025,general_election,,
+8100252,100250,Martin Brian Pritchard,Legislative Council,North Metropolitan Region,Labor,5.5.2015,,21.5.2025,retired
+8100272,100270,Rosetta Sahanna,Legislative Council,Mining and Pastoral Region,Labor,22.5.2021,general_election,21.5.2025,general_election_standing
+8100282,100280,Tjorn Sibma,Legislative Council,North Metropolitan Region,Liberal,22.5.2017,general_election,21.5.2025,general_election
+8100283,100280,Tjorn Sibma,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8100312,100310,Neil Thomson,Legislative Council,Mining and Pastoral Region,Liberal,22.5.2021,general_election,21.5.2025,general_election
+8100313,100310,Neil Thomson,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8100322,100320,Wilson Robert Tucker,Legislative Council,Mining and Pastoral Region,Daylight Saving Party,22.5.2021,general_election,19.2.2023,changed_party
+8100323,100320,Wilson Robert Tucker,Legislative Council,Mining and Pastoral Region,Independent,20.2.2023,changed_party,21.5.2025,retired
+8100332,100330,Brian Walker,Legislative Council,East Metropolitan Region,Legalise Cannabis WA,22.5.2021,general_election,21.5.2025,general_election
+8100333,100330,Brian Walker,Legislative Council,Western Australia,Legalise Cannabis WA,22.5.2025,general_election,,
+8100342,100340,Victoria Helps,Legislative Council,South Metropolitan Region,Labor,3.4.2025,,21.5.2025,retired
+8100362,100360,Kenneth Charles Baston,Legislative Council,Mining and Pastoral Region,Liberal,22.5.2005,general_election,21.5.2021,general_election
+8100372,100370,Jacqui Ellen Boydell,Legislative Council,Mining and Pastoral Region,Nationals WA,22.5.2013,general_election,21.5.2021,retired
+8100382,100380,Robin Howard Chapple,Legislative Council,Mining and Pastoral Region,Greens (WA),22.5.2001,general_election,21.5.2005,general_election_standing
+8100383,100380,Robin Howard Chapple,Legislative Council,Mining and Pastoral Region,Greens (WA),22.5.2009,general_election,21.5.2021,retired
+8100392,100390,James Edward Chown,Legislative Council,Agricultural Region,Liberal,22.5.2009,general_election,21.5.2021,general_election_standing
+8100402,100400,Tim Clifford,Legislative Council,East Metropolitan Region,Greens (WA),22.5.2017,general_election,21.5.2021,general_election_standing
+8100403,100400,Tim Clifford,Legislative Council,Western Australia,Greens (WA),22.5.2025,general_election,,
+8100412,100410,Diane Marie Evers,Legislative Council,South West Region,Greens (WA),22.5.2017,general_election,21.5.2021,general_election_standing
+8100422,100420,Adele Farina,Legislative Council,South West Region,Labor,22.5.2001,general_election,21.5.2021,retired
+8100432,100430,Laurie William Graham,Legislative Council,Agricultural Region,Labor,22.5.2017,general_election,21.5.2021,retired
+8100442,100440,Colin James Holt,Legislative Council,South West Region,Nationals WA,22.5.2009,general_election,21.5.2021,retired
+8100452,100450,Ricky John Mazza,Legislative Council,Agricultural Region,"Shooters, Fishers and Farmers",22.5.2013,general_election,21.5.2021,general_election_standing
+8100462,100460,Michael Mischin,Legislative Council,North Metropolitan Region,Liberal,22.5.2009,general_election,21.5.2021,general_election_standing
+8100472,100470,Simon McDonnell O'Brien,Legislative Council,South Metropolitan Region,Liberal,22.5.1997,general_election,21.5.2021,retired
+8100482,100480,Robin David Scott,Legislative Council,Mining and Pastoral Region,Pauline Hanson's One Nation,22.5.2017,general_election,21.5.2021,general_election_standing
+8100492,100490,Charles Leonard Smith,Legislative Council,East Metropolitan Region,Pauline Hanson's One Nation,22.5.2017,general_election,10.6.2019,changed_party
+8100493,100490,Charles Leonard Smith,Legislative Council,East Metropolitan Region,Independent,11.6.2019,changed_party,11.5.2020,changed_party
+8100494,100490,Charles Leonard Smith,Legislative Council,East Metropolitan Region,Western Australia Party,12.5.2020,changed_party,21.5.2021,general_election_standing
+8100502,100500,Aaron Stonehouse,Legislative Council,South Metropolitan Region,Liberal Democrats,22.5.2017,general_election,21.5.2021,general_election_standing
+8100512,100510,Colin Richard Tincknell,Legislative Council,South West Region,Pauline Hanson's One Nation,22.5.2017,general_election,21.5.2021,general_election_standing
+8100522,100520,Alison Marie Xamon,Legislative Council,East Metropolitan Region,Greens (WA),22.5.2009,general_election,21.5.2013,general_election_standing
+8100523,100520,Alison Marie Xamon,Legislative Council,North Metropolitan Region,Greens (WA),22.5.2017,general_election,21.5.2021,general_election_standing
+8100532,100530,Elizabeth Lloyd Behjat,Legislative Council,North Metropolitan Region,Liberal,22.5.2009,general_election,21.5.2017,retired
+8100542,100540,Paul John Brown,Legislative Council,Agricultural Region,Nationals WA,22.5.2013,general_election,6.2.2017,resigned
+8100552,100550,Phillip John Edman,Legislative Council,South Metropolitan Region,Liberal,22.5.2009,general_election,21.5.2017,general_election_standing
+8100562,100560,Brian Charles Ellis,Legislative Council,Agricultural Region,Liberal,16.7.2007,,21.5.2017,general_election_standing
+8100572,100570,Dave Grills,Legislative Council,Mining and Pastoral Region,Nationals WA,22.5.2013,general_election,21.5.2017,general_election_standing
+8100582,100580,Nigel Charles Hallett,Legislative Council,South West Region,Liberal,22.5.2005,general_election,15.6.2016,changed_party
+8100583,100580,Nigel Charles Hallett,Legislative Council,South West Region,"Shooters, Fishers and Farmers",16.6.2016,changed_party,21.5.2017,general_election_standing
+8100592,100590,Barry John House,Legislative Council,South-West Province,Liberal,24.10.1987,by_election,21.5.1989,general_election
+8100593,100590,Barry John House,Legislative Council,South West Region,Liberal,22.5.1989,general_election,21.5.2017,retired
+8100602,100600,Mark William Lewis,Legislative Council,Mining and Pastoral Region,Liberal,22.5.2013,general_election,21.5.2017,general_election_standing
+8100612,100610,Lynn Ellen MacLaren,Legislative Council,South Metropolitan Region,Greens (WA),15.2.2005,,21.5.2005,general_election_standing
+8100613,100610,Lynn Ellen MacLaren,Legislative Council,South Metropolitan Region,Greens (WA),22.5.2009,general_election,21.5.2017,general_election_standing
+8100622,100620,Laine Courtney McDonald,Legislative Council,North Metropolitan Region,Labor,27.9.2016,,21.5.2017,general_election_standing
+8100632,100630,Robyn Mary McSweeney,Legislative Council,South West Region,Liberal,22.5.2001,general_election,21.5.2017,general_election_standing
+8100642,100640,Helen Margaret Morton,Legislative Council,East Metropolitan Region,Liberal,22.5.2005,general_election,21.5.2017,general_election_standing
+8100652,100650,Ljiljanna Maria Ravlich,Legislative Council,East Metropolitan Region,Labor,22.5.1997,general_election,21.5.2013,general_election
+8100653,100650,Ljiljanna Maria Ravlich,Legislative Council,North Metropolitan Region,Labor,22.5.2013,general_election,10.3.2015,resigned
+8100662,100660,Kenneth Dunstan Elder Travers,Legislative Council,North Metropolitan Region,Labor,22.5.1997,general_election,29.8.2016,resigned
+8100672,100670,Matthew Francis Benson-Lidholm,Legislative Council,South West Region,Labor,22.5.2005,general_election,21.5.2009,general_election
+8100673,100670,Matthew Francis Benson-Lidholm,Legislative Council,Agricultural Region,Labor,22.5.2009,general_election,21.5.2013,general_election_standing
+8100682,100680,Helen Hong Hui Bullock,Legislative Council,Mining and Pastoral Region,Labor,22.5.2009,general_election,21.5.2013,retired
+8100692,100690,Edmund Rupert Joseph Dermer,Legislative Council,North Metropolitan Region,Labor,24.12.1996,,21.5.2013,retired
+8100702,100700,John Kilday Ferguson,Legislative Council,East Metropolitan Region,Labor,22.5.2009,general_election,13.2.2010,died
+8100712,100710,Jonathan Robert Ford,Legislative Council,Mining and Pastoral Region,Labor,22.5.2001,general_election,21.5.2013,general_election_standing
+8100722,100720,Philip Warren Gardiner,Legislative Council,Agricultural Region,Nationals WA,22.5.2009,general_election,5.12.2012,changed_party
+8100723,100720,Philip Warren Gardiner,Legislative Council,Agricultural Region,Independent,6.12.2012,changed_party,21.5.2013,general_election_standing
+8100732,100730,Norman Frederick Moore,Legislative Council,Lower North Province,Liberal,22.5.1977,general_election,21.5.1989,general_election
+8100733,100730,Norman Frederick Moore,Legislative Council,Mining and Pastoral Region,Liberal,22.5.1989,general_election,21.5.2013,retired
+8100742,100740,Linda Rosemary Savage,Legislative Council,East Metropolitan Region,Labor,22.3.2010,,21.5.2013,retired
+8100752,100750,Giz Watson,Legislative Council,North Metropolitan Region,Greens (WA),22.5.1997,general_election,21.5.2013,general_election_standing
+8100762,100760,Shelley Frances Archer,Legislative Council,Mining and Pastoral Region,Labor,22.5.2005,general_election,20.11.2007,changed_party
+8100763,100760,Shelley Frances Archer,Legislative Council,Mining and Pastoral Region,Independent,21.11.2007,changed_party,21.5.2009,retired
+8100772,100770,Carolyn Anne Burton,Legislative Council,North Metropolitan Region,Labor,17.9.2008,,21.5.2009,retired
+8100792,100790,Kimberley Maurice Chance,Legislative Council,Agricultural Region,Labor,18.3.1992,,21.5.2009,retired
+8100802,100800,Murray John Criddle,Legislative Council,Agricultural Region,Nationals WA,22.5.1993,general_election,2.1.2008,resigned
+8100812,100810,Bruce Kirwan Donaldson,Legislative Council,Agricultural Region,Liberal,22.5.1993,general_election,21.5.2009,retired
+8100822,100820,Shelley Elizabeth Eaton,Legislative Council,Mining and Pastoral Region,Labor,17.9.2008,,21.5.2009,retired
+8100832,100830,Anthony James Fels,Legislative Council,Agricultural Region,Liberal,22.5.2005,general_election,31.7.2008,changed_party
+8100833,100830,Anthony James Fels,Legislative Council,Agricultural Region,Independent,1.8.2008,changed_party,5.9.2008,changed_party
+8100834,100830,Anthony James Fels,Legislative Council,Agricultural Region,Family First,6.9.2008,changed_party,21.5.2009,general_election_standing
+8100842,100840,Graham Thomas Giffard,Legislative Council,South Metropolitan Region,Labor,7.2.2000,,21.5.2001,retired
+8100843,100840,Graham Thomas Giffard,Legislative Council,North Metropolitan Region,Labor,22.5.2001,general_election,11.8.2008,resigned
+8100852,100850,Nicholas David Griffiths,Legislative Council,East Metropolitan Region,Labor,22.5.1993,general_election,21.5.2009,retired
+8100862,100860,Raymond James Halligan,Legislative Council,North Metropolitan Region,Liberal,3.6.1997,,21.5.2009,retired
+8100872,100870,Paul Vincent Llewellyn,Legislative Council,South West Region,Greens (WA),22.5.2005,general_election,21.5.2009,general_election_standing
+8100882,100880,Sheila Mills,Legislative Council,South Metropolitan Region,Labor,22.5.2005,general_election,21.5.2009,retired
+8100892,100890,Batong Vu Pham,Legislative Council,East Metropolitan Region,Labor,26.11.2007,,21.5.2009,general_election_standing
+8100902,100900,Louise Clare Pratt,Legislative Council,East Metropolitan Region,Labor,22.5.2001,general_election,29.10.2007,resigned
+8100912,100910,Margaret Anne Bernadette Rowe,Legislative Council,Agricultural Region,Liberal,22.5.2005,general_election,22.6.2007,resigned
+8100922,100920,Barbara Mary Scott,Legislative Council,South Metropolitan Region,Liberal,22.5.1993,general_election,21.5.2009,retired
+8100932,100930,Alan Alfred Cadby,Legislative Council,North Metropolitan Region,Liberal,22.5.2001,general_election,1.6.2004,changed_party
+8100933,100930,Alan Alfred Cadby,Legislative Council,North Metropolitan Region,Independent,2.6.2004,changed_party,21.5.2005,retired
+8100942,100940,John Alexander Cowdell,Legislative Council,South West Region,Labor,22.5.1993,general_election,21.5.2005,retired
+8100952,100950,Patrick Paul Elliot Embry,Legislative Council,South West Region,Pauline Hanson's One Nation,22.5.2001,general_election,14.5.2003,changed_party
+8100953,100950,Patrick Paul Elliot Embry,Legislative Council,South West Region,Independent,15.5.2003,changed_party,29.11.2004,changed_party
+8100954,100950,Patrick Paul Elliot Embry,Legislative Council,South West Region,New Country Party,30.11.2004,changed_party,21.5.2005,general_election_standing
+8100962,100960,John Duncombe Fischer,Legislative Council,Mining and Pastoral Region,Pauline Hanson's One Nation,22.5.2001,general_election,31.5.2004,changed_party
+8100963,100960,John Duncombe Fischer,Legislative Council,Mining and Pastoral Region,Independent,1.6.2004,changed_party,21.5.2005,general_election_standing
+8100972,100970,Peter Gilbert da Conceicao Foss,Legislative Council,East Metropolitan Region,Liberal,22.5.1989,general_election,21.5.2005,retired
+8100982,100980,Francis Carson Hough,Legislative Council,Agricultural Region,Pauline Hanson's One Nation,22.5.2001,general_election,31.5.2004,changed_party
+8100983,100980,Francis Carson Hough,Legislative Council,Agricultural Region,Independent,1.6.2004,changed_party,29.11.2004,changed_party
+8100984,100980,Francis Carson Hough,Legislative Council,Agricultural Region,New Country Party,30.11.2004,changed_party,21.5.2005,general_election_standing
+8101002,101000,Diane Elizabeth Margetts,Legislative Council,Agricultural Region,Greens (WA),22.5.2001,general_election,21.5.2005,general_election_standing
+8101012,101010,James Alan Scott,Legislative Council,South Metropolitan Region,Greens (WA),22.5.1993,general_election,26.1.2005,resigned
+8101022,101020,Christine Sharp,Legislative Council,South West Region,Greens (WA),22.5.1997,general_election,21.5.2005,retired
+8101032,101030,William Noel Stretch,Legislative Council,Lower Central Province,Liberal,22.5.1983,general_election,21.5.1989,general_election
+8101033,101030,William Noel Stretch,Legislative Council,South West Region,Liberal,22.5.1989,general_election,21.5.2005,retired
+8101042,101040,Derrick Gordon Tomlinson,Legislative Council,East Metropolitan Region,Liberal,22.5.1989,general_election,21.5.2005,retired
+8101052,101050,Eric James Charlton,Legislative Council,Central Province,Nationals WA,17.11.1984,by_election,21.5.1989,general_election
+8101053,101050,Eric James Charlton,Legislative Council,Agricultural Region,Nationals WA,22.5.1989,general_election,28.7.1998,resigned
+8101062,101060,Cheryl May Davenport,Legislative Council,South Metropolitan Region,Labor,22.5.1989,general_election,21.5.2001,retired
+8101072,101070,Dexter Melvyn Davies,Legislative Council,Agricultural Region,Nationals WA,10.8.1998,,21.5.2001,general_election_standing
+8101082,101080,George Maxwell Evans,Legislative Council,Metropolitan Province,Liberal,22.5.1986,general_election,21.5.1989,general_election
+8101083,101080,George Maxwell Evans,Legislative Council,North Metropolitan Region,Liberal,22.5.1989,general_election,21.5.2001,retired
+8101092,101090,Stanley John Halden,Legislative Council,North Metropolitan Province,Labor,22.5.1986,general_election,21.5.1989,general_election
+8101093,101090,Stanley John Halden,Legislative Council,South Metropolitan Region,Labor,22.5.1989,general_election,20.1.2000,resigned
+8101102,101100,Thomas Richard Helm,Legislative Council,North Province,Labor,22.5.1986,general_election,21.5.1989,general_election
+8101103,101100,Thomas Richard Helm,Legislative Council,Mining and Pastoral Region,Labor,22.5.1989,general_election,26.7.2000,changed_party
+8101104,101100,Thomas Richard Helm,Legislative Council,Mining and Pastoral Region,Independent,27.7.2000,changed_party,21.5.2001,general_election_standing
+8101112,101110,Helen Margaret Hodgson,Legislative Council,North Metropolitan Region,Australian Democrats,22.5.1997,general_election,21.5.2001,general_election_standing
+8101122,101120,Norman John Patrick Kelly,Legislative Council,East Metropolitan Region,Australian Democrats,22.5.1997,general_election,21.5.2001,general_election_standing
+8101132,101130,Murray Scott Montgomery,Legislative Council,South West Region,Nationals WA,22.5.1989,general_election,21.5.2001,retired
+8101142,101140,Mark Warriedar Nevill,Legislative Council,South-East Province,Labor,22.5.1983,general_election,21.5.1989,general_election
+8101143,101140,Mark Warriedar Nevill,Legislative Council,Mining and Pastoral Region,Labor,22.5.1989,general_election,22.8.1999,changed_party
+8101144,101140,Mark Warriedar Nevill,Legislative Council,Mining and Pastoral Region,Independent,23.8.1999,changed_party,21.5.2001,general_election_standing
+8101152,101150,Murray Davidson Nixon,Legislative Council,Agricultural Region,Liberal,22.5.1993,general_election,21.5.2001,general_election_standing
+8101162,101160,Samuel Mathew Piantadosi,Legislative Council,North Central Metropolitan Province,Labor,22.5.1983,general_election,21.5.1989,general_election
+8101163,101160,Samuel Mathew Piantadosi,Legislative Council,North Metropolitan Region,Labor,22.5.1989,general_election,20.4.1996,changed_party
+8101164,101160,Samuel Mathew Piantadosi,Legislative Council,North Metropolitan Region,Independent,21.4.1996,changed_party,21.11.1996,resigned
+8101172,101170,Gregory David Smith,Legislative Council,Mining and Pastoral Region,Liberal,22.5.1997,general_election,21.5.2001,general_election_standing
+8101182,101180,Robert John Thomas,Legislative Council,South West Region,Labor,22.5.1989,general_election,21.5.2001,retired
+8101192,101190,Alan MacMillan Carstairs,Legislative Council,North Metropolitan Region,Liberal,24.12.1996,,21.5.1997,retired
+8101202,101200,Reginald Elliott Davies,Legislative Council,North Metropolitan Region,Liberal,22.5.1989,general_election,9.7.1991,changed_party
+8101203,101200,Reginald Elliott Davies,Legislative Council,North Metropolitan Region,Independent,10.7.1991,changed_party,21.5.1997,general_election_standing
+8101212,101210,Graham John Edwards,Legislative Council,North Metropolitan Province,Labor,22.5.1983,general_election,21.5.1989,general_election
+8101213,101210,Graham John Edwards,Legislative Council,North Metropolitan Region,Labor,22.5.1989,general_election,21.5.1997,retired
+8101222,101220,Valma Eileen Ferguson,Legislative Council,East Metropolitan Region,Labor,2.2.1993,,21.5.1993,retired
+8101223,101220,Valma Eileen Ferguson,Legislative Council,East Metropolitan Region,Labor,4.4.1995,,21.5.1997,retired
+8101232,101230,Elise Maxine Irwin,Legislative Council,North Metropolitan Region,Liberal,4.4.2017,,21.5.2017,retired
+8101242,101240,William Lewis Leadbetter,Legislative Council,East Metropolitan Region,Labor,4.4.2017,,21.5.2017,retired
+8101262,101260,Philip Harry Lockyer,Legislative Council,Lower North Province,Liberal,22.5.1980,general_election,21.5.1989,general_election
+8101263,101260,Philip Harry Lockyer,Legislative Council,Mining and Pastoral Region,Liberal,22.5.1989,general_election,21.5.1997,general_election
+8101272,101270,Muriel Grace Patterson,Legislative Council,South West Region,Liberal,22.5.1989,general_election,21.5.2001,retired
+8101282,101280,Paul Sulc,Legislative Council,East Metropolitan Region,Labor,24.12.1996,,21.5.1997,retired
+8101292,101290,Douglas William Wenn,Legislative Council,South-West Province,Labor,22.5.1986,general_election,21.5.1989,general_election
+8101293,101290,Douglas William Wenn,Legislative Council,South West Region,Labor,22.5.1989,general_election,21.5.1997,general_election
+8101402,101400,Simon Ehrenfeld,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8101412,101410,Julie Freeman,Legislative Council,Western Australia,Nationals WA,22.5.2025,general_election,,
+8101422,101420,Rod Caddies,Legislative Council,Western Australia,Pauline Hanson's One Nation,22.5.2025,general_election,,
+8101432,101430,Maryka Groenewald,Legislative Council,Western Australia,Australian Christians,22.5.2025,general_election,,
+8101442,101440,Sophie McNeill,Legislative Council,Western Australia,Greens (WA),22.5.2025,general_election,,
+8101452,101450,Rob Horstman,Legislative Council,Western Australia,Nationals WA,22.5.2025,general_election,,
+8101462,101460,Phil Twiss,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8101472,101470,Jess Beckerling,Legislative Council,Western Australia,Greens (WA),22.5.2025,general_election,,
+8101482,101480,Michelle Hofmann,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8101492,101490,Andrew O'Donnell,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8101502,101500,Michelle Boylan,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8101512,101510,Anthony Spagnolo,Legislative Council,Western Australia,Liberal,22.5.2025,general_election,,
+8101522,101520,Lauren Cayoun,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8101532,101530,Parwinder Kaur,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8101542,101540,Philip Scott,Legislative Council,Western Australia,Pauline Hanson's One Nation,22.5.2025,general_election,,
+8101552,101550,Klasey Hirst,Legislative Council,Western Australia,Labor,22.5.2025,general_election,,
+8101562,101560,Amanda Dorn,Legislative Council,Western Australia,Animal Justice Party,22.5.2025,general_election,,
+8500002,500000,Charles Roy Abbey,Legislative Council,Central Province,Liberal,22.5.1958,general_election,21.5.1965,general_election
+8500003,500000,Charles Roy Abbey,Legislative Council,West Province,Liberal,22.5.1965,general_election,21.5.1977,retired
+8500012,500010,Diane Phyllis Airey,Legislative Council,South Metropolitan Region,Liberal,2.2.1993,,21.5.1993,retired
+8500022,500020,William Alexander,Legislative Council,Central Province,,25.7.1895,by_election,21.5.1898,general_election
+8500032,500030,Joseph Francis Allen,Legislative Council,West Province,,22.5.1914,general_election,21.5.1920,general_election_standing
+8500042,500040,Frederick William Allsop,Legislative Council,North East Province,Nationalist,22.5.1930,general_election,15.9.1932,died
+8500072,500070,Richard George Ardagh,Legislative Council,North-East Province,,22.5.1912,general_election,21.5.1924,general_election_standing
+8500082,500080,William Gordon Atkinson,Legislative Council,Central Province,Liberal,22.5.1983,general_election,4.8.1984,died
+8500092,500090,Frederick Arthur Baglin,Legislative Council,West Province,Labor,22.5.1920,general_election,13.8.1923,resigned
+8500102,500100,Charles William Donald Barker,Legislative Council,North Province,Labor,22.5.1952,general_election,18.7.1956,died
+8500122,500120,Charles Farquharson Baxter,Legislative Council,East Province,Country Party,22.5.1914,general_election,2.3.1950,died
+8500132,500130,Norman Eric Baxter,Legislative Council,Central Province,Country Party,6.5.1950,by_election,21.5.1958,general_election
+8500133,500130,Norman Eric Baxter,Legislative Council,Central Province,Country Party,22.5.1960,general_election,27.7.1974,changed_party
+8500134,500130,Norman Eric Baxter,Legislative Council,Central Province,National Country,28.7.1974,changed_party,21.5.1983,retired
+8500142,500140,Colin John Bell,Legislative Council,Lower West Province,Liberal,22.5.1983,general_election,21.5.1989,retired
+8500152,500150,George Henry John Bellingham,Legislative Council,South Province,,5.9.1900,general_election,21.5.1908,retired
+8500162,500160,George Bennetts,Legislative Council,South Province,Labor,22.5.1946,general_election,21.5.1950,
+8500163,500160,George Bennetts,Legislative Council,South-East Province,Labor,22.5.1950,,21.5.1965,retired
+8500172,500170,Joseph Max Berinson,Legislative Council,North-East Metropolitan Province,Labor,22.5.1980,general_election,21.5.1983,
+8500173,500170,Joseph Max Berinson,Legislative Council,North Central Metropolitan Province,Labor,22.5.1983,appointed,21.5.1989,general_election
+8500174,500170,Joseph Max Berinson,Legislative Council,North Metropolitan Region,Labor,22.5.1989,general_election,30.4.1993,resigned
+8500182,500180,George William Berry,Legislative Council,Lower North Province,Liberal,22.5.1968,general_election,21.5.1980,retired
+8500192,500190,Wallace Alexander Bickley,Legislative Council,Nominated,,29.7.1872,appointed,30.6.1876,died
+8500202,500200,Edmund Birch,Legislative Council,Perth,,18.11.1873,by_election,16.1.1875,died
+8500212,500210,Henry Boan,Legislative Council,Metropolitan Province,Nationalist,14.4.1917,by_election,21.2.1918,resigned
+8500213,500210,Henry Boan,Legislative Council,Metropolitan–Suburban Province,Nationalist,15.11.1922,by_election,24.5.1924,retired
+8500222,500220,Leonard Burlington Bolton,Legislative Council,Metropolitan Province,,6.2.1932,by_election,23.3.1948,died
+8500232,500230,Robert Joseph Boylen,Legislative Council,South Province,Labor,1.2.1947,by_election,21.5.1950,
+8500233,500230,Robert Joseph Boylen,Legislative Council,South-East Province,Labor,22.5.1950,,25.6.1955,died
+8500242,500240,George Edmund Dowd Brand,Legislative Council,Lower North Province,Liberal,22.5.1965,general_election,21.5.1971,general_election_standing
+8500252,500250,Henry Briggs,Legislative Council,West Province,Liberal,30.6.1896,by_election,8.6.1919,died
+8500262,500260,Thomas Frederick Outridge Brimage,Legislative Council,South Province,,5.9.1900,general_election,21.5.1906,general_election
+8500263,500260,Thomas Frederick Outridge Brimage,Legislative Council,North-East Province,Independent,22.5.1906,general_election,21.5.1912,general_election_standing
+8500272,500270,Charles Edward Broadhurst,Legislative Council,Nominated,,6.7.1874,appointed,24.11.1875,resigned
+8500282,500280,Edmund Ralph Brockman,Legislative Council,Swan,,8.1.1878,by_election,13.2.1880,general_election_standing
+8500283,500280,Edmund Ralph Brockman,Legislative Council,Nominated,,10.6.1887,appointed,7.3.1889,
+8500284,500280,Edmund Ralph Brockman,Legislative Council,Nominated,,24.12.1890,appointed,9.12.1891,resigned
+8500292,500290,Henry Brockman,Legislative Council,Swan,,24.10.1884,general_election,30.1.1889,retired
+8500312,500310,William Gordon Brookman,Legislative Council,Metropolitan–Suburban Province,,29.8.1900,general_election,15.12.1903,disqualified
+8500322,500320,John Reid Brown,Legislative Council,North-East Province,Labor,22.5.1924,general_election,25.2.1930,died
+8500342,500340,Lockier Clere Burges,Legislative Council,Nominated,,14.1.1879,appointed,2.7.1884,resigned
+8500352,500350,Thomas Burges,Legislative Council,North,,31.12.1874,general_election,31.1.1878,resigned
+8500353,500350,Thomas Burges,Legislative Council,Nominated,,11.7.1885,appointed,9.6.1887,
+8500354,500350,Thomas Burges,Legislative Council,Nominated,,24.12.1890,appointed,7.8.1893,died
+8500362,500360,William Burges,Legislative Council,Nominated,,24.11.1875,appointed,25.7.1876,resigned
+8500372,500370,Alfred Burvill,Legislative Council,South-East Province,Country Party,22.5.1922,general_election,21.5.1928,general_election_standing
+8500382,500380,Robert Edwin Bush,Legislative Council,Nominated,,24.12.1890,appointed,17.7.1893,resigned
+8500392,500390,Alfred Pickmore Bussell,Legislative Council,Nominated,,29.7.1872,appointed,30.6.1874,
+8500402,500400,John Garrett Bussell,Legislative Council,Vasse,,4.11.1870,general_election,3.7.1872,retired
+8500412,500410,Thomas George Butler,Legislative Council,North–East Metropolitan Province,Labor,22.5.1986,general_election,21.5.1989,general_election
+8500413,500410,Thomas George Butler,Legislative Council,East Metropolitan Region,Labor,22.5.1989,general_election,28.2.1995,resigned
+8500422,500420,John Norman Caldwell,Legislative Council,South Province,Nationals WA,22.5.1986,general_election,21.5.1989,general_election
+8500423,500420,John Norman Caldwell,Legislative Council,Agricultural Region,Nationals WA,22.5.1989,general_election,21.5.1993,retired
+8500432,500430,Thomas Campbell Carey,Legislative Council,Vasse,,25.6.1872,general_election,5.10.1874,general_election_standing
+8500433,500430,Thomas Campbell Carey,Legislative Council,Vasse,,28.3.1878,by_election,4.9.1884,died
+8500452,500450,William Carroll,Legislative Council,East Province,Country Party,11.8.1923,by_election,21.5.1924,general_election_standing
+8500462,500460,Ephraim Mayo Clarke,Legislative Council,South West Province,,21.8.1901,by_election,15.4.1921,died
+8500472,500470,Roy Frederick Claughton,Legislative Council,North Metropolitan Province,Labor,22.5.1968,general_election,21.5.1980,general_election_standing
+8500492,500490,Hal Pateshall Colebatch,Legislative Council,East Province,,22.5.1912,general_election,17.6.1923,resigned
+8500493,500490,Hal Pateshall Colebatch,Legislative Council,Metropolitan Province,,22.5.1940,general_election,21.5.1948,general_election_standing
+8500512,500510,Donald Walter Cooley,Legislative Council,North-East Metropolitan Province,Labor,22.5.1974,general_election,21.5.1980,retired
+8500522,500520,James Cornell,Legislative Council,South Province,,22.5.1912,general_election,25.11.1946,died
+8500532,500530,Cyril Richard Cornish,Legislative Council,North Province,Independent,13.6.1942,by_election,21.5.1946,general_election_standing
+8500542,500540,Leslie Craig,Legislative Council,South–West Province,,20.1.1934,by_election,21.5.1956,retired
+8500562,500560,Charles Crowther,Legislative Council,Greenough,,29.6.1873,by_election,29.4.1887,resigned
+8500582,500580,John Michael Adrenne Cunningham,Legislative Council,South Province,Liberal,22.5.1948,general_election,21.5.1950,
+8500583,500580,John Michael Adrenne Cunningham,Legislative Council,South-East Province,Liberal,22.5.1950,,21.5.1954,general_election_standing
+8500584,500580,John Michael Adrenne Cunningham,Legislative Council,South-East Province,Liberal,10.9.1955,by_election,21.5.1962,general_election_standing
+8500592,500590,Harold Arthur Charles Daffen,Legislative Council,Central Province,Liberal,30.8.1947,by_election,21.5.1950,general_election_standing
+8500602,500600,Desmond Keith Dans,Legislative Council,South Metropolitan Province,Labor,22.5.1971,general_election,21.5.1989,retired
+8500612,500610,Edward William Davies,Legislative Council,West Province,,16.7.1894,general_election,9.6.1896,resigned
+8500622,500620,Evan Morris Davies,Legislative Council,West Province,Labor,21.6.1947,by_election,10.4.1963,died
+8500632,500630,Frederick Davis,Legislative Council,Metropolitan-Suburban Province,Labor,2.11.1911,by_election,21.5.1914,general_election_standing
+8500641,500640,Thomas Arthur Lewis Davy,Legislative Assembly,West Perth,Nationalist,22.3.1924,general_election,18.2.1933,died
+8500652,500650,David Peter Dellar,Legislative Council,North-East Province,Labor,29.6.1963,by_election,21.5.1965,general_election_standing
+8500662,500660,Stanley James Dellar,Legislative Council,Lower North Province,Labor,22.5.1971,general_election,21.5.1977,general_election_standing
+8500682,500680,Charles Edward Dempster,Legislative Council,Toodyay,,11.3.1873,by_election,29.9.1874,retired
+8500683,500680,Charles Edward Dempster,Legislative Council,East Province,,16.7.1894,general_election,22.7.1907,died
+8500692,500690,James Albert Dimmitt,Legislative Council,Metropolitan-Suburban Province,Liberal,22.5.1938,general_election,21.5.1950,
+8500693,500690,James Albert Dimmitt,Legislative Council,Suburban Province,Liberal,22.5.1950,,13.4.1953,resigned
+8500702,500700,Leslie Charles Diver,Legislative Council,Central Province,Country Party,3.5.1952,by_election,21.5.1974,general_election
+8500712,500710,Jabez Edward Dodd,Legislative Council,South Province,,22.5.1910,general_election,2.1.1928,died
+8500722,500720,John Dolan,Legislative Council,West Province,Labor,29.6.1963,by_election,21.5.1965,
+8500723,500720,John Dolan,Legislative Council,South-East Metropolitan Province,Labor,22.5.1965,appointed,21.5.1974,retired
+8500732,500730,James Alfred Doland,Legislative Council,Metropolitan-Suburban Province,Labor,2.11.1911,by_election,21.3.1912,general_election_standing
+8500752,500750,James Drummond,Legislative Council,Toodyay,,31.10.1870,general_election,8.2.1873,died
+8500762,500760,Joseph Duffell,Legislative Council,Metropolitan-Suburban Province,,22.5.1914,general_election,21.5.1926,general_election_standing
+8500772,500770,Charles George Elliott,Legislative Council,North-East Province,Nationalist,17.3.1934,by_election,23.3.1938,died
+8500782,500780,Lyla Daphne Elliott,Legislative Council,North-East Metropolitan Province,Labor,22.5.1971,general_election,21.5.1986,retired
+8500792,500790,Theodore Fawcett,Legislative Council,Murray and Williams,,12.5.1886,by_election,30.1.1889,general_election_standing
+8500802,500800,Victor Jasper Ferry,Legislative Council,South-West Province,Liberal,22.5.1965,general_election,24.7.1987,resigned
+8500812,500810,Robert Mervyn Forrest,Legislative Council,North Province,Liberal,22.5.1946,general_election,21.5.1952,general_election_standing
+8500822,500820,James Thomas Franklin,Legislative Council,Metropolitan Province,Nationalist,22.5.1928,general_election,21.5.1940,general_election_standing
+8500832,500830,Gilbert Fraser,Legislative Council,West Province,Labor,22.5.1928,general_election,1.11.1958,died
+8500842,500840,Malcolm Fraser,Legislative Council,Nominated,,18.12.1870,appointed,18.6.1886,
+8500843,500840,Malcolm Fraser,Legislative Council,Nominated,,9.6.1887,appointed,21.10.1890,dissolution
+8500852,500850,Richard Gale,Legislative Council,Vasse,,5.10.1874,general_election,16.2.1878,resigned
+8500862,500860,James Joseph Garrigan,Legislative Council,South-East Province,Labor,22.5.1954,general_election,5.4.1971,died
+8500872,500870,Douglas George Gawler,Legislative Council,Metropolitan–Suburban Province,Liberal,23.3.1910,by_election,6.5.1915,died
+8500892,500890,Edric Frederick Gifford,Legislative Council,Nominated,,2.11.1880,appointed,21.1.1883,
+8500902,500900,William Thomas Glasheen,Legislative Council,South-East Province,Country Party,18.7.1925,by_election,21.5.1932,retired
+8500912,500910,John Thomas Glowrey,Legislative Council,South Province,,5.9.1900,general_election,21.5.1904,general_election
+8500913,500910,John Thomas Glowrey,Legislative Council,South Province,,22.5.1906,general_election,21.5.1912,retired
+8500932,500930,Roger Tuckfield Goldsworthy,Legislative Council,Nominated,,30.8.1877,appointed,7.9.1880,resigned
+8500942,500940,McKenzie Grant,Legislative Council,Northern District,,12.3.1880,general_election,29.4.1887,resigned
+8500943,500940,McKenzie Grant,Legislative Council,Geraldton,,30.1.1889,general_election,21.10.1890,dissolution
+8500944,500940,McKenzie Grant,Legislative Council,Nominated,,24.12.1890,appointed,17.7.1893,resigned
+8500952,500950,Edmund Harry Gray,Legislative Council,West Province,Labor,8.9.1923,by_election,21.5.1952,retired
+8500962,500960,James Alexander Greig,Legislative Council,South-East Province,Country Party,20.4.1916,by_election,22.6.1925,died
+8500972,500970,Clive Edward Griffiths,Legislative Council,South-East Metropolitan Province,Liberal,22.5.1965,general_election,21.5.1983,
+8500973,500970,Clive Edward Griffiths,Legislative Council,South Central Metropolitan Province,Liberal,22.5.1983,,21.5.1989,general_election
+8500974,500970,Clive Edward Griffiths,Legislative Council,South Metropolitan Region,Liberal,22.5.1989,general_election,21.5.1997,retired
+8500992,500990,Thomas Courthope Gull,Legislative Council,Swan,,26.10.1870,general_election,28.6.1872,general_election_standing
+8501002,501000,John Winthrop Hackett,Legislative Council,South-West Province,Liberal,29.12.1890,appointed,19.2.1916,died
+8501012,501010,William Reaper Hall,Legislative Council,North-East Province,Labor,22.5.1938,general_election,1.5.1963,died
+8501042,501040,Vernon Hamersley,Legislative Council,East Province,,5.8.1904,by_election,24.10.1946,died
+8501052,501050,Richard Watson Hardey,Legislative Council,Nominated,,25.7.1876,appointed,5.7.1880,
+8501053,501050,Richard Watson Hardey,Legislative Council,Nominated,,31.12.1890,appointed,4.6.1894,dissolution
+8501054,501050,Richard Watson Hardey,Legislative Council,East Province,,16.7.1894,general_election,27.7.1896,general_election_standing
+8501062,501060,Edgar Henry Harris,Legislative Council,North-East Province,Nationalist,22.5.1920,general_election,13.2.1934,died
+8501082,501080,Richard Septimus Haynes,Legislative Council,Central Province,,27.7.1896,general_election,21.5.1902,general_election_standing
+8501092,501090,Samuel Johnson Haynes,Legislative Council,South-East Province,,16.7.1894,general_election,2.5.1910,resigned
+8501102,501100,Harry Hearn,Legislative Council,Metropolitan Province,Liberal,22.5.1948,general_election,20.3.1956,died
+8501112,501110,Eric Michael Heenan,Legislative Council,North-East Province,Labor,22.5.1936,general_election,21.5.1965,
+8501113,501110,Eric Michael Heenan,Legislative Council,Lower North Province,Labor,22.5.1965,appointed,21.5.1968,general_election_standing
+8501122,501120,Jack Heitman,Legislative Council,Midland Province,Liberal,17.8.1963,by_election,21.5.1965,general_election
+8501123,501120,Jack Heitman,Legislative Council,Upper West Province,Liberal,22.5.1965,general_election,25.4.1977,died
+8501132,501130,Andrew Harriot Henning,Legislative Council,North-East Province,,29.6.1897,general_election,13.5.1898,retired
+8501142,501140,Charles Harriot Henning,Legislative Council,South-West Province,Liberal,2.6.1951,by_election,22.6.1955,died
+8501152,501150,Alfred Peach Hensman,Legislative Council,Nominated,,10.7.1883,appointed,18.6.1886,
+8501153,501150,Alfred Peach Hensman,Legislative Council,Greenough,,3.6.1887,by_election,4.2.1889,retired
+8501162,501160,Ernest George Henty,Legislative Council,Central Province,,16.7.1894,general_election,25.6.1895,died
+8501172,501170,Robert Hetherington,Legislative Council,East Metropolitan Province,Labor,22.5.1977,general_election,21.5.1983,general_election
+8501173,501170,Robert Hetherington,Legislative Council,South-East Metropolitan Province,Labor,22.5.1983,general_election,21.5.1989,retired
+8501182,501180,James William Hickey,Legislative Council,Central Province,Labor,22.5.1916,general_election,21.5.1928,general_election_standing
+8501192,501190,Edward Henry Higham,Legislative Council,Fremantle,,10.2.1880,general_election,21.10.1884,retired
+8501202,501200,James Gordon Hislop,Legislative Council,Metropolitan Province,Liberal,1.11.1941,by_election,21.5.1971,retired
+8501212,501210,Henry Hicks Hocking,Legislative Council,Nominated,,27.5.1873,appointed,30.6.1874,
+8501213,501210,Henry Hicks Hocking,Legislative Council,Nominated,,16.1.1875,appointed,25.2.1879,resigned
+8501222,501220,John Horgan,Legislative Council,Perth,,28.5.1888,by_election,22.1.1889,general_election_standing
+8501232,501230,Edward Charles House,Legislative Council,South Province,Country Party,22.5.1965,general_election,1.1.1971,died
+8501241,501240,Clive Matthew Hughes,Legislative Assembly,Cockburn,Labor,17.11.1984,by_election,4.4.1986,died
+8501252,501250,John Leslie Hunt,Legislative Council,North Province,Labor,20.2.1971,by_election,21.5.1974,general_election_standing
+8501262,501260,Ruby Florence Hutchison,Legislative Council,Suburban Province,Labor,22.5.1954,general_election,21.5.1965,general_election
+8501263,501260,Ruby Florence Hutchison,Legislative Council,North-East Metropolitan Province,Labor,22.5.1965,general_election,21.5.1971,retired
+8501272,501270,John Charles Horsey James,Legislative Council,Nominated,,9.6.1887,appointed,4.1.1888,
+8501282,501280,Adam Jameson,Legislative Council,Metropolitan–Suburban Province,Oppositionist,29.8.1900,general_election,23.1.1903,resigned
+8501292,501290,George Edward Jeffery,Legislative Council,Suburban Province,Labor,22.5.1956,general_election,21.5.1962,general_election_standing
+8501302,501300,Arthur George Jenkins,Legislative Council,North-East Province,Liberal,22.5.1898,general_election,21.5.1904,general_election_standing
+8501303,501300,Arthur George Jenkins,Legislative Council,Metropolitan Province,Liberal,22.5.1908,general_election,27.3.1917,died
+8501312,501310,Arthur Raymond Jones,Legislative Council,Midland Province,Country Party,22.5.1950,general_election,21.5.1965,
+8501313,501310,Arthur Raymond Jones,Legislative Council,West Province,Country Party,22.5.1965,appointed,3.9.1967,died
+8501322,501320,Beryl Lillian Jones,Legislative Council,Lower West Province,Labor,22.5.1986,general_election,21.5.1989,general_election
+8501323,501320,Beryl Lillian Jones,Legislative Council,South West Region,Labor,22.5.1989,general_election,21.5.1993,retired
+8501332,501330,Garry Kenneth Kelly,Legislative Council,South Metropolitan Province,Labor,13.3.1982,by_election,21.5.1989,general_election
+8501333,501330,Garry Kenneth Kelly,Legislative Council,South Metropolitan Region,Labor,22.5.1989,general_election,21.5.1993,general_election_standing
+8501342,501340,George Adam Kempton,Legislative Council,Central Province,Country Party,22.5.1926,general_election,21.5.1932,general_election_standing
+8501352,501350,Alfred Bowman Kidson,Legislative Council,West Province,Liberal,18.7.1895,by_election,21.5.1902,retired
+8501362,501360,John Waters Kirwan,Legislative Council,South Province,Independent,22.5.1908,general_election,21.5.1946,retired
+8501372,501370,William Henry Kitson,Legislative Council,West Province,Labor,22.5.1924,general_election,17.5.1947,resigned
+8501382,501380,Thomas Knight,Legislative Council,South Province,Liberal,22.5.1974,general_election,21.5.1986,general_election_standing
+8501392,501390,Zebina Bartholomew Lane,Legislative Council,Metropolitan–Suburban Province,,11.9.1903,by_election,21.5.1908,retired
+8501412,501410,William Francis Lathlain,Legislative Council,Metropolitan–Suburban Province,Nationalist,22.5.1926,general_election,21.5.1932,general_election_standing
+8501422,501420,Robert Laurie,Legislative Council,West Province,Liberal,6.12.1901,by_election,21.5.1912,retired
+8501432,501430,Frederick Richard Hugh Lavery,Legislative Council,West Province,Labor,22.5.1952,general_election,21.5.1965,general_election
+8501433,501430,Frederick Richard Hugh Lavery,Legislative Council,South Metropolitan Province,Labor,22.5.1965,general_election,12.1.1971,died
+8501442,501440,George Layman,Legislative Council,Vasse,,31.10.1884,general_election,31.7.1888,resigned
+8501462,501460,Luke Samuel Leake,Legislative Council,Perth,,19.10.1870,general_election,1.5.1886,died
+8501472,501470,Ronald Thomas Leeson,Legislative Council,South-East Province,Labor,22.5.1971,general_election,21.5.1983,general_election_standing
+8501492,501490,Leslie Arthur Logan,Legislative Council,Central Province,Country Party,12.4.1947,by_election,21.5.1950,
+8501493,501490,Leslie Arthur Logan,Legislative Council,Midland Province,Country Party,22.5.1950,,21.5.1965,
+8501494,501490,Leslie Arthur Logan,Legislative Council,Upper West Province,Country Party,22.5.1965,appointed,21.5.1974,retired
+8501502,501500,Major Logue,Legislative Council,Geraldton,,11.10.1870,general_election,29.9.1874,retired
+8501512,501510,Anthony Lloyd Loton,Legislative Council,South-East Province,Country Party,18.11.1944,by_election,21.5.1950,
+8501513,501510,Anthony Lloyd Loton,Legislative Council,South Province,Country Party,22.5.1950,,21.5.1965,retired
+8501522,501520,Arthur Lovekin,Legislative Council,Metropolitan Province,Nationalist,15.11.1919,by_election,10.12.1931,died
+8501542,501540,Robert John Lynn,Legislative Council,West Province,,22.5.1912,general_election,21.5.1924,retired
+8501552,501550,James Patterson MacFarlane,Legislative Council,Metropolitan Province,Nationalist,22.5.1922,general_election,21.5.1928,general_election
+8501553,501550,James Patterson MacFarlane,Legislative Council,Metropolitan–Suburban Province,Nationalist,22.5.1930,general_election,16.5.1942,died
+8501562,501560,Donald McDonald MacKay,Legislative Council,North Province,,27.7.1896,general_election,21.5.1902,general_election
+8501572,501570,Graham Charles MacKinnon,Legislative Council,South-West Province,Liberal,22.5.1956,general_election,21.5.1965,
+8501573,501570,Graham Charles MacKinnon,Legislative Council,Lower West Province,Liberal,22.5.1965,appointed,21.5.1974,general_election
+8501574,501570,Graham Charles MacKinnon,Legislative Council,South-West Province,Liberal,22.5.1974,general_election,21.5.1986,retired
+8501582,501580,Wesley Maley,Legislative Council,South-East Province,Liberal,22.5.1900,general_election,7.9.1909,resigned
+8501592,501590,William Joseph Mann,Legislative Council,South-West Province,,22.5.1926,general_election,22.4.1951,died
+8501602,501600,Thomas Henry Marshall,Legislative Council,West Province,,16.7.1894,general_election,5.1.1895,disqualified
+8501612,501610,Warren Marwick,Legislative Council,East Province,Liberal,26.9.1910,by_election,21.5.1912,general_election_standing
+8501622,501620,Clayton Turner Mason,Legislative Council,Nominated,,18.7.1884,appointed,11.7.1885,
+8501632,501630,Gordon Edgar Masters,Legislative Council,West Province,Liberal,22.5.1974,general_election,21.5.1989,retired
+8501652,501650,Reginald Clair Mattiske,Legislative Council,Metropolitan Province,Liberal,9.6.1956,by_election,21.5.1965,retired
+8501662,501660,Margaret McAleer,Legislative Council,Upper West Province,Liberal,22.5.1974,general_election,21.5.1989,general_election
+8501663,501660,Margaret McAleer,Legislative Council,Agricultural Region,Liberal,22.5.1989,general_election,21.5.1993,retired
+8501672,501670,John McKail,Legislative Council,Albany,,18.10.1870,general_election,4.4.1871,resigned
+8501682,501680,Cuthbert McKenzie,Legislative Council,South-East Province,,22.5.1910,general_election,21.5.1922,retired
+8501692,501690,Fred Evan McKenzie,Legislative Council,East Metropolitan Province,Labor,22.5.1977,general_election,21.5.1983,
+8501693,501690,Fred Evan McKenzie,Legislative Council,North-East Metropolitan Province,Labor,22.5.1983,,21.5.1989,general_election
+8501694,501690,Fred Evan McKenzie,Legislative Council,East Metropolitan Region,Labor,22.5.1989,general_election,21.5.1993,retired
+8501702,501700,Robert Donald McKenzie,Legislative Council,North-East Province,Liberal,30.5.1904,general_election,21.5.1916,retired
+8501712,501710,Hugh McKernan,Legislative Council,Central Province,Liberal,16.7.1894,general_election,27.7.1896,general_election_standing
+8501722,501720,Edward McLarty,Legislative Council,South-West Province,Liberal,16.7.1894,general_election,21.5.1916,retired
+8501732,501730,Thomas McNeil,Legislative Council,Upper West Province,National Country,22.5.1977,general_election,30.8.1978,changed_party
+8501734,501730,Thomas McNeil,Legislative Council,Upper West Province,Independent,31.8.1978,changed_party,30.6.1979,changed_party
+8501733,501730,Thomas McNeil,Legislative Council,Upper West Province,Nationals WA,1.7.1979,changed_party,21.5.1989,retired
+8501742,501740,Neil McNeill,Legislative Council,Lower West Province,Liberal,22.5.1965,general_election,21.5.1983,retired
+8501752,501750,Alexander Joseph McRae,Legislative Council,North,,23.5.1883,election,24.2.1888,died
+8501762,501760,Ian George Medcalf,Legislative Council,Metropolitan Province,Liberal,22.5.1968,general_election,21.5.1986,retired
+8501772,501770,George James Gallop Warden Miles,Legislative Council,North Province,,18.9.1916,by_election,21.5.1950,retired
+8501782,501780,Joshua Mills,Legislative Council,Central Province,,22.5.1918,general_election,21.5.1924,general_election_standing
+8501792,501790,John Henry Monger,Legislative Council,York,,28.10.1870,general_election,23.6.1875,resigned
+8501793,501790,John Henry Monger,Legislative Council,Nominated,,24.12.1890,appointed,23.2.1892,died
+8501802,501800,Joseph Taylor Monger,Legislative Council,York,,23.6.1875,by_election,11.2.1880,retired
+8501812,501810,Richard Greenslade Moore,Legislative Council,North-East Province,Nationalist,29.10.1932,by_election,21.5.1936,general_election_standing
+8501832,501830,James Morrison,Legislative Council,Nominated,,13.12.1887,appointed,21.10.1890,dissolution
+8501833,501830,James Morrison,Legislative Council,Nominated,,24.12.1890,appointed,4.6.1894,general_election_standing
+8501842,501840,Charles Samuel Nathan,Legislative Council,Metropolitan–Suburban Province,Nationalist,11.1.1930,by_election,21.5.1934,retired
+8501862,501860,John Nicholson,Legislative Council,Metropolitan Province,Nationalist,23.3.1918,by_election,16.9.1941,died
+8501872,501870,Bartholomew Cornelius O'Brien,Legislative Council,Central Province,Labor,30.1.1901,by_election,30.5.1904,general_election_standing
+8501873,501870,Bartholomew Cornelius O'Brien,Legislative Council,Central Province,Labor,13.5.1908,general_election,21.5.1914,retired
+8501882,501880,Oscar Blackburne Oliver,Legislative Council,West Province,Liberal,22.5.1977,general_election,21.5.1989,retired
+8501892,501890,Howard William Olney,Legislative Council,South Metropolitan Province,Labor,22.5.1980,general_election,16.12.1981,resigned
+8501902,501900,Alexander Campbell Onslow,Legislative Council,Nominated,,21.3.1881,appointed,9.4.1883,
+8501912,501910,Walter Padbury,Legislative Council,Swan,,31.12.1872,by_election,1.12.1877,resigned
+8501922,501920,Stephen Stanley Parker,Legislative Council,Nominated,,25.7.1876,appointed,11.7.1885,
+8501932,501930,Harold George Parsons,Legislative Council,North-East Province,,29.6.1897,general_election,21.5.1900,retired
+8501941,501940,Robert John Pearce,Legislative Assembly,Gosnells,Labor,19.2.1977,general_election,18.2.1983,general_election
+8501943,501940,Robert John Pearce,Legislative Assembly,Armadale,Labor,19.2.1983,general_election,6.2.1993,retired
+8501952,501950,Thomas Oswald Perry,Legislative Council,Lower Central Province,Country Party,22.5.1965,general_election,27.7.1974,changed_party
+8501953,501950,Thomas Oswald Perry,Legislative Council,Lower Central Province,National Country,28.7.1974,changed_party,21.5.1977,retired
+8501972,501970,Charles Austin Piesse,Legislative Council,South-East Province,Liberal,16.7.1894,general_election,13.7.1914,died
+8501982,501980,Harold Vivian Piesse,Legislative Council,South-East Province,,26.9.1931,by_election,16.9.1944,died
+8501992,501990,Winifred Margaret Piesse,Legislative Council,Lower Central Province,National Country,22.5.1977,general_election,21.5.1983,general_election_standing
+8502002,502000,Robert Gerald Pike,Legislative Council,North Metropolitan Province,Liberal,22.5.1977,general_election,21.5.1983,general_election_standing
+8502003,502000,Robert Gerald Pike,Legislative Council,North Metropolitan Region,Liberal,22.5.1989,general_election,26.4.1994,died
+8502012,502010,George Potter,Legislative Council,West Province,Nationalist,22.5.1922,general_election,21.5.1928,general_election_standing
+8502022,502020,Ian George Pratt,Legislative Council,Lower West Province,Liberal,22.5.1974,general_election,21.5.1986,general_election_standing
+8502032,502030,George Henry Rainsford,Legislative Council,South Province,Nationalist,11.2.1928,by_election,21.5.1928,general_election_standing
+8502042,502040,John Elliott Richardson,Legislative Council,North Province,,16.7.1894,general_election,30.5.1904,retired
+8502052,502050,Edward Robinson,Legislative Council,North Province,,16.7.1894,general_election,27.7.1896,general_election_standing
+8502061,502060,Herbert Robinson,Legislative Assembly,Albany,Nationalist,29.9.1917,general_election,2.5.1919,died
+8502072,502070,Hugh Lewis Roche,Legislative Council,South-East Province,Country Party,22.5.1940,general_election,21.5.1950,
+8502073,502070,Hugh Lewis Roche,Legislative Council,South Province,Country Party,22.5.1950,,21.5.1960,retired
+8502082,502080,Edwin Rose,Legislative Council,South-West Province,,22.5.1916,general_election,21.5.1934,retired
+8502092,502090,Archibald Sanderson,Legislative Council,Metropolitan-Suburban,,22.5.1912,general_election,19.10.1922,resigned
+8502102,502100,Henry John Saunders,Legislative Council,Metropolitan Province,,16.7.1894,general_election,21.5.1902,general_election_standing
+8502103,502100,Henry John Saunders,Legislative Council,Metropolitan Province,Independent,22.5.1918,general_election,13.10.1919,died
+8502122,502120,Harold Seddon,Legislative Council,North-East Province,,22.5.1922,general_election,21.5.1954,general_election_standing
+8502132,502130,George Malakoff Sewell,Legislative Council,South-East Province,Country Party,18.8.1914,by_election,8.3.1916,died
+8502152,502150,Charles Herbert Simpson,Legislative Council,Central Province,Liberal,22.5.1946,general_election,21.5.1950,
+8502153,502150,Charles Herbert Simpson,Legislative Council,Midland Province,,22.5.1950,,12.6.1963,died
+8502162,502160,Matthew Skinner Smith,Legislative Council,Nominated,,18.6.1886,appointed,18.4.1887,died
+8502172,502170,Charles Sommers,Legislative Council,North-East Province,Liberal,14.5.1900,general_election,21.5.1906,retired
+8502173,502170,Charles Sommers,Legislative Council,Metropolitan Province,Liberal,22.5.1906,general_election,21.5.1918,general_election_standing
+8502182,502180,James Montgomery Speed,Legislative Council,Metropolitan-Suburban Province,,29.8.1900,general_election,21.5.1902,general_election_standing
+8502192,502190,William Spencer,Legislative Council,South West Province,,27.7.1896,general_election,21.7.1901,died
+8502202,502200,Henry Alfred Stephenson,Legislative Council,Metropolitan-Suburban Province,Nationalist,22.5.1924,general_election,21.5.1930,general_election_standing
+8502212,502210,Hector Joseph Stewart,Legislative Council,South-East Province,Country Party,19.5.1917,by_election,9.8.1931,died
+8502232,502230,Frank Mends Stone,Legislative Council,North Province,,16.7.1894,general_election,4.6.1906,retired
+8502242,502240,Harry Charles Strickland,Legislative Council,North Province,Labor,22.5.1950,general_election,31.12.1970,resigned
+8502252,502250,Robert Henry Claude Stubbs,Legislative Council,South-East Province,Labor,22.5.1962,general_election,21.5.1980,retired
+8502272,502270,John Howard Taylor,Legislative Council,East Province,,27.7.1896,general_election,9.6.1899,resigned
+8502282,502280,John Denis Teahan,Legislative Council,North-East Province,Labor,22.5.1954,general_election,21.5.1965,retired
+8502292,502290,James Henry English Thomas,Legislative Council,Nominated,,10.7.1883,appointed,16.7.1884,died
+8502302,502300,Ronald Thompson,Legislative Council,West Province,Labor,7.2.1959,by_election,21.5.1965,
+8502303,502300,Ronald Thompson,Legislative Council,South Metropolitan Province,Labor,22.5.1965,appointed,17.10.1977,changed_party
+8502304,502300,Ronald Thompson,Legislative Council,South Metropolitan Province,Independent,18.10.1977,changed_party,21.5.1980,retired
+8502312,502310,Sydney Thomas Joseph Thompson,Legislative Council,South Province,Country Party,22.5.1960,general_election,21.5.1965,
+8502313,502310,Sydney Thomas Joseph Thompson,Legislative Council,Lower Central Province,Country Party,22.5.1965,appointed,21.5.1974,retired
+8502322,502320,Jack McIntosh Thomson,Legislative Council,South Province,Country Party,22.5.1950,general_election,21.5.1974,retired
+8502332,502330,Joseph Angus Thomson,Legislative Council,Central Province,,22.5.1902,general_election,21.5.1908,retired
+8502341,502340,Arthur Raymond Tonkin,Legislative Assembly,Mirrabooka,Labor,20.2.1971,general_election,29.3.1974,general_election
+8502343,502340,Arthur Raymond Tonkin,Legislative Assembly,Morley,Labor,30.3.1974,general_election,18.2.1983,general_election
+8502344,502340,Arthur Raymond Tonkin,Legislative Assembly,Morley–Swan,Labor,19.2.1983,general_election,18.3.1987,resigned
+8502352,502350,John Carmichael Tozer,Legislative Council,North Province,Liberal,22.5.1974,general_election,21.5.1980,general_election_standing
+8502362,502360,Hobart Tuckey,Legislative Council,South West Province,,22.5.1934,general_election,10.3.1951,died
+8502372,502370,Grace Sydney Vaughan,Legislative Council,South East Metropolitan Province,Labor,22.5.1974,general_election,21.5.1980,general_election_standing
+8502402,502400,Henry Keith Watson,Legislative Council,Metropolitan Province,Liberal,8.5.1948,by_election,21.5.1968,general_election
+8502412,502410,Peter Henry Wells,Legislative Council,North Metropolitan Province,Liberal,22.5.1980,general_election,21.5.1986,general_election_standing
+8502422,502420,Frederic Whitcombe,Legislative Council,Central Province,,22.5.1898,general_election,3.12.1900,resigned
+8502432,502430,Frederick Richard White,Legislative Council,West Province,Country Party,21.10.1967,by_election,20.10.1973,died
+8502442,502440,Thomas Henry Wilding,Legislative Council,East Province,Liberal,22.5.1908,general_election,21.5.1914,retired
+8502452,502450,William Francis Willesee,Legislative Council,North Province,Labor,22.5.1954,general_election,21.5.1965,
+8502453,502450,William Francis Willesee,Legislative Council,North-East Metropolitan Province,Labor,22.5.1965,appointed,21.5.1974,retired
+8502472,502470,Richard John Lloyd Williams,Legislative Council,Metropolitan Province,Liberal,22.5.1971,general_election,21.5.1989,retired
+8502482,502480,Francis Drake Willmott,Legislative Council,South-West Province,Liberal,10.9.1955,by_election,21.5.1974,retired
+8502492,502490,William Robert Withers,Legislative Council,North Province,Liberal,22.5.1971,general_election,25.5.1981,changed_party
+8502493,502490,William Robert Withers,Legislative Council,North Province,Independent Liberal,26.5.1981,changed_party,21.5.1982,resigned
+8502502,502500,Charles Horne Wittenoom,Legislative Council,South-East Province,National Party,22.5.1928,general_election,21.5.1940,general_election_standing
+8502512,502510,Edward Horne Wittenoom,Legislative Council,Geraldton,,30.5.1883,by_election,23.1.1884,resigned
+8502513,502510,Edward Horne Wittenoom,Legislative Council,Geraldton,,25.6.1885,by_election,6.11.1886,resigned
+8502514,502510,Edward Horne Wittenoom,Legislative Council,Central Province,,16.7.1894,general_election,28.4.1898,resigned
+8502515,502510,Edward Horne Wittenoom,Legislative Council,North Province,,12.5.1902,general_election,6.11.1906,resigned
+8502516,502510,Edward Horne Wittenoom,Legislative Council,North Province,,13.5.1910,general_election,12.5.1934,retired
+8502522,502520,Garnet Barrington Wood,Legislative Council,East Province,Country Party,22.5.1936,general_election,21.5.1950,
+8502523,502520,Garnet Barrington Wood,Legislative Council,Central Province,Country Party,22.5.1950,,3.1.1952,died
+8502532,502530,David John Wordsworth,Legislative Council,South Province,Liberal,22.5.1971,general_election,21.5.1989,general_election
+8502533,502530,David John Wordsworth,Legislative Council,Agricultural Region,Liberal,22.5.1989,general_election,21.5.1993,retired
+8502542,502540,James William Wright,Legislative Council,Metropolitan Province,,22.5.1902,general_election,21.5.1908,retired
+8502562,502560,Herbert John Yelland,Legislative Council,East Province,,22.5.1924,general_election,21.5.1936,general_election_standing
