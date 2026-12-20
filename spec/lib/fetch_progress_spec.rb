@@ -5,17 +5,22 @@ require "stringio"
 require "fetch_progress"
 
 RSpec.describe FetchProgress do
-  subject(:progress) { described_class.new(output: output) }
+  subject(:progress) { described_class.new(state: "New South Wales", output: output, clock: -> { now[0] }) }
 
   let(:output) { StringIO.new }
+  let(:now) { [100.0] }
+
+  def run
+    progress.plan("2011" => 2, "2012" => 0, "2013" => 1)
+    progress.write("a log line\n")
+    progress.doing("fetching 2011-03-01 Legislative Assembly")
+    progress.request("https://example.org/a") { now[0] += 1.5 }
+    progress.step("2011")
+    progress.finish
+  end
 
   context "when the output is not a terminal" do
-    before do
-      progress.start("2011", 2)
-      progress.write("a log line\n")
-      progress.step
-      progress.finish
-    end
+    before { run }
 
     it "writes the log lines as they are" do
       expect(output.string).to eq("a log line\n")
@@ -25,19 +30,43 @@ RSpec.describe FetchProgress do
   context "when the output is a terminal" do
     before do
       def output.tty? = true
-      progress.start("2011", 2)
-      progress.write("a log line\n")
-      progress.step
-      progress.step
-      progress.finish
+      run
     end
 
     it "writes the log lines" do
-      expect(output.string).to include("a log line")
+      expect(output.string).to include("a log line\n")
     end
 
-    it "draws the bar to the end" do
-      expect(output.string).to include("2011 |").and include("2/2")
+    it "draws a bar for each year with days to fetch" do
+      expect(output.string).to include("2011 |").and include("2013 |")
+    end
+
+    it "draws no bar for a year with none" do
+      expect(output.string).not_to include("2012 |")
+    end
+
+    it "fills in the year being fetched" do
+      expect(output.string).to include("#{'=' * 20}#{' ' * 20}| 1/2")
+    end
+
+    it "says what is being fetched under the bars" do
+      expect(output.string).to include("| 0/1\nNew South Wales: fetching 2011-03-01 Legislative Assembly\n")
+    end
+
+    it "shows the request being waited on" do
+      expect(output.string).to include("Waiting 0.0s on https://example.org/a")
+    end
+
+    it "shows how long responses took" do
+      expect(output.string).to include("Responses: last 1.5s, average 1.5s and slowest 1.5s over the last 1")
+    end
+
+    it "takes the status line away at the end" do
+      expect(output.string).to end_with("| 0/1\n")
+    end
+
+    it "clears the bars before each log line" do
+      expect(output.string).to include("\e[2F\e[J")
     end
   end
 end

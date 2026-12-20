@@ -9,6 +9,7 @@ require "sentry-ruby"
 require "uri"
 
 require_relative "sa_chrome_client"
+require_relative "year_by_year_fetch"
 
 # Fetches Parliament of South Australia Hansard from the Parliament's Hansard Public API and saves every answer
 # untouched under <output_dir>/orig, one folder per chamber per sitting day:
@@ -25,6 +26,8 @@ require_relative "sa_chrome_client"
 # only swapped into place once every subject has been fetched, as fetch-vic.rb does.
 # See https://hansardsearch.parliament.sa.gov.au/docs/api/index.html
 class SaHansardFetcher
+  include YearByYearFetch
+
   class Error < StandardError; end
 
   BASE_URL = "https://hansardsearch.parliament.sa.gov.au/api/hansard"
@@ -60,16 +63,14 @@ class SaHansardFetcher
   # and how many were already saved and unchanged. With check, only counts the days with no folder yet.
   def fetch(from_date, to_date)
     result = @check ? { missing: 0, skipped: 0 } : { fetched: 0, skipped: 0 }
-    (from_date.year..to_date.year).each do |year|
-      days = events(year).filter_map do |event|
+    fetch_years((from_date.year..to_date.year).to_a, result) do |year|
+      events(year).filter_map do |event|
         next unless HOUSE_DIRECTORIES.key?(event["houseCode"])
 
         date = event_date(event)
         [date, event] if (from_date..to_date).cover?(date)
       end
-      fetch_year(year, days, result)
     end
-    result
   end
 
   private
@@ -88,27 +89,6 @@ class SaHansardFetcher
 
   def day_directory(date, event)
     File.join(@orig_dir, HOUSE_DIRECTORIES.fetch(event["houseCode"]), date.to_s)
-  end
-
-  # Decides every chamber day of the year before fetching any, so the year's progress bar knows how many to fetch.
-  # Deciding asks for each saved day's table of contents, which is kept for the fetch.
-  def fetch_year(year, days, result)
-    todo = days.filter_map do |date, event|
-      outcome, toc = assess(date, event)
-      result[outcome] += 1 unless outcome == :fetch
-      [date, event, toc] if outcome == :fetch
-    end
-    return if @check || days.empty?
-
-    @logger.info "#{year}: #{todo.size} chamber days to fetch, #{days.size - todo.size} we already have"
-    @progress&.start(year.to_s, todo.size)
-    todo.each do |date, event, toc|
-      fetch_chamber_day(date, event, toc)
-      result[:fetched] += 1
-      @progress&.step
-    end
-  ensure
-    @progress&.finish
   end
 
   # Returns :fetch with the day's table of contents, or :skipped, or with check :missing or :skipped. A day is fetched
@@ -130,11 +110,16 @@ class SaHansardFetcher
     unchanged = File.exist?(saved) && File.read(saved) == toc
 
     @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: fetching#{refetch_reason(File.exist?(saved), unchanged)}"
+    doing = "fetching #{date} #{event['houseName'] || HOUSE_DIRECTORIES[event['houseCode']]}"
+    @progress&.doing(doing)
     Sentry.with_child_span(op: "sa.fetch_day", description: "#{date} #{event['houseCode']}") do |span|
       indices = subject_indices(toc)
       span&.set_data(:subjects, indices.size)
       staging = stage_day(directory, toc, fresh: unchanged)
-      indices.each { |index| subject(staging, date, event["houseCode"], index) }
+      indices.each.with_index(1) do |index, number|
+        @progress&.doing("#{doing}: subject #{number} of #{indices.size}")
+        subject(staging, date, event["houseCode"], index)
+      end
       save(File.join(staging, "event.json"), JSON.pretty_generate(event))
       swap_in(staging, directory)
     end
@@ -249,7 +234,7 @@ class SaHansardFetcher
     attempts = 0
     begin
       @sleeper.call(@delay) if @delay.positive?
-      status, body = @client.get(address)
+      status, body = watched(address) { @client.get(address) }
       raise Error, "#{address} returned #{status}" unless status == 200
 
       body

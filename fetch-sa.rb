@@ -58,13 +58,13 @@ class FetchSa
       exit 1
     end
     output_dir = options[:output_dir] || Configuration.new.xml_path
-    progress = FetchProgress.new
+    progress = FetchProgress.new(state: "South Australia")
 
     client = SaChromeClient.new
     begin
       result = SaHansardFetcher.new(output_dir: output_dir, client: client, delay: options[:delay], check: options[:check],
                                     refetch: options[:refetch],
-                                    progress: progress, logger: Logger.new(progress)).fetch(from_date, to_date)
+                                    progress: progress, logger: Logger.new(progress, progname: progress.state)).fetch(from_date, to_date)
     ensure
       client.close
     end

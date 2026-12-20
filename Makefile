@@ -73,8 +73,8 @@ fetch-vic: ## Fetch missing or changed Victorian days this month (ALL=1 since 20
 fetch-sa: ## Fetch missing or changed SA days this month (ALL=1 since 2010, FROM= TO=, FORCE=1, PROOF=1)
 fetch-nsw fetch-vic fetch-sa: fetch-%:
 	bin/run fetch-$*.rb $(if $(ALL),--all) $(if $(FORCE),--force) $(if $(PROOF),--proof) $(FROM) $(TO)
-check-nsw: ## List the NSW days since 2010 we don't have yet (or FROM= and TO=)
-check-vic: ## List the Victorian days since 2010 we don't have yet (or FROM= and TO=)
-check-sa: ## List the SA days since 2010 we don't have yet (or FROM= and TO=)
+check-nsw: ## List the NSW days since 2010 we don't have yet (or from FROM= to TO=, default today)
+check-vic: ## List the Victorian days since 2010 we don't have yet (or from FROM= to TO=, default today)
+check-sa: ## List the SA days since 2010 we don't have yet (or from FROM= to TO=, default today)
 check-nsw check-vic check-sa: check-%:
-	bin/run fetch-$*.rb --check $(if $(FROM),$(FROM) $(TO),--all)
+	bin/run fetch-$*.rb --check $(if $(FROM),$(FROM) $(or $(TO),today),--all)

@@ -9,6 +9,8 @@ require "openssl"
 require "sentry-ruby"
 require "uri"
 
+require_relative "year_by_year_fetch"
+
 # Fetches NSW Parliament Hansard from the Parliament's public API and saves every response untouched under
 # <output_dir>/orig, one folder per chamber per sitting day:
 #
@@ -24,6 +26,8 @@ require "uri"
 # or not there, and an interrupted run, a bad response or a correction can never leave a mix of old and new files.
 # See https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api
 class NswHansardFetcher
+  include YearByYearFetch
+
   class Error < StandardError; end
 
   BASE_URL = "https://api.parliament.nsw.gov.au/api/hansard/search"
@@ -61,39 +65,17 @@ class NswHansardFetcher
   # fetched and how many were already saved and unchanged. With check, only counts the days with no folder yet.
   def fetch(from_date, to_date)
     result = @check ? { missing: 0, skipped: 0 } : { fetched: 0, skipped: 0 }
-    (from_date.year..to_date.year).each do |year|
-      days = sitting_days(year).reverse.flat_map do |day|
+    fetch_years((from_date.year..to_date.year).to_a, result) do |year|
+      sitting_days(year).reverse.flat_map do |day|
         date = Date.parse(day["date"])
         next [] unless (from_date..to_date).cover?(date)
 
         day["Events"].map { |event| [date, day.merge(event).except("Events")] }
       end
-      fetch_year(year, days, result)
     end
-    result
   end
 
   private
-
-  # Decides every chamber day of the year before fetching any, so the year's progress bar knows how many to fetch.
-  def fetch_year(year, days, result)
-    todo = days.select do |date, entry|
-      outcome = assess(date, entry)
-      result[outcome] += 1 unless outcome == :fetch
-      outcome == :fetch
-    end
-    return if @check || days.empty?
-
-    @logger.info "#{year}: #{todo.size} chamber days to fetch, #{days.size - todo.size} we already have"
-    @progress&.start(year.to_s, todo.size)
-    todo.each do |date, entry|
-      fetch_chamber_day(date, entry)
-      result[:fetched] += 1
-      @progress&.step
-    end
-  ensure
-    @progress&.finish
-  end
 
   # Returns :fetch or :skipped, or with check :missing or :skipped. A day is complete when its folder's event.json is
   # the listing's entry, and is fetched again when the listing has changed since, for example when a draft becomes the
@@ -126,6 +108,8 @@ class NswHansardFetcher
     saved = read_json(File.join(directory, "event.json"))
     unchanged = saved == entry
     @logger.info "#{date} #{entry['Chamber']}: fetching#{refetch_reason(saved, unchanged)}"
+    @doing = "fetching #{date} #{entry['Chamber']}"
+    @progress&.doing(@doing)
     Sentry.with_child_span(op: "nsw.fetch_day", description: "#{date} #{entry['Chamber']}") do |span|
       span&.set_data(:refetch, !saved.nil?)
       staging = stage_day(directory, entry, fresh: unchanged)
@@ -179,7 +163,8 @@ class NswHansardFetcher
     toc = get_xml("daily/tableofcontents/#{entry['TocDocId']}", "hansard.toc", "The table of contents")
     ids = fragment_ids(toc)
     save(File.join(staging, "toc.xml"), toc)
-    ids.each do |id|
+    ids.each.with_index(1) do |id, number|
+      @progress&.doing("#{@doing}: topic #{number} of #{ids.size}")
       path = File.join(staging, "fragments", "#{id}.xml")
       save(path, get_xml("daily/fragment/#{id}", "hansard", "Fragment #{id}")) unless File.exist?(path)
     end
@@ -273,7 +258,7 @@ class NswHansardFetcher
   def timed_request(uri, path)
     response = nil
     Sentry.with_child_span(op: "http.client", description: "GET #{path}") do |span|
-      response = request(uri)
+      response = watched(uri.to_s) { request(uri) }
       span&.set_http_status(response.code.to_i)
     end
     response
@@ -281,7 +266,7 @@ class NswHansardFetcher
 
   # One connection is kept open for the whole run, as a new one for every request is slow.
   def request(uri)
-    @http ||= Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 20, read_timeout: 120)
+    @http ||= Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 20, read_timeout: 30)
     @http.request(Net::HTTP::Get.new(uri, "User-Agent" => USER_AGENT))
   end
 

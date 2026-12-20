@@ -56,11 +56,11 @@ class FetchNsw
       exit 1
     end
     output_dir = options[:output_dir] || Configuration.new.xml_path
-    progress = FetchProgress.new
+    progress = FetchProgress.new(state: "New South Wales")
 
     result = NswHansardFetcher.new(output_dir: output_dir, delay: options[:delay], check: options[:check],
                                    refetch: options[:refetch],
-                                   progress: progress, logger: Logger.new(progress)).fetch(from_date, to_date)
+                                   progress: progress, logger: Logger.new(progress, progname: progress.state)).fetch(from_date, to_date)
     if options[:check]
       puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:skipped]} we have"
       exit 1 if result[:missing].positive?

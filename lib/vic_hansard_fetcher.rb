@@ -10,6 +10,8 @@ require "sentry-ruby"
 require "uri"
 require "zlib"
 
+require_relative "year_by_year_fetch"
+
 # Fetches Parliament of Victoria Hansard from the Parliament's website and saves every response untouched under
 # <output_dir>/orig, one folder per chamber per sitting day:
 #
@@ -27,6 +29,8 @@ require "zlib"
 # contents has been fetched and checked, as fetch-nsw.rb does.
 # See https://www.parliament.vic.gov.au/parliamentary-activity/hansard/hansard-debate/
 class VicHansardFetcher
+  include YearByYearFetch
+
   class Error < StandardError; end
 
   BASE_URL = "https://www.parliament.vic.gov.au"
@@ -75,8 +79,9 @@ class VicHansardFetcher
   # counts the days with no folder yet.
   def fetch(from_date, to_date)
     result = @check ? { missing: 0, skipped: 0, pdf_only: 0 } : { fetched: 0, skipped: 0, pdf_only: 0 }
-    months(from_date, to_date).group_by { |first, _| first.year }.each do |year, months|
-      days = months.flat_map do |first, last|
+    by_year = months(from_date, to_date).group_by { |first, _| first.year }
+    fetch_years(by_year.keys, result) do |year|
+      by_year[year].flat_map do |first, last|
         sitting_days(first, last).filter_map do |entry|
           date = entry_date(entry)
           next unless (from_date..to_date).cover?(date)
@@ -85,32 +90,10 @@ class VicHansardFetcher
           [date, entry] if entry["onlineButton"]
         end
       end
-      fetch_year(year, days, result)
     end
-    result
   end
 
   private
-
-  # Decides every chamber day of the year before fetching any, so the year's progress bar knows how many to fetch.
-  def fetch_year(year, days, result)
-    todo = days.select do |date, entry|
-      outcome = assess(date, entry)
-      result[outcome] += 1 unless outcome == :fetch
-      outcome == :fetch
-    end
-    return if @check || days.empty?
-
-    @logger.info "#{year}: #{todo.size} chamber days to fetch, #{days.size - todo.size} we already have"
-    @progress&.start(year.to_s, todo.size)
-    todo.each do |date, entry|
-      fetch_chamber_day(date, entry)
-      result[:fetched] += 1
-      @progress&.step
-    end
-  ensure
-    @progress&.finish
-  end
 
   # Returns :fetch or :skipped, or with check :missing or :skipped. A day is complete when its folder's event.json
   # matches the listing's entry, and is fetched again when the listing has changed since, for example when a proof
@@ -166,6 +149,8 @@ class VicHansardFetcher
     saved = read_json(File.join(directory, "event.json"))
     unchanged = saved && current(saved) == current(entry)
     @logger.info "#{date} #{house_directory(entry)}: fetching#{refetch_reason(saved, unchanged)}"
+    @doing = "fetching #{date} #{entry['category']}"
+    @progress&.doing(@doing)
     Sentry.with_child_span(op: "vic.fetch_day", description: "#{date} #{entry['category']}") do |span|
       span&.set_data(:refetch, !saved.nil?)
       staging = stage_day(directory, entry, fresh: unchanged)
@@ -230,7 +215,10 @@ class VicHansardFetcher
     first_page = page(staging, first)
     ids = contents_ids(first_page)
     ids.unshift(first) unless ids.include?(first)
-    ids.each { |id| page(staging, id) }
+    ids.each.with_index(1) do |id, number|
+      @progress&.doing("#{@doing}: page #{number} of #{ids.size}")
+      page(staging, id)
+    end
     ids
   end
 
@@ -330,7 +318,7 @@ class VicHansardFetcher
   def timed_request(uri, path)
     response = nil
     Sentry.with_child_span(op: "http.client", description: "GET #{path}") do |span|
-      response = request(uri)
+      response = watched(uri.to_s) { request(uri) }
       span&.set_http_status(response.code.to_i)
     end
     response
@@ -338,7 +326,7 @@ class VicHansardFetcher
 
   # One connection is kept open for the whole run, as a new one for every request is slow.
   def request(uri)
-    @http ||= Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 20, read_timeout: 120)
+    @http ||= Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 20, read_timeout: 30)
     @http.request(Net::HTTP::Get.new(uri, "User-Agent" => USER_AGENT))
   end
 
