@@ -65,15 +65,16 @@ pull-xml-test: ## Run the pull-xml tool's Go tests, with the race detector
 	@cd tools/pull-xml && go test -race ./...
 
 # For production and staging: run from the release's openaustralia-parser folder. Saves into xml_path/orig, which on
-# the server is twfy's RAWDATA. FROM and TO take YYYY-MM-DD, today or yesterday.
-FROM ?= yesterday
-fetch-nsw: ## Fetch NSW Hansard from FROM (default yesterday) to TO (default FROM)
-fetch-vic: ## Fetch Victorian Hansard from FROM (default yesterday) to TO (default FROM)
-fetch-sa: ## Fetch South Australian Hansard from FROM (default yesterday) to TO (default FROM); needs headless Chrome
+# the server is twfy's RAWDATA. With no FROM, the current month so far; ALL=1 for every day since 2010; FROM and TO
+# take YYYY-MM-DD, today or yesterday. Only days missing or changed are fetched: FORCE=1 fetches every day again,
+# PROOF=1 also the days still saved as a proof. A check covers every day since 2010 unless given FROM.
+fetch-nsw: ## Fetch missing or changed NSW days this month (ALL=1 since 2010, FROM= TO=, FORCE=1, PROOF=1)
+fetch-vic: ## Fetch missing or changed Victorian days this month (ALL=1 since 2010, FROM= TO=, FORCE=1, PROOF=1)
+fetch-sa: ## Fetch missing or changed SA days this month (ALL=1 since 2010, FROM= TO=, FORCE=1, PROOF=1)
 fetch-nsw fetch-vic fetch-sa: fetch-%:
-	bin/run fetch-$*.rb $(FROM) $(TO)
-check-nsw: ## List the NSW days from FROM to TO that are missing or changed since they were fetched
-check-vic: ## List the Victorian days from FROM to TO that are missing or changed since they were fetched
-check-sa: ## List the South Australian days from FROM to TO that are missing or changed; needs headless Chrome
+	bin/run fetch-$*.rb $(if $(ALL),--all) $(if $(FORCE),--force) $(if $(PROOF),--proof) $(FROM) $(TO)
+check-nsw: ## List the NSW days since 2010 we don't have yet (or FROM= and TO=)
+check-vic: ## List the Victorian days since 2010 we don't have yet (or FROM= and TO=)
+check-sa: ## List the SA days since 2010 we don't have yet (or FROM= and TO=)
 check-nsw check-vic check-sa: check-%:
-	bin/run fetch-$*.rb --check $(FROM) $(TO)
+	bin/run fetch-$*.rb --check $(if $(FROM),$(FROM) $(TO),--all)

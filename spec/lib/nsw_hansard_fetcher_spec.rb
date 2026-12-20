@@ -392,7 +392,7 @@ RSpec.describe NswHansardFetcher do
     end
 
     it "counts days not saved yet as missing" do
-      expect(check_day).to eq(missing: 2, changed: 0, skipped: 0)
+      expect(check_day).to eq(missing: 2, skipped: 0)
     end
 
     it "fetches nothing" do
@@ -400,15 +400,38 @@ RSpec.describe NswHansardFetcher do
       expect(WebMock).not_to have_requested(:get, %r{daily/})
     end
 
-    it "counts saved days whose listing is unchanged as current" do
+    it "counts saved days as present" do
       fetch_day
-      expect(check_day).to eq(missing: 0, changed: 0, skipped: 2)
+      expect(check_day).to eq(missing: 0, skipped: 2)
     end
 
-    it "counts days whose listing has changed since they were fetched" do
+    it "counts a saved day as present even when its listing has changed" do
       fetch_day
       correct_the_draft
-      expect(check_day).to eq(missing: 0, changed: 1, skipped: 1)
+      expect(check_day).to eq(missing: 0, skipped: 2)
+    end
+  end
+
+  describe "#fetch with refetch" do
+    def refetch_day(mode)
+      described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: mode)
+                     .fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+    end
+
+    before { fetch_day }
+
+    it "fetches every saved day again when forced" do
+      expect(refetch_day(:all)).to eq(fetched: 2, skipped: 0)
+    end
+
+    it "fetches again only the days still uncorrected with proof" do
+      expect(refetch_day(:proof)).to eq(fetched: 1, skipped: 1)
+    end
+
+    it "asks for the proof day's topics again" do
+      WebMock.reset_executed_requests!
+      refetch_day(:proof)
+      expect(WebMock).to have_requested(:get, "#{base}/daily/fragment/HANSARD-1-11")
     end
   end
 end

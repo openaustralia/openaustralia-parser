@@ -57,32 +57,72 @@ class VicHansardFetcher
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
   # check: list the days that are missing or out of date instead of fetching them.
-  def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false)
+  # refetch: :all to fetch every day again, or :proof to fetch again the days saved as a proof, even when unchanged.
+  # progress: a FetchProgress, shown for each year's days to fetch.
+  def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false,
+                 refetch: nil, progress: nil)
     @orig_dir = File.join(output_dir, "orig")
     @check = check
+    @refetch = refetch
+    @progress = progress
     @delay = delay
     @logger = logger
     @sleeper = sleeper
   end
 
   # Fetches every chamber's sitting days from from_date to to_date inclusive. Returns how many chamber days were
-  # fetched, how many were already saved and unchanged, and how many are only published as PDF. With check, counts
-  # missing and changed days instead of fetching.
+  # fetched, how many were already saved and unchanged, and how many are only published as PDF. With check, only
+  # counts the days with no folder yet.
   def fetch(from_date, to_date)
-    result = @check ? { missing: 0, changed: 0, skipped: 0, pdf_only: 0 } : { fetched: 0, skipped: 0, pdf_only: 0 }
-    months(from_date, to_date).each do |first, last|
-      sitting_days(first, last).each do |entry|
-        date = entry_date(entry)
-        next unless (from_date..to_date).cover?(date)
+    result = @check ? { missing: 0, skipped: 0, pdf_only: 0 } : { fetched: 0, skipped: 0, pdf_only: 0 }
+    months(from_date, to_date).group_by { |first, _| first.year }.each do |year, months|
+      days = months.flat_map do |first, last|
+        sitting_days(first, last).filter_map do |entry|
+          date = entry_date(entry)
+          next unless (from_date..to_date).cover?(date)
 
-        outcome = entry["onlineButton"] ? fetch_chamber_day(date, entry) : :pdf_only
-        result[outcome] += 1
+          result[:pdf_only] += 1 unless entry["onlineButton"]
+          [date, entry] if entry["onlineButton"]
+        end
       end
+      fetch_year(year, days, result)
     end
     result
   end
 
   private
+
+  # Decides every chamber day of the year before fetching any, so the year's progress bar knows how many to fetch.
+  def fetch_year(year, days, result)
+    todo = days.select do |date, entry|
+      outcome = assess(date, entry)
+      result[outcome] += 1 unless outcome == :fetch
+      outcome == :fetch
+    end
+    return if @check || days.empty?
+
+    @logger.info "#{year}: #{todo.size} chamber days to fetch, #{days.size - todo.size} we already have"
+    @progress&.start(year.to_s, todo.size)
+    todo.each do |date, entry|
+      fetch_chamber_day(date, entry)
+      result[:fetched] += 1
+      @progress&.step
+    end
+  ensure
+    @progress&.finish
+  end
+
+  # Returns :fetch or :skipped, or with check :missing or :skipped. A day is complete when its folder's event.json
+  # matches the listing's entry, and is fetched again when the listing has changed since, for example when a proof
+  # becomes the final transcript. A check only looks for the file.
+  def assess(date, entry)
+    directory = day_directory(date, entry)
+    path = File.join(directory, "event.json")
+    return check(date, house_directory(entry), path) if @check
+
+    saved = read_json(path)
+    saved && current(saved) == current(entry) && !refetch?(directory, saved) ? skip(date, house_directory(entry)) : :fetch
+  end
 
   # The first and last day of each month the range touches, clipped to the range.
   def months(from_date, to_date)
@@ -121,18 +161,14 @@ class VicHansardFetcher
     File.join(@orig_dir, house_directory(entry), date.to_s)
   end
 
-  # Returns :fetched or :skipped. A day is complete when its folder's event.json matches the listing's entry, and is
-  # fetched again when the listing has changed since, for example when a proof becomes the final transcript.
   def fetch_chamber_day(date, entry)
     directory = day_directory(date, entry)
     saved = read_json(File.join(directory, "event.json"))
-    return :skipped if saved && current(saved) == current(entry)
-    return report(date, house_directory(entry), saved) if @check
-
-    @logger.info "#{date} #{house_directory(entry)}: fetching#{' again, the listing changed' if saved}"
+    unchanged = saved && current(saved) == current(entry)
+    @logger.info "#{date} #{house_directory(entry)}: fetching#{refetch_reason(saved, unchanged)}"
     Sentry.with_child_span(op: "vic.fetch_day", description: "#{date} #{entry['category']}") do |span|
       span&.set_data(:refetch, !saved.nil?)
-      staging = stage_day(directory, entry)
+      staging = stage_day(directory, entry, fresh: unchanged)
       ids = fetch_into(staging, entry)
       span&.set_data(:pages, ids.size)
       remove_unlisted_pages(staging, ids)
@@ -140,12 +176,35 @@ class VicHansardFetcher
       File.delete(File.join(staging, "listing.json"))
       swap_in(staging, directory)
     end
-    :fetched
   end
 
-  def report(date, house, saved)
-    @logger.info "#{date} #{house}: #{saved ? 'changed since it was fetched' : 'missing'}"
-    saved ? :changed : :missing
+  # Whether to fetch a saved, unchanged day again. As twfy's loader reads it, a day is a proof unless the listing says
+  # Final, or while any of its pages is marked as a proof.
+  def refetch?(directory, saved)
+    return true if @refetch == :all
+    return false unless @refetch == :proof
+
+    saved["status"] != "Final" ||
+      Dir[File.join(directory, "pages", "*.html.gz")].any? { |path| Zlib.gunzip(File.binread(path)).include?('data-is-proof="true"') }
+  end
+
+  def refetch_reason(saved, unchanged)
+    return "" unless saved
+    return " again, the listing changed" unless unchanged
+
+    @refetch == :all ? " again, as forced" : " again, it is still a proof"
+  end
+
+  def skip(date, house)
+    @logger.info "#{date} #{house}: skipping, we already have it"
+    :skipped
+  end
+
+  def check(date, house, path)
+    return :skipped if File.exist?(path)
+
+    @logger.info "#{date} #{house}: missing"
+    :missing
   end
 
   def current(entry)
@@ -153,12 +212,12 @@ class VicHansardFetcher
   end
 
   # The folder a day is fetched into. A folder left by an interrupted run is only kept for the same listing entry, as
-  # its pages could otherwise be a proof that has since been corrected.
-  def stage_day(directory, entry)
+  # its pages could otherwise be a proof that has since been corrected. A fresh fetch keeps none.
+  def stage_day(directory, entry, fresh: false)
     staging = File.join(File.dirname(directory), ".#{File.basename(directory)}.partial")
     listing = File.join(staging, "listing.json")
     saved = read_json(listing)
-    FileUtils.rm_rf(staging) unless saved && current(saved) == current(entry)
+    FileUtils.rm_rf(staging) if fresh || !(saved && current(saved) == current(entry))
     FileUtils.mkdir_p(File.join(staging, "pages"))
     save(listing, JSON.pretty_generate(entry))
     staging

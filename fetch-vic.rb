@@ -8,6 +8,8 @@ require "date"
 require "optparse"
 
 require_relative "lib/configuration"
+require_relative "lib/state_fetch_dates"
+require_relative "lib/fetch_progress"
 require_relative "lib/vic_hansard_fetcher"
 
 # Saves Parliament of Victoria Hansard from the Parliament's website into <xml_path>/orig. It only fetches: nothing is
@@ -17,27 +19,24 @@ class FetchVic
     @args = args
   end
 
-  def parse_date(text)
-    case text
-    when "today" then Date.today
-    when "yesterday" then Date.today - 1
-    else Date.parse(text)
-    end
-  end
-
   def run
     options = { delay: 0.5 }
 
     OptionParser.new do |opts|
-      opts.banner = <<~USAGE
-        Usage: fetch-vic.rb [options] <from-date> [<to-date>]
-            formatting of date:
-              year-month-day or today or yesterday
-      USAGE
+      opts.banner = "Usage: fetch-vic.rb #{StateFetchDates::USAGE}"
+      opts.on("--all", "Fetches every day since #{StateFetchDates::FIRST_DATE}, skipping any we already have") do
+        options[:all] = true
+      end
+      opts.on("--force", "Fetches again, even if we already have this") do
+        options[:refetch] = :all
+      end
+      opts.on("--proof", "Fetches again any day we have that is still a proof") do
+        options[:refetch] = :proof
+      end
       opts.on("--output-dir=PATH", "Save into PATH/orig instead of conf.xml_path/orig") do |path|
         options[:output_dir] = path
       end
-      opts.on("--check", "Only list the days that are missing or changed since they were fetched; fetch nothing") do
+      opts.on("--check", "Lists the days we don't have yet, and fetches nothing") do
         options[:check] = true
       end
       opts.on("--delay=SECONDS", Float, "Wait this long before each request (default 0.5)") do |seconds|
@@ -45,20 +44,26 @@ class FetchVic
       end
     end.parse!(@args)
 
-    unless [1, 2].include?(@args.size)
-      puts "Need to supply one or two dates"
+    if options[:check] && options[:refetch]
+      puts "--check fetches nothing, so it can't take --force or --proof"
       exit 1
     end
 
-    from_date = parse_date(@args[0])
-    to_date = @args.size == 1 ? from_date : parse_date(@args[1])
+    begin
+      from_date, to_date = StateFetchDates.range(@args, all: options[:all])
+    rescue ArgumentError => e
+      puts e.message
+      exit 1
+    end
     output_dir = options[:output_dir] || Configuration.new.xml_path
+    progress = FetchProgress.new
 
-    result = VicHansardFetcher.new(output_dir: output_dir, delay: options[:delay], check: options[:check]).fetch(from_date, to_date)
+    result = VicHansardFetcher.new(output_dir: output_dir, delay: options[:delay], check: options[:check],
+                                   refetch: options[:refetch],
+                                   progress: progress, logger: Logger.new(progress)).fetch(from_date, to_date)
     if options[:check]
-      puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:changed]} changed since they were fetched, " \
-           "#{result[:skipped]} saved and current, #{result[:pdf_only]} only published as PDF"
-      exit 1 if (result[:missing] + result[:changed]).positive?
+      puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:skipped]} we have, #{result[:pdf_only]} only published as PDF"
+      exit 1 if result[:missing].positive?
       return
     end
 

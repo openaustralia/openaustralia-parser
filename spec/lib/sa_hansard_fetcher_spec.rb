@@ -240,7 +240,7 @@ RSpec.describe SaHansardFetcher do
     end
 
     it "counts days not saved yet as missing" do
-      expect(check_day).to eq(missing: 2, changed: 0, skipped: 0)
+      expect(check_day).to eq(missing: 2, skipped: 0)
     end
 
     it "asks only for the events list when nothing is saved" do
@@ -248,23 +248,48 @@ RSpec.describe SaHansardFetcher do
       expect(requests.map { |url| url.sub(/\?.*/, "") }).to eq(["#{api}/events/2026"])
     end
 
-    it "counts saved days whose table of contents is unchanged as current" do
+    it "counts saved days as present" do
       fetch_day
-      expect(check_day).to eq(missing: 0, changed: 0, skipped: 2)
+      expect(check_day).to eq(missing: 0, skipped: 2)
     end
 
-    it "counts days whose table of contents has changed since they were fetched" do
+    it "asks only for the events list when days are saved" do
       fetch_day
-      answer_day("lh", 1, 3)
-      expect(check_day).to eq(missing: 0, changed: 1, skipped: 1)
-    end
-
-    it "fetches no subjects" do
-      fetch_day
-      answer_day("lh", 1, 3)
       requests.clear
       check_day
-      expect(requests).not_to include(a_string_matching(%r{/subject/}))
+      expect(requests.map { |url| url.sub(/\?.*/, "") }).to eq(["#{api}/events/2026"])
+    end
+  end
+
+  describe "#fetch with refetch" do
+    def refetch_day(mode)
+      described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: mode)
+                     .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
+    end
+
+    def publish(house_code, *indices)
+      indices.each do |index|
+        answers["#{api}/#{house_code}/2026-11-26/subject/#{index}"] =
+          [200, subject_xml(index).sub("<proceeding>", "<reviewStage>published</reviewStage><proceeding>")]
+      end
+    end
+
+    it "fetches every saved day again when forced" do
+      fetch_day
+      expect(refetch_day(:all)).to eq(fetched: 2, skipped: 0)
+    end
+
+    it "fetches again only the days with a subject not yet published" do
+      publish("lh", 1, 2)
+      fetch_day
+      expect(refetch_day(:proof)).to eq(fetched: 1, skipped: 1)
+    end
+
+    it "skips days whose subjects are all published" do
+      publish("lh", 1, 2)
+      publish("uh", 1)
+      fetch_day
+      expect(refetch_day(:proof)).to eq(fetched: 0, skipped: 2)
     end
   end
 end

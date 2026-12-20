@@ -42,9 +42,14 @@ class SaHansardFetcher
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
   # check: list the days that are missing or out of date instead of fetching them.
-  def initialize(output_dir:, client:, delay: 1.0, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false)
+  # refetch: :all to fetch every day again, or :proof to fetch again the days saved as a proof, even when unchanged.
+  # progress: a FetchProgress, shown for each year's days to fetch.
+  def initialize(output_dir:, client:, delay: 1.0, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false,
+                 refetch: nil, progress: nil)
     @orig_dir = File.join(output_dir, "orig")
     @check = check
+    @refetch = refetch
+    @progress = progress
     @client = client
     @delay = delay
     @logger = logger
@@ -52,18 +57,17 @@ class SaHansardFetcher
   end
 
   # Fetches both chambers' sitting days from from_date to to_date inclusive. Returns how many chamber days were fetched
-  # and how many were already saved and unchanged. With check, counts missing and changed days instead of fetching.
+  # and how many were already saved and unchanged. With check, only counts the days with no folder yet.
   def fetch(from_date, to_date)
-    result = @check ? { missing: 0, changed: 0, skipped: 0 } : { fetched: 0, skipped: 0 }
+    result = @check ? { missing: 0, skipped: 0 } : { fetched: 0, skipped: 0 }
     (from_date.year..to_date.year).each do |year|
-      events(year).each do |event|
+      days = events(year).filter_map do |event|
         next unless HOUSE_DIRECTORIES.key?(event["houseCode"])
 
         date = event_date(event)
-        next unless (from_date..to_date).cover?(date)
-
-        result[fetch_chamber_day(date, event)] += 1
+        [date, event] if (from_date..to_date).cover?(date)
       end
+      fetch_year(year, days, result)
     end
     result
   end
@@ -86,31 +90,84 @@ class SaHansardFetcher
     File.join(@orig_dir, HOUSE_DIRECTORIES.fetch(event["houseCode"]), date.to_s)
   end
 
-  # Returns :fetched or :skipped, or with check :missing or :changed.
-  def fetch_chamber_day(date, event)
+  # Decides every chamber day of the year before fetching any, so the year's progress bar knows how many to fetch.
+  # Deciding asks for each saved day's table of contents, which is kept for the fetch.
+  def fetch_year(year, days, result)
+    todo = days.filter_map do |date, event|
+      outcome, toc = assess(date, event)
+      result[outcome] += 1 unless outcome == :fetch
+      [date, event, toc] if outcome == :fetch
+    end
+    return if @check || days.empty?
+
+    @logger.info "#{year}: #{todo.size} chamber days to fetch, #{days.size - todo.size} we already have"
+    @progress&.start(year.to_s, todo.size)
+    todo.each do |date, event, toc|
+      fetch_chamber_day(date, event, toc)
+      result[:fetched] += 1
+      @progress&.step
+    end
+  ensure
+    @progress&.finish
+  end
+
+  # Returns :fetch with the day's table of contents, or :skipped, or with check :missing or :skipped. A day is fetched
+  # again when its table of contents has changed. A check only looks for the file, so it asks for no table of contents.
+  def assess(date, event)
     directory = day_directory(date, event)
     saved = File.join(directory, "toc.json")
-    return report(date, event, :missing) if @check && !File.exist?(saved)
+    return check(date, event, saved) if @check
 
     toc = get("#{event['houseCode']}/#{date}/toc")
-    return :skipped if File.exist?(saved) && File.read(saved) == toc
-    return report(date, event, :changed) if @check
+    return skip(date, event) if File.exist?(saved) && File.read(saved) == toc && !refetch?(directory)
 
-    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: fetching#{' again, its contents changed' if File.exist?(saved)}"
+    [:fetch, toc]
+  end
+
+  def fetch_chamber_day(date, event, toc)
+    directory = day_directory(date, event)
+    saved = File.join(directory, "toc.json")
+    unchanged = File.exist?(saved) && File.read(saved) == toc
+
+    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: fetching#{refetch_reason(File.exist?(saved), unchanged)}"
     Sentry.with_child_span(op: "sa.fetch_day", description: "#{date} #{event['houseCode']}") do |span|
       indices = subject_indices(toc)
       span&.set_data(:subjects, indices.size)
-      staging = stage_day(directory, toc)
+      staging = stage_day(directory, toc, fresh: unchanged)
       indices.each { |index| subject(staging, date, event["houseCode"], index) }
       save(File.join(staging, "event.json"), JSON.pretty_generate(event))
       swap_in(staging, directory)
     end
-    :fetched
   end
 
-  def report(date, event, outcome)
-    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: #{outcome == :changed ? 'changed since it was fetched' : 'missing'}"
-    outcome
+  # Whether to fetch a saved, unchanged day again. As twfy's loader reads it, a day is a proof while any subject's
+  # reviewStage is not "published".
+  def refetch?(directory)
+    return true if @refetch == :all
+    return false unless @refetch == :proof
+
+    Dir[File.join(directory, "subjects", "*.xml")].any? do |path|
+      Nokogiri::XML(File.read(path)).xpath("normalize-space(/hansard/reviewStage)") != "published"
+    end
+  end
+
+  def refetch_reason(saved, unchanged)
+    return "" unless saved
+    return " again, its contents changed" unless unchanged
+
+    @refetch == :all ? " again, as forced" : " again, it is still a proof"
+  end
+
+  def skip(date, event)
+    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: skipping, we already have it"
+    :skipped
+  end
+
+  def check(date, event, path)
+    return :skipped if File.exist?(path)
+
+    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: missing"
+    :missing
   end
 
   # The subjects' indices, in the table of contents' order.
@@ -134,10 +191,10 @@ class SaHansardFetcher
   end
 
   # The folder a day is fetched into. A folder left by an interrupted run is only kept for the same table of contents.
-  def stage_day(directory, toc)
+  def stage_day(directory, toc, fresh: false)
     staging = File.join(File.dirname(directory), ".#{File.basename(directory)}.partial")
     listed = File.join(staging, "toc.json")
-    FileUtils.rm_rf(staging) unless File.exist?(listed) && File.read(listed) == toc
+    FileUtils.rm_rf(staging) if fresh || !(File.exist?(listed) && File.read(listed) == toc)
     FileUtils.mkdir_p(File.join(staging, "subjects"))
     save(listed, toc)
     staging

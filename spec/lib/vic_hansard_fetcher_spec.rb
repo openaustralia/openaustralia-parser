@@ -179,7 +179,7 @@ RSpec.describe VicHansardFetcher do
     end
 
     it "counts days not saved yet as missing" do
-      expect(check_day).to eq(missing: 2, changed: 0, skipped: 0, pdf_only: 0)
+      expect(check_day).to eq(missing: 2, skipped: 0, pdf_only: 0)
     end
 
     it "fetches nothing" do
@@ -187,15 +187,46 @@ RSpec.describe VicHansardFetcher do
       expect(WebMock).not_to have_requested(:get, %r{#{details}/})
     end
 
-    it "counts saved days whose listing is unchanged as current" do
+    it "counts saved days as present" do
       fetch_day
-      expect(check_day).to eq(missing: 0, changed: 0, skipped: 2, pdf_only: 0)
+      expect(check_day).to eq(missing: 0, skipped: 2, pdf_only: 0)
     end
 
-    it "counts days whose listing has changed since they were fetched" do
+    it "counts a saved day as present even when its listing has changed" do
       fetch_day
       stub_request(:get, %r{#{base}/api/search/debate}).to_return(body: listing_body(hits.map { |h| h.merge("status" => "Proof") }))
-      expect(check_day).to eq(missing: 0, changed: 2, skipped: 0, pdf_only: 0)
+      expect(check_day).to eq(missing: 0, skipped: 2, pdf_only: 0)
+    end
+  end
+
+  describe "#fetch with refetch" do
+    def refetch_day(mode)
+      described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: mode)
+                     .fetch(Date.new(2026, 9, 24), Date.new(2026, 9, 24))
+    end
+
+    it "fetches every saved day again when forced" do
+      fetch_day
+      expect(refetch_day(:all)).to eq(fetched: 2, skipped: 0, pdf_only: 0)
+    end
+
+    it "skips final days with no proof page" do
+      fetch_day
+      expect(refetch_day(:proof)).to eq(fetched: 0, skipped: 2, pdf_only: 0)
+    end
+
+    it "fetches again a day the listing still calls a proof" do
+      hits[0]["status"] = "Proof"
+      stub_request(:get, %r{#{base}/api/search/debate}).to_return(body: listing_body)
+      fetch_day
+      expect(refetch_day(:proof)).to eq(fetched: 1, skipped: 1, pdf_only: 0)
+    end
+
+    it "fetches again a day with a page marked as a proof" do
+      stub_request(:get, "#{base}#{details}/HANSARD-2-10")
+        .to_return(body: page("HANSARD-2-10", %w[HANSARD-2-10]).sub('data-is-proof="false"', 'data-is-proof="true"'))
+      fetch_day
+      expect(refetch_day(:proof)).to eq(fetched: 1, skipped: 1, pdf_only: 0)
     end
   end
 end
