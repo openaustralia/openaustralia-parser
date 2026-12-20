@@ -204,6 +204,17 @@ RSpec.describe VicHansardFetcher do
     end
   end
 
+  describe "a PDF-only entry for both houses" do
+    before do
+      hits << entry("HANSARD-4-98", nil, nil).merge("title" => "9 July 1918 – 10 July 2026", "date1" => "1918-07-09T00:00:00+00:00")
+      stub_request(:get, %r{#{base}/api/search/debate}).to_return(body: listing_body)
+    end
+
+    it "is left out" do
+      expect(fetcher.fetch(Date.new(2026, 9, 1), Date.new(2026, 9, 30))).to eq(counts(fetched: 2, no_sitting: 58))
+    end
+  end
+
   describe "#fetch with check" do
     let(:checker) { described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true) }
 

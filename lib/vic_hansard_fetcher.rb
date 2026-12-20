@@ -102,12 +102,15 @@ class VicHansardFetcher
   end
 
   # The month's entries, both chambers. A PDF-only entry has no "Read online" link (onlineButton), so nothing to fetch.
+  # A PDF-only entry for both houses at once has no house, so it is left out.
   def listed_days(key, body)
     result = JSON.parse(body)["result"]
     raise Error, "The listing for #{key} has more than #{PAGE_SIZE} days" if result["totalMatching"] > PAGE_SIZE
 
-    result["hits"].map do |entry|
+    result["hits"].filter_map do |entry|
       online = entry["onlineButton"]
+      next if !online && entry["house"].nil?
+
       [online ? entry_date(entry) : pdf_date(entry), house_directory(entry), online && entry]
     end
   rescue JSON::ParserError, NoMethodError, TypeError => e
