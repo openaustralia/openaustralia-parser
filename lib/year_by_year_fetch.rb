@@ -15,6 +15,7 @@ module YearByYearFetch
   def fetch_years(years, result, &days_in)
     plans = years.map do |year|
       @logger.info "Checking for missing days in #{year}"
+      @progress&.doing("checking for missing days in #{year}")
       [year, plan_year(year, days_in.call(year), result)]
     end
     return result if @check

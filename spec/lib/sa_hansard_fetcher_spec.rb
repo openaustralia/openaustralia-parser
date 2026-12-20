@@ -261,6 +261,14 @@ RSpec.describe SaHansardFetcher do
     end
   end
 
+  describe "planning" do
+    it "asks for a missing day's table of contents only when it fetches that day" do
+      fetch_day
+      expect(requests.map { |url| url.sub(/\?.*/, "") }.first(3))
+        .to eq(["#{api}/events/2026", "#{api}/lh/2026-11-26/toc", "#{api}/lh/2026-11-26/subject/1"])
+    end
+  end
+
   describe "#fetch with refetch" do
     def refetch_day(mode)
       described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: mode)

@@ -86,7 +86,7 @@ class FetchProgress
   private
 
   def drawing?
-    @output.tty? && @rows.any?
+    @output.tty? && (@rows.any? || @doing)
   end
 
   # Redraws every second, so the time waited keeps counting while a slow request is out.

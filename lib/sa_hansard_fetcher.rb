@@ -91,12 +91,14 @@ class SaHansardFetcher
     File.join(@orig_dir, HOUSE_DIRECTORIES.fetch(event["houseCode"]), date.to_s)
   end
 
-  # Returns :fetch with the day's table of contents, or :skipped, or with check :missing or :skipped. A day is fetched
-  # again when its table of contents has changed. A check only looks for the file, so it asks for no table of contents.
+  # Returns :fetch, with the table of contents when it was asked for, or :skipped, or with check :missing or :skipped.
+  # A day is fetched again when its table of contents has changed, so only a saved day's is asked for here. A check
+  # only looks for the file, so it asks for none.
   def assess(date, event)
     directory = day_directory(date, event)
     saved = File.join(directory, "toc.json")
     return check(date, event, saved) if @check
+    return :fetch unless File.exist?(saved)
 
     toc = get("#{event['houseCode']}/#{date}/toc")
     return skip(date, event) if File.exist?(saved) && File.read(saved) == toc && !refetch?(directory)
@@ -104,7 +106,8 @@ class SaHansardFetcher
     [:fetch, toc]
   end
 
-  def fetch_chamber_day(date, event, toc)
+  def fetch_chamber_day(date, event, toc = nil)
+    toc ||= get("#{event['houseCode']}/#{date}/toc")
     directory = day_directory(date, event)
     saved = File.join(directory, "toc.json")
     unchanged = File.exist?(saved) && File.read(saved) == toc
