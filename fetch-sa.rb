@@ -69,12 +69,14 @@ class FetchSa
       client.close
     end
     if options[:check]
-      puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:skipped]} we have"
+      puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:skipped]} we have, " \
+           "#{result[:no_sitting]} with no sitting"
       exit 1 if result[:missing].positive?
       return
     end
 
-    puts "Fetched #{result[:fetched]} chamber days into #{output_dir}/orig, #{result[:skipped]} were already saved"
+    puts "Fetched #{result[:fetched]} chamber days into #{output_dir}/orig, #{result[:skipped]} we already had, " \
+         "#{result[:no_sitting]} with no sitting, #{result[:too_recent]} too recent to tell yet"
   end
 end
 

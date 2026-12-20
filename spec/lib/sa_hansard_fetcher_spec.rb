@@ -61,6 +61,19 @@ RSpec.describe SaHansardFetcher do
     fetcher.fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
   end
 
+  def counts(**given)
+    { fetched: 0, skipped: 0, no_sitting: 0, too_recent: 0 }.merge(given)
+  end
+
+  def checked(**given)
+    { missing: 0, skipped: 0, no_sitting: 0 }.merge(given)
+  end
+
+  def force_fetch_day
+    described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: :all)
+                   .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
+  end
+
   before do
     events = [event("lh"), event("uh"), event("eca"), event("lh", "2026-11-25")]
     answers["#{api}/events/2026"] = [200, JSON.generate("events" => events, "total" => events.size)]
@@ -73,7 +86,7 @@ RSpec.describe SaHansardFetcher do
   describe "#fetch" do
     context "with a day not saved yet" do
       it "counts both chambers as fetched" do
-        expect(fetch_day).to eq(fetched: 2, skipped: 0)
+        expect(fetch_day).to eq(counts(fetched: 2, skipped: 0))
       end
 
       it "saves each subject as the API sent it" do
@@ -112,11 +125,22 @@ RSpec.describe SaHansardFetcher do
       end
     end
 
-    context "with a day saved and unchanged" do
+    context "with a day saved" do
       before { fetch_day }
 
       it "skips it" do
-        expect(fetch_day).to eq(fetched: 0, skipped: 2)
+        expect(fetch_day).to eq(counts(fetched: 0, skipped: 2))
+      end
+
+      it "skips it even when its contents have changed, as only --force or --proof fetch a saved day again" do
+        answer_day("lh", 1, 3)
+        expect(fetch_day).to eq(counts(fetched: 0, skipped: 2))
+      end
+
+      it "makes no request" do
+        requests.clear
+        fetch_day
+        expect(requests).to be_empty
       end
 
       it "asks for no subject again" do
@@ -126,18 +150,18 @@ RSpec.describe SaHansardFetcher do
       end
     end
 
-    context "with a day whose contents changed" do
+    context "with a day whose contents changed, fetched again with --force" do
       before do
         fetch_day
         answer_day("lh", 1, 3)
       end
 
       it "fetches it again" do
-        expect(fetch_day).to eq(fetched: 1, skipped: 1)
+        expect(force_fetch_day).to eq(counts(fetched: 2, skipped: 0))
       end
 
       it "drops a subject no longer listed" do
-        fetch_day
+        force_fetch_day
         expect(Dir.children(File.join(assembly_day, "subjects")).sort).to eq(%w[1.xml 3.xml])
       end
     end
@@ -169,7 +193,7 @@ RSpec.describe SaHansardFetcher do
       end
 
       it "tries again" do
-        expect(fetch_day).to eq(fetched: 2, skipped: 0)
+        expect(fetch_day).to eq(counts(fetched: 2, skipped: 0))
       end
 
       it "waits before trying again" do
@@ -190,7 +214,7 @@ RSpec.describe SaHansardFetcher do
       end
 
       it "tries again" do
-        expect(fetch_day).to eq(fetched: 2, skipped: 0)
+        expect(fetch_day).to eq(counts(fetched: 2, skipped: 0))
       end
     end
 
@@ -215,11 +239,11 @@ RSpec.describe SaHansardFetcher do
       end
 
       it "raises an error" do
-        expect { fetch_day }.to raise_error(SaHansardFetcher::Error, /not Hansard XML/)
+        expect { force_fetch_day }.to raise_error(SaHansardFetcher::Error, /not Hansard XML/)
       end
 
       it "keeps the day saved before" do
-        expect { fetch_day }.to raise_error(SaHansardFetcher::Error)
+        expect { force_fetch_day }.to raise_error(SaHansardFetcher::Error)
         expect(Dir.children(File.join(assembly_day, "subjects")).sort).to eq(%w[1.xml 2.xml])
       end
     end
@@ -240,24 +264,24 @@ RSpec.describe SaHansardFetcher do
     end
 
     it "counts days not saved yet as missing" do
-      expect(check_day).to eq(missing: 2, skipped: 0)
+      expect(check_day).to eq(checked(missing: 2, skipped: 0))
     end
 
-    it "asks only for the events list when nothing is saved" do
+    it "makes no request when nothing is saved" do
       check_day
-      expect(requests.map { |url| url.sub(/\?.*/, "") }).to eq(["#{api}/events/2026"])
+      expect(requests).to be_empty
     end
 
     it "counts saved days as present" do
       fetch_day
-      expect(check_day).to eq(missing: 0, skipped: 2)
+      expect(check_day).to eq(checked(missing: 0, skipped: 2))
     end
 
-    it "asks only for the events list when days are saved" do
+    it "makes no request when days are saved" do
       fetch_day
       requests.clear
       check_day
-      expect(requests.map { |url| url.sub(/\?.*/, "") }).to eq(["#{api}/events/2026"])
+      expect(requests).to be_empty
     end
   end
 
@@ -284,20 +308,20 @@ RSpec.describe SaHansardFetcher do
 
     it "fetches every saved day again when forced" do
       fetch_day
-      expect(refetch_day(:all)).to eq(fetched: 2, skipped: 0)
+      expect(refetch_day(:all)).to eq(counts(fetched: 2, skipped: 0))
     end
 
     it "fetches again only the days with a subject not yet published" do
       publish("lh", 1, 2)
       fetch_day
-      expect(refetch_day(:proof)).to eq(fetched: 1, skipped: 1)
+      expect(refetch_day(:proof)).to eq(counts(fetched: 1, skipped: 1))
     end
 
     it "skips days whose subjects are all published" do
       publish("lh", 1, 2)
       publish("uh", 1)
       fetch_day
-      expect(refetch_day(:proof)).to eq(fetched: 0, skipped: 2)
+      expect(refetch_day(:proof)).to eq(counts(fetched: 0, skipped: 2))
     end
   end
 end

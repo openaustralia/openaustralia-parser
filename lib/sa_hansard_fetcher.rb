@@ -39,17 +39,21 @@ class SaHansardFetcher
     "uh" => "sa_legislative_council_debates"
   }.freeze
 
+  LISTING_DIRECTORY = "sa_listings"
+
   RETRIES = 4
 
   # client: answers get(url) with [status, body]; a SaChromeClient, or a fake in specs.
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
-  # check: list the days that are missing or out of date instead of fetching them.
-  # refetch: :all to fetch every day again, or :proof to fetch again the days saved as a proof, even when unchanged.
+  # check: list the days with no file yet, making no requests.
+  # refetch: :all to ask for the listings and fetch every day again, or :proof to fetch again the days still a proof.
   # progress: a FetchProgress, shown for each year's days to fetch.
+  # today: the last day there can be anything for, replaced in specs.
   def initialize(output_dir:, client:, delay: 1.0, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false,
-                 refetch: nil, progress: nil)
+                 refetch: nil, progress: nil, today: Date.today)
     @orig_dir = File.join(output_dir, "orig")
+    @today = today
     @check = check
     @refetch = refetch
     @progress = progress
@@ -59,26 +63,42 @@ class SaHansardFetcher
     @sleeper = sleeper
   end
 
-  # Fetches both chambers' sitting days from from_date to to_date inclusive. Returns how many chamber days were fetched
-  # and how many were already saved and unchanged. With check, only counts the days with no folder yet.
+  # Fetches both chambers' sitting days from from_date to to_date inclusive, and marks the days with no sitting.
+  # Returns the counts. With check, only counts the days with no file yet.
   def fetch(from_date, to_date)
-    result = @check ? { missing: 0, skipped: 0 } : { fetched: 0, skipped: 0 }
-    fetch_years((from_date.year..to_date.year).to_a, result) do |year|
-      events(year).filter_map do |event|
-        next unless HOUSE_DIRECTORIES.key?(event["houseCode"])
-
-        date = event_date(event)
-        [date, event] if (from_date..to_date).cover?(date)
-      end
-    end
+    fetch_years(from_date, to_date)
   end
 
   private
 
-  def events(year)
-    JSON.parse(get("events/#{year}")).fetch("events")
+  def chambers
+    HOUSE_DIRECTORIES.values
+  end
+
+  def listing_key(date)
+    date.year.to_s
+  end
+
+  def request_listing(key)
+    get("events/#{key}")
+  end
+
+  # The year's events: one for each chamber that sat. Committees are left out.
+  def listed_days(key, body)
+    JSON.parse(body).fetch("events").filter_map do |event|
+      next unless HOUSE_DIRECTORIES.key?(event["houseCode"])
+
+      [event_date(event), HOUSE_DIRECTORIES[event["houseCode"]], event]
+    end
   rescue JSON::ParserError, KeyError, TypeError => e
-    raise Error, "The events for #{year} were not what was expected: #{e.message}"
+    raise Error, "The events for #{key} were not what was expected: #{e.message}"
+  end
+
+  # As twfy's loader reads it, a day is a proof while any subject's reviewStage is not "published".
+  def proof?(directory)
+    Dir[File.join(directory, "subjects", "*.xml")].any? do |path|
+      Nokogiri::XML(File.read(path)).xpath("normalize-space(/hansard/reviewStage)") != "published"
+    end
   end
 
   def event_date(event)
@@ -91,36 +111,20 @@ class SaHansardFetcher
     File.join(@orig_dir, HOUSE_DIRECTORIES.fetch(event["houseCode"]), date.to_s)
   end
 
-  # Returns :fetch, with the table of contents when it was asked for, or :skipped, or with check :missing or :skipped.
-  # A day is fetched again when its table of contents has changed, so only a saved day's is asked for here. A check
-  # only looks for the file, so it asks for none.
-  def assess(date, event)
-    directory = day_directory(date, event)
-    saved = File.join(directory, "toc.json")
-    return check(date, event, saved) if @check
-    return :fetch unless File.exist?(saved)
-
+  def fetch_chamber_day(date, event)
     toc = get("#{event['houseCode']}/#{date}/toc")
-    return skip(date, event) if File.exist?(saved) && File.read(saved) == toc && !refetch?(directory)
-
-    [:fetch, toc]
-  end
-
-  def fetch_chamber_day(date, event, toc = nil)
-    toc ||= get("#{event['houseCode']}/#{date}/toc")
     directory = day_directory(date, event)
-    saved = File.join(directory, "toc.json")
-    unchanged = File.exist?(saved) && File.read(saved) == toc
+    saved = File.directory?(directory)
 
-    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: fetching#{refetch_reason(File.exist?(saved), unchanged)}"
+    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: fetching#{refetch_reason(saved)}"
     doing = "fetching #{date} #{event['houseName'] || HOUSE_DIRECTORIES[event['houseCode']]}"
     @progress&.doing(doing)
     Sentry.with_child_span(op: "sa.fetch_day", description: "#{date} #{event['houseCode']}") do |span|
       indices = subject_indices(toc)
       span&.set_data(:subjects, indices.size)
-      staging = stage_day(directory, toc, fresh: unchanged)
+      staging = stage_day(directory, toc, fresh: saved)
       indices.each.with_index(1) do |index, number|
-        @progress&.doing("#{doing}: subject #{number} of #{indices.size}")
+        @progress&.doing("#{doing}: subject #{number} of #{indices.size}", part: (number - 1).fdiv(indices.size))
         subject(staging, date, event["houseCode"], index)
       end
       save(File.join(staging, "event.json"), JSON.pretty_generate(event))
@@ -128,34 +132,10 @@ class SaHansardFetcher
     end
   end
 
-  # Whether to fetch a saved, unchanged day again. As twfy's loader reads it, a day is a proof while any subject's
-  # reviewStage is not "published".
-  def refetch?(directory)
-    return true if @refetch == :all
-    return false unless @refetch == :proof
-
-    Dir[File.join(directory, "subjects", "*.xml")].any? do |path|
-      Nokogiri::XML(File.read(path)).xpath("normalize-space(/hansard/reviewStage)") != "published"
-    end
-  end
-
-  def refetch_reason(saved, unchanged)
+  def refetch_reason(saved)
     return "" unless saved
-    return " again, its contents changed" unless unchanged
 
     @refetch == :all ? " again, as forced" : " again, it is still a proof"
-  end
-
-  def skip(date, event)
-    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: skipping, we already have it"
-    :skipped
-  end
-
-  def check(date, event, path)
-    return :skipped if File.exist?(path)
-
-    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: missing"
-    :missing
   end
 
   # The subjects' indices, in the table of contents' order.

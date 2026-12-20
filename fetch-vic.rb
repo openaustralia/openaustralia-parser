@@ -62,13 +62,14 @@ class FetchVic
                                    refetch: options[:refetch],
                                    progress: progress, logger: Logger.new(progress, progname: progress.state)).fetch(from_date, to_date)
     if options[:check]
-      puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:skipped]} we have, #{result[:pdf_only]} only published as PDF"
+      puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:skipped]} we have, " \
+           "#{result[:no_sitting]} with no sitting"
       exit 1 if result[:missing].positive?
       return
     end
 
-    puts "Fetched #{result[:fetched]} chamber days into #{output_dir}/orig, #{result[:skipped]} were already saved, " \
-         "#{result[:pdf_only]} are only published as PDF"
+    puts "Fetched #{result[:fetched]} chamber days into #{output_dir}/orig, #{result[:skipped]} we already had, " \
+         "#{result[:no_sitting]} with no sitting, #{result[:too_recent]} too recent to tell yet"
   end
 end
 

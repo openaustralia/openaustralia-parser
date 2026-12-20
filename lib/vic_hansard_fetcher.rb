@@ -49,6 +49,8 @@ class VicHansardFetcher
   # month at a time, which is always fewer.
   PAGE_SIZE = 100
 
+  LISTING_DIRECTORY = "vic_listings"
+
   RETRIES = 4
 
   # Trouble with the connection, which a later try can get past.
@@ -60,12 +62,14 @@ class VicHansardFetcher
 
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
-  # check: list the days that are missing or out of date instead of fetching them.
-  # refetch: :all to fetch every day again, or :proof to fetch again the days saved as a proof, even when unchanged.
+  # check: list the days with no file yet, making no requests.
+  # refetch: :all to ask for the listings and fetch every day again, or :proof to fetch again the days still a proof.
   # progress: a FetchProgress, shown for each year's days to fetch.
+  # today: the last day there can be anything for, replaced in specs.
   def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false,
-                 refetch: nil, progress: nil)
+                 refetch: nil, progress: nil, today: Date.today)
     @orig_dir = File.join(output_dir, "orig")
+    @today = today
     @check = check
     @refetch = refetch
     @progress = progress
@@ -74,59 +78,58 @@ class VicHansardFetcher
     @sleeper = sleeper
   end
 
-  # Fetches every chamber's sitting days from from_date to to_date inclusive. Returns how many chamber days were
-  # fetched, how many were already saved and unchanged, and how many are only published as PDF. With check, only
-  # counts the days with no folder yet.
+  # Fetches every chamber's sitting days from from_date to to_date inclusive, and marks the days with nothing to
+  # fetch: no sitting, or only published as PDF. Returns the counts. With check, only counts the days with no file yet.
   def fetch(from_date, to_date)
-    result = @check ? { missing: 0, skipped: 0, pdf_only: 0 } : { fetched: 0, skipped: 0, pdf_only: 0 }
-    by_year = months(from_date, to_date).group_by { |first, _| first.year }
-    fetch_years(by_year.keys, result) do |year|
-      by_year[year].flat_map do |first, last|
-        sitting_days(first, last).filter_map do |entry|
-          date = entry_date(entry)
-          next unless (from_date..to_date).cover?(date)
-
-          result[:pdf_only] += 1 unless entry["onlineButton"]
-          [date, entry] if entry["onlineButton"]
-        end
-      end
-    end
+    fetch_years(from_date, to_date)
   end
 
   private
 
-  # Returns :fetch or :skipped, or with check :missing or :skipped. A day is complete when its folder's event.json
-  # matches the listing's entry, and is fetched again when the listing has changed since, for example when a proof
-  # becomes the final transcript. A check only looks for the file.
-  def assess(date, entry)
-    directory = day_directory(date, entry)
-    path = File.join(directory, "event.json")
-    return check(date, house_directory(entry), path) if @check
-
-    saved = read_json(path)
-    saved && current(saved) == current(entry) && !refetch?(directory, saved) ? skip(date, house_directory(entry)) : :fetch
+  def chambers
+    HOUSE_DIRECTORIES.values
   end
 
-  # The first and last day of each month the range touches, clipped to the range.
-  def months(from_date, to_date)
-    starts = []
-    month = Date.new(from_date.year, from_date.month, 1)
-    while month <= to_date
-      starts << [[month, from_date].max, [month.next_month - 1, to_date].min]
-      month = month.next_month
+  # The listing is asked for a month at a time, as it answers at most PAGE_SIZE days a request.
+  def listing_key(date)
+    date.strftime("%Y-%m")
+  end
+
+  def request_listing(key)
+    first = Date.strptime(key, "%Y-%m")
+    query = URI.encode_www_form(page: 1, pageSize: PAGE_SIZE, startDate: first.to_s, endDate: (first.next_month - 1).to_s)
+    get("/api/search/debate?#{query}")
+  end
+
+  # The month's entries, both chambers. A PDF-only entry has no "Read online" link (onlineButton), so nothing to fetch.
+  def listed_days(key, body)
+    result = JSON.parse(body)["result"]
+    raise Error, "The listing for #{key} has more than #{PAGE_SIZE} days" if result["totalMatching"] > PAGE_SIZE
+
+    result["hits"].map do |entry|
+      online = entry["onlineButton"]
+      [online ? entry_date(entry) : pdf_date(entry), house_directory(entry), online && entry]
     end
-    starts
+  rescue JSON::ParserError, NoMethodError, TypeError => e
+    raise Error, "The listing for #{key} was not what was expected: #{e.message}"
   end
 
-  # The listing's entries for the days from first to last, both chambers.
-  def sitting_days(first, last)
-    query = URI.encode_www_form(page: 1, pageSize: PAGE_SIZE, startDate: first.to_s, endDate: last.to_s)
-    result = JSON.parse(get("/api/search/debate?#{query}"))["result"]
-    raise Error, "The listing for #{first} to #{last} has more than #{PAGE_SIZE} days" if result["totalMatching"] > PAGE_SIZE
+  # As twfy's loader reads it, a day is a proof unless the listing says Final, or while any of its pages is marked as a
+  # proof.
+  def proof?(directory)
+    read_json(File.join(directory, "event.json"))&.fetch("status", nil) != "Final" ||
+      Dir[File.join(directory, "pages", "*.html.gz")].any? { |path| Zlib.gunzip(File.binread(path)).include?('data-is-proof="true"') }
+  end
 
-    result["hits"]
-  rescue JSON::ParserError, NoMethodError, TypeError => e
-    raise Error, "The listing for #{first} to #{last} was not what was expected: #{e.message}"
+  # A PDF-only entry can cover several days, with a title such as "8–10 May 2018". Then it is placed by its first day.
+  def pdf_date(entry)
+    entry_date(entry)
+  rescue Error
+    begin
+      Date.parse(entry["date1"].to_s)
+    rescue Date::Error
+      raise Error, "The PDF-only listing entry #{entry['id']} has no date: #{entry['date1'].inspect}"
+    end
   end
 
   # The sitting date. The title is the date as the Parliament prints it, such as "24 September 2026".
@@ -146,14 +149,13 @@ class VicHansardFetcher
 
   def fetch_chamber_day(date, entry)
     directory = day_directory(date, entry)
-    saved = read_json(File.join(directory, "event.json"))
-    unchanged = saved && current(saved) == current(entry)
-    @logger.info "#{date} #{house_directory(entry)}: fetching#{refetch_reason(saved, unchanged)}"
+    saved = File.directory?(directory)
+    @logger.info "#{date} #{house_directory(entry)}: fetching#{refetch_reason(saved)}"
     @doing = "fetching #{date} #{entry['category']}"
     @progress&.doing(@doing)
     Sentry.with_child_span(op: "vic.fetch_day", description: "#{date} #{entry['category']}") do |span|
-      span&.set_data(:refetch, !saved.nil?)
-      staging = stage_day(directory, entry, fresh: unchanged)
+      span&.set_data(:refetch, saved)
+      staging = stage_day(directory, entry, fresh: saved)
       ids = fetch_into(staging, entry)
       span&.set_data(:pages, ids.size)
       remove_unlisted_pages(staging, ids)
@@ -163,33 +165,10 @@ class VicHansardFetcher
     end
   end
 
-  # Whether to fetch a saved, unchanged day again. As twfy's loader reads it, a day is a proof unless the listing says
-  # Final, or while any of its pages is marked as a proof.
-  def refetch?(directory, saved)
-    return true if @refetch == :all
-    return false unless @refetch == :proof
-
-    saved["status"] != "Final" ||
-      Dir[File.join(directory, "pages", "*.html.gz")].any? { |path| Zlib.gunzip(File.binread(path)).include?('data-is-proof="true"') }
-  end
-
-  def refetch_reason(saved, unchanged)
+  def refetch_reason(saved)
     return "" unless saved
-    return " again, the listing changed" unless unchanged
 
     @refetch == :all ? " again, as forced" : " again, it is still a proof"
-  end
-
-  def skip(date, house)
-    @logger.info "#{date} #{house}: skipping, we already have it"
-    :skipped
-  end
-
-  def check(date, house, path)
-    return :skipped if File.exist?(path)
-
-    @logger.info "#{date} #{house}: missing"
-    :missing
   end
 
   def current(entry)
@@ -216,7 +195,7 @@ class VicHansardFetcher
     ids = contents_ids(first_page)
     ids.unshift(first) unless ids.include?(first)
     ids.each.with_index(1) do |id, number|
-      @progress&.doing("#{@doing}: page #{number} of #{ids.size}")
+      @progress&.doing("#{@doing}: page #{number} of #{ids.size}", part: (number - 1).fdiv(ids.size))
       page(staging, id)
     end
     ids

@@ -10,7 +10,8 @@ module StateFetchDates
   USAGE = <<~USAGE.freeze
     [options] [<from-date> [<to-date>]]
         With no dates, the current month so far. With --all, every day since #{FIRST_DATE}.
-        Only days missing or changed since they were fetched are fetched, unless --force or --proof.
+        Days we already have are skipped, unless --force or --proof, or for NSW and Victoria the
+        Parliament's listing shows the day was corrected since.
         formatting of date:
           year-month-day or today or yesterday
   USAGE

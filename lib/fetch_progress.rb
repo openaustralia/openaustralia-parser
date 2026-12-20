@@ -3,7 +3,8 @@
 require "monitor"
 
 # One progress bar for each year with days to fetch, drawn together at the bottom of a terminal and filled in one
-# year at a time. Under them, a status says which state and what is being fetched, which request is being waited on and for how long,
+# year at a time. The year being fetched fills in part of a day as its topics come in, and says roughly how long it
+# has left. Under the bars, a status says which state and what is being fetched, which request is being waited on and for how long,
 # and how long recent requests took. It is also the logger's output, so log lines print above the bars instead of
 # breaking them. Off a terminal, as under cron, there are no bars or status and the log lines carry on as before.
 class FetchProgress
@@ -18,8 +19,12 @@ class FetchProgress
     @output = output
     @clock = clock
     @rows = []
+    @current = nil
+    @part = 0.0
+    @started = nil
     @doing = nil
     @waiting = nil
+    @got = nil
     @times = []
     @drawn = 0
     @lock = Monitor.new
@@ -39,12 +44,21 @@ class FetchProgress
   # totals: each year's title and how many days it has to fetch. Years with none get no bar.
   def plan(totals)
     @rows = totals.filter_map { |title, total| { title: title, total: total, done: 0 } if total.positive? }
+    @started = @clock.call
     write("")
   end
 
-  # What is being fetched now.
-  def doing(text)
+  # The year whose days are being fetched now.
+  def year(title)
+    @current = title
+    @part = 0.0
+    write("")
+  end
+
+  # What is being fetched now. part: how much of the day is done, from 0 to 1, so its year's bar moves within a day.
+  def doing(text, part: nil)
     @doing = text
+    @part = part if part
     write("")
   end
 
@@ -58,7 +72,8 @@ class FetchProgress
   ensure
     ticker&.kill
     @waiting = nil
-    @times = (@times + [@clock.call - started]).last(RECENT)
+    @got = { url: url, seconds: @clock.call - started }
+    @times = (@times + [@got[:seconds]]).last(RECENT)
     write("")
   end
 
@@ -67,6 +82,7 @@ class FetchProgress
     return unless row
 
     row[:done] += 1
+    @part = 0.0
     write("")
   end
 
@@ -76,6 +92,8 @@ class FetchProgress
       clear
       @doing = nil
       @waiting = nil
+      @got = nil
+      @current = nil
       @times = []
       draw
       @rows = []
@@ -118,15 +136,47 @@ class FetchProgress
   end
 
   def bar(row)
-    filled = WIDTH * row[:done] / row[:total]
-    "#{row[:title]} |#{'=' * filled}#{' ' * (WIDTH - filled)}| #{row[:done]}/#{row[:total]}"
+    current = row[:title] == @current
+    filled = (WIDTH * (row[:done] + (current ? @part : 0)) / row[:total]).floor
+    line = "#{row[:title]} |#{'=' * filled}#{' ' * (WIDTH - filled)}| #{row[:done]}/#{row[:total]}"
+    return line unless current
+
+    left = time_left(row[:total] - row[:done] - @part)
+    "#{line}  fetching#{", about #{left} left" if left}"
+  end
+
+  # Days done so far, counting the part of the day being fetched.
+  def days_done
+    @rows.sum { |row| row[:done] } + @part
+  end
+
+  # How long the given number of days might take, at the rate so far, or nil before there is a rate to go on.
+  def time_left(days)
+    return unless @started && days_done >= 0.05
+
+    duration(days * (@clock.call - @started) / days_done)
+  end
+
+  def duration(seconds)
+    minutes = (seconds / 60).round
+    return "#{seconds.round}s" if minutes.zero?
+    return "#{minutes}m" if minutes < 60
+
+    format("%<hours>dh %<minutes>02dm", hours: minutes / 60, minutes: minutes % 60)
   end
 
   def status
     lines = []
     lines << "#{@state}: #{@doing}" if @doing
-    lines << "Waiting #{seconds(@clock.call - @waiting[:started])} on #{@waiting[:url]}" if @waiting
+    if @waiting
+      lines << "Waiting #{seconds(@clock.call - @waiting[:started])} on #{@waiting[:url]}"
+    elsif @got
+      lines << "Got #{@got[:url]} in #{seconds(@got[:seconds])}"
+    end
     lines << response_times if @times.any?
+    total = @rows.sum { |row| row[:total] }
+    left = time_left(total - days_done) if @current
+    lines << "About #{left} left for all #{total} chamber days" if left
     lines
   end
 

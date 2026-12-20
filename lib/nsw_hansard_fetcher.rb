@@ -38,6 +38,8 @@ class NswHansardFetcher
     "Legislative Council" => "nsw_legislative_council_debates"
   }.freeze
 
+  LISTING_DIRECTORY = "nsw_listings"
+
   RETRIES = 4
 
   # Trouble with the connection, which a later try can get past.
@@ -47,12 +49,14 @@ class NswHansardFetcher
 
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
-  # check: list the days that are missing or out of date instead of fetching them.
-  # refetch: :all to fetch every day again, or :proof to fetch again the days saved as a proof, even when unchanged.
+  # check: list the days with no file yet, making no requests.
+  # refetch: :all to ask for the listings and fetch every day again, or :proof to fetch again the days still a proof.
   # progress: a FetchProgress, shown for each year's days to fetch.
+  # today: the last day there can be anything for, replaced in specs.
   def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false,
-                 refetch: nil, progress: nil)
+                 refetch: nil, progress: nil, today: Date.today)
     @orig_dir = File.join(output_dir, "orig")
+    @today = today
     @check = check
     @refetch = refetch
     @progress = progress
@@ -61,31 +65,39 @@ class NswHansardFetcher
     @sleeper = sleeper
   end
 
-  # Fetches every chamber's sitting days from from_date to to_date inclusive. Returns how many chamber days were
-  # fetched and how many were already saved and unchanged. With check, only counts the days with no folder yet.
+  # Fetches every chamber's sitting days from from_date to to_date inclusive, and marks the days with no sitting.
+  # Returns the counts. With check, only counts the days with no file yet.
   def fetch(from_date, to_date)
-    result = @check ? { missing: 0, skipped: 0 } : { fetched: 0, skipped: 0 }
-    fetch_years((from_date.year..to_date.year).to_a, result) do |year|
-      sitting_days(year).reverse.flat_map do |day|
-        date = Date.parse(day["date"])
-        next [] unless (from_date..to_date).cover?(date)
-
-        day["Events"].map { |event| [date, day.merge(event).except("Events")] }
-      end
-    end
+    fetch_years(from_date, to_date)
   end
 
   private
 
-  # Returns :fetch or :skipped, or with check :missing or :skipped. A day is complete when its folder's event.json is
-  # the listing's entry, and is fetched again when the listing has changed since, for example when a draft becomes the
-  # corrected transcript. A check only looks for the file.
-  def assess(date, entry)
-    path = File.join(day_directory(date, entry["Chamber"]), "event.json")
-    return check(date, entry["Chamber"], path) if @check
+  def chambers
+    HOUSE_DIRECTORIES.values
+  end
 
-    saved = read_json(path)
-    saved == entry && !refetch?(saved) ? skip(date, entry["Chamber"]) : :fetch
+  def listing_key(date)
+    date.year.to_s
+  end
+
+  def request_listing(key)
+    get("year/#{key}")
+  end
+
+  # The API's listing of every sitting day in a year: one entry for each chamber that sat.
+  def listed_days(key, body)
+    JSON.parse(body).flat_map do |day|
+      date = Date.parse(day["date"])
+      day["Events"].map { |event| [date, house_directory(event["Chamber"]), day.merge(event).except("Events")] }
+    end
+  rescue JSON::ParserError => e
+    raise Error, "The NSW year listing for #{key} was not JSON: #{e.message}"
+  end
+
+  # A day is a proof while its listing entry marks it uncorrected.
+  def proof?(directory)
+    read_json(File.join(directory, "event.json"))&.fetch("Uncorrected", nil) == true
   end
 
   def house_directory(chamber)
@@ -96,23 +108,15 @@ class NswHansardFetcher
     File.join(@orig_dir, house_directory(chamber), date.to_s)
   end
 
-  # The API's listing of every sitting day in a year, newest first.
-  def sitting_days(year)
-    JSON.parse(get("year/#{year}"))
-  rescue JSON::ParserError => e
-    raise Error, "The NSW year listing for #{year} was not JSON: #{e.message}"
-  end
-
   def fetch_chamber_day(date, entry)
     directory = day_directory(date, entry["Chamber"])
-    saved = read_json(File.join(directory, "event.json"))
-    unchanged = saved == entry
-    @logger.info "#{date} #{entry['Chamber']}: fetching#{refetch_reason(saved, unchanged)}"
+    saved = File.directory?(directory)
+    @logger.info "#{date} #{entry['Chamber']}: fetching#{refetch_reason(saved)}"
     @doing = "fetching #{date} #{entry['Chamber']}"
     @progress&.doing(@doing)
     Sentry.with_child_span(op: "nsw.fetch_day", description: "#{date} #{entry['Chamber']}") do |span|
-      span&.set_data(:refetch, !saved.nil?)
-      staging = stage_day(directory, entry, fresh: unchanged)
+      span&.set_data(:refetch, saved)
+      staging = stage_day(directory, entry, fresh: saved)
       ids = fetch_into(staging, entry)
       span&.set_data(:fragments, ids.size)
       remove_unlisted_fragments(staging, ids)
@@ -122,28 +126,10 @@ class NswHansardFetcher
     end
   end
 
-  # Whether to fetch a saved, unchanged day again. A day is a proof while the listing marks it uncorrected.
-  def refetch?(saved)
-    @refetch == :all || (@refetch == :proof && saved["Uncorrected"] == true)
-  end
-
-  def refetch_reason(saved, unchanged)
+  def refetch_reason(saved)
     return "" unless saved
-    return " again, the listing changed" unless unchanged
 
     @refetch == :all ? " again, as forced" : " again, it is still a proof"
-  end
-
-  def skip(date, chamber)
-    @logger.info "#{date} #{chamber}: skipping, we already have it"
-    :skipped
-  end
-
-  def check(date, chamber, path)
-    return :skipped if File.exist?(path)
-
-    @logger.info "#{date} #{chamber}: missing"
-    :missing
   end
 
   # The folder a day is fetched into. A folder left by an interrupted run is only kept for the same listing entry, as
@@ -164,7 +150,7 @@ class NswHansardFetcher
     ids = fragment_ids(toc)
     save(File.join(staging, "toc.xml"), toc)
     ids.each.with_index(1) do |id, number|
-      @progress&.doing("#{@doing}: topic #{number} of #{ids.size}")
+      @progress&.doing("#{@doing}: topic #{number} of #{ids.size}", part: (number - 1).fdiv(ids.size))
       path = File.join(staging, "fragments", "#{id}.xml")
       save(path, get_xml("daily/fragment/#{id}", "hansard", "Fragment #{id}")) unless File.exist?(path)
     end

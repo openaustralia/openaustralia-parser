@@ -57,6 +57,10 @@ RSpec.describe FetchProgress do
       expect(output.string).to include("Waiting 0.0s on https://example.org/a")
     end
 
+    it "keeps the request line once the answer is in, so the bars don't jump" do
+      expect(output.string).to include("Got https://example.org/a in 1.5s")
+    end
+
     it "shows how long responses took" do
       expect(output.string).to include("Responses: last 1.5s, average 1.5s and slowest 1.5s over the last 1")
     end
@@ -67,6 +71,28 @@ RSpec.describe FetchProgress do
 
     it "clears the bars before each log line" do
       expect(output.string).to include("\e[2F\e[J")
+    end
+  end
+
+  context "when part of a day is fetched" do
+    before do
+      def output.tty? = true
+      progress.plan("2011" => 2)
+      progress.year("2011")
+      now[0] += 60
+      progress.doing("fetching 2011-03-01 Legislative Assembly: topic 3 of 4", part: 0.5)
+    end
+
+    it "fills in part of the year's bar" do
+      expect(output.string).to include("2011 |#{'=' * 10}#{' ' * 30}| 0/2  fetching")
+    end
+
+    it "says roughly how long the year has left" do
+      expect(output.string).to include("fetching, about 3m left")
+    end
+
+    it "says roughly how long the whole run has left" do
+      expect(output.string).to include("About 3m left for all 2 chamber days")
     end
   end
 end

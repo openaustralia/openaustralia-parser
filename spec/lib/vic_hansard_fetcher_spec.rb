@@ -65,12 +65,29 @@ RSpec.describe VicHansardFetcher do
 
   after { FileUtils.remove_entry(output_dir) }
 
+  def counts(**given)
+    { fetched: 0, skipped: 0, no_sitting: 0, too_recent: 0 }.merge(given)
+  end
+
+  def checked(**given)
+    { missing: 0, skipped: 0, no_sitting: 0 }.merge(given)
+  end
+
+  def force_fetch_day
+    described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: :all)
+                   .fetch(Date.new(2026, 9, 24), Date.new(2026, 9, 24))
+  end
+
   describe "#fetch" do
     context "with a month holding sitting days" do
       let!(:result) { fetcher.fetch(Date.new(2026, 9, 1), Date.new(2026, 9, 30)) }
 
-      it "counts what it fetched and what is only PDF" do
-        expect(result).to eq(fetched: 2, skipped: 0, pdf_only: 1)
+      it "counts what it fetched, and marks every other day of the month as nothing to fetch" do
+        expect(result).to eq(counts(fetched: 2, no_sitting: 58))
+      end
+
+      it "marks a PDF-only day with an empty file" do
+        expect(File.size(File.join(output_dir, "orig", "vic_legislative_assembly_debates", "2026-09-02"))).to eq(0)
       end
 
       it "asks for the month by its dates" do
@@ -102,9 +119,9 @@ RSpec.describe VicHansardFetcher do
     context "when a range spans two months" do
       before { fetcher.fetch(Date.new(2026, 8, 20), Date.new(2026, 9, 5)) }
 
-      it "asks for each month in the range" do
+      it "asks for each whole month in the range" do
         expect(WebMock).to have_requested(:get, "#{base}/api/search/debate")
-          .with(query: hash_including(startDate: "2026-08-20", endDate: "2026-08-31"))
+          .with(query: hash_including(startDate: "2026-08-01", endDate: "2026-08-31"))
       end
     end
 
@@ -112,13 +129,13 @@ RSpec.describe VicHansardFetcher do
       before { fetch_day }
 
       it "skips it" do
-        expect(fetch_day).to eq(fetched: 0, skipped: 2, pdf_only: 0)
+        expect(fetch_day).to eq(counts(fetched: 0, skipped: 2))
       end
 
       it "skips it when only the PDF's address changed" do
         stub_request(:get, %r{#{base}/api/search/debate})
           .to_return(body: listing_body(hits.map { |h| h.merge("downloadButton" => { "href" => "/4bb000/new.pdf" }) }))
-        expect(fetch_day).to eq(fetched: 0, skipped: 2, pdf_only: 0)
+        expect(fetch_day).to eq(counts(fetched: 0, skipped: 2))
       end
     end
 
@@ -130,8 +147,12 @@ RSpec.describe VicHansardFetcher do
         stub_request(:get, %r{#{base}/api/search/debate}).to_return(body: listing_body)
       end
 
-      it "fetches the day again" do
-        expect(fetch_day).to eq(fetched: 2, skipped: 0, pdf_only: 0)
+      it "skips the day, as the listing is cached" do
+        expect(fetch_day).to eq(counts(skipped: 2))
+      end
+
+      it "fetches the day again with --force" do
+        expect(force_fetch_day).to eq(counts(fetched: 2))
       end
     end
 
@@ -171,6 +192,18 @@ RSpec.describe VicHansardFetcher do
     end
   end
 
+  describe "a PDF-only entry covering several days" do
+    before do
+      hits << entry("HANSARD-4-99", 10, nil).merge("title" => "8–10 September 2026", "date1" => "2026-09-08T00:00:00+00:00")
+      stub_request(:get, %r{#{base}/api/search/debate}).to_return(body: listing_body)
+    end
+
+    it "marks its first day as nothing to fetch" do
+      fetcher.fetch(Date.new(2026, 9, 1), Date.new(2026, 9, 30))
+      expect(File.size(File.join(output_dir, "orig", "vic_legislative_assembly_debates", "2026-09-08"))).to eq(0)
+    end
+  end
+
   describe "#fetch with check" do
     let(:checker) { described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true) }
 
@@ -179,7 +212,7 @@ RSpec.describe VicHansardFetcher do
     end
 
     it "counts days not saved yet as missing" do
-      expect(check_day).to eq(missing: 2, skipped: 0, pdf_only: 0)
+      expect(check_day).to eq(checked(missing: 2, skipped: 0))
     end
 
     it "fetches nothing" do
@@ -189,13 +222,13 @@ RSpec.describe VicHansardFetcher do
 
     it "counts saved days as present" do
       fetch_day
-      expect(check_day).to eq(missing: 0, skipped: 2, pdf_only: 0)
+      expect(check_day).to eq(checked(missing: 0, skipped: 2))
     end
 
     it "counts a saved day as present even when its listing has changed" do
       fetch_day
       stub_request(:get, %r{#{base}/api/search/debate}).to_return(body: listing_body(hits.map { |h| h.merge("status" => "Proof") }))
-      expect(check_day).to eq(missing: 0, skipped: 2, pdf_only: 0)
+      expect(check_day).to eq(checked(missing: 0, skipped: 2))
     end
   end
 
@@ -207,26 +240,26 @@ RSpec.describe VicHansardFetcher do
 
     it "fetches every saved day again when forced" do
       fetch_day
-      expect(refetch_day(:all)).to eq(fetched: 2, skipped: 0, pdf_only: 0)
+      expect(refetch_day(:all)).to eq(counts(fetched: 2, skipped: 0))
     end
 
     it "skips final days with no proof page" do
       fetch_day
-      expect(refetch_day(:proof)).to eq(fetched: 0, skipped: 2, pdf_only: 0)
+      expect(refetch_day(:proof)).to eq(counts(fetched: 0, skipped: 2))
     end
 
     it "fetches again a day the listing still calls a proof" do
       hits[0]["status"] = "Proof"
       stub_request(:get, %r{#{base}/api/search/debate}).to_return(body: listing_body)
       fetch_day
-      expect(refetch_day(:proof)).to eq(fetched: 1, skipped: 1, pdf_only: 0)
+      expect(refetch_day(:proof)).to eq(counts(fetched: 1, skipped: 1))
     end
 
     it "fetches again a day with a page marked as a proof" do
       stub_request(:get, "#{base}#{details}/HANSARD-2-10")
         .to_return(body: page("HANSARD-2-10", %w[HANSARD-2-10]).sub('data-is-proof="false"', 'data-is-proof="true"'))
       fetch_day
-      expect(refetch_day(:proof)).to eq(fetched: 1, skipped: 1, pdf_only: 0)
+      expect(refetch_day(:proof)).to eq(counts(fetched: 1, skipped: 1))
     end
   end
 end
