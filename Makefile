@@ -1,4 +1,4 @@
-.PHONY: help setup up services-up down clean clobber status logs shell test lint console pull-xml pull-xml-test
+.PHONY: help setup up services-up down clean clobber status logs shell test lint console pull-xml pull-xml-test fetch-nsw fetch-vic fetch-sa
 
 help: ## Show this help (the default target)
 	@grep -hE '^[a-zA-Z0-9_.-]+:.*## ' $(MAKEFILE_LIST) | \
@@ -63,3 +63,12 @@ pull-xml: ## Copy production's XML for every year into tmp/pwdata (YEAR=2025 for
 	@cd tools/pull-xml && for source in $(SOURCE); do go run . --source=$$source $(pull_xml_range) $(if $(YEAR),--year=$(YEAR)) $(ARGS) || exit 1; done
 pull-xml-test: ## Run the pull-xml tool's Go tests, with the race detector
 	@cd tools/pull-xml && go test -race ./...
+
+# For production and staging: run from the release's openaustralia-parser folder. Saves into xml_path/orig, which on
+# the server is twfy's RAWDATA. FROM and TO take YYYY-MM-DD, today or yesterday.
+FROM ?= yesterday
+fetch-nsw: ## Fetch NSW Hansard from FROM (default yesterday) to TO (default FROM)
+fetch-vic: ## Fetch Victorian Hansard from FROM (default yesterday) to TO (default FROM)
+fetch-sa: ## Fetch South Australian Hansard from FROM (default yesterday) to TO (default FROM); needs headless Chrome
+fetch-nsw fetch-vic fetch-sa: fetch-%:
+	bin/run fetch-$*.rb $(FROM) $(TO)
