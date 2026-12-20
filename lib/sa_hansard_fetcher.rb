@@ -41,8 +41,10 @@ class SaHansardFetcher
   # client: answers get(url) with [status, body]; a SaChromeClient, or a fake in specs.
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
-  def initialize(output_dir:, client:, delay: 1.0, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep))
+  # check: list the days that are missing or out of date instead of fetching them.
+  def initialize(output_dir:, client:, delay: 1.0, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false)
     @orig_dir = File.join(output_dir, "orig")
+    @check = check
     @client = client
     @delay = delay
     @logger = logger
@@ -50,9 +52,9 @@ class SaHansardFetcher
   end
 
   # Fetches both chambers' sitting days from from_date to to_date inclusive. Returns how many chamber days were fetched
-  # and how many were already saved and unchanged.
+  # and how many were already saved and unchanged. With check, counts missing and changed days instead of fetching.
   def fetch(from_date, to_date)
-    result = { fetched: 0, skipped: 0 }
+    result = @check ? { missing: 0, changed: 0, skipped: 0 } : { fetched: 0, skipped: 0 }
     (from_date.year..to_date.year).each do |year|
       events(year).each do |event|
         next unless HOUSE_DIRECTORIES.key?(event["houseCode"])
@@ -84,12 +86,15 @@ class SaHansardFetcher
     File.join(@orig_dir, HOUSE_DIRECTORIES.fetch(event["houseCode"]), date.to_s)
   end
 
-  # Returns :fetched or :skipped.
+  # Returns :fetched or :skipped, or with check :missing or :changed.
   def fetch_chamber_day(date, event)
     directory = day_directory(date, event)
-    toc = get("#{event['houseCode']}/#{date}/toc")
     saved = File.join(directory, "toc.json")
+    return report(date, event, :missing) if @check && !File.exist?(saved)
+
+    toc = get("#{event['houseCode']}/#{date}/toc")
     return :skipped if File.exist?(saved) && File.read(saved) == toc
+    return report(date, event, :changed) if @check
 
     @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: fetching#{' again, its contents changed' if File.exist?(saved)}"
     Sentry.with_child_span(op: "sa.fetch_day", description: "#{date} #{event['houseCode']}") do |span|
@@ -101,6 +106,11 @@ class SaHansardFetcher
       swap_in(staging, directory)
     end
     :fetched
+  end
+
+  def report(date, event, outcome)
+    @logger.info "#{date} #{HOUSE_DIRECTORIES[event['houseCode']]}: #{outcome == :changed ? 'changed since it was fetched' : 'missing'}"
+    outcome
   end
 
   # The subjects' indices, in the table of contents' order.

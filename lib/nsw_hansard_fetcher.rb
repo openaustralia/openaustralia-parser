@@ -43,17 +43,19 @@ class NswHansardFetcher
 
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
-  def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep))
+  # check: list the days that are missing or out of date instead of fetching them.
+  def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false)
     @orig_dir = File.join(output_dir, "orig")
+    @check = check
     @delay = delay
     @logger = logger
     @sleeper = sleeper
   end
 
   # Fetches every chamber's sitting days from from_date to to_date inclusive. Returns how many chamber days were
-  # fetched and how many were already saved and unchanged.
+  # fetched and how many were already saved and unchanged. With check, counts missing and changed days instead of fetching.
   def fetch(from_date, to_date)
-    result = { fetched: 0, skipped: 0 }
+    result = @check ? { missing: 0, changed: 0, skipped: 0 } : { fetched: 0, skipped: 0 }
     (from_date.year..to_date.year).each do |year|
       sitting_days(year).each do |day|
         date = Date.parse(day["date"])
@@ -91,6 +93,7 @@ class NswHansardFetcher
     directory = day_directory(date, entry["Chamber"])
     saved = read_json(File.join(directory, "event.json"))
     return :skipped if saved == entry
+    return report(date, entry["Chamber"], saved) if @check
 
     @logger.info "#{date} #{entry['Chamber']}: fetching#{' again, the listing changed' if saved}"
     Sentry.with_child_span(op: "nsw.fetch_day", description: "#{date} #{entry['Chamber']}") do |span|
@@ -104,6 +107,11 @@ class NswHansardFetcher
       swap_in(staging, directory)
     end
     :fetched
+  end
+
+  def report(date, chamber, saved)
+    @logger.info "#{date} #{chamber}: #{saved ? 'changed since it was fetched' : 'missing'}"
+    saved ? :changed : :missing
   end
 
   # The folder a day is fetched into. A folder left by an interrupted run is only kept for the same listing entry, as

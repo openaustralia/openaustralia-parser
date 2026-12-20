@@ -170,4 +170,32 @@ RSpec.describe VicHansardFetcher do
       end
     end
   end
+
+  describe "#fetch with check" do
+    let(:checker) { described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true) }
+
+    def check_day
+      checker.fetch(Date.new(2026, 9, 24), Date.new(2026, 9, 24))
+    end
+
+    it "counts days not saved yet as missing" do
+      expect(check_day).to eq(missing: 2, changed: 0, skipped: 0, pdf_only: 0)
+    end
+
+    it "fetches nothing" do
+      check_day
+      expect(WebMock).not_to have_requested(:get, %r{#{details}/})
+    end
+
+    it "counts saved days whose listing is unchanged as current" do
+      fetch_day
+      expect(check_day).to eq(missing: 0, changed: 0, skipped: 2, pdf_only: 0)
+    end
+
+    it "counts days whose listing has changed since they were fetched" do
+      fetch_day
+      stub_request(:get, %r{#{base}/api/search/debate}).to_return(body: listing_body(hits.map { |h| h.merge("status" => "Proof") }))
+      expect(check_day).to eq(missing: 0, changed: 2, skipped: 0, pdf_only: 0)
+    end
+  end
 end

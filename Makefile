@@ -1,4 +1,4 @@
-.PHONY: help setup up services-up down clean clobber status logs shell test lint console pull-xml pull-xml-test fetch-nsw fetch-vic fetch-sa
+.PHONY: help setup up services-up down clean clobber status logs shell test lint console pull-xml pull-xml-test fetch-nsw fetch-vic fetch-sa check-nsw check-vic check-sa
 
 help: ## Show this help (the default target)
 	@grep -hE '^[a-zA-Z0-9_.-]+:.*## ' $(MAKEFILE_LIST) | \
@@ -72,3 +72,8 @@ fetch-vic: ## Fetch Victorian Hansard from FROM (default yesterday) to TO (defau
 fetch-sa: ## Fetch South Australian Hansard from FROM (default yesterday) to TO (default FROM); needs headless Chrome
 fetch-nsw fetch-vic fetch-sa: fetch-%:
 	bin/run fetch-$*.rb $(FROM) $(TO)
+check-nsw: ## List the NSW days from FROM to TO that are missing or changed since they were fetched
+check-vic: ## List the Victorian days from FROM to TO that are missing or changed since they were fetched
+check-sa: ## List the South Australian days from FROM to TO that are missing or changed; needs headless Chrome
+check-nsw check-vic check-sa: check-%:
+	bin/run fetch-$*.rb --check $(FROM) $(TO)

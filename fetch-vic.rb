@@ -37,6 +37,9 @@ class FetchVic
       opts.on("--output-dir=PATH", "Save into PATH/orig instead of conf.xml_path/orig") do |path|
         options[:output_dir] = path
       end
+      opts.on("--check", "Only list the days that are missing or changed since they were fetched; fetch nothing") do
+        options[:check] = true
+      end
       opts.on("--delay=SECONDS", Float, "Wait this long before each request (default 0.5)") do |seconds|
         options[:delay] = seconds
       end
@@ -51,7 +54,14 @@ class FetchVic
     to_date = @args.size == 1 ? from_date : parse_date(@args[1])
     output_dir = options[:output_dir] || Configuration.new.xml_path
 
-    result = VicHansardFetcher.new(output_dir: output_dir, delay: options[:delay]).fetch(from_date, to_date)
+    result = VicHansardFetcher.new(output_dir: output_dir, delay: options[:delay], check: options[:check]).fetch(from_date, to_date)
+    if options[:check]
+      puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:changed]} changed since they were fetched, " \
+           "#{result[:skipped]} saved and current, #{result[:pdf_only]} only published as PDF"
+      exit 1 if (result[:missing] + result[:changed]).positive?
+      return
+    end
+
     puts "Fetched #{result[:fetched]} chamber days into #{output_dir}/orig, #{result[:skipped]} were already saved, " \
          "#{result[:pdf_only]} are only published as PDF"
   end

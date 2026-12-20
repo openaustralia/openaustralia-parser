@@ -232,4 +232,39 @@ RSpec.describe SaHansardFetcher do
       end
     end
   end
+
+  describe "#fetch with check" do
+    def check_day
+      described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true)
+                     .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
+    end
+
+    it "counts days not saved yet as missing" do
+      expect(check_day).to eq(missing: 2, changed: 0, skipped: 0)
+    end
+
+    it "asks only for the events list when nothing is saved" do
+      check_day
+      expect(requests.map { |url| url.sub(/\?.*/, "") }).to eq(["#{api}/events/2026"])
+    end
+
+    it "counts saved days whose table of contents is unchanged as current" do
+      fetch_day
+      expect(check_day).to eq(missing: 0, changed: 0, skipped: 2)
+    end
+
+    it "counts days whose table of contents has changed since they were fetched" do
+      fetch_day
+      answer_day("lh", 1, 3)
+      expect(check_day).to eq(missing: 0, changed: 1, skipped: 1)
+    end
+
+    it "fetches no subjects" do
+      fetch_day
+      answer_day("lh", 1, 3)
+      requests.clear
+      check_day
+      expect(requests).not_to include(a_string_matching(%r{/subject/}))
+    end
+  end
 end

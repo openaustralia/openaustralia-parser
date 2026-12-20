@@ -56,17 +56,20 @@ class VicHansardFetcher
 
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
-  def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep))
+  # check: list the days that are missing or out of date instead of fetching them.
+  def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false)
     @orig_dir = File.join(output_dir, "orig")
+    @check = check
     @delay = delay
     @logger = logger
     @sleeper = sleeper
   end
 
   # Fetches every chamber's sitting days from from_date to to_date inclusive. Returns how many chamber days were
-  # fetched, how many were already saved and unchanged, and how many are only published as PDF.
+  # fetched, how many were already saved and unchanged, and how many are only published as PDF. With check, counts
+  # missing and changed days instead of fetching.
   def fetch(from_date, to_date)
-    result = { fetched: 0, skipped: 0, pdf_only: 0 }
+    result = @check ? { missing: 0, changed: 0, skipped: 0, pdf_only: 0 } : { fetched: 0, skipped: 0, pdf_only: 0 }
     months(from_date, to_date).each do |first, last|
       sitting_days(first, last).each do |entry|
         date = entry_date(entry)
@@ -124,6 +127,7 @@ class VicHansardFetcher
     directory = day_directory(date, entry)
     saved = read_json(File.join(directory, "event.json"))
     return :skipped if saved && current(saved) == current(entry)
+    return report(date, house_directory(entry), saved) if @check
 
     @logger.info "#{date} #{house_directory(entry)}: fetching#{' again, the listing changed' if saved}"
     Sentry.with_child_span(op: "vic.fetch_day", description: "#{date} #{entry['category']}") do |span|
@@ -137,6 +141,11 @@ class VicHansardFetcher
       swap_in(staging, directory)
     end
     :fetched
+  end
+
+  def report(date, house, saved)
+    @logger.info "#{date} #{house}: #{saved ? 'changed since it was fetched' : 'missing'}"
+    saved ? :changed : :missing
   end
 
   def current(entry)

@@ -383,4 +383,32 @@ RSpec.describe NswHansardFetcher do
       expect(spans.select { |span| span[:op] == "http.client" }.map { |span| span[:data]["http.response.status_code"] }.uniq).to eq([200])
     end
   end
+
+  describe "#fetch with check" do
+    let(:checker) { described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true) }
+
+    def check_day
+      checker.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+    end
+
+    it "counts days not saved yet as missing" do
+      expect(check_day).to eq(missing: 2, changed: 0, skipped: 0)
+    end
+
+    it "fetches nothing" do
+      check_day
+      expect(WebMock).not_to have_requested(:get, %r{daily/})
+    end
+
+    it "counts saved days whose listing is unchanged as current" do
+      fetch_day
+      expect(check_day).to eq(missing: 0, changed: 0, skipped: 2)
+    end
+
+    it "counts days whose listing has changed since they were fetched" do
+      fetch_day
+      correct_the_draft
+      expect(check_day).to eq(missing: 0, changed: 1, skipped: 1)
+    end
+  end
 end
