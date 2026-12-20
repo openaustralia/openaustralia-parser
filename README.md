@@ -166,12 +166,12 @@ presentation before using the images on the site.
 
 ### Victorian Hansard and members
 
-The Parliament of Victoria has no documented API. `fetch-vic.rb` reads the same JSON its own Hansard pages use
+The Parliament of Victoria has no documented API. `fetch-state.rb vic` reads the same JSON its own Hansard pages use
 (`/api/search/debate`) and saves each sitting day's debate pages, gzipped, under `orig/vic_legislative_*_debates`.
-Days before 19 December 2018 are only published as PDF, so they are counted and skipped.
+Days before 19 December 2018 are only published as PDF, so they are marked as having nothing to fetch.
 
 ```
-bundle exec ./fetch-vic.rb 2026-09-01 2026-09-30
+bundle exec ./fetch-state.rb vic 2026-09-01 2026-09-30
 ```
 
 `fetch-vic-members.rb` builds `people.csv` and `members.csv` from the Parliament's members list and member pages into
@@ -196,12 +196,12 @@ bundle exec ./vic-photos.rb
 ### South Australian Hansard and members
 
 The Parliament of South Australia publishes a [Hansard Public API](https://hansardsearch.parliament.sa.gov.au/docs/api/index.html),
-but its firewall answers anything that can't run its JavaScript check with a 403. `fetch-sa.rb` therefore asks the API
+but its firewall answers anything that can't run its JavaScript check with a 403. `fetch-state.rb sa` therefore asks the API
 through a headless Chrome, using the Ferrum gem, and saves each sitting day's table of contents and subjects, as XML,
 under `orig/sa_*_debates`. It needs Chrome or Chromium installed; set `BROWSER_PATH` if Ferrum can't find it.
 
 ```
-bundle exec ./fetch-sa.rb 2026-11-01 2026-11-30
+bundle exec ./fetch-state.rb sa 2026-11-01 2026-11-30
 ```
 
 The members list and pages are not behind that firewall. `fetch-sa-members.rb` builds `people.csv` and `members.csv`

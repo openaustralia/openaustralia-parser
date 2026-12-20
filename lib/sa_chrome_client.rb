@@ -2,12 +2,15 @@
 
 require "ferrum"
 
+require_relative "hansard_http_client"
+
 # Answers GET requests through a headless Chrome. The Parliament of South Australia's firewall answers its Hansard API
 # with a JavaScript check, which a plain HTTP client can't pass.
 #
 # BROWSER_PATH names the Chrome or Chromium to run, when it isn't where Ferrum looks.
 class SaChromeClient
-  class Error < StandardError; end
+  # A HansardHttpClient::Error, so StateHansardFetcher tries again as it does after a dropped connection.
+  class Error < HansardHttpClient::Error; end
 
   # The firewall's check page says this in its description.
   CHALLENGE_MARKER = "Azure WAF"

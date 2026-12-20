@@ -9,6 +9,8 @@ require "net/http"
 require "nokogiri"
 require "uri"
 
+require_relative "hansard_http_client"
+
 # Builds the South Australian members files, data/sa/people.csv and data/sa/members.csv, from the Parliament of South
 # Australia's members list and each member's page on its website.
 #
@@ -24,7 +26,7 @@ class SaMembersFetcher
 
   LIST_URL = "https://membersapp.parliament.sa.gov.au/api/members"
   MEMBER_URL = "https://www.parliament.sa.gov.au/Search/Member?type=member&id="
-  USER_AGENT = "OpenAustralia.org.au Hansard parser (https://github.com/openaustralia/openaustralia-parser)"
+  USER_AGENT = HansardHttpClient::USER_AGENT
   ID_OFFSET = 5_000_000
 
   # The search the list page sends for everyone, current and former.

@@ -8,10 +8,9 @@ module StateFetchDates
   FIRST_DATE = Date.new(2010, 1, 1)
 
   USAGE = <<~USAGE.freeze
-    [options] [<from-date> [<to-date>]]
+    nsw|vic|sa [options] [<from-date> [<to-date>]]
         With no dates, the current month so far. With --all, every day since #{FIRST_DATE}.
-        Days we already have are skipped, unless --force or --proof, or for NSW and Victoria the
-        Parliament's listing shows the day was corrected since.
+        Days we already have are skipped, unless --force or --proof.
         formatting of date:
           year-month-day or today or yesterday
   USAGE
