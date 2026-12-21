@@ -79,6 +79,18 @@ class VicHansardFetcher
     result
   end
 
+  # Only download a listed day if the shared update selects it.
+  def offer_month(plan, first, last)
+    sitting_days(first, last).each do |entry|
+      next unless entry["onlineButton"]
+
+      date = entry_date(entry)
+      plan.offer(date, house_directory(entry), current(entry), draft: entry["status"] != "Final") do
+        fetch_chamber_day(date, entry, refresh: true)
+      end
+    end
+  end
+
   private
 
   # The first and last day of each month the range touches, clipped to the range.
@@ -120,10 +132,10 @@ class VicHansardFetcher
 
   # Returns :fetched or :skipped. A day is complete when its folder's event.json matches the listing's entry, and is
   # fetched again when the listing has changed since, for example when a proof becomes the final transcript.
-  def fetch_chamber_day(date, entry)
+  def fetch_chamber_day(date, entry, refresh: false)
     directory = day_directory(date, entry)
     saved = read_json(File.join(directory, "event.json"))
-    return :skipped if saved && current(saved) == current(entry)
+    return :skipped if !refresh && saved && current(saved) == current(entry)
 
     @logger.info "#{date} #{house_directory(entry)}: fetching#{' again, the listing changed' if saved}"
     Sentry.with_child_span(op: "vic.fetch_day", description: "#{date} #{entry['category']}") do |span|

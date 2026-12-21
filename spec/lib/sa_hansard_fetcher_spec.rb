@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "spec_helper"
+require "state_backfill"
 require "tmpdir"
 require "sa_hansard_fetcher"
 
@@ -69,6 +70,39 @@ RSpec.describe SaHansardFetcher do
   end
 
   after { FileUtils.rm_rf(output_dir) }
+
+  it "offers both houses to the backfill without fetching unsupported days" do
+    loaded = []
+    plan = StateBackfill.new(root: output_dir, inventory: { "assembly" => {}, "council" => {} },
+                             load_day: lambda { |path, _day|
+                               loaded << path
+                               3
+                             }, limit: 2, today: Date.new(2026, 12, 31))
+    fetcher.offer_year(plan, 2026)
+    expect { plan.run }.to output(/3 chamber days pending/).to_stdout
+    expect(loaded.map { |path| File.basename(File.dirname(path)) }).to contain_exactly("sa_house_of_assembly_debates", "sa_legislative_council_debates")
+  end
+
+  it "reloads a corrected final day even when its annual event and database count are unchanged" do
+    answers["#{api}/events/2026"] = [200, JSON.generate("events" => [event("lh")])]
+    inventory = { "assembly" => {} }
+    loads = []
+    run = lambda do
+      plan = StateBackfill.new(root: output_dir, inventory: inventory, today: Date.new(2026, 12, 31),
+                               load_day: lambda { |path, _|
+                                 loads << File.read(File.join(path, "toc.json"))
+                                 3
+                               })
+      fetcher.offer_year(plan, 2026)
+      expect { plan.run }.to output.to_stdout
+    end
+    run.call
+    inventory["assembly"]["2026-11-26"] = { "status" => "final", "count" => 3 }
+    run.call
+    answer_day("lh", 1, 3)
+    run.call
+    expect(loads).to eq([toc(1, 2), toc(1, 3)])
+  end
 
   describe "#fetch" do
     context "with a day not saved yet" do
