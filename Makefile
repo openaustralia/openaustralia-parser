@@ -1,4 +1,4 @@
-.PHONY: help setup up services-up down clean clobber status logs shell test lint console pull-xml pull-xml-test fetch-nsw fetch-vic fetch-sa check-nsw check-vic check-sa
+.PHONY: help setup up services-up down clean clobber status logs shell test lint console pull-xml pull-xml-test fetch-nsw fetch-vic fetch-sa fetch-act check-nsw check-vic check-sa
 
 help: ## Show this help (the default target)
 	@grep -hE '^[a-zA-Z0-9_.-]+:.*## ' $(MAKEFILE_LIST) | \
@@ -73,6 +73,9 @@ fetch-vic: ## Fetch missing or changed Victorian days this month (ALL=1 since 20
 fetch-sa: ## Fetch missing or changed SA days this month (ALL=1 since 2010, FROM= TO=, FORCE=1, PROOF=1)
 fetch-nsw fetch-vic fetch-sa: fetch-%:
 	bin/run fetch-$*.rb $(if $(ALL),--all) $(if $(FORCE),--force) $(if $(PROOF),--proof) $(FROM) $(TO)
+# fetch-act.rb always takes two dates, and skips the PDFs it already has. It has no --all, --force, --proof or --check.
+fetch-act: ## Fetch the ACT days this month (FROM= TO=)
+	bin/run fetch-act.rb $(or $(FROM),$(shell date +%Y-%m-01)) $(or $(TO),today)
 check-nsw: ## List the NSW days since 2010 we don't have yet (or from FROM= to TO=, default today)
 check-vic: ## List the Victorian days since 2010 we don't have yet (or from FROM= to TO=, default today)
 check-sa: ## List the SA days since 2010 we don't have yet (or from FROM= to TO=, default today)
