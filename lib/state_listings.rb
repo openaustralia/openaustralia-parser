@@ -24,6 +24,7 @@ class StateListings
       client = SaChromeClient.new
       years(SaHansardFetcher.new(output_dir: @root, client: client), 2007)
     when "wa"
+      check_files(state, %w[lib/wa_chrome_client.rb lib/wa_hansard_fetcher.rb lib/wa_pdf_day.rb])
       require_relative "../adapters/wa_state_listings"
       client = WaChromeClient.new
       years(WaStateListings.new(output_dir: @root, client: client, refetch: true), 2021)
@@ -33,6 +34,7 @@ class StateListings
                             speakers: ActSpeakers.new("data/act/members.csv"), offline: ENV.fetch("ACT_OFFLINE", nil))
       source.offer_days(@plan)
     when "nt"
+      check_files(state, %w[fetch-nt-pdfs.rb lib/nt_hansard_days.rb])
       require_relative "../adapters/nt_state_listings"
       NtStateListings.new(@root).offer_days(@plan)
     else
@@ -52,6 +54,13 @@ class StateListings
     @today.year.downto(start) do |year|
       @plan.listing(year) { source.offer_year(@plan, year) }
     end
+  end
+
+  def check_files(state, files)
+    missing = files.reject { |file| File.file?(File.expand_path("../#{file}", __dir__)) }
+    return if missing.empty?
+
+    raise ArgumentError, "#{state} Hansard is unavailable in this checkout. Missing #{missing.join(', ')}"
   end
 
   def victoria(source)
