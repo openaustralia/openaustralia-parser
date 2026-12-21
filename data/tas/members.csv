@@ -1,0 +1,207 @@
+member id,tas id,name,chamber,electorate,party,date of election,type of election,date ceased to be a member,reason
+9000012,1,George Shaw,Legislative Council,Macquarie,Independent,25.5.1968,general_election,23.5.1998,general_election_not_standing
+9000022,2,Peter McKay,Legislative Council,Pembroke,Independent,2.10.1976,by_election,19.3.1991,changed_party
+9000023,2,Peter McKay,Legislative Council,Pembroke,Liberal Party,19.3.1991,changed_party,28.8.1999,retired
+9000032,3,Tony Fletcher,Legislative Council,Russell,Independent,23.5.1981,general_election,1.5.1997,
+9000033,3,Tony Fletcher,Legislative Council,Murchison,Independent,1.5.1997,,7.5.2005,general_election_not_standing
+9000042,4,Stephen Wilson,Legislative Council,Monmouth,Independent,23.5.1981,general_election,1.7.1999,
+9000043,4,Stephen Wilson,Legislative Council,Rumney,Independent,1.7.1999,,28.8.1999,general_election_standing
+9000052,5,Don Wing,Legislative Council,Launceston,Independent,22.5.1982,general_election,1.7.1999,
+9000053,5,Don Wing,Legislative Council,Paterson,Independent,1.7.1999,,14.6.2008,
+9000054,5,Don Wing,Legislative Council,Launceston,Independent,14.6.2008,,7.5.2011,general_election_not_standing
+9000062,6,Ross Ginn,Legislative Council,Newdegate,Independent,12.4.1986,by_election,6.7.1998,resigned
+9000072,7,Peter Schulze,Legislative Council,Gordon,Independent,28.5.1988,general_election,1.5.1997,
+9000073,7,Peter Schulze,Legislative Council,Murchison,Independent,1.5.1997,,1.7.1999,
+9000082,8,John Loone,Legislative Council,Tamar,Independent,27.5.1989,general_election,1.5.1997,
+9000083,8,John Loone,Legislative Council,Roland,Independent,1.5.1997,,1.7.1999,
+9000084,8,John Loone,Legislative Council,Rowallan,Independent,1.7.1999,,5.5.2001,general_election_not_standing
+9000092,9,Raymond Bailey,Legislative Council,Cornwall,Independent,26.5.1990,general_election,1.7.1999,
+9000093,9,Raymond Bailey,Legislative Council,Rosevears,Independent,1.7.1999,,4.5.2002,general_election_not_standing
+9000102,10,Geoff Squibb,Legislative Council,Mersey,Independent,26.5.1990,general_election,1.5.1997,resigned
+9000103,10,Geoff Squibb,Legislative Council,Mersey,Independent,31.5.1997,general_election,3.5.2003,general_election_standing
+9000112,11,David Crean,Legislative Council,Buckingham,Australian Labor Party,23.5.1992,general_election,1.7.1999,
+9000113,11,David Crean,Legislative Council,Elwick,Australian Labor Party,1.7.1999,,1.5.2004,general_election_not_standing
+9000122,12,Colin Rattray,Legislative Council,South Esk,Independent,23.5.1992,general_election,1.7.1999,
+9000123,12,Colin Rattray,Legislative Council,Apsley,Independent,1.7.1999,,1.5.2004,general_election_not_standing
+9000132,13,Doug Parkinson,Legislative Council,Hobart,Australian Labor Party,28.5.1994,general_election,1.7.1999,
+9000133,13,Doug Parkinson,Legislative Council,Wellington,Australian Labor Party,1.7.1999,,14.6.2008,
+9000134,13,Doug Parkinson,Legislative Council,Hobart,Australian Labor Party,14.6.2008,,5.5.2012,general_election_not_standing
+9000142,14,Michael Aird,Legislative Council,Derwent,Australian Labor Party,27.5.1995,by_election,31.3.2011,resigned
+9000152,15,Des Hiscutt,Legislative Council,West Devon,Independent,27.5.1995,general_election,1.5.1997,
+9000153,15,Des Hiscutt,Legislative Council,Emu Bay,Independent,1.5.1997,,1.7.1999,
+9000162,16,Jim Wilkinson,Legislative Council,Queenborough,Independent,27.5.1995,general_election,1.7.1999,
+9000163,16,Jim Wilkinson,Legislative Council,Nelson,Independent,1.7.1999,,4.5.2019,general_election_not_standing
+9000172,17,Paul Harriss,Legislative Council,Huon,Independent,25.5.1996,general_election,24.2.2014,resigned
+9000171,17,Paul Harriss,House of Assembly,Franklin,Liberal Party,15.3.2014,general_election,18.2.2016,resigned
+9000182,18,Silvia Smith,Legislative Council,Westmorland,Independent Labor,31.5.1997,general_election,1.7.1999,
+9000183,18,Silvia Smith,Legislative Council,Windermere,Independent Labor,1.7.1999,,3.5.2003,general_election_standing
+9000192,19,Sue Smith,Legislative Council,Leven,Independent,31.5.1997,by_election,1.7.1999,
+9000193,19,Sue Smith,Legislative Council,Montgomery,Independent,1.7.1999,,4.5.2013,general_election_not_standing
+9000202,20,Russell Anderson,Legislative Council,Macquarie,Independent,23.5.1998,general_election,1.7.1999,
+9000211,21,Jim Bacon,House of Assembly,Denison,Australian Labor Party,29.8.1998,general_election,21.3.2004,resigned
+9000221,22,Ken Bacon,House of Assembly,Lyons,Australian Labor Party,29.8.1998,general_election,29.4.2005,resigned
+9000231,23,Brenton Best,House of Assembly,Braddon,Australian Labor Party,29.8.1998,general_election,15.3.2014,general_election_standing
+9000241,24,Fran Bladel,House of Assembly,Franklin,Australian Labor Party,29.8.1998,general_election,9.4.2002,resigned
+9000251,25,Bill Bonde,House of Assembly,Braddon,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
+9000261,26,Bob Cheek,House of Assembly,Denison,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_standing
+9000271,27,Jim Cox,House of Assembly,Bass,Australian Labor Party,29.8.1998,general_election,20.3.2010,general_election_not_standing
+9000281,28,Bryan Green,House of Assembly,Braddon,Australian Labor Party,29.8.1998,general_election,17.3.2017,resigned
+9000291,29,Ray Groom,House of Assembly,Denison,Liberal Party,29.8.1998,general_election,9.8.2001,resigned
+9000301,30,Rene Hidding,House of Assembly,Lyons,Liberal Party,29.8.1998,general_election,25.2.2019,resigned
+9000311,31,Peter Hodgman,House of Assembly,Franklin,Liberal Party,29.8.1998,general_election,8.10.2001,resigned
+9000321,32,Judy Jackson,House of Assembly,Denison,Australian Labor Party,29.8.1998,general_election,18.3.2006,general_election_not_standing
+9000331,33,Gill James,House of Assembly,Bass,Australian Labor Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
+9000341,34,Steven Kons,House of Assembly,Braddon,Australian Labor Party,29.8.1998,general_election,20.3.2010,general_election_not_standing
+9000351,35,Paul Lennon,House of Assembly,Franklin,Australian Labor Party,29.8.1998,general_election,27.5.2008,resigned
+9000361,36,David Llewellyn,House of Assembly,Lyons,Australian Labor Party,29.8.1998,general_election,20.3.2010,general_election_standing
+9000363,36,David Llewellyn,House of Assembly,Lyons,Australian Labor Party,15.3.2014,general_election,3.3.2018,general_election_not_standing
+9000371,37,Frank Madill,House of Assembly,Bass,Liberal Party,29.8.1998,general_election,1.3.2000,resigned
+9000381,38,Sue Napier,House of Assembly,Bass,Liberal Party,29.8.1998,general_election,20.3.2010,general_election_not_standing
+9000391,39,Peter Patmore,House of Assembly,Bass,Australian Labor Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
+9000401,40,Michael Polley,House of Assembly,Lyons,Australian Labor Party,29.8.1998,general_election,15.3.2014,general_election_not_standing
+9000411,41,Peg Putt,House of Assembly,Denison,Tasmanian Greens,29.8.1998,general_election,7.7.2008,resigned
+9000421,42,Tony Rundle,House of Assembly,Braddon,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
+9000431,43,Matt Smith,House of Assembly,Franklin,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
+9000441,44,Denise Swan,House of Assembly,Lyons,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_standing
+9000451,45,Paula Wriedt,House of Assembly,Franklin,Australian Labor Party,29.8.1998,general_election,19.1.2009,resigned
+9000462,46,John White,Legislative Council,Newdegate,Australian Labor Party,19.9.1998,by_election,1.7.1999,
+9000472,47,Cathy Edwards,Legislative Council,Pembroke,Independent,28.8.1999,by_election,5.5.2001,general_election_standing
+9000482,48,Lin Thorp,Legislative Council,Rumney,Australian Labor Party,28.8.1999,general_election,7.5.2011,general_election_standing
+9000491,49,David Fry,House of Assembly,Bass,Liberal Party,14.3.2000,,20.7.2002,general_election_standing
+9000502,50,Greg Hall,Legislative Council,Rowallan,Independent,5.5.2001,general_election,14.6.2008,
+9000503,50,Greg Hall,Legislative Council,Western Tiers,Independent,14.6.2008,,5.8.2017,
+9000504,50,Greg Hall,Legislative Council,McIntyre,Independent,5.8.2017,,5.5.2018,general_election_not_standing
+9000512,51,Allison Ritchie,Legislative Council,Pembroke,Australian Labor Party,5.5.2001,general_election,23.6.2009,resigned
+9000521,52,Michael Hodgman,House of Assembly,Denison,Liberal Party,21.8.2001,,20.3.2010,general_election_not_standing
+9000531,53,Martin McManus,House of Assembly,Franklin,Liberal Party,19.10.2001,,20.7.2002,general_election_standing
+9000541,54,Neville Oliver,House of Assembly,Franklin,Australian Labor Party,22.4.2002,,20.7.2002,general_election_standing
+9000552,55,Kerry Finch,Legislative Council,Rosevears,Independent,4.5.2002,general_election,1.8.2020,general_election_not_standing
+9000561,56,Kim Booth,House of Assembly,Bass,Tasmanian Greens,20.7.2002,general_election,22.5.2015,resigned
+9000571,57,Lara Giddings,House of Assembly,Franklin,Australian Labor Party,20.7.2002,general_election,3.3.2018,general_election_not_standing
+9000581,58,Peter Gutwein,House of Assembly,Bass,Liberal Party,20.7.2002,general_election,8.4.2022,resigned
+9000591,59,Kathryn Hay,House of Assembly,Bass,Australian Labor Party,20.7.2002,general_election,18.3.2006,general_election_not_standing
+9000601,60,Will Hodgman,House of Assembly,Franklin,Liberal Party,20.7.2002,general_election,20.1.2020,resigned
+9000611,61,Nick McKim,House of Assembly,Franklin,Tasmanian Greens,20.7.2002,general_election,4.8.2015,resigned
+9000621,62,Tim Morris,House of Assembly,Lyons,Tasmanian Greens,20.7.2002,general_election,15.3.2014,general_election_standing
+9000631,63,Jeremy Rockliff,House of Assembly,Braddon,Liberal Party,20.7.2002,general_election,,
+9000641,64,Graeme Sturges,House of Assembly,Denison,Australian Labor Party,20.7.2002,general_election,20.3.2010,general_election_standing
+9000643,64,Graeme Sturges,House of Assembly,Denison,Australian Labor Party,26.5.2011,,15.3.2014,general_election_not_standing
+9000651,65,Brett Whiteley,House of Assembly,Braddon,Liberal Party,20.7.2002,general_election,20.3.2010,general_election_standing
+9000662,66,Ivan Dean,Legislative Council,Windermere,Independent,3.5.2003,general_election,1.5.2021,general_election_not_standing
+9000672,67,Norma Jamieson,Legislative Council,Mersey,Independent,3.5.2003,general_election,2.5.2009,general_election_not_standing
+9000681,68,David Bartlett,House of Assembly,Denison,Australian Labor Party,1.4.2004,,13.5.2011,resigned
+9000692,69,Terry Martin,Legislative Council,Elwick,Australian Labor Party,1.5.2004,general_election,29.3.2007,changed_party
+9000693,69,Terry Martin,Legislative Council,Elwick,Independent,29.3.2007,changed_party,1.5.2010,general_election_not_standing
+9000702,70,Tania Rattray,Legislative Council,Apsley,Independent,1.5.2004,general_election,5.8.2017,
+9000703,70,Tania Rattray,Legislative Council,McIntyre,Independent,5.8.2017,,,
+9000712,71,Ruth Forrest,Legislative Council,Murchison,Independent,7.5.2005,general_election,,
+9000721,72,Heather Butler,House of Assembly,Lyons,Australian Labor Party,10.5.2005,,20.3.2010,general_election_standing
+9000731,73,Michelle O'Byrne,House of Assembly,Bass,Australian Labor Party,18.3.2006,general_election,19.7.2025,general_election_not_standing
+9000741,74,Lisa Singh,House of Assembly,Denison,Australian Labor Party,18.3.2006,general_election,20.3.2010,general_election_standing
+9000751,75,Ross Butler,House of Assembly,Franklin,Australian Labor Party,10.6.2008,,20.3.2010,general_election_standing
+9000761,76,Cassy O'Connor,House of Assembly,Denison,Tasmanian Greens,21.7.2008,,28.9.2018,
+9000763,76,Cassy O'Connor,House of Assembly,Clark,Tasmanian Greens,28.9.2018,,13.7.2023,resigned
+9000762,76,Cassy O'Connor,Legislative Council,Hobart,Tasmanian Greens,4.5.2024,general_election,,
+9000771,77,Daniel Hulme,House of Assembly,Franklin,Australian Labor Party,2.2.2009,,20.3.2010,general_election_standing
+9000782,78,Michael Gaffney,Legislative Council,Mersey,Independent,2.5.2009,general_election,,
+9000792,79,Vanessa Goodwin,Legislative Council,Pembroke,Liberal Party,1.8.2009,by_election,2.10.2017,resigned
+9000801,80,Elise Archer,House of Assembly,Denison,Liberal Party,20.3.2010,general_election,28.9.2018,
+9000803,80,Elise Archer,House of Assembly,Clark,Liberal Party,28.9.2018,,5.10.2023,resigned
+9000811,81,Scott Bacon,House of Assembly,Denison,Australian Labor Party,20.3.2010,general_election,28.9.2018,
+9000813,81,Scott Bacon,House of Assembly,Clark,Australian Labor Party,28.9.2018,,22.8.2019,resigned
+9000821,82,Adam Brooks,House of Assembly,Braddon,Liberal Party,20.3.2010,general_election,11.2.2019,resigned
+9000823,82,Adam Brooks,House of Assembly,Braddon,Liberal Party,1.5.2021,general_election,14.5.2021,resigned
+9000831,83,Michael Ferguson,House of Assembly,Bass,Liberal Party,20.3.2010,general_election,,
+9000841,84,Matthew Groom,House of Assembly,Denison,Liberal Party,20.3.2010,general_election,3.3.2018,general_election_not_standing
+9000851,85,David O'Byrne,House of Assembly,Franklin,Australian Labor Party,20.3.2010,general_election,15.3.2014,general_election_standing
+9000853,85,David O'Byrne,House of Assembly,Franklin,Australian Labor Party,3.3.2018,general_election,4.2.2024,changed_party
+9000854,85,David O'Byrne,House of Assembly,Franklin,Independent,4.2.2024,changed_party,,
+9000861,86,Paul O'Halloran,House of Assembly,Braddon,Tasmanian Greens,20.3.2010,general_election,15.3.2014,general_election_standing
+9000871,87,Jacquie Petrusma,House of Assembly,Franklin,Liberal Party,20.3.2010,general_election,25.7.2022,resigned
+9000873,87,Jacquie Petrusma,House of Assembly,Franklin,Liberal Party,23.3.2024,general_election,,
+9000881,88,Mark Shelton,House of Assembly,Lyons,Liberal Party,20.3.2010,general_election,,
+9000891,89,Rebecca White,House of Assembly,Lyons,Australian Labor Party,20.3.2010,general_election,12.2.2025,resigned
+9000901,90,Brian Wightman,House of Assembly,Bass,Australian Labor Party,20.3.2010,general_election,15.3.2014,general_election_standing
+9000912,91,Adriana Taylor,Legislative Council,Elwick,Independent,1.5.2010,general_election,7.5.2016,general_election_standing
+9000922,92,Rosemary Armitage,Legislative Council,Launceston,Independent,7.5.2011,general_election,,
+9000932,93,Craig Farrell,Legislative Council,Derwent,Australian Labor Party,7.5.2011,by_election,,
+9000942,94,Tony Mulder,Legislative Council,Rumney,Independent,7.5.2011,general_election,6.5.2017,general_election_standing
+9000952,95,Rob Valentine,Legislative Council,Hobart,Independent,5.5.2012,general_election,4.5.2024,general_election_not_standing
+9000962,96,Leonie Hiscutt,Legislative Council,Montgomery,Liberal Party,4.5.2013,general_election,24.5.2025,general_election_not_standing
+9000971,97,Guy Barnett,House of Assembly,Lyons,Liberal Party,15.3.2014,general_election,,
+9000981,98,Sarah Courtney,House of Assembly,Bass,Liberal Party,15.3.2014,general_election,10.2.2022,resigned
+9000991,99,Roger Jaensch,House of Assembly,Braddon,Liberal Party,15.3.2014,general_election,,
+9001001,100,Madeleine Ogilvie,House of Assembly,Denison,Australian Labor Party,15.3.2014,general_election,3.3.2018,general_election_standing
+9001003,100,Madeleine Ogilvie,House of Assembly,Clark,Independent,10.9.2019,,27.3.2021,changed_party
+9001004,100,Madeleine Ogilvie,House of Assembly,Clark,Liberal Party,27.3.2021,changed_party,,
+9001011,101,Joan Rylah,House of Assembly,Braddon,Liberal Party,15.3.2014,general_election,3.3.2018,general_election_standing
+9001013,101,Joan Rylah,House of Assembly,Braddon,Liberal Party,25.2.2019,,27.7.2020,resigned
+9001022,102,Robert Armstrong,Legislative Council,Huon,Independent,3.5.2014,general_election,1.8.2020,general_election_standing
+9001031,103,Andrea Dawkins,House of Assembly,Bass,Tasmanian Greens,9.6.2015,,3.3.2018,general_election_standing
+9001041,104,Rosalie Woodruff,House of Assembly,Franklin,Tasmanian Greens,17.8.2015,,,
+9001051,105,Nic Street,House of Assembly,Franklin,Liberal Party,1.3.2016,,3.3.2018,general_election_standing
+9001053,105,Nic Street,House of Assembly,Franklin,Liberal Party,5.2.2020,,19.7.2025,general_election_standing
+9001062,106,Josh Willie,Legislative Council,Elwick,Australian Labor Party,7.5.2016,general_election,27.2.2024,resigned
+9001061,106,Josh Willie,House of Assembly,Clark,Australian Labor Party,23.3.2024,general_election,,
+9001071,107,Shane Broad,House of Assembly,Braddon,Australian Labor Party,3.4.2017,,,
+9001082,108,Sarah Lovell,Legislative Council,Rumney,Australian Labor Party,6.5.2017,general_election,,
+9001092,109,Jo Siejka,Legislative Council,Pembroke,Australian Labor Party,4.11.2017,by_election,2.8.2022,resigned
+9001101,110,Jen Butler,House of Assembly,Lyons,Australian Labor Party,3.3.2018,general_election,,
+9001111,111,Anita Dow,House of Assembly,Braddon,Australian Labor Party,3.3.2018,general_election,,
+9001121,112,Ella Haddad,House of Assembly,Denison,Australian Labor Party,3.3.2018,general_election,28.9.2018,
+9001123,112,Ella Haddad,House of Assembly,Clark,Australian Labor Party,28.9.2018,,,
+9001131,113,Sue Hickey,House of Assembly,Denison,Liberal Party,3.3.2018,general_election,28.9.2018,
+9001133,113,Sue Hickey,House of Assembly,Clark,Liberal Party,28.9.2018,,22.3.2021,changed_party
+9001134,113,Sue Hickey,House of Assembly,Clark,Independent,22.3.2021,changed_party,1.5.2021,general_election_standing
+9001141,114,Jennifer Houston,House of Assembly,Bass,Australian Labor Party,3.3.2018,general_election,1.5.2021,general_election_standing
+9001151,115,Alison Standen,House of Assembly,Franklin,Australian Labor Party,3.3.2018,general_election,1.5.2021,general_election_standing
+9001162,116,Jane Howlett,Legislative Council,Prosser,Liberal Party,5.5.2018,general_election,27.2.2024,resigned
+9001161,116,Jane Howlett,House of Assembly,Lyons,Liberal Party,23.3.2024,general_election,,
+9001171,117,John Tucker,House of Assembly,Lyons,Liberal Party,12.3.2019,,12.5.2023,changed_party
+9001173,117,John Tucker,House of Assembly,Lyons,Independent,12.5.2023,changed_party,23.3.2024,general_election_standing
+9001182,118,Meg Webb,Legislative Council,Nelson,Independent,4.5.2019,general_election,,
+9001192,119,Jo Palmer,Legislative Council,Rosevears,Liberal Party,1.8.2020,general_election,,
+9001202,120,Bastian Seidel,Legislative Council,Huon,Australian Labor Party,1.8.2020,general_election,23.8.2021,changed_party
+9001203,120,Bastian Seidel,Legislative Council,Huon,Independent,23.8.2021,changed_party,7.1.2022,resigned
+9001211,121,Felix Ellis,House of Assembly,Braddon,Liberal Party,17.8.2020,,1.5.2021,general_election_standing
+9001213,121,Felix Ellis,House of Assembly,Braddon,Liberal Party,3.6.2021,,,
+9001222,122,Nick Duigan,Legislative Council,Windermere,Liberal Party,1.5.2021,general_election,,
+9001231,123,Janie Finlay,House of Assembly,Bass,Australian Labor Party,1.5.2021,general_election,,
+9001241,124,Kristie Johnston,House of Assembly,Clark,Independent,1.5.2021,general_election,,
+9001251,125,Dean Winter,House of Assembly,Franklin,Australian Labor Party,1.5.2021,general_election,,
+9001261,126,Lara Alexander,House of Assembly,Bass,Liberal Party,25.2.2022,,12.5.2023,changed_party
+9001263,126,Lara Alexander,House of Assembly,Bass,Independent,12.5.2023,changed_party,23.3.2024,general_election_standing
+9001271,127,Simon Wood,House of Assembly,Bass,Liberal Party,27.4.2022,,19.7.2025,general_election_standing
+9001282,128,Dean Harriss,Legislative Council,Huon,Independent,7.5.2022,by_election,2.5.2026,general_election_standing
+9001291,129,Dean Young,House of Assembly,Franklin,Liberal Party,15.8.2022,,23.3.2024,general_election_standing
+9001302,130,Luke Edmunds,Legislative Council,Pembroke,Australian Labor Party,10.9.2022,by_election,,
+9001311,131,Vica Bayley,House of Assembly,Clark,Tasmanian Greens,1.8.2023,,,
+9001321,132,Simon Behrakis,House of Assembly,Clark,Liberal Party,24.10.2023,,19.7.2025,general_election_standing
+9001331,133,Eric Abetz,House of Assembly,Franklin,Liberal Party,23.3.2024,general_election,,
+9001341,134,Tabatha Badger,House of Assembly,Lyons,Tasmanian Greens,23.3.2024,general_election,,
+9001351,135,Miriam Beswick,House of Assembly,Braddon,Jacqui Lambie Network,23.3.2024,general_election,24.8.2024,changed_party
+9001353,135,Miriam Beswick,House of Assembly,Braddon,Independent,24.8.2024,changed_party,16.6.2025,changed_party
+9001354,135,Miriam Beswick,House of Assembly,Braddon,The Nationals,16.6.2025,changed_party,19.7.2025,general_election_standing
+9001361,136,Meg Brown,House of Assembly,Franklin,Australian Labor Party,23.3.2024,general_election,,
+9001371,137,Helen Burnet,House of Assembly,Clark,Tasmanian Greens,23.3.2024,general_election,2.1.2026,changed_party
+9001373,137,Helen Burnet,House of Assembly,Clark,Independent,2.1.2026,changed_party,,
+9001381,138,Rob Fairs,House of Assembly,Bass,Liberal Party,23.3.2024,general_election,,
+9001391,139,Craig Garland,House of Assembly,Braddon,Independent,23.3.2024,general_election,,
+9001401,140,Andrew Jenner,House of Assembly,Lyons,Jacqui Lambie Network,23.3.2024,general_election,14.6.2025,changed_party
+9001403,140,Andrew Jenner,House of Assembly,Lyons,The Nationals,14.6.2025,changed_party,19.7.2025,general_election_standing
+9001411,141,Rebekah Pentland,House of Assembly,Bass,Jacqui Lambie Network,23.3.2024,general_election,24.8.2024,changed_party
+9001413,141,Rebekah Pentland,House of Assembly,Bass,Independent,24.8.2024,changed_party,19.7.2025,general_election_standing
+9001421,142,Cecily Rosol,House of Assembly,Bass,Tasmanian Greens,23.3.2024,general_election,,
+9001432,143,Bec Thomas,Legislative Council,Elwick,Independent,4.5.2024,by_election,,
+9001442,144,Kerry Vincent,Legislative Council,Prosser,Liberal Party,4.5.2024,general_election,,
+9001451,145,Casey Farrell,House of Assembly,Lyons,Australian Labor Party,4.3.2025,,19.7.2025,general_election_standing
+9001462,146,Casey Hiscutt,Legislative Council,Montgomery,Independent,24.5.2025,general_election,,
+9001471,147,Bridget Archer,House of Assembly,Bass,Liberal Party,19.7.2025,general_election,,
+9001481,148,Carlo Di Falco,House of Assembly,Lyons,"Shooters, Fishers, Farmers TAS",19.7.2025,general_election,,
+9001491,149,Peter George,House of Assembly,Franklin,Independent,19.7.2025,general_election,,
+9001501,150,Jess Greene,House of Assembly,Bass,Australian Labor Party,19.7.2025,general_election,,
+9001511,151,Brian Mitchell,House of Assembly,Lyons,Australian Labor Party,19.7.2025,general_election,,
+9001521,152,Gavin Pearce,House of Assembly,Braddon,Liberal Party,19.7.2025,general_election,,
+9001531,153,George Razay,House of Assembly,Bass,Independent,19.7.2025,general_election,,
+9001541,154,Marcus Vermey,House of Assembly,Clark,Liberal Party,19.7.2025,general_election,,
+9001552,155,Clare Glade-Wright,Legislative Council,Huon,Independent,2.5.2026,general_election,,

@@ -4,6 +4,13 @@ require "open3"
 require "state_listings"
 
 RSpec.describe StateListings do
+  it "reports a missing optional downloader before loading its adapter" do
+    allow(File).to receive(:file?).and_call_original
+    allow(File).to receive(:file?).with(%r{/fetch-nt-pdfs.rb\z}).and_return(false)
+    listings = described_class.new("unused", nil)
+    expect { listings.scan("nt") }.to raise_error(ArgumentError, /nt Hansard is unavailable.*fetch-nt-pdfs/)
+  end
+
   it "opens script/console without requiring optional state downloaders" do
     script = File.expand_path("../../script/console", __dir__)
     output, status = Open3.capture2e(RbConfig.ruby, script, stdin_data: "exit\n")
