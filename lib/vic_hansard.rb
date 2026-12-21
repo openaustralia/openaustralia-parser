@@ -70,6 +70,11 @@ class VicHansard
     raise Error, "The listing for #{key} was not what was expected: #{e.message}"
   end
 
+  # Only the fields that change with a correction make a new version.
+  def backfill(entry, _directory, _fetcher)
+    { version: entry.slice(*CURRENT_FIELDS), draft: entry["status"] != "Final" }
+  end
+
   # As twfy's loader reads it, a day is a proof unless the listing says Final, or while any of its pages is marked as a
   # proof.
   def proof?(directory)

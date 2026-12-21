@@ -55,6 +55,13 @@ class SaHansard
     raise Error, "The events for #{key} were not what was expected: #{e.message}"
   end
 
+  # The events list doesn't show a correction, so a loaded day is checked for a changed table of contents.
+  def backfill(entry, directory, fetcher)
+    saved = File.join(directory, "toc.json")
+    toc = url("#{entry['houseCode']}/#{event_date(entry)}/toc")
+    { version: entry, changed: -> { !File.file?(saved) || File.read(saved) != fetcher.get(toc) } }
+  end
+
   # As twfy's loader reads it, a day is a proof while any subject's reviewStage is not "published".
   def proof?(directory)
     Dir[File.join(directory, "subjects", "*.xml")].any? do |path|

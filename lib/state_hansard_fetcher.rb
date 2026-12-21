@@ -37,6 +37,8 @@ require_relative "hansard_http_client"
 #   proof?(directory)       whether a saved day is still a proof, for --proof
 #   chamber_name(entry)     the chamber's name, for the status line and Sentry
 #   fetch_day(day)          fetches one chamber day into a Day's staging folder
+#   backfill(entry, directory, fetcher)
+#                           how StateBackfill should judge a listed day: { version:, draft:, changed: }
 class StateHansardFetcher
   class Error < StandardError; end
 
@@ -184,6 +186,16 @@ class StateHansardFetcher
     @progress&.finish
   end
 
+  # Offers the year's listed days to the shared update (StateBackfill), which picks the ones to download.
+  def offer_year(plan, year)
+    offer(plan, year.to_s, Date.new(year, 1, 1)..Date.new(year, 12, 31))
+  end
+
+  # Offers the listed days from first to last, which share one listing.
+  def offer_month(plan, first, last)
+    offer(plan, @state.listing_key(first), first..last)
+  end
+
   # The body, once the server answers with success. Server trouble, rate limiting and no answer at all are tried again,
   # waiting longer each time.
   def get(url)
@@ -208,6 +220,21 @@ class StateHansardFetcher
   end
 
   private
+
+  # Asks for the listing afresh, as a correction can change a day already loaded, and offers each day there is
+  # something to fetch for.
+  def offer(plan, key, dates)
+    path = File.join(@orig_dir, "#{@state.code}_listings", "#{key}.json")
+    save_listing(path, key)
+    @state.listed_days(key, File.read(path)).each do |date, chamber, entry|
+      next unless entry && dates.cover?(date)
+
+      terms = @state.backfill(entry, File.join(@orig_dir, chamber, date.to_s), self)
+      plan.offer(date, chamber, terms.fetch(:version), draft: terms[:draft], changed: terms[:changed]) do
+        fetch_day(date, chamber, entry)
+      end
+    end
+  end
 
   # The year's [date, chamber] pairs to fetch, from the files alone.
   def plan_year(year, first, last, result)
@@ -334,7 +361,7 @@ class StateHansardFetcher
   def refetch_reason(saved)
     return "" unless saved
 
-    @refetch == :all ? " again, as forced" : " again, it is still a proof"
+    { all: " again, as forced", proof: " again, it is still a proof" }.fetch(@refetch, " again")
   end
 
   # Puts the finished folder in place of the day's folder, if it has one. The old folder is moved aside first and put

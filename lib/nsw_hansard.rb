@@ -33,14 +33,23 @@ class NswHansard
   def listing_url(key) = "#{BASE_URL}/year/#{key}"
   def chamber_name(entry) = entry["Chamber"]
 
-  # The API's listing of every sitting day in a year: one entry for each chamber that sat.
+  # The API's listing of every sitting day in a year: one entry for each chamber that sat. The earlier sittings are
+  # only published as PDF, with no table of contents, so there is nothing to fetch.
   def listed_days(key, body)
     JSON.parse(body).flat_map do |day|
       date = Date.parse(day["date"])
-      day["Events"].map { |event| [date, house_directory(event["Chamber"]), day.merge(event).except("Events")] }
+      day["Events"].map do |event|
+        entry = day.merge(event).except("Events")
+        [date, house_directory(event["Chamber"]), entry["TocDocId"].to_s.empty? ? nil : entry]
+      end
     end
   rescue JSON::ParserError => e
     raise Error, "The NSW year listing for #{key} was not JSON: #{e.message}"
+  end
+
+  # A changed listing entry, such as a draft becoming the corrected transcript, is a new version.
+  def backfill(entry, _directory, _fetcher)
+    { version: entry, draft: entry.fetch("Uncorrected") }
   end
 
   # A day is a proof while its listing entry marks it uncorrected.

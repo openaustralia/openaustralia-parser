@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "spec_helper"
+require "state_backfill"
 require "tmpdir"
 require "webmock/rspec"
 require "nsw_hansard"
@@ -90,6 +91,18 @@ RSpec.describe NswHansard do
   def force_fetch_day
     build(refetch: :all)
       .fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+  end
+
+  it "offers both houses to the backfill without fetching unsupported days" do
+    loaded = []
+    plan = StateBackfill.new(root: output_dir, inventory: { "assembly" => {}, "council" => {} },
+                             load_day: lambda { |path, _day|
+                               loaded << path
+                               3
+                             }, limit: 2, today: Date.new(2026, 12, 31))
+    fetcher.offer_year(plan, 2026)
+    expect { plan.run }.to output(/3 chamber days pending/).to_stdout
+    expect(loaded.map { |path| File.basename(File.dirname(path)) }).to contain_exactly("nsw_legislative_assembly_debates", "nsw_legislative_council_debates")
   end
 
   describe "#fetch" do
