@@ -216,6 +216,34 @@ bundle exec ./fetch-sa-members.rb tmp/sa-data
 
 In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into the dev database.
 
+### ACT Hansard
+
+The shared state update scans PDFs from the Eleventh Assembly opening on 6 November 2024.
+Use explicit fetch-act.rb date ranges for earlier formats. The scheduled job compares the date and version with the ACT days in
+twfy. Use `DRY_RUN=1 scripts/stateupdate act` in twfy to list missing days. Set `ACT_OFFLINE` to an absolute
+path to a saved copy laid out as below to run the same comparison offline. HTML-only days are outside this import.
+
+The site answers 403 to addresses outside Australia, so schedule the fetch on a host in Australia. To import an
+authorised saved copy, run `bundle exec ./fetch-act.rb --offline=DIR --output-dir=tmp/pwdata FROM TO`. Put the original
+`debates(PDF).htm` in DIR and preserve the paths under /hansard/ for the year listings and PDFs, including
+`11th-assembly/2025/debates(PDF).htm` and `11th-assembly/2025/PDF/20250506.pdf`. The command makes no HTTP requests and
+retains the official links. A saved copy cannot discover new publications.
+
+hansard.act.gov.au lists each year's sitting days on a page such as `11th-assembly/2025/debates(PDF).htm`, with one
+PDF a day: the final Weekly Hansard, or a proof until it is out. `fetch-act.rb` reads the pages for the years in the
+range, saves the PDFs in `orig/act_pdfs` (a PDF already there isn't fetched again), and writes each day's folder under
+`orig/act_legislative_assembly_debates`: `day.xml` with its headings, speeches, procedural text and divisions, and
+`event.json` with its source and licence (CC BY-NC-ND 4.0). A final rewrites the folder of its proof. It needs
+`pdftohtml` (poppler-utils), and matches speakers against `data/act` (see `docs/data-updates.md`).
+
+```
+bundle exec ./fetch-act.rb yesterday today
+bundle exec ./fetch-act.rb --output-dir=tmp/pwdata 2025-05-06 2025-05-08
+```
+
+Run it from an address in Australia (see above). A day it can't read, such as one with a division that doesn't add up,
+is reported and left unwritten, and the script exits 1.
+
 ## Backfilling a real local dev database
 
 The steps above (`make services-up` + `bundle exec rspec`) get you a working *test* database, but that's

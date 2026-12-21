@@ -29,7 +29,7 @@ class StateListings
       years(WaStateListings.new(output_dir: @root, client: client, refetch: true), 2021)
     when "act"
       require_relative "../fetch-act"
-      source = FetchAct.new(output_dir: @root, from: Date.new(1989), to: @today,
+      source = FetchAct.new(output_dir: @root, from: Date.new(2024, 11, 6), to: @today,
                             speakers: ActSpeakers.new("data/act/members.csv"), offline: ENV.fetch("ACT_OFFLINE", nil))
       source.offer_days(@plan)
     when "nt"
