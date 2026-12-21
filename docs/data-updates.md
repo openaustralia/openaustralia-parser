@@ -20,6 +20,8 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/nsw/members.csv` | period of service in a NSW chamber | `d.m.yyyy` |
 | `data/vic/people.csv` | Victorian member | |
 | `data/vic/members.csv` | period of service in a Victorian chamber | `d.m.yyyy` |
+| `data/act/people.csv` | ACT member | |
+| `data/act/members.csv` | period of service in the ACT Legislative Assembly | `d.m.yyyy` |
 | `data/sa/people.csv` | South Australian member | |
 | `data/sa/members.csv` | period of service in a South Australian chamber | `d.m.yyyy` |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
@@ -181,6 +183,64 @@ find:
 The Speaker and President speak under their own member number, so their rulings go to them once they are in the
 files.
 
+### data/act/people.csv and data/act/members.csv
+
+Keep verified oaths and affirmations in `swearing-in.csv`, separately from the service dates used by
+the loader. Each row gives the ceremony date (`d.m.yyyy`), chamber, space-separated member ids from
+`members.csv` and a parliamentary source. A returning member can appear several times under one id.
+Include only people covered by the record, excluding absentees. A missing entry means the date has
+yet to be verified. Never infer a date from the sitting calendar alone.
+
+Members of the ACT Legislative Assembly, laid out as the South Australian files are, with an `act id` column.
+`people.csv` has `act id, title, first name, last name`; the **member id** is 10,000,000 plus the act id times ten plus a
+digit. `fetch-act.rb` matches Hansard's names to these files:
+
+- A label gives the title and surname ("MS LEE", "Mr Parton"), and a division the first name and surname ("Elizabeth
+  Lee"). Either is the member of that surname in the Assembly on the day.
+- When two members share a surname, the title in `people.csv`, the first name, or the electorate in the label's
+  brackets has to tell them apart. Otherwise the speech is left without an act id and the name is reported, so keep
+  titles as Hansard prints them (`Miss`, `Dr`, `Mrs`).
+- "MR SPEAKER" is the member named in brackets ("MR SPEAKER (Mr Hanson)"), and the Deputy and Assistant Speakers only
+  when their own label names them.
+
+The Assembly gives members no number, so the **act id** is our own, numbered in the order members first took their
+seat. Never renumber or reuse one. Maintain the files by hand using the Assembly's lists. These were accessible from Australia in December
+2026. Check access from the scheduled host before deployment.
+
+- **Former members** come from the table on [Former members](https://www.parliament.act.gov.au/members/former):
+  Assemblies, electorates, affiliation and tenure. A tenure that runs on across Assemblies is one period, split where
+  the electorate changed, ending the day before the next electorate takes effect.
+- **Current members** come from each member's page under
+  [Current members](https://www.parliament.act.gov.au/members/current): the electoral and affiliation histories, and
+  the title the page uses.
+- **Party** is the Assembly's name for it: `ACT Labor`, `Canberra Liberals`, `ACT Greens`, `Independent`, and the
+  party's own name for the rest. A member who stood for a party but sat as an independent, as the Assembly records
+  them, is `Independent`.
+- **Type of election**: `general_election` for a seat taken at an election, `by_election` for a countback (how the ACT
+  has filled a casual vacancy since 1995) and `appointed` for a vacancy the party filled before then. **Reason**:
+  `general_election` for a period that ends at an election, `changed_party` for a change of affiliation, and
+  `resigned` or `died` for other departures.
+- Use the declaration date for elections and countbacks, the appointment date for appointments and polling
+  day for election departures. See [Self-Government Act, sections 9–10](https://www.legislation.gov.au/C2004A03699/latest)
+  and [Elections ACT casual vacancies](https://www.elections.act.gov.au/elections/casual-vacancies).
+  For example, Laura Nuttall was declared elected on 28 November 2023 and affirmed on 29 November.
+  The [Assembly](https://www.parliament.act.gov.au/members/current) distinguishes the 30 October 2024
+  declaration from the 6 November swearing-in.
+- Use the [Assembly's party affiliations appendix](https://www.parliament.act.gov.au/__data/assets/pdf_file/0006/399507/A08.pdf#page=1)
+  for Craig Duby, Carmel Maher and David Prowse joining the Independents Group on 4 December 1989.
+  Prowse sat as an Independent from 1 May through 30 July 1990 (10000135) before joining the Liberals
+  on 31 July (10000134). Duby's
+  [19 November 1991 statement](https://www.hansard.act.gov.au/hansard/1st-assembly/1991/PDF/19911119.pdf#page=22)
+  confirms the name Hare-Clark Independence Party.
+- Split periods when the member changes affiliation or electorate. Use the effective date in the Assembly
+  record where available, then the Speaker's acknowledgement or a member's statement. See
+  [Nolan](https://www.hansard.act.gov.au/hansard/1st-assembly/1991/PDF/19911017.pdf#page=40) and
+  [Mulcahy](https://www.hansard.act.gov.au/hansard/6th-assembly/2008/PDF/20080627.pdf#page=4).
+- Preserve the names of independent groups in the
+  [Assembly appendix](https://www.parliament.act.gov.au/__data/assets/pdf_file/0011/2108549/37c0a14bcb557f1c1044befb7c461378b89a6f2a.pdf#page=2)
+  and [Elections ACT results](https://www.elections.act.gov.au/elections/previous-assembly-elections).
+  Check ceremony links against the period covering the swearing-in date after each split.
+
 ### data/sa/people.csv and data/sa/members.csv
 
 Members of the Parliament of South Australia, laid out as the Victorian files are, with an `sa id` column. Load them
@@ -218,7 +278,7 @@ state to another. One row per state member who is linked. Columns: `person id, s
   linked to. For someone who was ever federal, that is `10000` plus their `person count` in `data/people.csv`, so
   `person count` 555 is `10555`. For someone who only sat in states, pick the first state's own id, such as `3002085`
   (3,000,000 plus the NSW id), and give each later state's row that same id. Pick it once and never change it.
-- **state** - the state, `NSW`, `VIC` or `SA`.
+- **state** - the upper-case code for the corresponding data folder.
 - **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
 
