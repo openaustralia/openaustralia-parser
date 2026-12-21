@@ -171,8 +171,8 @@ class NtMembersBuilder
   def merge(periods)
     periods.each_with_object([]) do |period, merged|
       last = merged.last
-      if last && last.division == period.division && last.party == period.party && last.left && at_election?(last.left) &&
-         elected?(period.entered)
+      if last && last.division == period.division && last.party == period.party && last.left &&
+         same_election?(last.left, period.entered)
         last.left = period.left
         last.remarks = [last.remarks, period.remarks].join(" ").strip
       else
@@ -186,8 +186,12 @@ class NtMembersBuilder
     @assemblies.any? { |a| a.until && (a.until - day).abs <= 1 }
   end
 
-  def elected?(day)
-    @assemblies.any? { |a| a.elected && (a.elected - day).abs <= 1 }
+  # One Assembly ends on left and the next is elected on entered, so the member sat through the election.
+  def same_election?(left, entered)
+    @assemblies.any? do |a|
+      following = @assemblies.find { |b| b.number == a.number + 1 }
+      a.until && following&.elected && (a.until - left).abs <= 1 && (following.elected - entered).abs <= 1
+    end
   end
 
   # Why a period ended, as twfy codes it, from the remarks of the Assembly it ended in.

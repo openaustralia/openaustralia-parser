@@ -163,6 +163,19 @@ RSpec.describe NtMembersBuilder do
       end
     end
 
+    context "with a member back after missing an Assembly" do
+      let(:assemblies) do
+        [NtMembersSpreadsheet::Assembly.new(number: 1, elected: Date.new(2001, 1, 6), until: Date.new(2005, 1, 8)),
+         NtMembersSpreadsheet::Assembly.new(number: 2, elected: Date.new(2005, 1, 8), until: Date.new(2009, 1, 10)),
+         NtMembersSpreadsheet::Assembly.new(number: 3, elected: Date.new(2009, 1, 10), until: nil)]
+      end
+      let(:rows) { [row(1, "Ada Example", "Northpoint", "6/1/01", "8/1/05"), row(3, "Ada Example", "Northpoint", "10/1/09", nil)] }
+
+      it "keeps the gap" do
+        expect(person("Example").periods.map(&:left)).to eq([Date.new(2005, 1, 8), nil])
+      end
+    end
+
     context "with an existing people.csv" do
       let(:existing) { [{ "nt id" => "7", "first name" => "Bea", "last name" => "Sample" }] }
       let(:rows) { [row(1, "Ada Example", "Northpoint", "6/1/01", nil), row(1, "Bea Sample", "Southpoint", "6/1/01", nil)] }
