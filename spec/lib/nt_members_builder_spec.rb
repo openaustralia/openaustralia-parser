@@ -188,6 +188,15 @@ RSpec.describe NtMembersBuilder do
         expect(person("Example").id).to eq(8)
       end
     end
+
+    context "with a nickname, rebuilt from its own people.csv" do
+      let(:rows) { [row(1, "Robert (Bob) Sample", "Northpoint", "6/1/01", nil)] }
+      let(:existing) { [{ "nt id" => "7", "first name" => "Bob", "last name" => "Sample" }] }
+
+      it "keeps the number" do
+        expect(person("Sample").id).to eq(7)
+      end
+    end
   end
 
   describe ".member_rows" do

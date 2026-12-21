@@ -236,16 +236,21 @@ class NtMembersBuilder
   end
 
   def number(people)
-    ids = @existing.to_h { |row| [key("#{row['first name']} #{row['last name']}"), row["nt id"].to_i] }
+    # Matched on the names as saved, as a nickname changes the key's initial.
+    ids = @existing.to_h { |row| [saved_name(row["first name"], row["last name"]), row["nt id"].to_i] }
     next_id = (ids.values.max || 0) + 1
     people.each do |person|
-      person.id = ids[person.key]
+      person.id = ids[saved_name(person.first_name, person.last_name)]
       unless person.id
         person.id = next_id
         next_id += 1
       end
     end
     people.sort_by(&:id)
+  end
+
+  def saved_name(first, last)
+    "#{last.to_s.downcase}|#{first.to_s.downcase}"
   end
 
   def ordinal(number)
