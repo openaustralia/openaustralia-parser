@@ -103,6 +103,30 @@ RSpec.describe StateBackfill do
     expect(loads.map { |dir| File.basename(dir) }).to eq([date.to_s, (date - 1).to_s])
   end
 
+  [2, 3].each do |limit|
+    it "reserves a retry among #{limit} slots even with a large backlog" do
+      failed = plan(load_day: ->(_, _) { false })
+      offer(failed)
+      expect { run_job(failed) }.to output(/Load failed/).to_stderr
+      job = plan(limit: limit)
+      20.times { |i| offer(job, assembly, date - i) }
+      run_job(job)
+      expect(loads.map { |path| File.basename(path) }).to eq(limit.times.map { |i| (date - i).to_s })
+    end
+  end
+
+  it "alternates new days and retries across single-slot runs without changing a dry run" do
+    initial = plan
+    offer(initial)
+    run_job(initial)
+    [false, true, false, false].each do |dry_run|
+      job = plan(limit: 1, dry_run: dry_run)
+      20.times { |i| offer(job, assembly, date - i) }
+      run_job(job)
+    end
+    expect(loads.map { |path| File.basename(path) }).to eq([date, date - 1, date, date - 2].map(&:to_s))
+  end
+
   it "rotates bounded correction checks through final days" do
     dates = [date, date - 1]
     first = plan
