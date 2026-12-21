@@ -69,6 +69,19 @@ class SaHansardFetcher
     fetch_years(from_date, to_date)
   end
 
+  # Offers the year's listed days to the shared update (StateBackfill), which picks the ones to download. A day it
+  # has loaded is only checked for a correction when its table of contents has changed.
+  def offer_year(plan, year)
+    key = year.to_s
+    path = File.join(@orig_dir, LISTING_DIRECTORY, "#{key}.json")
+    save_listing(path, key)
+    listed_days(key, File.read(path)).each do |date, chamber, event|
+      saved = File.join(day_directory(date, event), "toc.json")
+      changed = -> { !File.file?(saved) || File.read(saved) != contents(date, event) }
+      plan.offer(date, chamber, event, changed: changed) { fetch_chamber_day(date, event) }
+    end
+  end
+
   private
 
   def chambers
@@ -111,8 +124,12 @@ class SaHansardFetcher
     File.join(@orig_dir, HOUSE_DIRECTORIES.fetch(event["houseCode"]), date.to_s)
   end
 
+  def contents(date, event)
+    get("#{event['houseCode']}/#{date}/toc")
+  end
+
   def fetch_chamber_day(date, event)
-    toc = get("#{event['houseCode']}/#{date}/toc")
+    toc = contents(date, event)
     directory = day_directory(date, event)
     saved = File.directory?(directory)
 
@@ -135,7 +152,7 @@ class SaHansardFetcher
   def refetch_reason(saved)
     return "" unless saved
 
-    @refetch == :all ? " again, as forced" : " again, it is still a proof"
+    { all: " again, as forced", proof: " again, it is still a proof" }.fetch(@refetch, " again")
   end
 
   # The subjects' indices, in the table of contents' order.

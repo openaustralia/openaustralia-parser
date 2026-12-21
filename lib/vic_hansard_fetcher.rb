@@ -84,6 +84,19 @@ class VicHansardFetcher
     fetch_years(from_date, to_date)
   end
 
+  # Offers the days from first to last that can be read online to the shared update (StateBackfill), which picks the
+  # ones to download.
+  def offer_month(plan, first, last)
+    key = listing_key(first)
+    path = File.join(@orig_dir, LISTING_DIRECTORY, "#{key}.json")
+    save_listing(path, key)
+    listed_days(key, File.read(path)).each do |date, chamber, entry|
+      next unless entry && (first..last).cover?(date)
+
+      plan.offer(date, chamber, current(entry), draft: entry["status"] != "Final") { fetch_chamber_day(date, entry) }
+    end
+  end
+
   private
 
   def chambers
@@ -171,7 +184,7 @@ class VicHansardFetcher
   def refetch_reason(saved)
     return "" unless saved
 
-    @refetch == :all ? " again, as forced" : " again, it is still a proof"
+    { all: " again, as forced", proof: " again, it is still a proof" }.fetch(@refetch, " again")
   end
 
   def current(entry)

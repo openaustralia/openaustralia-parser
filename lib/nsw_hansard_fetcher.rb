@@ -71,6 +71,18 @@ class NswHansardFetcher
     fetch_years(from_date, to_date)
   end
 
+  # Offers the year's listed days to the shared update (StateBackfill), which picks the ones to download.
+  def offer_year(plan, year)
+    key = year.to_s
+    path = File.join(@orig_dir, LISTING_DIRECTORY, "#{key}.json")
+    save_listing(path, key)
+    listed_days(key, File.read(path)).each do |date, chamber, entry|
+      next unless entry
+
+      plan.offer(date, chamber, entry, draft: entry.fetch("Uncorrected")) { fetch_chamber_day(date, entry) }
+    end
+  end
+
   private
 
   def chambers
@@ -85,11 +97,15 @@ class NswHansardFetcher
     get("year/#{key}")
   end
 
-  # The API's listing of every sitting day in a year: one entry for each chamber that sat.
+  # The API's listing of every sitting day in a year: one entry for each chamber that sat. The earlier sittings are
+  # only published as PDF, with no table of contents, so there is nothing to fetch.
   def listed_days(key, body)
     JSON.parse(body).flat_map do |day|
       date = Date.parse(day["date"])
-      day["Events"].map { |event| [date, house_directory(event["Chamber"]), day.merge(event).except("Events")] }
+      day["Events"].map do |event|
+        entry = day.merge(event).except("Events")
+        [date, house_directory(event["Chamber"]), entry["TocDocId"].to_s.empty? ? nil : entry]
+      end
     end
   rescue JSON::ParserError => e
     raise Error, "The NSW year listing for #{key} was not JSON: #{e.message}"
@@ -129,7 +145,7 @@ class NswHansardFetcher
   def refetch_reason(saved)
     return "" unless saved
 
-    @refetch == :all ? " again, as forced" : " again, it is still a proof"
+    { all: " again, as forced", proof: " again, it is still a proof" }.fetch(@refetch, " again")
   end
 
   # The folder a day is fetched into. A folder left by an interrupted run is only kept for the same listing entry, as
