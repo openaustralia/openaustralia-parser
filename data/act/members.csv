@@ -1,0 +1,153 @@
+member id,act id,name,chamber,electorate,party,date of election,type of election,date ceased to be a member,reason
+10000011,1,Wayne Berry,Legislative Assembly,ACT,ACT Labor,8.5.1989,general_election,1.3.1995,general_election
+10000013,1,Wayne Berry,Legislative Assembly,Ginninderra,ACT Labor,2.3.1995,general_election,18.10.2008,general_election
+10000021,2,Bernard Collaery,Legislative Assembly,ACT,Residents Rally,8.5.1989,general_election,15.2.1992,general_election
+10000031,3,Craig Duby,Legislative Assembly,ACT,No Self-Government,8.5.1989,general_election,3.12.1989,changed_party
+10000033,3,Craig Duby,Legislative Assembly,ACT,Independents Group,4.12.1989,changed_party,18.11.1991,changed_party
+10000034,3,Craig Duby,Legislative Assembly,ACT,Hare-Clark Independence Party,19.11.1991,changed_party,15.2.1992,general_election
+10000041,4,Rosemary Follett,Legislative Assembly,ACT,ACT Labor,8.5.1989,general_election,1.3.1995,general_election
+10000043,4,Rosemary Follett,Legislative Assembly,Molonglo,ACT Labor,2.3.1995,general_election,12.12.1996,resigned
+10000051,5,Ellnor Grassby,Legislative Assembly,ACT,ACT Labor,8.5.1989,general_election,18.2.1995,general_election
+10000061,6,Gary Humphries,Legislative Assembly,ACT,Canberra Liberals,8.5.1989,general_election,1.3.1995,general_election
+10000063,6,Gary Humphries,Legislative Assembly,Molonglo,Canberra Liberals,2.3.1995,general_election,24.1.2003,resigned
+10000071,7,Norm Jensen,Legislative Assembly,ACT,Residents Rally,8.5.1989,general_election,15.2.1992,general_election
+10000081,8,Trevor Kaine,Legislative Assembly,ACT,Canberra Liberals,8.5.1989,general_election,1.3.1995,general_election
+10000083,8,Trevor Kaine,Legislative Assembly,Brindabella,Canberra Liberals,2.3.1995,general_election,12.5.1998,changed_party
+10000084,8,Trevor Kaine,Legislative Assembly,Brindabella,Independent,13.5.1998,changed_party,29.7.1998,changed_party
+10000085,8,Trevor Kaine,Legislative Assembly,Brindabella,United Canberra Party,30.7.1998,changed_party,29.6.2001,changed_party
+10000086,8,Trevor Kaine,Legislative Assembly,Brindabella,Independent,30.6.2001,changed_party,12.8.2001,changed_party
+10000087,8,Trevor Kaine,Legislative Assembly,Brindabella,Kaine Independent Group,13.8.2001,changed_party,20.10.2001,general_election
+10000091,9,Hector Kinloch,Legislative Assembly,ACT,Residents Rally,8.5.1989,general_election,15.2.1992,general_election
+10000101,10,Carmel Maher,Legislative Assembly,ACT,No Self-Government,8.5.1989,general_election,3.12.1989,changed_party
+10000103,10,Carmel Maher,Legislative Assembly,ACT,Independents Group,4.12.1989,changed_party,15.2.1992,general_election
+10000111,11,Michael Moore,Legislative Assembly,ACT,Residents Rally,8.5.1989,general_election,23.10.1989,changed_party
+10000113,11,Michael Moore,Legislative Assembly,ACT,Independent,24.10.1989,changed_party,19.3.1992,general_election
+10000115,11,Michael Moore,Legislative Assembly,ACT,Michael Moore Independent Group,20.3.1992,general_election,1.3.1995,general_election
+10000114,11,Michael Moore,Legislative Assembly,Molonglo,Moore Independents,2.3.1995,general_election,9.9.2001,changed_party
+10000116,11,Michael Moore,Legislative Assembly,Molonglo,Independent,10.9.2001,changed_party,20.10.2001,general_election
+10000121,12,Robyn Nolan,Legislative Assembly,ACT,Canberra Liberals,8.5.1989,general_election,16.10.1991,changed_party
+10000123,12,Robyn Nolan,Legislative Assembly,ACT,Independent,17.10.1991,changed_party,18.11.1991,changed_party
+10000124,12,Robyn Nolan,Legislative Assembly,ACT,New Conservative Group,19.11.1991,changed_party,15.2.1992,general_election
+10000131,13,David Prowse,Legislative Assembly,ACT,No Self-Government,8.5.1989,general_election,3.12.1989,changed_party
+10000133,13,David Prowse,Legislative Assembly,ACT,Independents Group,4.12.1989,changed_party,30.4.1990,changed_party
+10000135,13,David Prowse,Legislative Assembly,ACT,Independent,1.5.1990,changed_party,30.7.1990,changed_party
+10000134,13,David Prowse,Legislative Assembly,ACT,Canberra Liberals,31.7.1990,changed_party,15.2.1992,general_election
+10000141,14,Bill Stefaniak,Legislative Assembly,ACT,Canberra Liberals,8.5.1989,general_election,15.2.1992,general_election
+10000143,14,Bill Stefaniak,Legislative Assembly,ACT,Canberra Liberals,23.8.1994,appointed,1.3.1995,general_election
+10000144,14,Bill Stefaniak,Legislative Assembly,Ginninderra,Canberra Liberals,2.3.1995,general_election,18.10.2008,general_election
+10000151,15,Dennis Stevenson,Legislative Assembly,ACT,Abolish Self-Government,8.5.1989,general_election,18.2.1995,general_election
+10000161,16,Paul Whalan,Legislative Assembly,ACT,ACT Labor,8.5.1989,general_election,30.4.1990,resigned
+10000171,17,Bill Wood,Legislative Assembly,ACT,ACT Labor,8.5.1989,general_election,1.3.1995,general_election
+10000173,17,Bill Wood,Legislative Assembly,Brindabella,ACT Labor,2.3.1995,general_election,16.10.2004,general_election
+10000181,18,Terry Connolly,Legislative Assembly,ACT,ACT Labor,1.5.1990,appointed,1.3.1995,general_election
+10000183,18,Terry Connolly,Legislative Assembly,Molonglo,ACT Labor,2.3.1995,general_election,19.2.1996,resigned
+10000191,19,Kate Carnell,Legislative Assembly,ACT,Canberra Liberals,20.3.1992,general_election,1.3.1995,general_election
+10000193,19,Kate Carnell,Legislative Assembly,Molonglo,Canberra Liberals,2.3.1995,general_election,13.12.2000,resigned
+10000201,20,Greg Cornwell,Legislative Assembly,ACT,Canberra Liberals,20.3.1992,general_election,1.3.1995,general_election
+10000203,20,Greg Cornwell,Legislative Assembly,Molonglo,Canberra Liberals,2.3.1995,general_election,16.10.2004,general_election
+10000211,21,Tony De Domenico,Legislative Assembly,ACT,Canberra Liberals,20.3.1992,general_election,1.3.1995,general_election
+10000213,21,Tony De Domenico,Legislative Assembly,Brindabella,Canberra Liberals,2.3.1995,general_election,30.1.1997,resigned
+10000221,22,Annette Ellis,Legislative Assembly,ACT,ACT Labor,20.3.1992,general_election,18.2.1995,general_election
+10000231,23,David Lamont,Legislative Assembly,ACT,ACT Labor,20.3.1992,general_election,18.2.1995,general_election
+10000241,24,Roberta McRae,Legislative Assembly,ACT,ACT Labor,20.3.1992,general_election,1.3.1995,general_election
+10000243,24,Roberta McRae,Legislative Assembly,Ginninderra,ACT Labor,2.3.1995,general_election,21.2.1998,general_election
+10000251,25,Helen Szuty,Legislative Assembly,ACT,Michael Moore Independent Group,20.3.1992,general_election,18.2.1995,general_election
+10000261,26,Lou Westende,Legislative Assembly,ACT,Canberra Liberals,20.3.1992,general_election,25.7.1994,resigned
+10000271,27,Harold Hird,Legislative Assembly,Ginninderra,Canberra Liberals,2.3.1995,general_election,20.10.2001,general_election
+10000281,28,Lucy Horodny,Legislative Assembly,Ginninderra,ACT Greens,2.3.1995,general_election,21.2.1998,general_election
+10000291,29,Paul Osborne,Legislative Assembly,Brindabella,Independent,2.3.1995,general_election,16.3.1998,general_election
+10000293,29,Paul Osborne,Legislative Assembly,Brindabella,Osborne Independent Group,17.3.1998,general_election,14.2.1999,changed_party
+10000294,29,Paul Osborne,Legislative Assembly,Brindabella,Independent,15.2.1999,changed_party,12.8.2001,changed_party
+10000295,29,Paul Osborne,Legislative Assembly,Brindabella,Paul Osborne,13.8.2001,changed_party,20.10.2001,general_election
+10000301,30,Kerrie Tucker,Legislative Assembly,Molonglo,ACT Greens,2.3.1995,general_election,14.9.2004,resigned
+10000311,31,Andrew Whitecross,Legislative Assembly,Brindabella,ACT Labor,2.3.1995,general_election,21.2.1998,general_election
+10000321,32,Marion Reilly,Legislative Assembly,Molonglo,ACT Labor,21.3.1996,by_election,21.2.1998,general_election
+10000331,33,Simon Corbell,Legislative Assembly,Molonglo,ACT Labor,9.1.1997,by_election,15.10.2016,general_election
+10000341,34,Louise Littlewood,Legislative Assembly,Brindabella,Canberra Liberals,13.2.1997,by_election,21.2.1998,general_election
+10000351,35,John Hargreaves,Legislative Assembly,Brindabella,ACT Labor,17.3.1998,general_election,20.10.2012,general_election
+10000361,36,Ted Quinlan,Legislative Assembly,Molonglo,ACT Labor,17.3.1998,general_election,21.3.2006,resigned
+10000371,37,Dave Rugendyke,Legislative Assembly,Ginninderra,Osborne Independent Group,17.3.1998,general_election,14.2.1999,changed_party
+10000373,37,Dave Rugendyke,Legislative Assembly,Ginninderra,Independent,15.2.1999,changed_party,12.8.2001,changed_party
+10000374,37,Dave Rugendyke,Legislative Assembly,Ginninderra,Dave Rugendyke,13.8.2001,changed_party,20.10.2001,general_election
+10000381,38,Brendan Smyth,Legislative Assembly,Brindabella,Canberra Liberals,17.3.1998,general_election,15.7.2016,resigned
+10000391,39,Jon Stanhope,Legislative Assembly,Ginninderra,ACT Labor,17.3.1998,general_election,16.5.2011,resigned
+10000401,40,Jacqui Burke,Legislative Assembly,Molonglo,Canberra Liberals,18.1.2001,by_election,20.10.2001,general_election
+10000403,40,Jacqui Burke,Legislative Assembly,Molonglo,Canberra Liberals,10.2.2003,by_election,18.10.2008,general_election
+10000411,41,Helen Cross,Legislative Assembly,Molonglo,Canberra Liberals,5.11.2001,general_election,22.9.2002,changed_party
+10000413,41,Helen Cross,Legislative Assembly,Molonglo,Independent,23.9.2002,changed_party,16.10.2004,general_election
+10000421,42,Roslyn Dundas,Legislative Assembly,Ginninderra,Democrats,5.11.2001,general_election,16.10.2004,general_election
+10000431,43,Vicki Dunne,Legislative Assembly,Ginninderra,Canberra Liberals,5.11.2001,general_election,17.10.2020,general_election
+10000441,44,Katy Gallagher,Legislative Assembly,Molonglo,ACT Labor,5.11.2001,general_election,23.12.2014,resigned
+10000451,45,Karin MacDonald,Legislative Assembly,Brindabella,ACT Labor,5.11.2001,general_election,18.10.2008,general_election
+10000461,46,Steve Pratt,Legislative Assembly,Brindabella,Canberra Liberals,5.11.2001,general_election,18.10.2008,general_election
+10000471,47,Mary Porter,Legislative Assembly,Ginninderra,ACT Labor,29.10.2004,general_election,19.2.2016,resigned
+10000481,48,Deb Foskey,Legislative Assembly,Molonglo,ACT Greens,29.10.2004,general_election,18.10.2008,general_election
+10000491,49,Mick Gentleman,Legislative Assembly,Brindabella,ACT Labor,29.10.2004,general_election,18.10.2008,general_election
+10000493,49,Mick Gentleman,Legislative Assembly,Brindabella,ACT Labor,31.10.2012,general_election,19.10.2024,general_election
+10000501,50,Richard Mulcahy,Legislative Assembly,Molonglo,Canberra Liberals,29.10.2004,general_election,9.12.2007,changed_party
+10000503,50,Richard Mulcahy,Legislative Assembly,Molonglo,Independent,10.12.2007,changed_party,26.6.2008,changed_party
+10000504,50,Richard Mulcahy,Legislative Assembly,Molonglo,Richard Mulcahy Canberra Party,27.6.2008,changed_party,18.10.2008,general_election
+10000511,51,Zed Seselja,Legislative Assembly,Molonglo,Canberra Liberals,29.10.2004,general_election,30.10.2012,general_election
+10000513,51,Zed Seselja,Legislative Assembly,Brindabella,Canberra Liberals,31.10.2012,general_election,11.6.2013,resigned
+10000521,52,Andrew Barr,Legislative Assembly,Molonglo,ACT Labor,5.4.2006,by_election,25.10.2016,general_election
+10000523,52,Andrew Barr,Legislative Assembly,Kurrajong,ACT Labor,26.10.2016,general_election,,
+10000531,53,Alistair Coe,Legislative Assembly,Ginninderra,Canberra Liberals,29.10.2008,general_election,25.10.2016,general_election
+10000533,53,Alistair Coe,Legislative Assembly,Yerrabi,Canberra Liberals,26.10.2016,general_election,12.3.2021,resigned
+10000541,54,Meredith Hunter,Legislative Assembly,Ginninderra,ACT Greens,29.10.2008,general_election,20.10.2012,general_election
+10000551,55,Amanda Bresnan,Legislative Assembly,Brindabella,ACT Greens,29.10.2008,general_election,20.10.2012,general_election
+10000561,56,Joy Burch,Legislative Assembly,Brindabella,ACT Labor,29.10.2008,general_election,19.10.2024,general_election
+10000571,57,Steve Doszpot,Legislative Assembly,Brindabella,Canberra Liberals,29.10.2008,general_election,30.10.2012,general_election
+10000573,57,Steve Doszpot,Legislative Assembly,Molonglo,Canberra Liberals,31.10.2012,general_election,25.10.2016,general_election
+10000574,57,Steve Doszpot,Legislative Assembly,Kurrajong,Canberra Liberals,26.10.2016,general_election,25.11.2017,died
+10000581,58,Jeremy Hanson,Legislative Assembly,Molonglo,Canberra Liberals,29.10.2008,general_election,25.10.2016,general_election
+10000583,58,Jeremy Hanson,Legislative Assembly,Murrumbidgee,Canberra Liberals,26.10.2016,general_election,,
+10000591,59,Caroline Le Couteur,Legislative Assembly,Molonglo,ACT Greens,29.10.2008,general_election,20.10.2012,general_election
+10000593,59,Caroline Le Couteur,Legislative Assembly,Murrumbidgee,ACT Greens,26.10.2016,general_election,17.10.2020,general_election
+10000601,60,Shane Rattenbury,Legislative Assembly,Molonglo,ACT Greens,29.10.2008,general_election,25.10.2016,general_election
+10000603,60,Shane Rattenbury,Legislative Assembly,Kurrajong,ACT Greens,26.10.2016,general_election,15.5.2026,resigned
+10000611,61,Chris Bourke,Legislative Assembly,Ginninderra,ACT Labor,1.6.2011,by_election,15.10.2016,general_election
+10000621,62,Yvette Berry,Legislative Assembly,Ginninderra,ACT Labor,31.10.2012,general_election,,
+10000631,63,Giulia Jones,Legislative Assembly,Molonglo,Canberra Liberals,31.10.2012,general_election,25.10.2016,general_election
+10000633,63,Giulia Jones,Legislative Assembly,Murrumbidgee,Canberra Liberals,26.10.2016,general_election,2.6.2022,resigned
+10000641,64,Andrew Wall,Legislative Assembly,Brindabella,Canberra Liberals,31.10.2012,general_election,17.10.2020,general_election
+10000651,65,Nicole Lawder,Legislative Assembly,Brindabella,Canberra Liberals,26.6.2013,by_election,19.10.2024,general_election
+10000661,66,Meegan Fitzharris,Legislative Assembly,Molonglo,ACT Labor,16.1.2015,by_election,25.10.2016,general_election
+10000663,66,Meegan Fitzharris,Legislative Assembly,Yerrabi,ACT Labor,26.10.2016,general_election,8.7.2019,resigned
+10000671,67,Jayson Hinder,Legislative Assembly,Ginninderra,ACT Labor,7.3.2016,by_election,15.10.2016,general_election
+10000681,68,Val Jeffery,Legislative Assembly,Brindabella,Canberra Liberals,29.7.2016,by_election,15.10.2016,general_election
+10000691,69,Bec Cody,Legislative Assembly,Murrumbidgee,ACT Labor,26.10.2016,general_election,17.10.2020,general_election
+10000701,70,Tara Cheyne,Legislative Assembly,Ginninderra,ACT Labor,26.10.2016,general_election,,
+10000711,71,Elizabeth Kikkert,Legislative Assembly,Ginninderra,Canberra Liberals,26.10.2016,general_election,9.9.2024,changed_party
+10000713,71,Elizabeth Kikkert,Legislative Assembly,Ginninderra,Independent,10.9.2024,changed_party,23.9.2024,changed_party
+10000714,71,Elizabeth Kikkert,Legislative Assembly,Ginninderra,Family First,24.9.2024,changed_party,19.10.2024,general_election
+10000721,72,Elizabeth Lee,Legislative Assembly,Kurrajong,Canberra Liberals,26.10.2016,general_election,,
+10000731,73,James Milligan,Legislative Assembly,Yerrabi,Canberra Liberals,26.10.2016,general_election,17.10.2020,general_election
+10000733,73,James Milligan,Legislative Assembly,Yerrabi,Canberra Liberals,26.3.2021,by_election,,
+10000741,74,Suzanne Orr,Legislative Assembly,Yerrabi,ACT Labor,26.10.2016,general_election,,
+10000751,75,Mark Parton,Legislative Assembly,Brindabella,Canberra Liberals,26.10.2016,general_election,,
+10000761,76,Michael Pettersson,Legislative Assembly,Yerrabi,ACT Labor,26.10.2016,general_election,,
+10000771,77,Gordon Ramsay,Legislative Assembly,Ginninderra,ACT Labor,26.10.2016,general_election,17.10.2020,general_election
+10000781,78,Chris Steel,Legislative Assembly,Murrumbidgee,ACT Labor,26.10.2016,general_election,,
+10000791,79,Rachel Stephen-Smith,Legislative Assembly,Kurrajong,ACT Labor,26.10.2016,general_election,,
+10000801,80,Candice Burch,Legislative Assembly,Kurrajong,Canberra Liberals,13.12.2017,by_election,17.10.2020,general_election
+10000811,81,Deepak-Raj Gupta,Legislative Assembly,Yerrabi,ACT Labor,23.7.2019,by_election,17.10.2020,general_election
+10000821,82,Johnathan Davis,Legislative Assembly,Brindabella,ACT Greens,28.10.2020,general_election,12.11.2023,resigned
+10000831,83,Andrew Braddock,Legislative Assembly,Yerrabi,ACT Greens,28.10.2020,general_election,,
+10000841,84,Peter Cain,Legislative Assembly,Ginninderra,Canberra Liberals,28.10.2020,general_election,27.11.2026,changed_party
+10000843,84,Peter Cain,Legislative Assembly,Ginninderra,Independent,28.11.2026,changed_party,,
+10000851,85,Leanne Castley,Legislative Assembly,Yerrabi,Canberra Liberals,28.10.2020,general_election,2.6.2026,changed_party
+10000853,85,Leanne Castley,Legislative Assembly,Yerrabi,Independent,3.6.2026,changed_party,,
+10000861,86,Jo Clay,Legislative Assembly,Ginninderra,ACT Greens,28.10.2020,general_election,,
+10000871,87,Emma Davidson,Legislative Assembly,Murrumbidgee,ACT Greens,28.10.2020,general_election,19.10.2024,general_election
+10000881,88,Marisa Paterson,Legislative Assembly,Murrumbidgee,ACT Labor,28.10.2020,general_election,,
+10000891,89,Rebecca Vassarotti,Legislative Assembly,Kurrajong,ACT Greens,28.10.2020,general_election,19.10.2024,general_election
+10000893,89,Rebecca Vassarotti,Legislative Assembly,Kurrajong,ACT Greens,5.6.2026,by_election,,
+10000901,90,Ed Cocks,Legislative Assembly,Murrumbidgee,Canberra Liberals,22.6.2022,by_election,,
+10000911,91,Laura Nuttall,Legislative Assembly,Brindabella,ACT Greens,28.11.2023,by_election,,
+10000921,92,Chiaka Barry,Legislative Assembly,Ginninderra,Canberra Liberals,30.10.2024,general_election,,
+10000931,93,Fiona Carrick,Legislative Assembly,Murrumbidgee,Independent,30.10.2024,general_election,,
+10000941,94,Thomas Emerson,Legislative Assembly,Kurrajong,Independents for Canberra,30.10.2024,general_election,4.2.2025,changed_party
+10000943,94,Thomas Emerson,Legislative Assembly,Kurrajong,Independent,5.2.2025,changed_party,,
+10000951,95,Deborah Morris,Legislative Assembly,Brindabella,Canberra Liberals,30.10.2024,general_election,,
+10000961,96,Caitlin Tough,Legislative Assembly,Brindabella,ACT Labor,30.10.2024,general_election,,
+10000971,97,Taimus Werner-Gibbings,Legislative Assembly,Brindabella,ACT Labor,30.10.2024,general_election,,

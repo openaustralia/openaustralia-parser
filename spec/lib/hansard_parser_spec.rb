@@ -171,6 +171,12 @@ RSpec.describe HansardParser do
       expect(proof_days).to eq []
     end
 
+    it "reads only the header, so a proof tag further into the file does not count" do
+      cache(House.senate, "2026-02-03", "#{' ' * HansardParser::ORIGXML_HEADER_BYTES}<proof>1</proof>")
+
+      expect(proof_days).to eq []
+    end
+
     # The alert mailer skips anything dated more than 8 weeks ago, and the guard adds a week.
     it "never picks a day that loading again could email people about" do
       cache(House.senate, "2026-09-18", day_xml(1)) # 63 days before today: not old enough
@@ -352,10 +358,10 @@ RSpec.describe HansardParser do
         allow(parser).to receive(:parse_date_house)
       end
 
-      it "refreshes a cached proof day, then parses it" do
-        allow(parser).to receive(:hansard_day_on_date).and_return(instance_double(HansardDay, in_proof?: true))
+      it "refreshes a cached proof day, then parses it, and returns what the refresh did" do
+        allow(parser).to receive_messages(hansard_day_on_date: instance_double(HansardDay, in_proof?: true), refresh_origxml: :unchanged)
 
-        parser.parse_date_house_only_in_proof(date, xml_filename, House.senate)
+        expect(parser.parse_date_house_only_in_proof(date, xml_filename, House.senate)).to eq :unchanged
 
         expect(parser).to have_received(:refresh_origxml).with(date, House.senate).ordered
         expect(parser).to have_received(:parse_date_house).with(date, xml_filename, House.senate).ordered

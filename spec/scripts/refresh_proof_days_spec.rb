@@ -12,7 +12,7 @@ RSpec.describe RefreshProofDays do
   let(:output_dir) { Dir.mktmpdir }
   let(:parser) do
     instance_double(HansardParser, proof_days: days, aph_blocked?: false, days_without_proof_flag: days, cached_proof: true,
-                                   parse_date_house_only_in_proof: nil, parse_date_house: nil, house_directory_name: "senate_debates")
+                                   parse_date_house_only_in_proof: :replaced, parse_date_house: nil, house_directory_name: "senate_debates")
   end
   let(:days) { [[Date.new(2026, 2, 5), House.senate], [Date.new(2026, 2, 4), House.senate]] }
   let(:script) { described_class.new(["--output-dir=#{output_dir}", *arguments]) }
@@ -21,7 +21,7 @@ RSpec.describe RefreshProofDays do
   before do
     allow(PeopleCSVReader).to receive(:read_members).and_return(People.new)
     allow(HansardParser).to receive(:new).and_return(parser)
-    allow(script).to receive(:system)
+    allow(script).to receive(:system).and_return(true)
     allow(script).to receive(:puts)
   end
 
@@ -80,6 +80,20 @@ RSpec.describe RefreshProofDays do
     end
   end
 
+  it "does not pass --force to xml2db.pl by default" do
+    script.run
+    expect(script).not_to have_received(:system).with(a_string_including("--force"))
+  end
+
+  context "with --force" do
+    let(:arguments) { ["--force"] }
+
+    it "passes --force to xml2db.pl for each date" do
+      script.run
+      expect(script).to have_received(:system).with(a_string_including("--from=2026-02-04 --to=2026-02-04 --debates --senatedebates --force")).once
+    end
+  end
+
   context "with --no-load" do
     let(:arguments) { ["--no-load"] }
 
@@ -95,15 +109,31 @@ RSpec.describe RefreshProofDays do
     end
 
     it "stops, loads only the days it finished, and leaves the rest for the next run" do
-      script.run
+      expect { script.run }.to raise_error(SystemExit) { |error| expect(error.status).to eq 1 }
       expect(parser).to have_received(:parse_date_house_only_in_proof).twice
       expect(script).not_to have_received(:system).with(a_string_including("--from=2026-02-04"))
       expect(script).to have_received(:system).with(a_string_including("--from=2026-02-05")).once
       expect(script).to have_received(:puts).with(a_string_including("refusing requests"))
+      expect(script).to have_received(:puts).with("Refreshed 1 of 2 days, 0 failed")
     end
+  end
 
-    it "does not count it as a failure" do
-      expect { script.run }.not_to raise_error
+  context "when the fresh copy is unchanged or the fetch keeps the cache" do
+    before { allow(parser).to receive(:parse_date_house_only_in_proof).and_return(:unchanged, :kept) }
+
+    it "does not count or load those days" do
+      script.run
+      expect(script).not_to have_received(:system)
+      expect(script).to have_received(:puts).with("Refreshed 0 of 2 days, 0 failed")
+    end
+  end
+
+  context "when xml2db.pl fails" do
+    before { allow(script).to receive(:system).and_return(false) }
+
+    it "counts the days as failed and exits with an error" do
+      expect { script.run }.to raise_error(SystemExit) { |error| expect(error.status).to eq 1 }
+      expect(script).to have_received(:puts).with("Refreshed 2 of 2 days, 2 failed")
     end
   end
 
