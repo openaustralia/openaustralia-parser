@@ -68,6 +68,21 @@ class NswHansardFetcher
     result
   end
 
+  # Only download a listed day if the shared update selects it.
+  def offer_year(plan, year)
+    sitting_days(year).each do |day|
+      date = Date.iso8601(day.fetch("date"))
+      day.fetch("Events").each do |event|
+        next if event.fetch("TocDocId").to_s.empty? # The earlier sittings are PDF-only.
+
+        entry = day.merge(event).except("Events")
+        plan.offer(date, house_directory(entry.fetch("Chamber")), entry, draft: entry.fetch("Uncorrected")) do
+          fetch_chamber_day(date, entry, refresh: true)
+        end
+      end
+    end
+  end
+
   private
 
   def house_directory(chamber)
@@ -87,10 +102,10 @@ class NswHansardFetcher
 
   # Returns :fetched or :skipped. A day is complete when its folder's event.json is the listing's entry, and is
   # fetched again when the listing has changed since, for example when a draft becomes the corrected transcript.
-  def fetch_chamber_day(date, entry)
+  def fetch_chamber_day(date, entry, refresh: false)
     directory = day_directory(date, entry["Chamber"])
     saved = read_json(File.join(directory, "event.json"))
-    return :skipped if saved == entry
+    return :skipped if !refresh && saved == entry
 
     @logger.info "#{date} #{entry['Chamber']}: fetching#{' again, the listing changed' if saved}"
     Sentry.with_child_span(op: "nsw.fetch_day", description: "#{date} #{entry['Chamber']}") do |span|
