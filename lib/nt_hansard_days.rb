@@ -19,6 +19,9 @@ class NtHansardDays
   STORAGE = "https://ntdl-territorystories.s3.amazonaws.com/"
   FINAL = "Debates and Questions"
   DRAFT = "Draft Daily Hansard"
+  # fetch-nt-pdfs.rb accepts a record whose Use names this licence but gives no License link.
+  CC_BY = "https://creativecommons.org/licenses/by/4.0/"
+  CC_BY_USE = "Attribution International 4.0 (CC BY 4.0)"
 
   Day = Struct.new(:date, :draft, :record, :pdf, keyword_init: true)
 
@@ -81,7 +84,7 @@ class NtHansardDays
       handle: record["handle"],
       pdf: STORAGE + record.fetch("pdfpath").split("/").map { |part| URI.encode_www_form_component(part).gsub("+", "%20") }.join("/"),
       rights: metadata["Copyright owner"],
-      licence: metadata["License"]
+      licence: metadata["License"] || ([CC_BY] if metadata["Use"] == [CC_BY_USE])
     }
   end
 

@@ -21,12 +21,14 @@ RSpec.describe NtHansardDays do
     XML
   end
 
+  def metadata = { "Copyright owner" => ["Sample Assembly"], "License" => ["https://example.org/licence"] }
+
   # A fictional record, as fetch-nt-pdfs.rb saves it beside its PDF.
   def record(id, title)
     File.write(File.join(pdf_dir, "#{id}.json"), JSON.generate(
                                                    "title" => title, "start_date" => "2025-05-13T00:00:00.000Z", "handle" => "https://hdl.handle.net/10070/#{id}",
                                                    "pdfpath" => "ts/1/#{id}/sample day.pdf",
-                                                   "metadata" => JSON.generate("Copyright owner" => ["Sample Assembly"], "License" => ["https://example.org/licence"])
+                                                   "metadata" => JSON.generate(metadata)
                                                  ))
     File.write(File.join(pdf_dir, "#{id}.pdf"), "%PDF-")
   end
@@ -82,6 +84,14 @@ RSpec.describe NtHansardDays do
 
     it "keeps the licence" do
       expect(event["licence"]).to eq(["https://example.org/licence"])
+    end
+
+    context "with only Use naming CC BY" do
+      def metadata = { "Copyright owner" => ["Sample Assembly"], "Use" => [described_class::CC_BY_USE] }
+
+      it "links CC BY" do
+        expect(event["licence"]).to eq([described_class::CC_BY])
+      end
     end
   end
 end
