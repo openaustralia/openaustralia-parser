@@ -171,7 +171,7 @@ a directory containing `sources.csv`. Keep the reviewed service periods, origina
 In particular Percy Ferguson's second seat is outside the register's list of service periods, and
 Patrick Lynch's retirement year refers to federal service. Use the dated state service in their biographies.
 
-- **wa id** comes from the [Biographical Register](https://www.parliament.wa.gov.au/Parliament/Library/MPHistoricalData.nsf/ScreenMemberBios).
+- **wa id** normally comes from the [Biographical Register](https://www.parliament.wa.gov.au/Parliament/Library/MPHistoricalData.nsf/ScreenMemberBios).
   Its `viewMemberFMID` list supplies the FileMaker member number and name. Each biography gives the service history.
   The [Assembly](https://www.parliament.wa.gov.au/parliament/memblist.nsf/WebCurrentMembLA) and
   [Council](https://www.parliament.wa.gov.au/parliament/memblist.nsf/WebCurrentMembLC) lists give current names, seats and parties.
@@ -183,10 +183,13 @@ Patrick Lynch's retirement year refers to federal service. Use the dated state s
   For example, WA id 500010 has member id 8500012 for its first Council period.
 - **Dates** describe service. For a Council election the term can start months after polling day.
   The statewide Council replaced the regions on 22 May 2025. A change of house, seat or party starts a new period.
-- **review.csv** gives the name, source URL and reason. A party-only review keeps
-  the dated service with the party blank. Other entries stay out of both import files, including duplicate ids,
-  incomplete dates and conflicting Assembly seat histories. twfy reads only `people.csv` and `members.csv`.
-- **sources.csv** records supplementary evidence by member id. The register supplies the identity.
+- The [historical extraction guide](wa-history.md) covers the early Council and one-off Hansard work.
+  IDs 900010–900450 are local identifiers for 45 early officeholders. Preserve them across exports.
+  Check for collisions with any newly assigned register numbers before adding a biography.
+- **review.csv** retains the register export exceptions. Check the reviewed histories and
+  `sources.csv` before acting on a row. A register parsing failure can have a manually verified period.
+  The loader reads only `people.csv` and `members.csv` in this directory.
+- **sources.csv** records supplementary evidence by member id. Use the register or the linked historical record for identity.
   Where its history is incomplete, check the linked Wikipedia biography or term list, including notes
   on defections, recounts and vacancies. Match the chamber, seat and dates as well as the surname.
   Keep the original member id on the first part of a split period. New periods use unused digits.
