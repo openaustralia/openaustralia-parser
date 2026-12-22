@@ -9,6 +9,8 @@ require "net/http"
 require "nokogiri"
 require "uri"
 
+require_relative "hansard_http_client"
+
 # Builds the Victorian members files, data/vic/people.csv and data/vic/members.csv, from the Parliament of Victoria's
 # own members list and each member's page on its website.
 #
@@ -28,7 +30,7 @@ class VicMembersFetcher
   class Error < StandardError; end
 
   BASE_URL = "https://www.parliament.vic.gov.au"
-  USER_AGENT = "OpenAustralia.org.au Hansard parser (https://github.com/openaustralia/openaustralia-parser)"
+  USER_AGENT = HansardHttpClient::USER_AGENT
   PAGE_SIZE = 100
   ID_OFFSET = 4_000_000
 

@@ -14,15 +14,17 @@ class StateListings
   def scan(state)
     case state
     when "nsw"
-      require_relative "nsw_hansard_fetcher"
-      years(NswHansardFetcher.new(output_dir: @root), 1991)
+      require_relative "nsw_hansard"
+      fetcher, client = state_fetcher(NswHansard.new)
+      years(fetcher, 1991)
     when "vic"
-      require_relative "vic_hansard_fetcher"
-      victoria(VicHansardFetcher.new(output_dir: @root))
+      require_relative "vic_hansard"
+      fetcher, client = state_fetcher(VicHansard.new)
+      victoria(fetcher)
     when "sa"
-      require_relative "sa_hansard_fetcher"
-      client = SaChromeClient.new
-      years(SaHansardFetcher.new(output_dir: @root, client: client), 2007)
+      require_relative "sa_hansard"
+      fetcher, client = state_fetcher(SaHansard.new)
+      years(fetcher, 2007)
     when "wa"
       check_files(state, %w[lib/wa_chrome_client.rb lib/wa_hansard_fetcher.rb lib/wa_pdf_day.rb])
       require_relative "../adapters/wa_state_listings"
@@ -46,6 +48,12 @@ class StateListings
   end
 
   private
+
+  # A fetcher for the state, and its client to close afterwards.
+  def state_fetcher(state)
+    client = state.new_client
+    [StateHansardFetcher.new(state: state, client: client, output_dir: @root), client]
+  end
 
   def years(source, first)
     start = Integer(ENV.fetch("STATE_FIRST_YEAR", first.to_s), 10)

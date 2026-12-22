@@ -5,7 +5,7 @@ require "json"
 require "net/http"
 require "uri"
 
-require_relative "nsw_hansard_fetcher"
+require_relative "hansard_http_client"
 
 # Fills the blank names in data/nsw/people.csv, and the matching blank names in members.csv, from the NSW Parliament's
 # Hansard "by speaker" search, which returns the member's name for a member id. Names already in the files are never
@@ -79,7 +79,7 @@ class NswMemberNames
   def fetch(nsw_id)
     @sleeper.call(@delay) if @delay.positive?
     uri = URI("#{URL}?memberId=#{Integer(nsw_id)}&rowLimit=1")
-    response = Net::HTTP.get_response(uri, { "User-Agent" => NswHansardFetcher::USER_AGENT })
+    response = Net::HTTP.get_response(uri, { "User-Agent" => HansardHttpClient::USER_AGENT })
     raise Error, "#{uri} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
 
     JSON.parse(response.body)["data"]&.find { |member| member["Id"].to_s == nsw_id.to_s }

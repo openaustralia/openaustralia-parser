@@ -4,18 +4,22 @@ require "spec_helper"
 require "state_backfill"
 require "tmpdir"
 require "webmock/rspec"
-require "vic_hansard_fetcher"
+require "vic_hansard"
 
-RSpec.describe VicHansardFetcher do
-  subject(:fetcher) do
-    described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(seconds) { waits << seconds })
-  end
+RSpec.describe VicHansard do
+  subject(:fetcher) { build(sleeper: ->(seconds) { waits << seconds }) }
 
   let(:output_dir) { Dir.mktmpdir }
+
   let(:waits) { [] }
   let(:hits) do
     [entry("HANSARD-1-99", 10, "HANSARD-1-10"), entry("HANSARD-2-99", 20, "HANSARD-2-10"),
      entry("HANSARD-3-99", 10, nil).merge("title" => "2 September 2026")]
+  end
+
+  def build(**)
+    StateHansardFetcher.new(state: described_class.new, client: HansardHttpClient.new, output_dir: output_dir, delay: 0,
+                            logger: Logger.new(nil), sleeper: ->(_) {}, **)
   end
 
   def base
@@ -75,8 +79,8 @@ RSpec.describe VicHansardFetcher do
   end
 
   def force_fetch_day
-    described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: :all)
-                   .fetch(Date.new(2026, 9, 24), Date.new(2026, 9, 24))
+    build(refetch: :all)
+      .fetch(Date.new(2026, 9, 24), Date.new(2026, 9, 24))
   end
 
   it "offers both houses to the backfill without fetching unsupported days" do
@@ -173,11 +177,11 @@ RSpec.describe VicHansardFetcher do
       before { stub_request(:get, "#{base}#{details}/HANSARD-1-11").to_return(body: "<html>Not found</html>") }
 
       it "raises an error" do
-        expect { fetch_day }.to raise_error(VicHansardFetcher::Error, /HANSARD-1-11 is not a Hansard page/)
+        expect { fetch_day }.to raise_error(described_class::Error, /HANSARD-1-11 is not a Hansard page/)
       end
 
       it "leaves no day folder" do
-        fetch_day rescue VicHansardFetcher::Error # rubocop:disable Style/RescueModifier
+        fetch_day rescue described_class::Error # rubocop:disable Style/RescueModifier
         expect(File).not_to exist(assembly_day)
       end
     end
@@ -189,7 +193,7 @@ RSpec.describe VicHansardFetcher do
       end
 
       it "raises an error" do
-        expect { fetch_day }.to raise_error(VicHansardFetcher::Error, /more than 100 days/)
+        expect { fetch_day }.to raise_error(described_class::Error, /more than 100 days/)
       end
     end
 
@@ -229,7 +233,7 @@ RSpec.describe VicHansardFetcher do
   end
 
   describe "#fetch with check" do
-    let(:checker) { described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true) }
+    let(:checker) { build(check: true) }
 
     def check_day
       checker.fetch(Date.new(2026, 9, 24), Date.new(2026, 9, 24))
@@ -258,8 +262,8 @@ RSpec.describe VicHansardFetcher do
 
   describe "#fetch with refetch" do
     def refetch_day(mode)
-      described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: mode)
-                     .fetch(Date.new(2026, 9, 24), Date.new(2026, 9, 24))
+      build(refetch: mode)
+        .fetch(Date.new(2026, 9, 24), Date.new(2026, 9, 24))
     end
 
     it "fetches every saved day again when forced" do

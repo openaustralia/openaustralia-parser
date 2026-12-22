@@ -4,14 +4,13 @@ require "spec_helper"
 require "state_backfill"
 require "tmpdir"
 require "webmock/rspec"
-require "nsw_hansard_fetcher"
+require "nsw_hansard"
 
-RSpec.describe NswHansardFetcher do
-  subject(:fetcher) do
-    described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(seconds) { waits << seconds })
-  end
+RSpec.describe NswHansard do
+  subject(:fetcher) { build(sleeper: ->(seconds) { waits << seconds }) }
 
   let(:output_dir) { Dir.mktmpdir }
+
   let(:waits) { [] }
 
   let(:listing) do
@@ -24,6 +23,11 @@ RSpec.describe NswHansardFetcher do
         { "Chamber" => "Legislative Assembly", "PdfDocId" => "HANSARD-1-08", "TocDocId" => "HANSARD-1-01", "Uncorrected" => false }
       ] }
     ]
+  end
+
+  def build(**)
+    StateHansardFetcher.new(state: described_class.new, client: HansardHttpClient.new, output_dir: output_dir, delay: 0,
+                            logger: Logger.new(nil), sleeper: ->(_) {}, **)
   end
 
   def base
@@ -49,7 +53,7 @@ RSpec.describe NswHansardFetcher do
 
   def save_staging(uncorrected:, fragment: "<hansard>saved earlier</hansard>")
     FileUtils.mkdir_p(File.join(staging_day, "fragments"))
-    File.write(File.join(staging_day, "listing.json"), JSON.generate(assembly_entry(uncorrected: uncorrected)))
+    File.write(File.join(staging_day, ".key"), JSON.generate(assembly_entry(uncorrected: uncorrected)))
     File.write(File.join(staging_day, "fragments", "HANSARD-1-11.xml"), fragment)
   end
 
@@ -85,8 +89,8 @@ RSpec.describe NswHansardFetcher do
   end
 
   def force_fetch_day
-    described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: :all)
-                   .fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+    build(refetch: :all)
+      .fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
   end
 
   it "offers both houses to the backfill without fetching unsupported days" do
@@ -142,7 +146,7 @@ RSpec.describe NswHansardFetcher do
       end
 
       it "leaves no listing marker in the finished day" do
-        expect(File).not_to exist(File.join(assembly_day, "listing.json"))
+        expect(File).not_to exist(File.join(assembly_day, ".key"))
       end
     end
 
@@ -301,6 +305,15 @@ RSpec.describe NswHansardFetcher do
         expect(Dir.exist?(assembly_day)).to be(false)
       end
 
+      it "has already marked the days with no sitting" do
+        begin
+          fetcher.fetch(Date.new(2026, 3, 1), Date.new(2026, 3, 5))
+        rescue described_class::Error
+          nil
+        end
+        expect(File.size(File.join(output_dir, "orig", "nsw_legislative_assembly_debates", "2026-03-04"))).to eq(0)
+      end
+
       it "keeps what it fetched for a later run" do
         begin
           fetch_day
@@ -388,7 +401,7 @@ RSpec.describe NswHansardFetcher do
           nil
         }
       end
-      transaction = Sentry.start_transaction(op: "cli.script", name: "fetch-nsw.rb")
+      transaction = Sentry.start_transaction(op: "cli.script", name: "fetch-state.rb nsw")
       Sentry.get_current_scope.set_span(transaction)
       fetch_day
       transaction.finish
@@ -400,13 +413,13 @@ RSpec.describe NswHansardFetcher do
       expect(spans.select { |span| span[:op] == "nsw.fetch_day" }.map { |span| span[:description] }).to eq(["2026-03-05 Legislative Assembly", "2026-03-05 Legislative Council"])
     end
 
-    it "records how many topics a day had" do
+    it "records how many files a day had" do
       day = spans.find { |span| span[:description] == "2026-03-05 Legislative Assembly" }
-      expect(day[:data]).to include(fragments: 2)
+      expect(day[:data]).to include(files: 4)
     end
 
     it "adds a span for each request" do
-      expect(spans.select { |span| span[:op] == "http.client" }.map { |span| span[:description] }).to include("GET year/2026", "GET daily/fragment/HANSARD-1-11")
+      expect(spans.select { |span| span[:op] == "http.client" }.map { |span| span[:description] }).to include("GET #{base}/year/2026", "GET #{base}/daily/fragment/HANSARD-1-11")
     end
 
     it "records each request's status" do
@@ -415,7 +428,7 @@ RSpec.describe NswHansardFetcher do
   end
 
   describe "#fetch with check" do
-    let(:checker) { described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true) }
+    let(:checker) { build(check: true) }
 
     def check_day
       checker.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
@@ -444,8 +457,8 @@ RSpec.describe NswHansardFetcher do
 
   describe "#fetch with refetch" do
     def refetch_day(mode)
-      described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: mode)
-                     .fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+      build(refetch: mode)
+        .fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
     end
 
     before { fetch_day }
@@ -467,7 +480,7 @@ RSpec.describe NswHansardFetcher do
 
   describe "the calendar of saved days" do
     def fetcher_on(today, **)
-      described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, today: today, **)
+      build(today: today, **)
     end
 
     def day_path(chamber, date)
