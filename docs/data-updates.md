@@ -280,13 +280,14 @@ the loader. Each row gives the ceremony date (`d.m.yyyy`), chamber, space-separa
 Include only people covered by the record, excluding absentees. A missing entry means the date has
 yet to be verified. Never infer a date from the sitting calendar alone.
 
-Members of the House of Assembly from the 29 August 1998 election and members of the Legislative Council
-who sat on or after 1 January 1998 follow the South Australian layout with a `tas id` column.
+The files cover the Council from December 1825 and the House of Assembly from 1856.
+They follow the South Australian layout with a `tas id` column. See the
+[historical records guide](tas-history.md) for early sources and manual extraction.
 The files use the Tasmanian Electoral Commission's Parliamentary Election Reports, recount sheets and
 Council results, supplemented by parliamentary biographies and secondary accounts of earlier departures
 and party changes.
 
-For the 1998 to 2014 openings the source links lead to [Parliament's Hansard search](https://search.parliament.tas.gov.au/).
+For the 1979 to 2014 openings the source links lead to [Parliament's Hansard search](https://search.parliament.tas.gov.au/).
 Open the first House of Assembly document for the sitting date and check the list under **Members sworn**.
 For Council oaths, distinguish a ceremony recorded that day, such as
 [24 May 2022](https://www.parliament.tas.gov.au/__data/assets/pdf_file/0023/55931/lc20tuesday202420may202022.pdf),
