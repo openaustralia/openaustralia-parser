@@ -76,6 +76,19 @@ RSpec.describe NswHansardFetcher do
 
   after { FileUtils.remove_entry(output_dir) }
 
+  def counts(**given)
+    { fetched: 0, skipped: 0, no_sitting: 0, too_recent: 0 }.merge(given)
+  end
+
+  def checked(**given)
+    { missing: 0, skipped: 0, no_sitting: 0 }.merge(given)
+  end
+
+  def force_fetch_day
+    described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: :all)
+                   .fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+  end
+
   it "offers both houses to the backfill without fetching unsupported days" do
     loaded = []
     plan = StateBackfill.new(root: output_dir, inventory: { "assembly" => {}, "council" => {} },
@@ -93,7 +106,7 @@ RSpec.describe NswHansardFetcher do
       let!(:result) { fetcher.fetch(Date.new(2026, 3, 1), Date.new(2026, 3, 31)) }
 
       it "counts the chamber days it fetched" do
-        expect(result).to eq(fetched: 2, skipped: 0)
+        expect(result).to eq(counts(fetched: 2, no_sitting: 60))
       end
 
       it "saves each chamber in its own folder" do
@@ -137,7 +150,7 @@ RSpec.describe NswHansardFetcher do
       before { fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5)) }
 
       it "skips days that are saved and unchanged" do
-        expect(fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))).to eq(fetched: 0, skipped: 2)
+        expect(fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))).to eq(counts(fetched: 0, skipped: 2))
       end
 
       it "makes no further requests for them" do
@@ -155,12 +168,16 @@ RSpec.describe NswHansardFetcher do
         stub_request(:get, %r{#{base}/daily/fragment/HANSARD-1-11}).to_return(body: "<hansard>corrected</hansard>")
       end
 
-      it "fetches that chamber day again" do
-        expect(fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))).to eq(fetched: 1, skipped: 1)
+      it "skips it, as the listing is cached" do
+        expect(fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))).to eq(counts(skipped: 2))
       end
 
-      it "replaces the saved fragments" do
-        fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+      it "fetches every chamber day again with --force" do
+        expect(force_fetch_day).to eq(counts(fetched: 2))
+      end
+
+      it "replaces the saved fragments with --force" do
+        force_fetch_day
         expect(File.read(File.join(assembly_day, "fragments", "HANSARD-1-11.xml"))).to eq("<hansard>corrected</hansard>")
       end
     end
@@ -213,10 +230,10 @@ RSpec.describe NswHansardFetcher do
         fetch_day
         correct_the_draft
         stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-10").to_return(body: toc("HANSARD-1-11"))
-        fetch_day
+        force_fetch_day
       end
 
-      it "removes its fragment" do
+      it "removes its fragment when fetched again" do
         expect(Dir.children(File.join(assembly_day, "fragments"))).to eq(["HANSARD-1-11.xml"])
       end
     end
@@ -394,6 +411,147 @@ RSpec.describe NswHansardFetcher do
 
     it "records each request's status" do
       expect(spans.select { |span| span[:op] == "http.client" }.map { |span| span[:data]["http.response.status_code"] }.uniq).to eq([200])
+    end
+  end
+
+  describe "#fetch with check" do
+    let(:checker) { described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true) }
+
+    def check_day
+      checker.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+    end
+
+    it "counts days not saved yet as missing" do
+      expect(check_day).to eq(checked(missing: 2, skipped: 0))
+    end
+
+    it "fetches nothing" do
+      check_day
+      expect(WebMock).not_to have_requested(:get, %r{daily/})
+    end
+
+    it "counts saved days as present" do
+      fetch_day
+      expect(check_day).to eq(checked(missing: 0, skipped: 2))
+    end
+
+    it "counts a saved day as present even when its listing has changed" do
+      fetch_day
+      correct_the_draft
+      expect(check_day).to eq(checked(missing: 0, skipped: 2))
+    end
+  end
+
+  describe "#fetch with refetch" do
+    def refetch_day(mode)
+      described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: mode)
+                     .fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+    end
+
+    before { fetch_day }
+
+    it "fetches every saved day again when forced" do
+      expect(refetch_day(:all)).to eq(counts(fetched: 2, skipped: 0))
+    end
+
+    it "fetches again only the days still uncorrected with proof" do
+      expect(refetch_day(:proof)).to eq(counts(fetched: 1, skipped: 1))
+    end
+
+    it "asks for the proof day's topics again" do
+      WebMock.reset_executed_requests!
+      refetch_day(:proof)
+      expect(WebMock).to have_requested(:get, "#{base}/daily/fragment/HANSARD-1-11")
+    end
+  end
+
+  describe "the calendar of saved days" do
+    def fetcher_on(today, **)
+      described_class.new(output_dir: output_dir, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, today: today, **)
+    end
+
+    def day_path(chamber, date)
+      File.join(output_dir, "orig", chamber, date)
+    end
+
+    def listing_cache
+      File.join(output_dir, "orig", "nsw_listings", "2026.json")
+    end
+
+    let(:march) { [Date.new(2026, 3, 1), Date.new(2026, 3, 31)] }
+
+    before do
+      stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-01").to_return(body: toc("HANSARD-1-02"))
+    end
+
+    context "when a month is fetched" do
+      before { fetcher_on(Date.new(2026, 12, 21)).fetch(*march) }
+
+      it "saves the listing as the API sent it" do
+        expect(JSON.parse(File.read(listing_cache))).to eq(listing)
+      end
+
+      it "marks a day with no sitting with an empty file" do
+        expect(File.size(day_path("nsw_legislative_assembly_debates", "2026-03-04"))).to eq(0)
+      end
+
+      it "finds the whole month saved or marked when checked, without a request" do
+        WebMock.reset_executed_requests!
+        expect(fetcher_on(Date.new(2026, 12, 21), check: true).fetch(*march)).to eq(checked(skipped: 2, no_sitting: 60))
+        expect(WebMock).not_to have_requested(:get, /.*/)
+      end
+
+      it "reads the listing from the cache for the rest of the year" do
+        WebMock.reset_executed_requests!
+        fetcher_on(Date.new(2026, 12, 21)).fetch(Date.new(2026, 2, 1), Date.new(2026, 2, 28))
+        expect(WebMock).not_to have_requested(:get, "#{base}/year/2026")
+      end
+
+      it "asks for the listing again with --force" do
+        WebMock.reset_executed_requests!
+        fetcher_on(Date.new(2026, 12, 21), refetch: :all).fetch(Date.new(2026, 2, 1), Date.new(2026, 2, 28))
+        expect(WebMock).to have_requested(:get, "#{base}/year/2026").once
+      end
+    end
+
+    context "when days are too recent for the listing to be sure of" do
+      let!(:result) { fetcher_on(Date.new(2026, 3, 10)).fetch(Date.new(2026, 3, 1), Date.new(2026, 3, 10)) }
+
+      it "fetches the sitting days and leaves the others unmarked" do
+        expect(result).to eq(counts(fetched: 2, too_recent: 18))
+      end
+
+      it "writes no empty file for them" do
+        expect(File).not_to exist(day_path("nsw_legislative_assembly_debates", "2026-03-04"))
+      end
+    end
+
+    context "when the cached listing is too old to settle a day" do
+      before do
+        fetcher_on(Date.new(2026, 3, 10)).fetch(Date.new(2026, 3, 1), Date.new(2026, 3, 10))
+        WebMock.reset_executed_requests!
+        fetcher_on(Date.new(2026, 6, 1)).fetch(Date.new(2026, 3, 1), Date.new(2026, 3, 10))
+      end
+
+      it "asks for the listing again" do
+        expect(WebMock).to have_requested(:get, "#{base}/year/2026").once
+      end
+
+      it "then marks the days" do
+        expect(File.size(day_path("nsw_legislative_assembly_debates", "2026-03-04"))).to eq(0)
+      end
+    end
+
+    context "when a day marked as no sitting turns out to be one" do
+      before do
+        FileUtils.mkdir_p(File.dirname(day_path("nsw_legislative_assembly_debates", "2026-03-05")))
+        File.write(day_path("nsw_legislative_assembly_debates", "2026-03-05"), "")
+        fetcher_on(Date.new(2026, 12, 21), refetch: :all).fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5))
+      end
+
+      it "fetches it in place of the empty file with --force" do
+        expect(File).to exist(File.join(day_path("nsw_legislative_assembly_debates", "2026-03-05"), "event.json"))
+      end
     end
   end
 end
