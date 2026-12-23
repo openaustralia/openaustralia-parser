@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require "io/console"
 require "monitor"
 
 # One progress bar for each year with days to fetch, drawn together at the bottom of a terminal and filled in one
@@ -132,7 +133,14 @@ class FetchProgress
 
     lines = @rows.map { |row| bar(row) } + status
     lines.each { |line| @output.write("#{line}\n") }
-    @drawn = lines.size
+    @drawn = rows(lines)
+  end
+
+  # The terminal rows the lines take up, as a long one wraps onto more than one.
+  def rows(lines)
+    width = @output.winsize[1]
+    width = 80 unless width.positive?
+    lines.sum { |line| [line.length.fdiv(width).ceil, 1].max }
   end
 
   def bar(row)
