@@ -51,6 +51,7 @@ jobs:
     - run: cp configuration.yml.example configuration.yml
     - run: bundle exec ./parse-members.rb --no-load
     - run: bundle exec ./postcodes.rb --no-load
+    - run: bundle exec ./find-state-duplicates.rb --state=all --check
   # lint:
   #   runs-on: ubuntu-latest
   #   steps:

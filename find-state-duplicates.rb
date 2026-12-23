@@ -5,23 +5,27 @@ require "csv"
 require "optparse"
 
 # Lists people in one state's files (data/<state>/people.csv) who also appear in data/people.csv (federal) or in
-# another state's files, so someone who sat in both can be linked in data/person-links.csv. Reads the files only.
+# another state's files, so someone who sat in both can be linked in data/person-links.csv, or recorded as a different
+# person in data/person-not-links.csv, or set aside in data/person-unsure.csv while nobody can tell. Reads the files only.
 class StateDuplicates
   HONORIFICS = %w[the hon mr mrs ms miss dr prof professor senator sir dame ac ao am oam mp mlc mla rev].freeze
   # Each state's person ids start here, as twfy numbers them.
   ID_OFFSETS = { "nsw" => 3_000_000, "vic" => 4_000_000, "sa" => 5_000_000, "wa" => 8_000_000, "tas" => 9_000_000, "act" => 10_000_000 }.freeze
 
-  Match = Struct.new(:kind, :state_id, :state_name, :other, :other_id, :person_id, :other_name, :linked, :state_service,
-                     :other_service, keyword_init: true)
+  Match = Struct.new(:kind, :state_id, :state_name, :other, :other_id, :person_id, :other_name, :linked, :different, :unsure,
+                     :state_service, :other_service, keyword_init: true)
 
   def self.parse_args(args)
-    options = { data_dir: File.join(__dir__, "data"), state: "nsw", kinds: ["full name", "middle name"], all: false }
+    options = { data_dir: File.join(__dir__, "data"), states: ["nsw"], kinds: ["full name", "middle name"], all: false, check: false }
     OptionParser.new do |opts|
       opts.banner = "Usage: find-state-duplicates.rb [options]"
-      opts.on("--state=STATE", ID_OFFSETS.keys, "The state to check (default nsw)") { |state| options[:state] = state }
+      opts.on("--state=STATE", ID_OFFSETS.keys + ["all"], "The state to check, or all (default nsw)") do |state|
+        options[:states] = state == "all" ? ID_OFFSETS.keys : [state]
+      end
       opts.on("--data-dir=PATH", "Folder holding people.csv, the state folders and person-links.csv (default data)") { |path| options[:data_dir] = path }
       opts.on("--surnames", "Also list people with the same surname and first initial") { options[:kinds] << "surname only" }
-      opts.on("--linked", "Also list pairs already in person-links.csv") { options[:all] = true }
+      opts.on("--linked", "Also list pairs already in person-links.csv, person-not-links.csv or person-unsure.csv") { options[:all] = true }
+      opts.on("--check", "Exit 1 if any pair is in none of those files") { options[:check] = true }
     end.parse!(args)
     options
   end
@@ -34,22 +38,33 @@ class StateDuplicates
     @all = all
   end
 
+  # Reports on every state given that has a people.csv, and with check, exits 1 if any pair is unchecked.
+  def self.run(data_dir:, states:, check:, **)
+    found = states.select { |state| File.exist?(File.join(data_dir, state, "people.csv")) }
+                  .sum { |state| new(data_dir: data_dir, state: state, **).report }
+    exit 1 if check && found.positive?
+  end
+
+  # Prints the pairs to check, and returns how many are unchecked, whether or not settled pairs are shown too.
   def report
     found = matches.select { |m| @kinds.include?(m.kind) }
-    found = found.reject(&:linked) unless @all
+    unchecked = found.count { |m| !(m.linked || m.different || m.unsure) }
+    found = found.reject { |m| m.linked || m.different || m.unsure } unless @all
     if found.empty?
-      puts "No unlinked duplicates found"
-      return
+      puts "#{@state}: no unchecked duplicates found"
+      return 0
     end
 
     found.group_by(&:kind).each do |kind, group|
-      puts "#{kind} (#{group.size})"
+      puts "#{@state} #{kind} (#{group.size})"
       group.each do |m|
         puts "  #{@state} #{m.state_id} #{m.state_name} (#{m.state_service})"
         other = m.other == "federal" ? "federal person #{m.person_id}" : "#{m.other} #{m.other_id} (person #{m.person_id})"
-        puts "    #{other} #{m.other_name} (#{m.other_service || "no #{m.other} service listed"})#{' [linked]' if m.linked}"
+        puts "    #{other} #{m.other_name} (#{m.other_service || "no #{m.other} service listed"})#{' [linked]' if m.linked}" \
+             "#{' [different]' if m.different}#{' [unsure]' if m.unsure}"
       end
     end
+    unchecked
   end
 
   # Matches of three kinds, strongest first:
@@ -76,7 +91,9 @@ class StateDuplicates
 
         Match.new(kind: kind, state_id: person[:id], state_name: person[:name], other: other, other_id: candidate[:id],
                   person_id: candidate[:person_id], other_name: candidate[:name],
-                  linked: links[[@state.upcase, person[:id]]] == candidate[:person_id],
+                  linked: person[:person_id] == candidate[:person_id],
+                  different: listed?(not_links, person, other, candidate),
+                  unsure: listed?(unsure, person, other, candidate),
                   state_service: service(@state)[person[:id]], other_service: candidate[:service])
       end
     end
@@ -139,6 +156,26 @@ class StateDuplicates
     @links ||= read("person-links.csv").to_h { |row| [[row["state"], row["state id"].to_i], row["person id"].to_i] }
   end
 
+  # Whether a list of pairs holds these two, written from either side.
+  def listed?(pairs, person, other, candidate)
+    pairs.include?([@state.upcase, person[:id], candidate[:person_id]]) ||
+      (other != "federal" && pairs.include?([other.upcase, candidate[:id], person[:person_id]]))
+  end
+
+  # Each pair checked and found to be different people, as [state, state id, the other's person id].
+  def not_links
+    @not_links ||= pairs("person-not-links.csv")
+  end
+
+  # Each pair checked without settling whether they are the same person, kept apart until someone can tell.
+  def unsure
+    @unsure ||= pairs("person-unsure.csv")
+  end
+
+  def pairs(file)
+    read(file).to_set { |row| [row["state"], row["state id"].to_i, row["person id"].to_i] }
+  end
+
   # The first and last years each person in a state sat, by chamber, so a match can be judged against the other's.
   def service(state)
     @service ||= {}
@@ -181,4 +218,4 @@ class StateDuplicates
   end
 end
 
-StateDuplicates.new(**StateDuplicates.parse_args(ARGV)).report if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
+StateDuplicates.run(**StateDuplicates.parse_args(ARGV)) if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
