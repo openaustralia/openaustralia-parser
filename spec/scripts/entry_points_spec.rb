@@ -28,7 +28,7 @@ RSpec.describe "entry scripts" do
 
   entry_scripts.each do |path|
     it "#{File.basename(path)} starts a class it defines or loads" do
-      started_class = self.class.entry_line(path)[/(\w+)\.new\b/, 1]
+      started_class = self.class.entry_line(path)[/(\w+)\.(?:new|run)\b/, 1]
       expect(classes_defined_for(path)).to include(started_class)
     end
   end
