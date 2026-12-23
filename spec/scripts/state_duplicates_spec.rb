@@ -123,6 +123,10 @@ RSpec.describe StateDuplicates do
       it "doesn't exit" do
         expect { described_class.run(data_dir: directory, states: ["nsw"], check: true) }.to output(/no unchecked/).to_stdout
       end
+
+      it "doesn't exit when settled pairs are shown too" do
+        expect { described_class.run(data_dir: directory, states: ["nsw"], check: true, all: true) }.to output(/\[different\]/).to_stdout
+      end
     end
   end
 

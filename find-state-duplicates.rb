@@ -45,9 +45,10 @@ class StateDuplicates
     exit 1 if check && found.positive?
   end
 
-  # Prints the pairs to check, and returns how many there are.
+  # Prints the pairs to check, and returns how many are unchecked, whether or not settled pairs are shown too.
   def report
     found = matches.select { |m| @kinds.include?(m.kind) }
+    unchecked = found.count { |m| !(m.linked || m.different || m.unsure) }
     found = found.reject { |m| m.linked || m.different || m.unsure } unless @all
     if found.empty?
       puts "#{@state}: no unchecked duplicates found"
@@ -63,7 +64,7 @@ class StateDuplicates
              "#{' [different]' if m.different}#{' [unsure]' if m.unsure}"
       end
     end
-    found.size
+    unchecked
   end
 
   # Matches of three kinds, strongest first:
