@@ -100,6 +100,19 @@ RSpec.describe NtHansardDays do
       end
     end
 
+    context "with a final day saved" do
+      def draft = described_class::Day.new(date: Date.new(2025, 5, 13), draft: true, record: {}, pdf: "draft.pdf")
+
+      it "doesn't write a draft over it" do
+        expect(days.write(draft)).to be_nil
+      end
+
+      it "keeps the final day" do
+        days.write(draft)
+        expect(event["draft"]).to be(false)
+      end
+    end
+
     context "with only Use naming CC BY" do
       def metadata = { "Copyright owner" => ["Sample Assembly"], "Use" => [described_class::CC_BY_USE] }
 

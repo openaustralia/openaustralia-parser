@@ -42,9 +42,12 @@ class NtHansardDays
        .sort_by(&:date)
   end
 
-  # Writes one day's folder, and returns the names it couldn't match to a member.
+  # Writes one day's folder, and returns the names it couldn't match to a member, or nil when it kept a saved final day
+  # rather than write a draft over it.
   def write(day)
     folder = File.join(@output_dir, HOUSE_FOLDER, day.date.iso8601)
+    return if day.draft && final?(folder)
+
     parser = NtHansardParser.new(@pdftohtml.call(day.pdf))
     unmatched = Hash.new(0)
     files = { "day.xml" => build(day, parser.items, parser.chair, unmatched).to_xml,
@@ -66,6 +69,11 @@ class NtHansardDays
     raise Error, "#{File.basename(path)}: its PDF was not saved" unless File.exist?(pdf)
 
     Day.new(date: Date.iso8601(record.fetch("start_date")[0, 10]), draft: title.start_with?(DRAFT), record: record, pdf: pdf)
+  end
+
+  def final?(folder)
+    file = File.join(folder, "event.json")
+    File.exist?(file) && JSON.parse(File.read(file))["draft"] == false
   end
 
   def pdftohtml(pdf)

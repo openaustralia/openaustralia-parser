@@ -30,6 +30,8 @@ class ParseNt
     failed = 0
     selected(days.days, options).each do |day|
       unmatched = days.write(day)
+      next puts "#{day.date} draft: kept the final day already saved" if unmatched.nil?
+
       note = unmatched.empty? ? "" : " (not matched: #{unmatched.map { |name, n| "#{name} #{n}" }.join(', ')})"
       puts "#{day.date}#{' draft' if day.draft}#{note}"
     rescue NtHansardDays::Error, NtHansardParser::Error => e
