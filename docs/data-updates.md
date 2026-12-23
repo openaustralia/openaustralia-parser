@@ -28,6 +28,8 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/tas/members.csv` | period of service in a Tasmanian chamber | `d.m.yyyy` |
 | `data/tas/tec-results.txt` | Tasmanian Electoral Commission result page already used | |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
+| `data/person-not-links.csv` | pair of people with matching names, checked and found to be different | |
+| `data/person-unsure.csv` | pair of people with matching names that the sources don't settle | |
 
 **The two date formats are different.** Members files use dots (`21.5.2022`); ministers files use slashes
 (`13/05/2025`). Always use 4-digit years: the date parser accepts `14.2.18` silently and produces the year 18
@@ -354,6 +356,30 @@ after changing this file (`hansard:load-state-members` with the state, such as `
 
 The spec in `spec/lib/person_links_spec.rb` fails if a row names a person who is missing from the files, points at an
 id that no federal or state person has, has the wrong name, or lists a state person twice.
+
+### data/person-not-links.csv and data/person-unsure.csv
+
+`find-state-duplicates.rb` lists people whose names match across parliaments. Every pair it finds goes in one of three
+files once someone has checked it against a primary source: `person-links.csv` if they are the same person,
+`person-not-links.csv` if they are different people, or `person-unsure.csv` if the sources don't settle it.
+
+Both files have the columns `person id, state, state id, name, other name` and a last column of evidence. A row names
+the state member by **state** and **state id**, and the other person by the **person id** the site gives them, as
+the script prints it. A pair between two states can be written from either side. Cite the source in the last
+column, such as a parliament's former member page or the Australian Dictionary of Biography, and say why the two
+can't be one person: dates of birth or death, or both sitting at the same time. In `person-unsure.csv`, say what
+would settle it instead.
+
+Check the files with:
+
+```
+bundle exec ./find-state-duplicates.rb --state=all --check
+```
+
+It lists the full-name and middle-name matches that are in none of the three files, and exits 1 if there are any. CI
+runs it on every pull request, so new members' data fails until each new match is checked. `--linked` also lists
+the pairs already settled, tagged `[linked]`, `[different]` or `[unsure]`. Only `person-links.csv` changes what
+twfy loads.
 
 Workflows, as for the federal files:
 - **Someone leaves:** fill in the end date and reason on their last row.
