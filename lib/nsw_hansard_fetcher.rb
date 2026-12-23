@@ -42,6 +42,9 @@ class NswHansardFetcher
 
   RETRIES = 4
 
+  # Topic ids name files and go into request URLs, so nothing else is accepted from the table of contents.
+  TOPIC_ID = /\AHANSARD-[0-9-]+\z/
+
   # Trouble with the connection, which a later try can get past.
   NETWORK_ERRORS = [
     Net::OpenTimeout, Net::ReadTimeout, SocketError, Errno::ECONNRESET, Errno::ETIMEDOUT, OpenSSL::SSL::SSLError, IOError
@@ -176,6 +179,9 @@ class NswHansardFetcher
   def fragment_ids(toc)
     ids = Nokogiri::XML(toc).xpath("//topic[@uid]").map { |topic| topic["uid"] }.uniq
     raise Error, "The table of contents lists no topics" if ids.empty?
+
+    unexpected = ids.grep_v(TOPIC_ID)
+    raise Error, "The table of contents lists an unexpected topic id #{unexpected.first.inspect}" unless unexpected.empty?
 
     ids
   end

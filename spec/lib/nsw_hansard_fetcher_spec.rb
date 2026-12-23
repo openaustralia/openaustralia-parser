@@ -343,6 +343,15 @@ RSpec.describe NswHansardFetcher do
       end
     end
 
+    context "when a topic id is not a Hansard document id" do
+      before { stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-10").to_return(body: toc("../../../evil")) }
+
+      it "stops without asking for it" do
+        expect { fetch_day }.to raise_error(described_class::Error, /unexpected topic id/)
+        expect(WebMock).not_to have_requested(:get, %r{daily/fragment})
+      end
+    end
+
     context "when a fragment is not XML" do
       before { stub_request(:get, "#{base}/daily/fragment/HANSARD-1-11").to_return(body: "<p>Service unavailable") }
 
