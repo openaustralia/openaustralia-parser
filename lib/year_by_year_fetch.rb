@@ -114,11 +114,11 @@ module YearByYearFetch
     @logger.info "#{year}: marked #{chamber_days(marked)} with nothing to fetch" if marked.positive?
   end
 
-  # The listing's days, and the last date it is sure of. It is asked for when it isn't cached, with --force, or when
-  # it is too old to settle a day to fetch.
+  # The listing's days, and the last date it is sure of. It is asked for when it isn't cached, with --force, with
+  # --proof when a saved day is to be fetched again, or when it is too old to settle a day to fetch.
   def listing(key, todo)
     path = File.join(@orig_dir, self.class::LISTING_DIRECTORY, "#{key}.json")
-    fresh = @refetch == :all || !File.exist?(path)
+    fresh = @refetch == :all || !File.exist?(path) || (@refetch == :proof && refetching_saved?(key, todo))
     save_listing(path, key) if fresh
     days = listed_days(key, File.read(path))
     if !fresh && unsettled?(key, todo, days, settled_through(path))
@@ -141,6 +141,12 @@ module YearByYearFetch
 
   def settled_through(path)
     File.mtime(path).to_date - SETTLE_DAYS
+  end
+
+  def refetching_saved?(key, todo)
+    todo.any? do |date, chamber|
+      listing_key(date) == key && File.file?(File.join(@orig_dir, chamber, date.to_s, "event.json"))
+    end
   end
 
   # Whether a day to fetch under this key is neither listed nor old enough to mark.

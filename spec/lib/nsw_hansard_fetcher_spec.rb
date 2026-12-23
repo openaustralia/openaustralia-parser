@@ -458,6 +458,13 @@ RSpec.describe NswHansardFetcher do
       expect(refetch_day(:proof)).to eq(counts(fetched: 1, skipped: 1))
     end
 
+    it "asks for the listing again, so a finalised day is no longer a proof" do
+      correct_the_draft
+      refetch_day(:proof)
+
+      expect(JSON.parse(File.read(File.join(assembly_day, "event.json")))["Uncorrected"]).to be(false)
+    end
+
     it "asks for the proof day's topics again" do
       WebMock.reset_executed_requests!
       refetch_day(:proof)
