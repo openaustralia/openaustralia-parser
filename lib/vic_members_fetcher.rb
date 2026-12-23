@@ -86,8 +86,9 @@ class VicMembersFetcher
   end
 
   # The address of the photo a member's profile page shows, larger than the members list's, or nil if it has none.
-  def profile_photo(id, profile)
-    image = Nokogiri::HTML(cached_page(id, profile)).at_css("meta[property='og:image']")&.[]("content")
+  # refresh: fetch the profile page again even if it's saved.
+  def profile_photo(id, profile, refresh: false)
+    image = Nokogiri::HTML(cached_page(id, profile, refresh: refresh)).at_css("meta[property='og:image']")&.[]("content")
     URI(image).path if image&.include?("member-photo/")
   end
 
@@ -316,9 +317,9 @@ class VicMembersFetcher
     node ? node.text.gsub(/[[:space:]]+/, " ").strip : ""
   end
 
-  def cached_page(id, path)
+  def cached_page(id, path, refresh: false)
     file = File.join(@cache_dir, "#{id}.html")
-    return File.read(file) if File.exist?(file)
+    return File.read(file) if !refresh && File.exist?(file)
 
     body = get(path)
     FileUtils.mkdir_p(@cache_dir)

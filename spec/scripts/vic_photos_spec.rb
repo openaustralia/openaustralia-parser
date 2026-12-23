@@ -79,6 +79,11 @@ RSpec.describe VicPhotos do
     expect { run(force: true) }.to output(/Wrote 1 photos/).to_stdout
   end
 
+  it "fetches the profile page again with force" do
+    expect { run(force: true) }.to output.to_stdout
+    expect(fetcher).to have_received(:profile_photo).with(1, "/members/pat/", refresh: true)
+  end
+
   it "keeps a linked person's federal photo with force" do
     expect { run(force: true) }.to output.to_stdout
     expect(File.read(File.join(output_dir, "mps", "19999.jpg"))).to eq("federal")

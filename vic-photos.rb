@@ -23,7 +23,7 @@ class VicPhotos
       opts.on("--output-dir=PATH", "Write into PATH/{mps,mpsL,mpsXL} instead of twfy's FILEIMAGEPATH") do |path|
         options[:output] = path
       end
-      opts.on("--force", "Fetch every photo again, even one already there; a linked person's federal photo is still kept") do
+      opts.on("--force", "Fetch every profile page and photo again, even one already there; a linked person's federal photo is still kept") do
         options[:force] = true
       end
     end.parse!(args)
@@ -71,7 +71,7 @@ class VicPhotos
       return :already
     end
 
-    path = @fetcher.profile_photo(vic_id, profile)
+    path = @fetcher.profile_photo(vic_id, profile, refresh: @force)
     unless path
       @logger.info "#{label}: no photo on the profile page"
       return :no_photo

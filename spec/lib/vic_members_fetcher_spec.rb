@@ -144,6 +144,24 @@ RSpec.describe VicMembersFetcher do
     it "gives nil when the profile page has no photo" do
       expect(fetcher.profile_photo(9001, "/members/pat/")).to be_nil
     end
+
+    context "with a saved page that has changed" do
+      before do
+        stub_request(:get, "https://www.parliament.vic.gov.au/members/pat/").to_return(
+          { body: "<p>No photo</p>" },
+          { body: '<meta property="og:image" content="https://www.parliament.vic.gov.au/new/member-photo/9001.jpg" />' }
+        )
+        fetcher.profile_photo(9001, "/members/pat/")
+      end
+
+      it "keeps the saved page" do
+        expect(fetcher.profile_photo(9001, "/members/pat/")).to be_nil
+      end
+
+      it "fetches it again with refresh" do
+        expect(fetcher.profile_photo(9001, "/members/pat/", refresh: true)).to eq("/new/member-photo/9001.jpg")
+      end
+    end
   end
 
   describe "#split_name" do
