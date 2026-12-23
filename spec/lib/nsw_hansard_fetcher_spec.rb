@@ -514,6 +514,15 @@ RSpec.describe NswHansardFetcher do
       end
     end
 
+    context "when the Parliament answers with something that is not a listing" do
+      before { stub_request(:get, "#{base}/year/2026").to_return(body: "<html>Unavailable</html>") }
+
+      it "does not cache it" do
+        expect { fetch_day }.to raise_error(described_class::Error, /not JSON/)
+        expect(File).not_to exist(File.join(output_dir, "orig", "nsw_listings", "2026.json"))
+      end
+    end
+
     context "when days are too recent for the listing to be sure of" do
       let!(:result) { fetcher_on(Date.new(2026, 3, 10)).fetch(Date.new(2026, 3, 1), Date.new(2026, 3, 10)) }
 

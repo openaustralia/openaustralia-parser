@@ -133,6 +133,8 @@ module YearByYearFetch
     body = request_listing(key)
     FileUtils.mkdir_p(File.dirname(path))
     File.binwrite("#{path}.tmp", body)
+    # Raises for an error page or broken listing, before it can replace the cached one.
+    listed_days(key, File.read("#{path}.tmp"))
     File.rename("#{path}.tmp", path)
     FileUtils.touch(path, mtime: @today.to_time)
   end
