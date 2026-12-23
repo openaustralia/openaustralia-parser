@@ -44,13 +44,14 @@ class NtHansardDays
 
   # Writes one day's folder, and returns the names it couldn't match to a member.
   def write(day)
+    folder = File.join(@output_dir, HOUSE_FOLDER, day.date.iso8601)
     parser = NtHansardParser.new(@pdftohtml.call(day.pdf))
     unmatched = Hash.new(0)
-    document = build(day, parser.items, parser.chair, unmatched)
-    folder = File.join(@output_dir, HOUSE_FOLDER, day.date.iso8601)
+    files = { "day.xml" => build(day, parser.items, parser.chair, unmatched).to_xml,
+              "event.json" => "#{JSON.pretty_generate(event(day))}\n" }
     FileUtils.mkdir_p(folder)
-    File.write(File.join(folder, "day.xml"), document.to_xml)
-    File.write(File.join(folder, "event.json"), "#{JSON.pretty_generate(event(day))}\n")
+    files.each { |name, content| File.write(File.join(folder, "#{name}.tmp"), content) }
+    files.each_key { |name| File.rename(File.join(folder, "#{name}.tmp"), File.join(folder, name)) }
     unmatched
   end
 

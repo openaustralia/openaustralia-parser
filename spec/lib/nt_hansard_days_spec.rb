@@ -86,6 +86,20 @@ RSpec.describe NtHansardDays do
       expect(event["licence"]).to eq(["https://example.org/licence"])
     end
 
+    context "when the details can't be built" do
+      before do
+        broken = days.days.first.dup.tap { |day| day.record = day.record.except("pdfpath") }
+        heading = '<?xml version="1.0"?><pdf2xml><page number="2"><text top="80" left="400"><b>MOTION</b></text></page></pdf2xml>'
+        described_class.new(pdf_dir: pdf_dir, output_dir: output_dir, speakers: speakers, pdftohtml: ->(_pdf) { heading }).write(broken)
+      rescue KeyError
+        nil
+      end
+
+      it "keeps the saved transcript" do
+        expect(xml.at_xpath("//speech")).not_to be_nil
+      end
+    end
+
     context "with only Use naming CC BY" do
       def metadata = { "Copyright owner" => ["Sample Assembly"], "Use" => [described_class::CC_BY_USE] }
 
