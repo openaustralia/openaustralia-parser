@@ -84,7 +84,13 @@ bundle exec ./parse-members.rb --no-load   # data-file sanity checks, no DB writ
 bundle exec ./postcodes.rb --no-load
 bundle exec rake db:stats / db:backup / db:validate_encoding
 script/console                       # loads lib/**/*.rb into IRB
+qlty check --upstream origin/main    # the issues the PR's "qlty check" status counts
+qlty check --all                     # every file, not just this branch's changes
 ```
+
+Qlty checks every PR with the linters in `.qlty/qlty.toml` (zizmor, RuboCop, osv-scanner and others), and the `test` job
+uploads coverage to it. Its results page on qlty.sh needs a sign-in, so run the Qlty CLI (`curl https://qlty.sh | sh`)
+to see the issues behind a failing status.
 
 `bin/run <script>` is the production wrapper (picks the Ruby manager, dispatches .rb/.pl/.php); you don't need it
 locally.
