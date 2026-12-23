@@ -38,6 +38,10 @@ jobs:
     - run: bundle exec rspec
       env:
         EXCLUDE_NEWS: "1"
+    - uses: qltysh/qlty-action/coverage@v2
+      with:
+        token: ${{ secrets.QLTY_COVERAGE_TOKEN }}
+        files: coverage/.resultset.json
   scripts:
     runs-on: ubuntu-latest
     env:
