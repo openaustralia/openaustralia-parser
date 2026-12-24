@@ -88,6 +88,45 @@ RSpec.describe StateDuplicates do
       end
     end
 
+    context "with different dates of birth on both sides" do
+      before do
+        add_victoria
+        File.write(File.join(directory, "nsw", "people.csv"), "nsw id,title,first name,last name,dob\n2,Mr,Samuel,Example,1901-02-03\n")
+        File.write(File.join(directory, "vic", "people.csv"), "vic id,title,first name,last name,dob\n2,Mr,Samuel,Example,1931-04-05\n")
+      end
+
+      it "settles the pair" do
+        expect(described_class.new(data_dir: directory, state: "nsw").matches.find { |m| m.other == "vic" }.settled?).to be(true)
+      end
+    end
+
+    context "with the same date of birth on both sides" do
+      before do
+        add_victoria
+        File.write(File.join(directory, "nsw", "people.csv"), "nsw id,title,first name,last name,dob\n2,Mr,Samuel,Example,1901-02-03\n")
+        File.write(File.join(directory, "vic", "people.csv"), "vic id,title,first name,last name,dob\n2,Mr,Samuel,Example,1901-02-03\n")
+      end
+
+      it "leaves the pair unchecked" do
+        expect(described_class.new(data_dir: directory, state: "nsw").matches.find { |m| m.other == "vic" }.settled?).to be(false)
+      end
+    end
+
+    context "with a federal birthday and a state year alone" do
+      let(:federal_people) do
+        <<~CSV
+          person count,aph id,name,birthday,alt name,,,,,
+          2,BBB,Samuel Example,1901-2-3,,,,,,
+        CSV
+      end
+
+      before { File.write(File.join(directory, "nsw", "people.csv"), "nsw id,title,first name,last name,dob\n2,Mr,Samuel,Example,1931\n") }
+
+      it "leaves the pair unchecked" do
+        expect(check.settled?).to be(false)
+      end
+    end
+
     context "with the other state's person linked to this one" do
       before do
         add_victoria

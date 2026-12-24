@@ -2,18 +2,29 @@
 # frozen_string_literal: true
 
 require "csv"
+require "date"
 require "optparse"
 
 # Lists people in one state's files (data/<state>/people.csv) who also appear in data/people.csv (federal) or in
 # another state's files, so someone who sat in both can be linked in data/person-links.csv, or recorded as a different
-# person in data/person-not-links.csv, or set aside in data/person-unsure.csv while nobody can tell. Reads the files only.
+# person in data/person-not-links.csv, or set aside in data/person-unsure.csv while nobody can tell. A pair whose dates
+# of birth are both known and differ is settled as different people. Reads the files only.
 class StateDuplicates
   HONORIFICS = %w[the hon mr mrs ms miss dr prof professor senator sir dame ac ao am oam mp mlc mla rev].freeze
   # Each state's person ids start here, as twfy numbers them.
   ID_OFFSETS = { "nsw" => 3_000_000, "vic" => 4_000_000, "sa" => 5_000_000, "wa" => 8_000_000, "tas" => 9_000_000, "act" => 10_000_000 }.freeze
 
   Match = Struct.new(:kind, :state_id, :state_name, :other, :other_id, :person_id, :other_name, :linked, :different, :unsure,
-                     :state_service, :other_service, keyword_init: true)
+                     :state_service, :other_service, :state_dob, :other_dob, keyword_init: true) do
+    # Whether both dates of birth are known and differ, which settles the pair as different people.
+    def born_apart?
+      !state_dob.nil? && !other_dob.nil? && state_dob != other_dob
+    end
+
+    def settled?
+      linked || different || unsure || born_apart?
+    end
+  end
 
   def self.parse_args(args)
     options = { data_dir: File.join(__dir__, "data"), states: ["nsw"], kinds: ["full name", "middle name"], all: false, check: false }
@@ -48,8 +59,8 @@ class StateDuplicates
   # Prints the pairs to check, and returns how many are unchecked, whether or not settled pairs are shown too.
   def report
     found = matches.select { |m| @kinds.include?(m.kind) }
-    unchecked = found.count { |m| !(m.linked || m.different || m.unsure) }
-    found = found.reject { |m| m.linked || m.different || m.unsure } unless @all
+    unchecked = found.count { |m| !m.settled? }
+    found = found.reject(&:settled?) unless @all
     if found.empty?
       puts "#{@state}: no unchecked duplicates found"
       return 0
@@ -58,10 +69,11 @@ class StateDuplicates
     found.group_by(&:kind).each do |kind, group|
       puts "#{@state} #{kind} (#{group.size})"
       group.each do |m|
-        puts "  #{@state} #{m.state_id} #{m.state_name} (#{m.state_service})"
+        puts "  #{@state} #{m.state_id} #{m.state_name} (#{m.state_service}#{born(m.state_dob)})"
         other = m.other == "federal" ? "federal person #{m.person_id}" : "#{m.other} #{m.other_id} (person #{m.person_id})"
-        puts "    #{other} #{m.other_name} (#{m.other_service || "no #{m.other} service listed"})#{' [linked]' if m.linked}" \
-             "#{' [different]' if m.different}#{' [unsure]' if m.unsure}"
+        puts "    #{other} #{m.other_name} (#{m.other_service || "no #{m.other} service listed"}#{born(m.other_dob)})" \
+             "#{' [linked]' if m.linked}#{' [different]' if m.different}#{' [unsure]' if m.unsure}" \
+             "#{' [born apart]' if m.born_apart? && !(m.linked || m.different || m.unsure)}"
       end
     end
     unchecked
@@ -83,6 +95,17 @@ class StateDuplicates
 
   private
 
+  def born(dob)
+    dob ? ", born #{dob.iso8601}" : ""
+  end
+
+  # A full date of birth, written yyyy-mm-dd, or nil for a blank, a year alone or anything else.
+  def dob(text)
+    Date.strptime(text.to_s.strip, "%Y-%m-%d") if text.to_s.strip.match?(/\A\d{4}-\d{1,2}-\d{1,2}\z/)
+  rescue Date::Error
+    nil
+  end
+
   def matches_for(person)
     others.flat_map do |other|
       candidates(other).filter_map do |candidate|
@@ -94,7 +117,8 @@ class StateDuplicates
                   linked: person[:person_id] == candidate[:person_id],
                   different: listed?(not_links, person, other, candidate),
                   unsure: listed?(unsure, person, other, candidate),
-                  state_service: service(@state)[person[:id]], other_service: candidate[:service])
+                  state_service: service(@state)[person[:id]], other_service: candidate[:service],
+                  state_dob: person[:dob], other_dob: candidate[:dob])
       end
     end
   end
@@ -136,7 +160,7 @@ class StateDuplicates
       next if name.empty?
 
       id = row["#{state} id"].to_i
-      { id: id, name: name, tokens: tokens(name), names: [tokens(name)], service: service(state)[id],
+      { id: id, name: name, tokens: tokens(name), names: [tokens(name)], service: service(state)[id], dob: dob(row["dob"]),
         person_id: links[[state.upcase, id]] || (ID_OFFSETS.fetch(state) + id) }
     end
   end
@@ -147,7 +171,8 @@ class StateDuplicates
 
       names = [row["name"], *row.fields[4..]].compact.map { |name| tokens(name) }.reject(&:empty?)
       person_id = 10_000 + row["person count"].to_i
-      { id: person_id, person_id: person_id, name: row["name"], names: names, service: federal_service(names) }
+      { id: person_id, person_id: person_id, name: row["name"], names: names, service: federal_service(names),
+        dob: dob(row["birthday"]) }
     end
   end
 
