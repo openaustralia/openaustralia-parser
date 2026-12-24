@@ -399,6 +399,11 @@ The files use the Tasmanian Electoral Commission's Parliamentary Election Report
 Council results, supplemented by parliamentary biographies and secondary accounts of earlier departures
 and party changes.
 
+`people.csv` also has `dob` and `date of death` in `yyyy-mm-dd`, free-text `positions held`, and a `source` URL.
+These are source data, not fields loaded by twfy's state member importer. The biography and photo workflow, including
+small test batches and a review file for unmatched names and uncertain dates, is in the README's Tasmanian members
+section. A blank date does not mean the person is alive or that a date does not exist.
+
 For the 1979 to 2014 openings the source links lead to [Parliament's Hansard search](https://search.parliament.tas.gov.au/).
 Open the first House of Assembly document for the sitting date and check the list under **Members sworn**.
 For Council oaths, distinguish a ceremony recorded that day, such as

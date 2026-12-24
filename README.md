@@ -269,6 +269,38 @@ bundle exec ./fetch-sa-members.rb tmp/sa-data
 
 In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into the dev database.
 
+### Tasmanian member biographies and photos
+
+The [Parliament's alphabetical index](https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/a)
+links to biographies from 1856. Its site can refuse ordinary HTTP and headless browsers. In a browser that can open
+the site, paste `scripts/tas-browser-export.js` into the developer console, then run:
+
+```js
+await exportTasMembers("a")
+```
+
+This downloads an index and at most three biographies and photos as a JSON Lines file. Check the first batch before
+increasing the limit; to resume use, for example, `await exportTasMembers("a", { offset: 3, limit: 3 })`. The console
+reports the next offset. If a request fails it saves completed records, reports the error and stops; resume at the
+reported offset. Repeat for other letters as needed.
+
+Import the export and test selected Tasmania IDs in a scratch directory first:
+
+```sh
+bundle exec ruby tas-biographies.rb --cache-only --input=/path/to/tas-a-export.jsonl
+bundle exec ruby tas-biographies.rb --output-dir=tmp/tas-photos --ids=131,136
+```
+
+The cache under `tmp/tas-members` contains the downloaded pages and original photos and is not committed. The
+importer reads the cache without another request, matches unique names against the index and biography (allowing
+additional given names), fills
+blank dates and positions and their biography source URL in `data/tas/people.csv`, and writes `review.csv` and three JPEG sizes in the output
+directory. Unmatched or conflicting records need manual review. Full dates are ISO format; partial or invalid dates
+are reported rather than guessed. Existing values are not overwritten. Omit `--ids` only after checking a small batch.
+The output directory's existing files are preserved, including linked people's photos, but a scratch directory cannot
+protect photos stored elsewhere: check the destination before copying staged images. Neither the cache nor the
+downloaded photos should be committed. Check image reuse conditions before publication.
+
 ### ACT Hansard
 
 The shared state update scans PDFs from the Eleventh Assembly opening on 6 November 2024.
