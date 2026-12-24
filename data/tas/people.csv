@@ -32,7 +32,7 @@ tas id,title,first name,last name,dob,date of death,positions held,source
 31,,Peter,Hodgman
 32,,Judy,Jackson
 33,,Gill,James
-34,,Steven,Kons
+34,,Steven,Kons,1962-09-17
 35,,Paul,Lennon
 36,,David,Llewellyn
 37,,Frank,Madill
@@ -53,7 +53,7 @@ tas id,title,first name,last name,dob,date of death,positions held,source
 52,,Michael,Hodgman
 53,,Martin,McManus
 54,,Neville,Oliver
-55,,Kerry,Finch
+55,,Kerry,Finch,1948-11-04
 56,,Kim,Booth
 57,,Lara,Giddings
 58,,Peter,Gutwein
@@ -77,14 +77,14 @@ tas id,title,first name,last name,dob,date of death,positions held,source
 76,,Cassy,O'Connor
 77,,Daniel,Hulme
 78,,Michael,Gaffney
-79,,Vanessa,Goodwin
+79,,Vanessa,Goodwin,1969-04-22
 80,,Elise,Archer
-81,,Scott,Bacon
+81,,Scott,Bacon,1977-08-27
 82,,Adam,Brooks
 83,,Michael,Ferguson
-84,,Matthew,Groom
+84,,Matthew,Groom,1970-11-24
 85,,David,O'Byrne
-86,,Paul,O'Halloran
+86,,Paul,O'Halloran,1950-04-17
 87,,Jacquie,Petrusma
 88,,Mark,Shelton
 89,,Rebecca,White
@@ -95,11 +95,11 @@ tas id,title,first name,last name,dob,date of death,positions held,source
 94,,Tony,Mulder
 95,,Rob,Valentine
 96,,Leonie,Hiscutt
-97,,Guy,Barnett
+97,,Guy,Barnett,1962-04-05
 98,,Sarah,Courtney
 99,,Roger,Jaensch,1971-04-22,,"Minister 2018 - 2025, 2026",https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/jaensch_r_ha_772
 100,,Madeleine,Ogilvie
-101,,Joan,Rylah
+101,,Joan,Rylah,1955-07-20
 102,,Robert,Armstrong
 103,,Andrea,Dawkins
 104,,Rosalie,Woodruff
@@ -123,15 +123,15 @@ tas id,title,first name,last name,dob,date of death,positions held,source
 122,,Nick,Duigan
 123,,Janie,Finlay
 124,,Kristie,Johnston
-125,,Dean,Winter
+125,,Dean,Winter,1985-05-04
 126,,Lara,Alexander
 127,,Simon,Wood
 128,,Dean,Harriss
 129,,Dean,Young
 130,,Luke,Edmunds
 131,,Vica,Bayley,1971-06-16,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/parliament-of-tasmania-vica-bayley
-132,,Simon,Behrakis
-133,,Eric,Abetz
+132,,Simon,Behrakis,1989-10-16
+133,,Eric,Abetz,1958-01-25
 134,,Tabatha,Badger,1993-06-08,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/parliament-of-tasmania-tabatha-badger
 135,,Miriam,Beswick
 136,,Meg,Brown,1992-06-18,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/parliament-of-tasmania-meg-brown
@@ -152,261 +152,261 @@ tas id,title,first name,last name,dob,date of death,positions held,source
 151,,Brian,Mitchell
 152,,Gavin,Pearce
 153,,George,Razay
-154,,Marcus,Vermey
+154,,Marcus,Vermey,1968-12-18
 155,,Clare,Glade-Wright
 156,,Edward,Abbott
-157,,Nigel Drury Gresley,Abbott
-158,,Godfrey Harry,Adams
-159,,Robert Patten,Adams
-160,,James Wilson,Agnew
-161,,James,Aikenhead
-162,,William,Aikenhead
+157,,Nigel Drury Gresley,Abbott,1920-03-29
+158,,Godfrey Harry,Adams,1951-04-29
+159,,Robert Patten,Adams,1831-03-04
+160,,James Wilson,Agnew,1815-10-02
+161,,James,Aikenhead,1815-06-03
+162,,William,Aikenhead,1842-05-07
 163,,Charles Winnett,Allen
 164,,William Race,Allison
-165,,Julian John,Amos
+165,,Julian John,Amos,1945-10-01
 166,,Arthur,Anderson
 167,,William,Anderson
 168,,Henry Frampton,Anstey
-169,,Basil,Archer
-170,,Compton Abbott,Archer
-171,,Frank,Archer
-172,,John Kinder,Archer
-173,,Joseph,Archer
-174,,Richard Clive,Archer
+169,,Basil,Archer,1841-04-04
+170,,Compton Abbott,Archer,1885-07-03
+171,,Frank,Archer,1846-11-01
+172,,John Kinder,Archer,1816-03-06
+173,,Joseph,Archer,1795-05-17
+174,,Richard Clive,Archer,1927-05-11
 175,,Robert Joseph,Archer
 176,,William Henry Davies,Archer
 177,,William,Archer
-178,,Lance John Edward,Armstrong
-179,,Alexander Charles,Atkins
-180,,Charles Norman,Atkins
-181,,Llewellyn,Atkinson
-182,,Terrence Gordon,Aulich
-183,,Kenneth Ernest,Austin
+178,,Lance John Edward,Armstrong,1940-02-17
+179,,Alexander Charles,Atkins,1885-01-29
+180,,Charles Norman,Atkins,1885-01-29
+181,,Llewellyn,Atkinson,1867-12-18
+182,,Terrence Gordon,Aulich,1945-10-05
+183,,Kenneth Ernest,Austin,1914-10-09
 184,,John Charlton,Avram
-185,,Charley Bischoff,Aylett
-186,,Henry Seymour,Baker
-187,,Robert Wilfred,Baker
-188,,Thomas Jerome Kingston,Bakhap
-189,,Darrel John,Baldock
+185,,Charley Bischoff,Aylett,1913-10-05
+186,,Henry Seymour,Baker,1890-09-01
+187,,Robert Wilfred,Baker,1917-04-09
+188,,Thomas Jerome Kingston,Bakhap,1866-10-29
+189,,Darrel John,Baldock,1938-09-29
 190,,John Donnellan,Balfe
 191,,Howard Charles Linney,Barber
-192,,John Scott,Barker
-193,,Vincent William,Barker
-194,,Wilfred George,Barker
+192,,John Scott,Barker,1947-07-03
+193,,Vincent William,Barker,1876-07-31
+194,,Wilfred George,Barker,1907-06-19
 195,,Eric Walter,Barnard
-196,,Herbert Claude,Barnard
-197,,Michael Thomas Claude,Barnard
-198,,William,Barnes
-199,,Timothy Alan,Barrenger
-200,,Hugh Sunderland,Barrett
+196,,Herbert Claude,Barnard,1890-10-16
+197,,Michael Thomas Claude,Barnard,1942-09-27
+198,,William,Barnes,1832-04-13
+199,,Timothy Alan,Barrenger,1940-10-15
+200,,Hugh Sunderland,Barrett,1826-06-21
 201,,Peter,Barrett
-202,,William Eastgate,Batchelor
-203,,Gerard Maxwell,Bates
-204,,Charles Leo,Batt
-205,,Christopher Lawrence,Batt
-206,,Neil Leonard Charles,Batt
-207,,Eric William,Beattie
-208,,John Maxwell,Beattie
-209,,George Godfrey,Becker
+202,,William Eastgate,Batchelor,1840-07-17
+203,,Gerard Maxwell,Bates,1950-09-13
+204,,Charles Leo,Batt,1921-12-31
+205,,Christopher Lawrence,Batt,1956-02-17
+206,,Neil Leonard Charles,Batt,1937-06-14
+207,,Eric William,Beattie,1912-12-13
+208,,John Maxwell,Beattie,1932-10-04
+209,,George Godfrey,Becker,1877-07-26
 210,,Edward Samuel Pickard,Bedford
-211,,William,Belbin
+211,,William,Belbin,1825-02-07
 212,,James,Belton
-213,,Albert William,Bendall
-214,,Phyllis Jean,Benjamin
-215,,John Myles,Bennett
-216,,William Henry,Bennett
-217,,Anthony John,Benneworth
-218,,Leonard Hubert,Bessell
-219,,Amelia Martha,Best
-220,,Charles Robinson,Best
-221,,Jonathan,Best
-222,,Percival Clarence,Best
-223,,Richard John,Beswick
-224,,Walter Angus,Bethune
-225,,Eardley Max,Bingham
-226,,Bolton Stafford,Bird
-227,,Edward,Bisdee
-228,,Isaac,Bisdee
-229,,Louis Fenn,Bisdee
-230,,Archibald Clifford,Blacklow
+213,,Albert William,Bendall,1884-05-29
+214,,Phyllis Jean,Benjamin,1907-08-30
+215,,John Myles,Bennett,1942-07-19
+216,,William Henry,Bennett,1843-01-29
+217,,Anthony John,Benneworth,1950-12-12
+218,,Leonard Hubert,Bessell,1917-02-06
+219,,Amelia Martha,Best,1900-04-29
+220,,Charles Robinson,Best,1909-06-14
+221,,Jonathan,Best,1840-08-19
+222,,Percival Clarence,Best,1873-03-21
+223,,Richard John,Beswick,1937-12-07
+224,,Walter Angus,Bethune,1908-09-10
+225,,Eardley Max,Bingham,1927-03-18
+226,,Bolton Stafford,Bird,1840-01-30
+227,,Edward,Bisdee,1802-08-16
+228,,Isaac,Bisdee,1813-04-07
+229,,Louis Fenn,Bisdee,1910-09-22
+230,,Archibald Clifford,Blacklow,1879-10-11
 231,,Ernest Frederick Burns,Blyth
 232,,Frank,Bond
-233,,Raymond Claude,Bonney
+233,,Raymond Claude,Bonney,1919-03-10
 234,,William,Boys
 235,,Edward Nicholas Coventry,Braddon
 236,,John,Bradley
-237,,Henry William,Braid
-238,,Ian Maxwell,Braid
-239,,Carrol Athelstone,Bramich
-240,,John Gerald,Breheny
-241,,Joseph James,Britton
+237,,Henry William,Braid,1917-06-11
+238,,Ian Maxwell,Braid,1935-07-08
+239,,Carrol Athelstone,Bramich,1893-10-30
+240,,John Gerald,Breheny,1910-05-17
+241,,Joseph James,Britton,1911-02-18
 242,,Albert John,Broadby
-243,,William,Brock
-244,,Charles Hamilton,Bromby
+243,,William,Brock,1851-01-01
+244,,Charles Hamilton,Bromby,1843-07-17
 245,,Edward,Brooker
-246,,Harry George,Brookes
-247,,George Deas,Brown
-248,,John Harold,Brown
-249,,Julian George,Brown
-250,,Nicholas John,Brown
-251,,Robert James,Brown
-252,,Ronald Herbert,Brown
-253,,William Thomas Henry,Brown
-254,,William Percival,Brownell
-255,,James Phillip,Bugg
-256,,Alfred William,Burbury
-257,,Frederick,Burbury
-258,,William,Burbury
+246,,Harry George,Brookes,1934-12-08
+247,,George Deas,Brown,1922-09-06
+248,,John Harold,Brown,1886-06-02
+249,,Julian George,Brown,1850-02-24
+250,,Nicholas John,Brown,1838-10-09
+251,,Robert James,Brown,1944-12-27
+252,,Ronald Herbert,Brown,1915-01-29
+253,,William Thomas Henry,Brown,1840-08-14
+254,,William Percival,Brownell,1862-08-22
+255,,James Phillip,Bugg,1882-11-26
+256,,Alfred William,Burbury,1865-01-31
+257,,Frederick,Burbury,1861-11-20
+258,,William,Burbury,1836-02-11
 259,,Francis,Burgess
-260,,William Henry,Burgess
-261,,Daniel,Burke
-262,,George Mason,Burns
-263,,Maxwell Holmes,Bushby
-264,,Gamaliel Henry,Butler
-265,,Henry,Butler
+260,,William Henry,Burgess,1847-05-21
+261,,Daniel,Burke,1827-06-26
+262,,George Mason,Burns,1869-04-19
+263,,Maxwell Holmes,Bushby,1927-07-19
+264,,Gamaliel Henry,Butler,1854-06-05
+265,,Henry,Butler,1821-11-16
 266,,Thomas John,Butler
 267,,William Stammers,Button
-268,,Carole Susan,Cains
-269,,David Charles Hedley,Calvert
-270,,William Henry Fairfax,Calvert
+268,,Carole Susan,Cains,1943-11-29
+269,,David Charles Hedley,Calvert,1875-05-08
+270,,William Henry Fairfax,Calvert,1871-02-14
 271,,Donald Keith,Cameron
 272,,Donald Norman,Cameron
 273,,Donald,Cameron
-274,,Neil,Campbell
+274,,Neil,Campbell,1880-03-21
 275,,Charles Stuart,Cansdell
-276,,Lloyd Horton,Carins
-277,,George Simpson,Carruthers
+276,,Lloyd Horton,Carins,1923-06-29
+277,,George Simpson,Carruthers,1879-02-01
 278,,William,Carter
-279,,Douglas Alfred,Cashion
-280,,James,Castley
-281,,John Hartley,Chamberlain
-282,,William Thomas Napier,Champ
-283,,James Robison,Chapman
+279,,Douglas Alfred,Cashion,1907-01-23
+280,,James,Castley,1815-04-11
+281,,John Hartley,Chamberlain,1884-04-29
+282,,William Thomas Napier,Champ,1808-04-15
+283,,James Robison,Chapman,1855-09-05
 284,,Thomas Daniel,Chapman
-285,,John William,Cheek
-286,,Thomas Lefroy,Cheek
-287,,Darryl Osmond,Chellis
-288,,Geoffrey Donald,Chisholm
-289,,Andrew Inglis,Clark
-290,,Douglas Frank,Clark
-291,,Matthew John,Clarke
-292,,John Henry,Cleary
-293,,Thomas John,Cleary
+285,,John William,Cheek,1855-02-15
+286,,Thomas Lefroy,Cheek,1894-12-28
+287,,Darryl Osmond,Chellis,1936-04-03
+288,,Geoffrey Donald,Chisholm,1929-09-08
+289,,Andrew Inglis,Clark,1848-02-24
+290,,Douglas Frank,Clark,1927-04-27
+291,,Matthew John,Clarke,1863-03-07
+292,,John Henry,Cleary,1854-09-02
+293,,Thomas John,Cleary,1947-06-29
 294,,Richard,Cleburne
 295,,Alexander,Clerke
-296,,Jeffrey Allan,Coates
+296,,Jeffrey Allan,Coates,1926-11-19
 297,,Joseph,Cohen
-298,,Ian Kenneth,Cole
-299,,George Thomas,Collins
-300,,William John,Connell
-301,,James Bell,Connolly
+298,,Ian Kenneth,Cole,1947-10-31
+299,,George Thomas,Collins,1839-05-10
+300,,William John,Connell,1891-01-21
+301,,James Bell,Connolly,1892-01-21
 302,,Harry,Conway
 303,,Henry,Cook
-304,,Audley,Coote
+304,,Audley,Coote,1839-05-27
 305,,Thomas,Corbett
 306,,Kevin Patrick,Corby
-307,,Ronald,Cornish
-308,,Robert,Cosgrove
-309,,Lloyd Edwin Albert,Costello
-310,,Arthur,Cotton
-311,,John Anthony,Coughlan
+307,,Ronald,Cornish,1944-03-21
+308,,Robert,Cosgrove,1884-12-28
+309,,Lloyd Edwin Albert,Costello,1922-12-10
+310,,Arthur,Cotton,1853-01-09
+311,,John Anthony,Coughlan,1934-11-06
 312,,James,Cox
-313,,Andrew,Crawford
-314,,Brian Peter,Crawford
-315,,Alfred,Crisp
+313,,Andrew,Crawford,1815-01-23
+314,,Brian Peter,Crawford,1926-06-08
+315,,Alfred,Crisp,1843-05-19
 316,,William,Crooke
 317,,John,Crookes
-318,,William,Crosby
-319,,Edward Lodewyk,Crowther
-320,,William Lodewyk,Crowther
-321,,Charles Ernest,Culley
-322,,Arthur Thomas,Cutts
-323,,Thomas George de Largie,D'Alton
-324,,Joseph,Darling
-325,,Charles Ellis,Davies
+318,,William,Crosby,1832-10-08
+319,,Edward Lodewyk,Crowther,1843-10-03
+320,,William Lodewyk,Crowther,1817-04-15
+321,,Charles Ernest,Culley,1877-04-16
+322,,Arthur Thomas,Cutts,1879-03-20
+323,,Thomas George de Largie,D'Alton,1895-12-08
+324,,Joseph,Darling,1870-11-21
+325,,Charles Ellis,Davies,1847-05-13
 326,,John,Davies
-327,,Ronald Glen,Davies
+327,,Ronald Glen,Davies,1943-08-05
 328,,John George,Davies
-329,,Thomas Henry,Davies
-330,,Geoffrey Bertrand,Davis
-331,,Walter John Torley,Davis
-332,,Brian Fettes,Davison
-333,,Ellis,Dean
+329,,Thomas Henry,Davies,1881-10-30
+330,,Geoffrey Bertrand,Davis,1931-02-13
+331,,Walter John Torley,Davis,1915-10-18
+332,,Brian Fettes,Davison,1946-12-21
+333,,Ellis,Dean,1854-07-01
 334,,Charles,Degraves
-335,,John Herbert,Devine
-336,,David Edward,Dicker
+335,,John Herbert,Devine,1940-06-22
+336,,David Edward,Dicker,1882-04-21
 337,,Thomas,Dillon
-338,,Joseph Henry,Dixon
-339,,Alfred,Dobson
-340,,Henry,Dobson
-341,,William Lambert,Dobson
+338,,Joseph Henry,Dixon,1911-03-19
+339,,Alfred,Dobson,1848-08-18
+340,,Henry,Dobson,1841-12-24
+341,,William Lambert,Dobson,1833-04-24
 342,,John Stokell,Dodds
-343,,William,Dodery
+343,,William,Dodery,1819-08-30
 344,,James Monaghan,Dooley
-345,,Henry,Douglas
-346,,Adye,Douglas
+345,,Henry,Douglas,1813-11-21
+346,,Adye,Douglas,1815-05-31
 347,,Henry,Dowling
-348,,George Leo,Doyle
-349,,Richard,Dry
+348,,George Leo,Doyle,1902-07-12
+349,,Richard,Dry,1815-09-20
 350,,Roland Henry Gascoigne,Dumaresq
-351,,Henry Arthur,Dumbleton
-352,,William,Dunbabin
-353,,James Alfred,Dunn
-354,,John James,Dwyer
-355,,Edmund,Dwyer-Gray
-356,,Charles John,Eady
-357,,John,Earle
-358,,Frank Bathurst,Edwards
-359,,Alexander Arthur,Evans
-360,,John William,Evans
-361,,Mervyn George,Everett
-362,,Nicholas Clive Kurt,Evers
-363,,Norman Kirkwood,Ewing
-364,,Roy Frederick,Fagan
-365,,John William,Falkiner
-366,,Hedley David,Farquhar
-367,,Charles Edwin,Featherstone
-368,,Arthur Benjamin,Fenton
-369,,Charles Balfour Marcus,Fenton
-370,,Charles Benjamin Monds,Fenton
+351,,Henry Arthur,Dumbleton,1857-11-16
+352,,William,Dunbabin,1894-10-26
+353,,James Alfred,Dunn,1832-07-01
+354,,John James,Dwyer,1890-03-09
+355,,Edmund,Dwyer-Gray,1870-04-02
+356,,Charles John,Eady,1870-10-29
+357,,John,Earle,1865-11-15
+358,,Frank Bathurst,Edwards,1887-09-06
+359,,Alexander Arthur,Evans,1881-11-03
+360,,John William,Evans,1855-12-01
+361,,Mervyn George,Everett,1917-10-07
+362,,Nicholas Clive Kurt,Evers,1937-11-01
+363,,Norman Kirkwood,Ewing,1870-12-26
+364,,Roy Frederick,Fagan,1905-12-28
+365,,John William,Falkiner,1848-05-16
+366,,Hedley David,Farquhar,1927-03-03
+367,,Charles Edwin,Featherstone,1852-12-18
+368,,Arthur Benjamin,Fenton,1882-10-21
+369,,Charles Balfour Marcus,Fenton,1912-01-17
+370,,Charles Benjamin Monds,Fenton,1839-11-25
 371,,Michael,Fenton
-372,,John Roy,Fidler
-373,,Michael Walter,Field
-374,,Richard Charles,Field
-375,,Thomas William,Field
-376,,Arthur Reginald,Fisher
-377,,Thomas Moore,Fisher
+372,,John Roy,Fidler,1891-08-08
+373,,Michael Walter,Field,1948-05-28
+374,,Richard Charles,Field,1866-11-05
+375,,Thomas William,Field,1817-07-24
+376,,Arthur Reginald,Fisher,1901-06-15
+377,,Thomas Moore,Fisher,1851-02-04
 378,,William,Fisher
-379,,George Parker,Fitzgerald
-380,,George Lenthorn,Flowers
-381,,Michael Bernard,Foley
-382,,Geoffrey James,Foot
-383,,Allan John,Foster
-384,,Francis Henry,Foster
-385,,George Matthew,Foster
+379,,George Parker,Fitzgerald,1843-02-13
+380,,George Lenthorn,Flowers,1879-03-29
+381,,Michael Bernard,Foley,1946-12-03
+382,,Geoffrey James,Foot,1915-07-20
+383,,Allan John,Foster,1925-09-04
+384,,Francis Henry,Foster,1888-01-16
+385,,George Matthew,Foster,1884-01-29
 386,,John,Foster
-387,,Alexander Richard,Fowler
-388,,Richard,Franks
+387,,Alexander Richard,Fowler,1847-09-19
+388,,Richard,Franks,1870-04-11
 389,,Wallace Harcourt,Fraser
-390,,Ernest William,Freeland
-391,,Stewart Charles Hilton,Frost
-392,,William Hector Maxwell,Fry
-393,,William James,Fullerton
-394,,Philip Oakley,Fysh
-395,,James Joseph,Gaffney
-396,,John Francis,Gaha
-397,,Tetley,Gant
-398,,Michael Shane,Gard
+390,,Ernest William,Freeland,1870-01-12
+391,,Stewart Charles Hilton,Frost,1911-11-12
+392,,William Hector Maxwell,Fry,1912-08-22
+393,,William James,Fullerton,1888-06-20
+394,,Philip Oakley,Fysh,1835-03-01
+395,,James Joseph,Gaffney,1853-03-29
+396,,John Francis,Gaha,1894-04-14
+397,,Tetley,Gant,1854-07-19
+398,,Michael Shane,Gard,1952-01-24
 399,,Robert,Gayer
 400,,Philip Hoskins,Gell
-401,,Thomas Lloyd,Gellibrand
-402,,Walter Angus Bethune,Gellibrand
-403,,William St Paul,Gellibrand
-404,,Edward Owen,Giblin
-405,,Lyndhurst Falkiner,Giblin
-406,,William Robert,Giblin
-407,,Christopher Arthur,Gibson
-408,,George,Gibson
+401,,Thomas Lloyd,Gellibrand,1820-09-22
+402,,Walter Angus Bethune,Gellibrand,1832-10-17
+403,,William St Paul,Gellibrand,1823-12-18
+404,,Edward Owen,Giblin,1849-11-23
+405,,Lyndhurst Falkiner,Giblin,1872-11-29
+406,,William Robert,Giblin,1840-11-04
+407,,Christopher Arthur,Gibson,1951-05-24
+408,,George,Gibson,1827-10-15
 409,,James Alexander,Gibson
 410,,James,Gibson
 411,,John Blackler,Gibson
@@ -415,381 +415,381 @@ tas id,title,first name,last name,dob,date of death,positions held,source
 414,,Henry Horatio,Gill
 415,,George Crosby,Gilmore
 416,,George,Gilmore
-417,,Stephen Bernard,Gilmour
+417,,Stephen Bernard,Gilmour,1943-06-15
 418,,John Ward,Gleadow
-419,,Bruce John,Goodluck
-420,,Stanley William,Gough
-421,,Robert James,Graham
+419,,Bruce John,Goodluck,1933-05-14
+420,,Stanley William,Gough,1914-01-07
+421,,Robert James,Graham,1942-05-13
 422,,Charles Henry,Grant
 423,,Charles William,Grant
 424,,Charles,Grant
 425,,"James, Jun",Grant
-426,,George Herbert,Gray
+426,,George Herbert,Gray,1899-05-09
 427,,James,Gray
-428,,Robin Trevor,Gray
+428,,Robin Trevor,Gray,1940-03-01
 429,,Geoffrey Arthur Hewett,Green
-430,,John Edward,Green
-431,,Richard Kenneth,Green
-432,,Oliver Harold,Gregory
+430,,John Edward,Green,1945-09-10
+431,,Richard Kenneth,Green,1907-12-03
+432,,Oliver Harold,Gregory,1917-01-28
 433,,John Compton,Gregson
-434,,Thomas George,Gregson
-435,,Francis Roger,Groom
-436,,Arthur Edwin Ernest,Grounds
-437,,Lucy Margaret,Grounds
-438,,Charles Beaumont Barnes,Grubb
+434,,Thomas George,Gregson,1796-02-07
+435,,Francis Roger,Groom,1936-11-03
+436,,Arthur Edwin Ernest,Grounds,1898-09-11
+437,,Lucy Margaret,Grounds,1908-09-10
+438,,Charles Beaumont Barnes,Grubb,1852-06-28
 439,,Frederick William,Grubb
-440,,William Dawson,Grubb
-441,,William Algernon,Guesdon
+440,,William Dawson,Grubb,1917-10-16
+441,,William Algernon,Guesdon,1848-09-06
 442,,James Arndell,Gunn
-443,,Ronald Campbell,Gunn
+443,,Ronald Campbell,Gunn,1808-04-04
 444,,James Allan,Guy
 445,,James,Guy
-446,,D'Arcy,Haggitt
+446,,D'Arcy,Haggitt,1805-10-28
 447,,Charles Henry,Hall
-448,,John,Hamilton
-449,,Charles Henry,Hand
-450,,Gabriel George,Haros
-451,,Frank Percy,Hart
+448,,John,Hamilton,1834-07-11
+449,,Charles Henry,Hand,1900-11-21
+450,,Gabriel George,Haros,1944-02-09
+451,,Frank Percy,Hart,1860-08-22
 452,,John,Hart
-453,,William,Hart
-454,,William,Hartnoll
-455,,Robert John Rankin,Harvey
-456,,Samuel,Hawkes
+453,,William,Hart,1825-04-02
+454,,William,Hartnoll,1841-04-17
+455,,Robert John Rankin,Harvey,1897-04-28
+456,,Samuel,Hawkes,1845-09-27
 457,,William Keeler,Hawkes
-458,,Herbert,Hays
+458,,Herbert,Hays,1869-09-20
 459,,John Blyth,Hayes
 460,,John,Hayes
-461,,Alexander,Hean
-462,,Lynda Agnes Victoria,Heaven
-463,,Francis Xavier,Heerey
-464,,John,Henry
+461,,Alexander,Hean,1859-06-11
+462,,Lynda Agnes Victoria,Heaven,1902-04-12
+463,,Francis Xavier,Heerey,1891-09-21
+464,,John,Henry,1834-09-01
 465,,Samuel,Henry
-466,,Charles Shum,Henty
-467,,James Wilson,Henty
-468,,William,Henty
-469,,George,Hiddlestone
+466,,Charles Shum,Henty,1807-04-24
+467,,James Wilson,Henty,1909-07-17
+468,,William,Henty,1808-09-23
+469,,George,Hiddlestone,1834-12-30
 470,,Samuel Prout,Hill
-471,,Hugh James,Hiscutt
-472,,Daniel,Hitchcock
-473,,Edward,Hobbs
-474,,Thomas Christopher,Hodgman
-475,,William Clark,Hodgman
+471,,Hugh James,Hiscutt,1926-07-10
+472,,Daniel,Hitchcock,1908-01-03
+473,,Edward,Hobbs,1868-11-25
+474,,Thomas Christopher,Hodgman,1853-06-07
+475,,William Clark,Hodgman,1909-05-14
 476,,William,Hodgson
-477,,Charles Davenport,Hoggins
-478,,Harold Norman,Holgate
-479,,Allen,Hollingsworth
-480,,Dianne Lesley,Hollister
-481,,Carmel Maude,Holmes
-482,,Henry James,Hope
-483,,John,Hope
-484,,Reginald Thomas,Hope
+477,,Charles Davenport,Hoggins,1862-05-27
+478,,Harold Norman,Holgate,1933-12-05
+479,,Allen,Hollingsworth,1894-10-17
+480,,Dianne Lesley,Hollister,1947-12-09
+481,,Carmel Maude,Holmes,1945-12-05
+482,,Henry James,Hope,1912-09-03
+483,,John,Hope,1842-07-23
+484,,Reginald Thomas,Hope,1927-06-12
 485,,Alfred John,Horne
 486,,Thomas,Horne
 487,,Frederick James,Houghton
-488,,Charles Richard,Howroyd
-489,,Eric Richard Aldred,Howroyd
-490,,James Abraham,Hurst
+488,,Charles Richard,Howroyd,1867-02-25
+489,,Eric Richard Aldred,Howroyd,1900-04-14
+490,,James Abraham,Hurst,1880-12-29
 491,,George Francis,Huston
 492,,William James,Hutchins
-493,,Eric Clifton,Iles
-494,,Christopher Robert,Ingamells
-495,,Frederick Maitland,Innes
+493,,Eric Clifton,Iles,1927-09-11
+494,,Christopher Robert,Ingamells,1914-08-09
+495,,Frederick Maitland,Innes,1816-08-11
 496,,John Alexander,Jackson
-497,,William,Jackson
-498,,Claude Ernest Weymouth,James
-499,,William Robert Charles,Jarvis
+497,,William,Jackson,1907-10-08
+498,,Claude Ernest Weymouth,James,1878-02-24
+499,,William Robert Charles,Jarvis,1871-10-01
 500,,Jens August,Jensen
 501,,Thomas Cook,Just
-502,,George William,Keach
-503,,Philip Louis,Kelly
+502,,George William,Keach,1824-07-12
+503,,Philip Louis,Kelly,1886-09-09
 504,,Alfred,Kennerley
 505,,Robert Quayle,Kermode
 506,,Douglas Thomas,Kilburn
-507,,Frank Bernard,King
+507,,Frank Bernard,King,1912-09-18
 508,,Alexander,Kissock
-509,,Thomas John,Knight
-510,,Robert Herbert,Lacey
-511,,Mervyn George,Lakin
-512,,Henry,Lamb
+509,,Thomas John,Knight,1804-11-01
+510,,Robert Herbert,Lacey,1900-01-12
+511,,Mervyn George,Lakin,1888-11-09
+512,,Henry,Lamb,1835-09-20
 513,,William,Lamerton
-514,,Henry Thomas,Lane
-515,,William,Langdon
+514,,Henry Thomas,Lane,1873-12-29
+515,,William,Langdon,1790-11-06
 516,,Andrew,Lawson
-517,,Vernon Mackenzie,Le Fevre
-518,,Charles Henry,Leake
-519,,George,Leatham
-520,,Walter Henry,Lee
-521,,Henry Elms,Lette
-522,,Arndell Neil,Lewis
-523,,David,Lewis
+517,,Vernon Mackenzie,Le Fevre,1923-02-15
+518,,Charles Henry,Leake,1819-11-12
+519,,George,Leatham,1849-08-16
+520,,Walter Henry,Lee,1874-04-27
+521,,Henry Elms,Lette,1829-08-16
+522,,Arndell Neil,Lewis,1897-11-23
+523,,David,Lewis,1821-05-03
 524,,Neil Elliot,Lewis
 525,,Alexander Elliot Davidson,Lillico
 526,,Alexander,Lillico
 527,,Frederick,Lipscombe
-528,,Andrew Barnard Keith,Lohrey
-529,,Dennis Gannon,Lonergan
+528,,Andrew Barnard Keith,Lohrey,1939-12-15
+529,,Dennis Gannon,Lonergan,1906-03-30
 530,,James Joseph,Long
-531,,Arthur William,Loone
-532,,Alfred Edwin,Lord
-533,,James,Lord
-534,,John,Lord
+531,,Arthur William,Loone,1857-04-28
+532,,Alfred Edwin,Lord,1858-10-15
+533,,James,Lord,1808-09-06
+534,,John,Lord,1814-05-20
 535,,Douglas Ackley,Lowe
 536,,Thomas Yardley,Lowes
-537,,Kenneth Francis,Lowrie
-538,,Richard James,Lucas
-539,,Carmichael,Lyne
-540,,John,Lyne
-541,,Brendan Aloysius,Lyons
-542,,Joseph Aloysius,Lyons
-543,,Kevin Orchard,Lyons
+537,,Kenneth Francis,Lowrie,1926-09-04
+538,,Richard James,Lucas,1837-11-01
+539,,Carmichael,Lyne,1861-07-30
+540,,John,Lyne,1810-12-07
+541,,Brendan Aloysius,Lyons,1927-06-17
+542,,Joseph Aloysius,Lyons,1879-09-15
+543,,Kevin Orchard,Lyons,1923-02-07
 544,,Allan,Macdonald
 545,,Charles John,Mackenzie
 546,,James,Maclanachan
-547,,John Lewis,Madden
-548,,Gerald William,Mahoney
-549,,Robert Geoffrey,Mainwaring
-550,,Donald Keith,Marriott
-551,,Francis,Marriott
-552,,Frederick Arthur,Marriott
-553,,Alexander Tasman,Marshall
-554,,George,Marshall
-555,,George Frederick,Martin
-556,,Terence Norman,Martin
+547,,John Lewis,Madden,1896-07-08
+548,,Gerald William,Mahoney,1892-05-24
+549,,Robert Geoffrey,Mainwaring,1926-02-09
+550,,Donald Keith,Marriott,1916-02-10
+551,,Francis,Marriott,1874-07-11
+552,,Frederick Arthur,Marriott,1910-07-07
+553,,Alexander Tasman,Marshall,1881-07-11
+554,,George,Marshall,1792-05-02
+555,,George Frederick,Martin,1876-06-09
+556,,Terence Norman,Martin,1918-07-22
 557,,Thomas William,Massey
-558,,Robert,Mather
+558,,Robert,Mather,1914-09-28
 559,,James,Matthews
 560,,John Hair,McCall
 561,,John,McCall
-562,,Peter,McCrackan
-563,,Francis,McDermott
-564,,James,McDonald
-565,,John Joseph,McDonald
-566,,Thomas Raymond,McDonald
-567,,George Johnston,McElwee
-568,,Hector,McFie
-569,,Henry Hector,McFie
-570,,James Sinclair Taylor,McGowen
+562,,Peter,McCrackan,1844-10-06
+563,,Francis,McDermott,1874-02-06
+564,,James,McDonald,1877-01-12
+565,,John Joseph,McDonald,1904-03-25
+566,,Thomas Raymond,McDonald,1915-06-04
+567,,George Johnston,McElwee,1879-05-21
+568,,Hector,McFie,1896-10-03
+569,,Henry Hector,McFie,1869-10-21
+570,,James Sinclair Taylor,McGowen,1905-10-25
 571,,Joseph William,McGrath
 572,,Alexander,McGregor
-573,,Margaret Edgeworth,McIntyre
-574,,Eric Charles,McKay
-575,,Robin Lee,McKendrick
-576,,James Albert,McKenzie
-577,,Richard John Stevenson,McKenzie
-578,,Thomas Joseph,McKinley
-579,,William Gillies,McKinnon
-580,,Henry Joseph,McLoughlin
-581,,William Donald,McNeil
-582,,Leo Vincent,McPartlan
-583,,John Cameron,McPhee
+573,,Margaret Edgeworth,McIntyre,1886-11-28
+574,,Eric Charles,McKay,1918-12-29
+575,,Robin Lee,McKendrick,1943-07-02
+576,,James Albert,McKenzie,1867-10-04
+577,,Richard John Stevenson,McKenzie,1850-03-06
+578,,Thomas Joseph,McKinley,1888-03-19
+579,,William Gillies,McKinnon,1933-01-24
+580,,Henry Joseph,McLoughlin,1911-08-27
+581,,William Donald,McNeil,1906-01-21
+582,,Leo Vincent,McPartlan,1903-08-02
+583,,John Cameron,McPhee,1878-07-04
 584,,Duncan,McPherson
-585,,William James,McWilliams
-586,,Fergus Michael,Medwin
+585,,William James,McWilliams,1856-10-12
+586,,Fergus Michael,Medwin,1874-07-10
 587,,Charles,Meredith
-588,,John,Meredith
-589,,Charles,Metz
-590,,Athol Yardley,Meyer
-591,,Edward Thomas,Miles
-592,,John,Millar
-593,,Brian Kirkwall,Miller
+588,,John,Meredith,1822-10-31
+589,,Charles,Metz,1870-03-05
+590,,Athol Yardley,Meyer,1940-11-28
+591,,Edward Thomas,Miles,1849-06-24
+592,,John,Millar,1824-10-30
+593,,Brian Kirkwall,Miller,1921-01-30
 594,,Dame Mabel Flora,Miller
 595,,Maxwell,Miller
-596,,Robert Byron,Miller
-597,,Christine Ann,Milne
-598,,John,Mitchell
-599,,Laurence James,Mooney
+596,,Robert Byron,Miller,1825-04-19
+597,,Christine Ann,Milne,1953-05-14
+598,,John,Mitchell,1812-09-01
+599,,Laurence James,Mooney,1923-05-05
 600,,George Edward Brettingham,Moore
-601,,Jean Mary,Moore
-602,,William,Moore
-603,,Arthur,Morrisby
+601,,Jean Mary,Moore,1933-11-08
+602,,William,Moore,1823-08-26
+603,,Arthur,Morrisby,1847-12-19
 604,,Askin,Morrison
 605,,Henry Boyes,Mugliston
-606,,Edward,Mulcahy
+606,,Edward,Mulcahy,1850-03-28
 607,,"James, Jnr",Murdoch
 608,,"James, Snr",Murdoch
-609,,John,Murdoch
-610,,Peter,Murdoch
-611,,Thomas,Murdoch
-612,,Robert,Murphy
+609,,John,Murdoch,1882-03-15
+610,,Peter,Murdoch,1865-10-16
+611,,Thomas,Murdoch,1868-03-15
+612,,Robert,Murphy,1876-07-08
 613,,D'Arcy Wentworth Lathrop,Murray
 614,,David,Murray
-615,,Henry,Murray
+615,,Henry,Murray,1844-04-02
 616,,William Edward,Nairn
-617,,William Arthur,Neilson
+617,,William Arthur,Neilson,1925-08-27
 618,,James Corcoran,Newton
 619,,Alfred,Nicholas
-620,,Herbert,Nicholls
-621,,Hubert Allan,Nichols
+620,,Herbert,Nicholls,1868-08-11
+621,,Hubert Allan,Nichols,1864-07-26
 622,,Robert William,Nutt
-623,,David John,O'Keefe
-624,,Michael Ignatius,O'Keefe
+623,,David John,O'Keefe,1864-08-21
+624,,Michael Ignatius,O'Keefe,1864-09-28
 625,,Christopher,O'Reilly
 626,,John Featherstone,Ockerby
-627,,Robert,Officer
-628,,James Ernest,Ogden
-629,,Albert George,Ogilvie
-630,,Eric James,Ogilvie
-631,,John Raymond,Orchard
-632,,Alfred,Page
-633,,Graeme Reginald,Page
+627,,Robert,Officer,1800-10-03
+628,,James Ernest,Ogden,1868-03-08
+629,,Albert George,Ogilvie,1890-03-10
+630,,Eric James,Ogilvie,1892-10-09
+631,,John Raymond,Orchard,1906-03-29
+632,,Alfred,Page,1843-12-26
+633,,Graeme Reginald,Page,1943-02-14
 634,,William Humphrey,Page
-635,,John Richard,Palamountain
-636,,Archibald Richard,Park
+635,,John Richard,Palamountain,1866-04-19
+636,,Archibald Richard,Park,1888-09-18
 637,,Robert Charles,Patterson
-638,,Herbert James Mockford,Payne
-639,,Leslie Herbert,Payne
-640,,William Warburton Frederick,Pearce
-641,,Benjamin James,Pearsall
-642,,Geoffrey Alan,Pearsall
-643,,Thomas Gordon,Pearsall
-644,,Gregory John,Peart
+638,,Herbert James Mockford,Payne,1866-08-17
+639,,Leslie Herbert,Payne,1888-11-05
+640,,William Warburton Frederick,Pearce,1855-10-26
+641,,Benjamin James,Pearsall,1878-12-01
+642,,Geoffrey Alan,Pearsall,1946-09-15
+643,,Thomas Gordon,Pearsall,1920-04-11
+644,,Gregory John,Peart,1946-03-18
 645,,John,Perkins
-646,,William Watchorn,Perkins
+646,,William Watchorn,Perkins,1843-05-23
 647,,Hendrick,Petrusma
-648,,Frederick William,Piesse
-649,,John Peters,Piggott
-650,,Peter Percy Fowler,Pike
+648,,Frederick William,Piesse,1848-12-10
+649,,John Peters,Piggott,1879-10-19
+650,,Peter Percy Fowler,Pike,1879-11-03
 651,,Alfred Thomas,Pillinger
-652,,George Henry,Pitt
-653,,Neil Henry,Pitt
-654,,Basil Owen,Plummer
+652,,George Henry,Pitt,1872-12-01
+653,,Neil Henry,Pitt,1929-12-31
+654,,Basil Owen,Plummer,1900-03-20
 655,,Percy George,Pollard
-656,,Herbert Thomas,Postle
-657,,Josiah Courtney,Pratt
-658,,Leslie Arthur,Procter
-659,,William Bispham,Propsting
-660,,George Gerald,Pullen
-661,,John Moresby,Quintal
+656,,Herbert Thomas,Postle,1884-09-28
+657,,Josiah Courtney,Pratt,1830-10-04
+658,,Leslie Arthur,Procter,1884-01-27
+659,,William Bispham,Propsting,1861-06-04
+660,,George Gerald,Pullen,1873-07-15
+661,,John Moresby,Quintal,1884-01-02
 662,,Peter Elliott,Rae
 663,,Frederick Bowes,Rattle
-664,,Ernest George,Record
+664,,Ernest George,Record,1899-05-10
 665,,Eric Elliot,Reece
-666,,Thomas,Reibey
+666,,Thomas,Reibey,1821-09-24
 667,,Alexander,Riddoch
-668,,Joseph Edward,Risby
+668,,Joseph Edward,Risby,1826-08-02
 669,,James Thomas,Robertson
-670,,Robert Shorthouse,Robertson
+670,,Robert Shorthouse,Robertson,1887-12-31
 671,,Matthew Edward,Robinson
-672,,Maxwell Keith,Robinson
-673,,William,Robinson
-674,,Neil Maxwell,Robson
+672,,Maxwell Keith,Robinson,1932-12-15
+673,,William,Robinson,1879-07-17
+674,,Neil Maxwell,Robson,1928-07-05
 675,,Charles Alexander William,Rocher
-676,,Charles William,Rocher
+676,,Charles William,Rocher,1842-01-26
 677,,John Warrington,Rogers
 678,,Adolphus Frederick,Rooke
 679,,Henry Isidore Joachim Raphael,Rooke
 680,,Alexander,Rose
 681,,Charles,Russen
-682,,Daniel Edward,Ryan
-683,,Robert James,Sadler
+682,,Daniel Edward,Ryan,1870-09-09
+683,,Robert James,Sadler,1846-01-07
 684,,George,Salier
 685,,Stephen Gordon,Salter
-686,,Norman Karl,Sanders
+686,,Norman Karl,Sanders,1932-10-15
 687,,David,Scott
 688,,James Reid,Scott
 689,,James,Scott
-690,,John,Scott
+690,,John,Scott,1834-08-21
 691,,Robert Steel,Scott
 692,,Alfred Charles,Seabrook
 693,,John Frederick,Sharland
 694,,William Stanley,Sharland
-695,,Edward Carr,Shaw
-696,,Frederick,Shaw
-697,,Victor James,Shaw
-698,,John Charles,Sheppard
-699,,William,Sheridan
-700,,Raymond Henry,Sherry
+695,,Edward Carr,Shaw,1813-05-06
+696,,Frederick,Shaw,1847-08-28
+697,,Victor James,Shaw,1875-03-10
+698,,John Charles,Sheppard,1952-07-12
+699,,William,Sheridan,1858-03-12
+700,,Raymond Henry,Sherry,1924-10-03
 701,,Isaac,Sherwin
-702,,George,Shields
-703,,Tasman,Shields
-704,,Raymond William,Shipp
-705,,Ebenezer,Shoobridge
+702,,George,Shields,1854-11-06
+703,,Tasman,Shields,1872-11-20
+704,,Raymond William,Shipp,1925-09-27
+705,,Ebenezer,Shoobridge,1820-02-04
 706,,Louis Manton,Shoobridge
 707,,Louis Manton,Shoobridge
-708,,Rupert Oakley,Shoobridge
-709,,Vincent William,Shoobridge
-710,,William Ebenezer,Shoobridge
+708,,Rupert Oakley,Shoobridge,1883-01-25
+709,,Vincent William,Shoobridge,1872-07-04
+710,,William Ebenezer,Shoobridge,1846-01-07
 711,,Samuel,Shorey
 712,,William,Sibley
-713,,William,Sidebottom
+713,,William,Sidebottom,1836-02-05
 714,,William Campbell,Sleigh
 715,,Thomas Christie,Smart
-716,,Francis,Smith
+716,,Francis,Smith,1819-02-13
 717,,James William Norton,Smith
 718,,James,Smith
-719,,Michael Adye,Smith
+719,,Michael Adye,Smith,1886-01-30
 720,,Philip Thomas,Smith
 721,,Ronald Whitefoord,Smith
-722,,Vincent John,Smith
-723,,Robert Eccles,Snowden
-724,,Albert Edgar,Solomon
+722,,Vincent John,Smith,1938-02-28
+723,,Robert Eccles,Snowden,1880-03-22
+724,,Albert Edgar,Solomon,1876-03-07
 725,,Joseph,Solomon
-726,,John,Soundy
-727,,Lancelot Thomas,Spurr
-728,,Windle Hill,St Hill
-729,,John Leslie,Steer
+726,,John,Soundy,1878-11-14
+727,,Lancelot Thomas,Spurr,1897-03-17
+728,,Windle Hill,St Hill,1837-07-11
+729,,John Leslie,Steer,1919-01-30
 730,,Charles Lennox,Stewart
-731,,George,Stokell
-732,,Eric John Chancellor,Stopp
-733,,David,Storrer
-734,,Horace William,Strutt
-735,,William Henry,Strutt
-736,,Edmund Henry,Sutton
-737,,Samuel John,Sutton
+731,,George,Stokell,1826-10-22
+732,,Eric John Chancellor,Stopp,1933-06-10
+733,,David,Storrer,1854-11-24
+734,,Horace William,Strutt,1903-12-19
+735,,William Henry,Strutt,1878-03-06
+736,,Edmund Henry,Sutton,1838-07-27
+737,,Samuel John,Sutton,1836-04-19
 738,,John,Swan
 739,,Frederick,Synnott
-740,,Arthur William,Tattersall
-741,,William Percy,Taylor
+740,,Arthur William,Tattersall,1876-04-21
+741,,William Percy,Taylor,1894-03-15
 742,,Thomas William,Thomas
-743,,Henry Mangles Denham,Thomson
+743,,Henry Mangles Denham,Thomson,1872-04-28
 744,,John,Thomson
-745,,Reginald Colin,Townley
-746,,Samuel,Tulloch
-747,,Reginald John David,Turnbull
-748,,Ernest William,Turner
-749,,Arthur James,Tyler
+745,,Reginald Colin,Townley,1904-04-15
+746,,Samuel,Tulloch,1815-06-18
+747,,Reginald John David,Turnbull,1908-02-21
+748,,Ernest William,Turner,1876-07-15
+749,,Arthur James,Tyler,1883-12-26
 750,,Donald Campbell,Urquhart
-751,,Francis David,Valentine
-752,,Kathleen Joan,Venn
+751,,Francis David,Valentine,1863-08-24
+752,,Kathleen Joan,Venn,1926-11-12
 753,,Francis Walter,Von Stieglitz
-754,,Frederick Lewis,Von Stieglitz
-755,,John Charles,Von Stieglitz
-756,,Thomas Henry,Walduck
-757,,John,Walker
-758,,Peter Benson,Walker
-759,,Robert,Walker
-760,,Sydney Victor,Ward
-761,,Alan Lindsay,Wardlaw
+754,,Frederick Lewis,Von Stieglitz,1803-10-13
+755,,John Charles,Von Stieglitz,1844-11-18
+756,,Thomas Henry,Walduck,1844-09-04
+757,,John,Walker,1799-02-02
+758,,Peter Benson,Walker,1922-05-08
+759,,Robert,Walker,1828-08-06
+760,,Sydney Victor,Ward,1903-03-20
+761,,Alan Lindsay,Wardlaw,1887-07-23
 762,,John,Watchorn
-763,,Benjamin,Watkins
-764,,William George,Wedd
+763,,Benjamin,Watkins,1884-07-26
+764,,William George,Wedd,1909-03-17
 765,,John Helder,Wedge
-766,,Charles James,Weedon
-767,,Michael William,Weldon
-768,,Alan Henry,Welsh
-769,,Ernest Newton,West
+766,,Charles James,Weedon,1810-04-07
+767,,Michael William,Weldon,1945-12-20
+768,,Alan Henry,Welsh,1899-09-25
+769,,Ernest Newton,West,1907-11-19
 770,,Edward,Weston
 771,,William Pritchard,Weston
-772,,Alfred John,White
-773,,John,Whitehead
-774,,Joshua Thomas Hoskins,Whitsitt
-775,,James,Whyte
-776,,Mary Lindsay Caroline,Willey
-777,,William Micah,Williams
-778,,George,Wilson
-779,,James Milne,Wilson
-780,,John Dennistoun,Wood
-781,,Walter Alan,Woods
+772,,Alfred John,White,1902-02-02
+773,,John,Whitehead,1821-11-25
+774,,Joshua Thomas Hoskins,Whitsitt,1869-09-26
+775,,James,Whyte,1820-03-30
+776,,Mary Lindsay Caroline,Willey,1941-05-06
+777,,William Micah,Williams,1851-05-24
+778,,George,Wilson,1832-03-17
+779,,James Milne,Wilson,1812-02-29
+780,,John Dennistoun,Wood,1829-07-04
+781,,Walter Alan,Woods,1861-12-28
 782,,Joseph Boss Williams,Woollnough
-783,,Rowland Leonard,Worsley
-784,,Kenneth Shaw,Wriedt
-785,,John Forsyth,Wright
-786,,Reginald Charles,Wright
-787,,Alfred,Youl
-788,,Aretas William Overton,Young
+783,,Rowland Leonard,Worsley,1907-07-12
+784,,Kenneth Shaw,Wriedt,1927-07-11
+785,,John Forsyth,Wright,1892-06-29
+786,,Reginald Charles,Wright,1905-07-10
+787,,Alfred,Youl,1849-08-24
+788,,Aretas William Overton,Young,1917-02-09
 789,,Arthur,Young
-790,,Russell,Young
-791,,William Thomson,Young
+790,,Russell,Young,1838-06-09
+791,,William Thomson,Young,1912-03-22
 792,,Edward,Abbott
 793,,John L,Pedder
 794,,William H,Hamilton
