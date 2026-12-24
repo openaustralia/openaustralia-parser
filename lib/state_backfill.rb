@@ -90,8 +90,24 @@ class StateBackfill
     jobs = @pending.values.sort_by { |day| [last_attempt(day), -day.date.jd, day.folder] }
     return jobs if @dry_run || @limit.zero? || jobs.size <= @limit
 
-    retries = jobs.select { |day| File.file?(receipt(day)) }.take(@limit / 4)
-    (retries | jobs).take(@limit)
+    retries, fresh = jobs.partition { |day| File.file?(receipt(day)) }
+    return jobs.take(@limit) if retries.empty? || fresh.empty?
+    return [alternate(fresh.first, retries.first)] if @limit == 1
+
+    (retries.take([1, @limit / 4].max) | jobs).take(@limit)
+  end
+
+  # sync-state holds the state lock. Alternate only when both queues have work.
+  def alternate(fresh, retry_day)
+    state = fresh.folder.split("_").first
+    marker = File.join(@root, "state-imports", "#{state}.retry-next")
+    if File.exist?(marker)
+      File.delete(marker)
+      retry_day
+    else
+      FileUtils.touch(marker)
+      fresh
+    end
   end
 
   def failure(label, error)
