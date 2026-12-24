@@ -385,6 +385,15 @@ bundle exec rubocop
 make down                        # Stop MySQL (make clobber also deletes its data)
 ```
 
+[Qlty](https://qlty.sh) checks every pull request and shows its test coverage. To see the issues it finds without
+signing in to qlty.sh, install the [Qlty CLI](https://qlty.sh/docs) and run it:
+
+```bash
+curl https://qlty.sh | sh          # install the Qlty CLI
+qlty check --upstream origin/main  # the issues the pull request's check reports
+qlty check --all                   # every file, not just your branch's changes
+```
+
 The specs load the schema from `../twfy/db/schema.sql` if you have it, else from `spec/fixtures/schema.sql`.
 
 ## Data updates
