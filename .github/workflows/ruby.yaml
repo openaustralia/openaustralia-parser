@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   pull_request:
+permissions:
+  contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -22,7 +24,7 @@ jobs:
     steps:
     - uses: actions/checkout@v6
     - run: sudo apt-get update && sudo apt-get install -y libmagickwand-dev # needed to build the rmagick native extension
-    - uses: ruby/setup-ruby@v1
+    - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
       with:
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - run: cp configuration.yml.example configuration.yml
@@ -38,6 +40,16 @@ jobs:
     - run: bundle exec rspec
       env:
         EXCLUDE_NEWS: "1"
+    - uses: qltysh/qlty-action/coverage@56bee2d751c94b7bd8de22f64c9b5f398048e13f # v2.8.1
+      with:
+        token: ${{ secrets.QLTY_COVERAGE_TOKEN }}
+        files: coverage/.resultset.json
+  tas-history:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v6
+    - name: Test Tasmanian archive extraction
+      run: python3 -B -m unittest discover -s spec/history
   scripts:
     runs-on: ubuntu-latest
     env:
@@ -45,18 +57,19 @@ jobs:
     steps:
     - uses: actions/checkout@v6
     - run: sudo apt-get update && sudo apt-get install -y libmagickwand-dev # needed to build the rmagick native extension
-    - uses: ruby/setup-ruby@v1
+    - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
       with:
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - run: cp configuration.yml.example configuration.yml
     - run: bundle exec ./parse-members.rb --no-load
     - run: bundle exec ./postcodes.rb --no-load
+    - run: bundle exec ./find-state-duplicates.rb --state=all --check
   # lint:
   #   runs-on: ubuntu-latest
   #   steps:
   #   - uses: actions/checkout@v6
   #   - run: sudo apt-get update && sudo apt-get install -y libmagickwand-dev # needed to build the rmagick native extension
-  #   - uses: ruby/setup-ruby@v1
+  #   - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
   #     with:
   #       bundler-cache: true # runs 'bundle install' and caches installed gems automatically
   #   - run: bundle exec rubocop

@@ -1,0 +1,1107 @@
+wa id,title,first name,last name
+10,Mr,Arthur Valentine Rutherford,Abbott
+20,Mr,Peter,Abetz
+30,Mr,John Hugh,Ackland
+40,Mr,Ross Andrew,Ainsworth
+50,Mr,Francesco Angelo,Alban
+60,Dr,Ian Christopher,Alexander
+70,Mr,Ebenezer,Allen
+80,Mr,Hugh David,Andrew
+90,Mr,Paul William,Andrews
+100,Mr,Edward Houghton,Angelo
+110,Mr,William Charles,Angwin
+120,Ms,Megan Irene,Anwyl
+130,Mr,William,Atkins
+140,Mr,Christopher John,Baker
+150,Ms,Lisa Loraine,Baker
+160,Mr,William Leonard,Baker
+170,Mr,Claude Osmonde,Barker
+180,Mr,George William,Barnard
+190,Hon,Colin James,Barnett
+200,Mr,Edward Charles,Barnett
+210,Mr,Michael,Barnett
+220,Mr,Daniel Frank,Barron-Sullivan
+230,Mr,Thomas Henry,Bateman
+240,Mr,Thomas Henry,Bath
+250,Mrs,Pamela Anne,Beggs
+260,Mr,Horace Thurston,Berry
+270,Mr,Ronald Edward,Bertram
+280,Mr,Arthur William,Bickerton
+290,Mr,Matthew John,Birney
+300,Mr,Barry Roy,Blaikie
+310,Mr,Ian Charles,Blayney
+320,Mr,Robert Clyde,Bloffwitch
+330,Hon,Michael Francis,Board
+340,Mr,Harry Edward,Bolton
+350,Sir,William Stewart,Bovell
+360,Mr,John James Mansell,Bowler
+370,Mr,John,Boyland
+380,Mr,Ignatius George,Boyle
+390,Mr,John Leslie,Bradshaw
+400,Mr,John Joseph,Brady
+410,Sir,David,Brand
+420,,James,Brebber
+430,Hon,Ernest Francis,Bridge
+440,Mr,Ian Maxwell,Britza
+450,Mr,Edmund Vernon,Brockman
+460,Mr,Frank Tyndall,Broun
+470,Hon,Clive Morris,Brown
+480,Mr,Harry,Brown
+490,,Henry James,Brown
+500,Hon,James McMillan,Brown
+510,Mr,Samuel McConnell,Brown
+520,Mr,Thomas Leishman,Brown
+530,Mr,Malcolm John,Bryce
+540,Mrs,Pamela Ann,Buchanan
+550,Hon,Richard Goldsmith,Burges
+560,Mr,Brian Thomas,Burke
+570,Mr,Terence Joseph,Burke
+580,Mr,Graham John,Burkett
+590,,Richard Paull Septimus,Burt
+600,Hon,Septimus,Burt
+610,Hon,Troy Raymond,Buswell
+620,Mr,Noel Albert,Butcher
+630,Mr,William James,Butcher
+640,Hon Dr,Tony,Buti
+650,Mr,Richard,Buzacott
+660,,Marinus Frederick Alfred,Canning
+670,,Florence Gillies,Cardell-Oliver
+680,Ms,Adele Simone,Carles
+690,Hon,Alan John,Carpenter
+700,Mr,William Henry,Carpenter
+710,Mr,Jeffrey Phillip,Carr
+720,Hon,Henry,Carson
+730,,Lionel Lewin,Carter
+740,Mr,Earl Douglas,Cash
+750,Hon,Samuel Ernest,Cash
+760,Hon,Giovanni Mario,Castrilli
+770,Mr,Nicholas Mark,Catania
+780,Mr,Vincent Alexander,Catania
+790,Mr,Thomas,Chesson
+800,Mr,John Herbert,Church
+810,Mr,James George,Clarko
+820,,Barnard Drummond,Clarkson
+830,,Robert Ernest,Clothier
+840,,Alexander McAllister,Clydesdale
+850,,Philip,Collier
+860,,James Daniel,Connolly
+870,,Francis,Connor
+880,,John Richard Arthur,Conolly
+890,Hon Dr,Elizabeth,Constable
+900,Hon,Roger,Cook
+910,,Wyndham Truran,Cook
+920,,Joseph,Cookworthy
+930,,Edwin Wilkie,Corboy
+940,,George Meredith,Cornell
+950,Hon,Richard Fairfax,Court
+960,,Charles Walter Michael,Court
+970,,Aubrey Augustus Michael,Coverley
+980,,Edith Dircksey,Cowan
+990,Hon,Hendy John,Cowan
+1000,,Peter Ernest,Cowan
+1010,,George Stanyford Francis,Cowcher
+1020,Mr,Murray John,Cowper
+1030,,Peter Joseph Aloysius,Coyne
+1040,,James Frederick,Craig
+1050,,Margaret June,Craig
+1060,,Albert Victor,Crane
+1070,,Harold William,Crommelin
+1080,,Charles,Cross
+1090,Mr,Edward Joseph,Cunningham
+1100,,James,Cunningham
+1110,,John,Cunningham
+1120,,Henry,Curran
+1130,,Gabriel Thomas,Dadour
+1140,,Henry,Daglish
+1150,,Everard Firebrace,Darlot
+1160,,Leonard Hawthorn,Darlot
+1170,,Arthur Elvin,Davies
+1180,,Joseph Thomas,Davies
+1190,Hon,Mia Jane,Davies
+1200,,Ronald,Davies
+1210,,John Sydney,Davis
+1220,Hon,John Howard Dadley,Day
+1230,,Lancel Victor,De Hamel
+1240,Mr,Anthony James,Dean
+1250,,James Samuel,Denton
+1260,,Arthur James,Diamond
+1270,,Denis Joseph,Doherty
+1280,,Victor,Doney
+1290,,Francis Anthony,Donovan
+1300,,Bronterre Washington,Dooley
+1310,Mr,John Biase,D'Orazio
+1320,,Clarence Isaac,Doust
+1330,,Peter M'Callum,Dowding
+1340,,Thomas Percy,Draper
+1350,,Thomas,Duff
+1360,Ms,Wendy Maxine,Duncan
+1370,,Kenneth Wathen,Dunn
+1380,,Michael Patrick,Durack
+1390,,Peter Drew,Durack
+1400,,Walter,Dwyer
+1410,,William Tresize,Eddy
+1420,Hon,Cheryl Lynn,Edwardes
+1430,Hon Dr,Judith Mary,Edwards
+1440,Mr,Jeremy Philip Dalhousie,Edwards
+1450,,Ross Mewburn,Elliott
+1460,,Samuel Richard Lewes,Elliott
+1470,,Henry Augustus,Ellis
+1480,Ms,Eleni,Evangel
+1490,,Edward Thomas,Evans
+1500,,Hywel David,Evans
+1510,,Thomas Daniel,Evans
+1520,,John,Ewing
+1530,,Norman Kirkwood,Ewing
+1540,Ms,Josephine,Farrer
+1550,,John Maxwell,Ferguson
+1560,,Percy Douglas,Ferguson
+1570,,Harry Arthur,Fletcher
+1580,,George James,Foley
+1590,,Alexander,Forrest
+1600,,David,Forrest
+1610,,John,Forrest
+1620,,John Charles Griffiths,Foulkes
+1630,,Thomas,Fox
+1640,Hon,Joseph Michael,Francis
+1650,Ms,Janine Marie,Freeman
+1660,,William James,Gaffy
+1670,Hon Dr,Geoffrey Ian,Gallop
+1680,,James,Gardiner
+1690,,Joseph Peter,Gardiner
+1700,,Harry Walter,Gayfer
+1710,,William James,George
+1720,,Frank Ernest,Gibson
+1730,,Archibald,Gilchrist
+1740,,Frederick,Gill
+1750,Mrs,Glenys Jenolan,Godfrey
+1760,,William Beattie,Gordon
+1770,,Hugh Alexander,Gourley
+1780,,Herbert Ernst,Graham
+1790,Mr,Larry,Graham
+1800,,David,Grayden
+1810,,William Leonard,Grayden
+1820,,Albert Ernest,Green
+1830,,Henry,Gregory
+1840,,Robert William,Greig
+1850,,Geoffrey Royden,Grewar
+1860,,Arthur Frederick,Griffith
+1870,,Harry Albert,Griffiths
+1880,Hon,Julian Fletcher,Grill
+1890,Hon,Brendon John,Grylls
+1900,Ms,Dianne Joy,Guise
+1910,,Arthur Courthope,Gull
+1920,,Frank,Guthrie
+1930,,Hugh Norman,Guthrie
+1940,,Edmund Henry Hartley,Hall
+1950,,Henry Lyall,Hall
+1960,,Jack,Hall
+1970,Hon,Elsie Kay,Hallahan
+1980,Hon Dr,Kim Desmond,Hames
+1990,,John Edward,Hardwick
+2000,,John Joseph,Harman
+2010,,Charles,Harper
+2020,,Nathaniel White,Harper
+2030,,Thomas Hamlet,Harrison
+2040,,Thomas George,Hart
+2050,,Thomas Augustine,Hartrey
+2060,Hon,Liza Mary,Harvey
+2070,,Albert Young,Hassell
+2080,,William Ralph Boucher,Hassell
+2090,,John Frederick Tasman,Hassell
+2100,,Robert,Hastie
+2110,Mr,Christopher David,Hatton
+2120,,Albert Redvers George,Hawke
+2130,,Thomas,Hayward
+2140,,Stanley,Heal
+2150,,John Merrifield,Hearman
+2160,,James,Hegney
+2170,,William,Hegney
+2180,,Edward Ernest,Heitmann
+2190,Ms,Yvonne Daphne,Henderson
+2200,,Guy Gavin,Henn
+2210,,Ernest Percival,Henshaw
+2220,,Thomas John,Heron
+2230,,Thomas Alexander Albert,Herzfeld
+2240,,Henry Edward,Hickmott
+2250,,John Sydney,Hicks
+2260,,John Joseph,Higham
+2270,,Gordon Leslie,Hill
+2280,,Leonard Louis,Hill
+2290,Mr,Shane Robin,Hill
+2300,,Ernest Knight,Hoar
+2310,,Barry James,Hodge
+2320,Ms,Katina,Hodson-Thomas
+2330,,Edward Joseph Frederick,Holman
+2340,,John Barkell,Holman
+2350,,Mary Alice,Holman
+2360,,Joseph John,Holmes
+2370,Mrs,Monica Rose,Holmes
+2380,,Edward Timothy,Hooley
+2390,,John Marquis,Hopkins
+2400,,Austin Alvis,Horan
+2410,Hon,Montague Grant,House
+2420,,George Yorke,Hubble
+2430,,Charles Arthur,Hudson
+2450,Mrs,Judith,Hughes
+2460,,"Thomas John ""Diver""",Hughes
+2470,,Robert David,Hutchinson
+2480,,Ross,Hutchinson
+2490,Mr,John Norman,Hyde
+2500,,Frederick,Illingworth
+2510,,James,Isdell
+2520,Hon,Albert Paul,Jacob
+2530,Dr,Graham Gibson,Jacobs
+2540,,Mathieson Harry,Jacoby
+2550,,Walter Hartwell,James
+2560,,Colin John,Jamieson
+2570,Hon,Robert Frank,Johnson
+2580,,Stephen Edward Ingram,Johnson
+2590,,William Dartnell,Johnson
+2600,Hon,William Joseph,Johnston
+2610,,Edward Bertram,Johnston
+2620,,Dennis,Jones
+2630,,Peter Vernon,Jones
+2640,,Thomas Henry,Jones
+2650,,Walter Leonard,Jones
+2660,,Edward Vivian Harvey,Keane
+2670,,Norbert Michael,Keenan
+2680,,Henry Frederick,Keep
+2690,Mr,Dave,Kelly
+2700,,Lionel Francis,Kelly
+2710,,James Joseph,Kenneally
+2720,,Maurice John,Kennedy
+2730,,Henry Edward,Kenny
+2740,,Charles Christopher,Keyser
+2750,Hon,Graham Donald,Kierath
+2760,,Walter,Kingsmill
+2770,,Ronald Wilfred,Kitney
+2780,Hon,John Charles,Kobelke
+2790,Mr,Antonio,Krsticevic
+2800,Hon,Robert Charles,Kucera
+2810,,George James,Lambert
+2820,,Alfred,Lamond
+2830,,Titus,Lander
+2840,,Stanley Edward,Lapham
+2850,,Charles George,Latham
+2860,,Ian James,Laurance
+2870,,Carmen Mary,Lawrence
+2880,,Phillip Richard,Lawrence
+2890,,Charles Henry,Layman
+2900,,David Joseph,Leahy
+2910,Mr,Kevin John,Leahy
+2920,,George,Leake
+2930,,Henry Bruce,Lefroy
+2940,,Hugh Alan,Leslie
+2950,Mr,Sean Kimberley,L'Estrange
+2960,,Alexander Ashley,Lewis
+2970,,Charles Joseph Moore,Lewis
+2980,,Edgar Henry Mead,Lewis
+2990,Mr,Kennon Richard,Lewis
+3000,Mr,Philip Ross,Lightfoot
+3010,,John,Lindsay
+3020,,Ernest Charles Bavage,Locke
+3030,Hon,Francis Michael,Logan
+3040,,William Thorley,Loton
+3050,Mr,Shane,Love
+3060,,John Thomas,Lutey
+3070,,Patrick Joseph,Lynch
+3080,,Barry John,MacKinnon
+3090,Mr,Iain Douglas,MacLean
+3100,Hon,Alannah Joan Geraldine,MacTiernan
+3110,,Arthur,Male
+3120,,Charles Crowther,Maley
+3130,,Henry Kennedy,Maley
+3140,,Henry Willoughby,Mann
+3150,,James Isaac,Mann
+3160,,Ivan Wemyss,Manning
+3170,,William Alan,Manning
+3180,Mr,Norman Richard,Marlborough
+3190,Hon,William Richard,Marmion
+3200,,William Edward,Marmion
+3210,Mr,Arthur Dix,Marshall
+3220,,Frederick,Marshall
+3230,,Robert James Percival,Marshall
+3240,,William Mortimer,Marshall
+3250,Mrs,Carol Anne,Martin
+3260,,Dudley John,Maslen
+3270,Mr,Bernard Kent,Masters
+3280,,Donald George,May
+3290,,Henry Thomas,May
+3300,,Alexander,McCallum
+3310,,Herbert Alexander,McCulloch
+3320,,Francis,McDonald
+3330,,John James,McDonald
+3340,,Ross,McDonald
+3350,,Charles,McDowall
+3360,Hon,James Andrew,McGinty
+3370,Hon,Mark,McGowan
+3380,Mr,John Edwin,McGrath
+3390,Hon,Simone,McGurk
+3400,Hon,Sheila Margaret,McHale
+3410,,Kenneth Finlay,McIver
+3420,,John Pollard,McLarty
+3430,,Duncan Ross,McLarty
+3440,,George,McLeod
+3450,,William John,McNee
+3460,,Walter Raymond,McPharlin
+3470,Mr,Anthony David,McRae
+3480,,George Frederick,McWilliams
+3490,,Andrew,Mensaros
+3500,Ms,Libby,Mettam
+3510,Mr,Paul Terrance,Miles
+3520,,Harold,Millington
+3530,Hon,Kevin John,Minson
+3540,Ms,Andrea Ruth,Mitchell
+3550,,Clayton Clealand Bickley,Mitchell
+3560,,Samuel,Mitchell
+3570,,James,Mitchell
+3580,,James,Moiler
+3590,,Arthur McAlister,Moir
+3600,,Thomas George Anstruther,Molloy
+3610,,John Daniel,Moloney
+3620,,Griffin Cant,Money
+3630,,Frederick Charles,Monger
+3640,,Thomas James,Moore
+3650,,Samuel Joseph Fortescue,Moore
+3660,,Newton James,Moore
+3670,,Frederick William,Moorhead
+3680,,Charles John,Moran
+3690,,Alfred Edward,Morgans
+3700,Mr,Nathan Wray,Morton
+3710,,Matthew Lewis,Moss
+3720,,John Francis,Mullany
+3730,,Selby Walter,Munsie
+3740,,William Alfred,Murphy
+3750,,James,Murray
+3760,Hon,Michael Philip,Murray
+3770,Hon Dr,Michael Dennis,Nahan
+3780,,William Ralph,Nairn
+3790,,Cambell Crawford,Nalder
+3800,Mr,Dean Cambell,Nalder
+3810,,Crawford David,Nalder
+3820,,Michael,Nanovich
+3830,,John Leighton,Nanson
+3840,,Edward,Needham
+3850,,Wallace Alexander,Nelson
+3860,,John Verdun,Newton
+3870,Hon,Roger Keith,Nicholls
+3880,,Leslie Charles,Nimmo
+3890,Mr,Jan-Henrik,Norberger
+3900,,Charles Frederic John,North
+3910,,Daniel,Norton
+3920,,Emil,Nulsen
+3930,,William,Oats
+3940,,Everard McDonnell,O'Brien
+3950,,Michael,O'Connor
+3960,,Raymond James,O'Connor
+3970,Mr,Anthony Patrick,O'Gorman
+3980,,Richard Charles,Old
+3990,,Edward Peate,Oldfield
+4000,,Charles Henry,Oldham
+4010,,Cecil Thompson,Oliver
+4020,,Peter Laurence,O'Loghlen
+4030,Hon,Paul Domenic,Omodei
+4040,,Desmond Henry,O'Neil
+4050,,Henry,Osborn
+4060,Mr,Ian Frederick,Osborne
+4070,,Raymond Cecil,Owen
+4080,,Alexander Hugh,Panton
+4090,Hon,Paul,Papalia
+4100,,David Charles,Parker
+4110,,Hubert Stanley Wyborn,Parker
+4120,Mrs,Rhonda Kathleen,Parker
+4130,,Stephen Henry,Parker
+4140,,William,Paterson
+4150,,William,Patrick
+4160,,William,Patrick
+4170,,William Silas,Pearse
+4180,Hon,Phillip George,Pendal
+4190,,Richard William,Pennefather
+4200,,Charles Collier,Perkins
+4210,,Samuel James,Phillips
+4220,,William George,Pickering
+4230,,Alfred Napoleon,Piesse
+4240,,Arnold Edmund,Piesse
+4250,,Frederick Henry,Piesse
+4260,,Sydney Capel,Pigott
+4270,,Robert Rivington,Pilkington
+4280,Hon,Charles Christian,Porter
+4290,,Percival George Charles,Potter
+4300,,James,Price
+4310,,Richard William,Price
+4320,Hon,Antony Royston,Prince
+4330,,William Morton,Purkiss
+4340,Hon,John Robert,Quigley
+4350,,Timothy Francis,Quinlan
+4360,Ms,Margaret Mary,Quirk
+4370,Ms,Jaye Amber,Radisich
+4380,,George,Randell
+4390,,Howard Stirling,Raphael
+4400,,Cornthwaite Hector,Rason
+4410,,John Bell,Read
+4420,,Keith John,Read
+4430,,William Raymond,Read
+4440,Hon,Donald Terrence,Redman
+4450,,David Donald,Reid
+4460,,Fergie,Reid
+4470,,John,Reside
+4480,,Alfred George,Reynolds
+4490,,John Joseph,Rhatigan
+4500,,Alexander Robert,Richardson
+4510,,Walter,Richardson
+4520,,Keith Alan,Ridge
+4530,Hon,Fredrick,Riebeling
+4540,Hon,Eric Stephen,Ripper
+4550,,George Frederick,Roberts
+4560,Hon,Michelle Hopkins,Roberts
+4570,,Herbert Richard,Robinson
+4580,,Robert Thomson,Robinson
+4590,,Richard,Robson
+4600,,Samuel Mathew,Rocke
+4610,,Aloysius Joseph,Rodoreda
+4620,,Joseph Neon,Rowberry
+4630,,Francis James,Rowe
+4640,,Ewart Henry,Runciman
+4650,,Edgar Cyril,Rushton
+4660,Hon,Rita,Saffioti
+4670,,Richard Stanley,Sampson
+4680,,William Frederic,Sayer
+4690,,John,Scaddan
+4700,,Morton William,Schell
+4710,,Edward,Scott
+4720,,Harrie Stephen,Seward
+4730,,William Hawkins,Sewell
+4740,,Richard Steele,Shalders
+4750,Hon,Douglas James,Shave
+4760,,Harry Vivian,Shearn
+4770,,Horace William,Sholl
+4780,,Robert Frederick,Sholl
+4790,,John,Sibson
+4800,,John Joseph,Simons
+4810,,George Thomas,Simpson
+4820,Hon,Anthony James,Simpson
+4830,,John Edward,Skidmore
+4840,,Joseph Bertram,Sleeman
+4850,,John Henry,Smith
+4860,Mr,David Lawrence,Smith
+4870,,Edmund Horace,Smith
+4880,,Frederick Charles Lee,Smith
+4890,,Henry Teesdale,Smith
+4900,,James MacCallum,Smith
+4910,,Philip John,Smith
+4920,Mr,Wayde Shannon,Smith
+4930,Mr,Gary,Snook
+4940,,Brian,Sodeman
+4950,,Elias,Solomon
+4960,,Richard,Speight
+4970,Mr,Trevor Raymond,Sprigg
+4980,,George Clarence Charles,Spriggs
+4990,,James George,Lee Steere
+5000,,Matthew Ernest,Stephens
+5010,Hon Dr,Thomas Gregory,Stephens
+5020,,Jack McKay,Stewart
+5030,,John,Stewart
+5040,,Patrick,Stone
+5050,Hon,George Joseph,Strickland
+5060,,Julian Alexander Salmon,Stuart
+5070,,Bartholomew James,Stubbs
+5080,,Sydney,Stubbs
+5090,,Herbert Henry,Styants
+5100,Hon,Michael William,Sutherland
+5110,,Herbert Graham,Swan
+5120,Mr,Rodney Noel,Sweetman
+5130,,David,Symon
+5140,Mr,Christopher John,Tallentire
+5150,,Alexander Donald,Taylor
+5160,,George,Taylor
+5170,,Ian Frederick,Taylor
+5180,Mr,Matthew Howard,Taylor
+5190,,Frederick William,Teesdale
+5200,,William Francis,Telfer
+5210,Hon,David Alan,Templeman
+5220,,Albert Ernest,Thomas
+5230,Hon Dr,Steve,Thomas
+5240,Mr,William Ian,Thomas
+5250,,William Lemen,Thomas
+5260,,Ian David,Thompson
+5270,,Alexander,Thomson
+5280,,John,Thomson
+5290,,Lindsay,Thorn
+5300,,George,Throssell
+5310,Hon,Peter Charles,Tinley
+5320,,John Mervin,Toms
+5340,,John Trezise,Tonkin
+5350,,Joseph,Totterdell
+5360,,William,Traylen
+5370,Mr,Maxwell Wayne,Trenorden
+5380,,Anthony Markham,Trethowan
+5390,,Lucien John,Triat
+5400,,Gavan John,Troy
+5410,,John Robert,Troy
+5420,,Michael Francis,Troy
+5430,Mr,Frederick Charles,Tubby
+5440,,Reginald John,Tubby
+5450,Dr,Hilda Margaret,Turnbull
+5460,,Philip Joseph,Turvey
+5470,,Rufus Henry,Underwood
+5480,Hon,June Dorothy,Van De Klashorst
+5490,,Harry Whittall,Venn
+5500,,John,Veryard
+5510,,Frederick Charles Burleigh,Vosper
+5520,Mr,Andrew John,Waddell
+5530,Hon,Terrence Keith,Waldron
+5540,Ms,Susan Elizabeth,Walker
+5550,,Thomas,Walker
+5560,,Francis Patrick,Wallace
+5570,,John Russell,Walter
+5580,,Arthur William,Wansbrough
+5590,,Charles Prangle,Wansbrough
+5600,,Francis John,Ware
+5610,,Frederick Lytton,Warner
+5620,Ms,Diana Muriel,Warnock
+5630,,Jacqueline Patricia,Watkins
+5640,Dr,Judyth,Watson
+5650,Hon,Peter Bruce,Watson
+5660,,Leon Harold,Watt
+5670,,Alfred John Henry,Watts
+5680,,Arthur Frederick,Watts
+5690,,Herbert Edward,Wells
+5700,,Frank Robert,Welsh
+5710,Mr,Martin Paul,Whitely
+5720,Hon,Robert Laurence,Wiese
+5730,,Gerald Percy,Wild
+5740,,John Collings,Willcock
+5750,,Maurice Clifford,Williams
+5760,,Rex Geoffrey,Williams
+5770,,Francis Edward Sykes,Willmott
+5780,,William Henry Francis,Willmott
+5790,,Albert James,Wilson
+5800,,Arthur Alan,Wilson
+5810,,Francis Ford,Wilson
+5820,,Frank,Wilson
+5830,,Keith James,Wilson
+5840,,Evan Alexander,Wisdom
+5850,,Frank Joseph Scott,Wise
+5860,,Frederick James,Withers
+5870,,Barrington Clarke,Wood
+5880,Hon,Grant Allen,Woodhams
+5890,Dr,Janet May,Woollard
+5900,Hon,Benjamin Sana,Wyatt
+5910,,George Henry,Yates
+5920,,Henry John,Yelverton
+5930,,Raymond Laurence,Young
+5940,,William Gordon,Young
+6290,Hon,Peter Charles,Collier
+6370,Hon,Kate,Doust
+6630,Hon,David,Michael
+6640,Hon,Reece,Whitby
+6650,Ms,Cassie,Rowe
+6660,Mrs,Lisa,O'Malley
+6670,Hon,Don,Punch
+6680,Mr,Mark,Folkard
+6690,Mr,Barry,Urban
+6700,Mr,Zak Richard Francis,Kirkup
+6710,Hon,Stephen,Price
+6720,Mr,Peter Argyris,Katsambanis
+6730,Mr,Yaz,Mubarakai
+6740,Ms,Emily,Hamilton
+6750,Mr,Matthew,Hughes
+6760,Mr,Kyran Martin,O'Donnell
+6770,Hon,Jessica,Stojkovski
+6780,Hon,Amber-Jade,Sanderson
+6790,Mr,Simon Alexander,Millman
+6800,Mrs,Robyn Marjorie Jane,Clarke
+6810,Hon,John,Carey
+6820,Mr,Kevin,Michel
+6830,Mr,Peter,Rundle
+6840,Mr,Terry,Healy
+6850,Ms,Jessica Jane,Shaw
+6860,Hon,Sabine,Winton
+6870,Dr,David John,Honey
+7190,Hon,Suzanne Mary,Ellery
+7200,Hon Dr,Sally Elizabeth,Talbot
+7220,Hon,Donna Evelyn Mary,Faragher
+7250,Mrs,Alyssa Kathleen,Hayden
+7270,Hon,Nick,Goiran
+7280,Hon,Stephen,Dawson
+7290,Hon,Alanna,Clohesy
+7300,Hon,Darren Legh,West
+7310,Hon,Samantha,Rowe
+7670,Ms,Rebecca Sue,Stephens
+7680,Ms,Kim,Giddens
+7690,Mr,Paul Robert,Lilburne
+7700,Ms,Christine Maelisa,Tonkin
+7710,Mr,David,Scaife
+7720,Ms,Jodie,Hanns
+7730,Mr,Hugh,Jones
+7740,Ms,Lisa,Munday
+7750,Ms,Lara,Dalton
+7760,Ms,Caitlin,Collins
+7770,Mrs,Ali,Kent
+7780,Ms,Divina,D'Anna
+7790,Hon,Meredith,Hammat
+7800,Hon Dr,Katrina,Stratton
+7810,Dr,Jags,Krishnan
+7820,Mr,Stuart,Aubrey
+7830,Mr,Geoff,Baker
+7840,Hon,Hannah,Beazley
+7850,Ms,Elizabeth Jane,Kelsbie
+7860,Mr,Kyle Owen,McGinn
+7870,Hon,Matthew,Swinbourn
+8510,Hon,Steve,Martin
+8580,Hon,Pierre,Yang
+8790,,Merome,Beard
+9090,Hon,Jackie,Jarvis
+9190,Mrs,Magenta,Marshall
+9200,,David,Bolt
+9210,,Sandra,Brewer
+9220,,Dan,Bull
+9230,,Steve,Catania
+9240,Mrs,Lorna,Clarke
+9250,,Bevan,Eatts
+9260,,Colleen,Egan
+9270,,Lachlan,Hunter
+9280,,Jonathan,Huston
+9290,,Sook-Yee,Lai
+9300,,Scott,Leary
+9310,,Michelle,Maynard
+9320,,Frank,Paolino
+9330,,Daniel,Pastorelli
+9340,Mr,Ron,Sao
+9350,Mr,Liam,Staltari
+9360,Mrs,Kirrilee,Warr
+9370,Mr,Rhys,Williams
+9380,Mr,Basil,Zempilas
+9390,,Adam,Hort
+9400,Mr,Luke,Herdegen
+100000,Hon,Martin,Aldridge
+100010,Hon,Klara,Andric
+100020,Hon,Dan,Caddy
+100030,Hon,Sandra,Carr
+100060,Hon,Austin Letts,Trump
+100080,Mr,Colin Stephen,de Grussa
+100120,Mr,Peter,Foster
+100140,Mrs,Lorna,Harper
+100150,Mr,James,Hayward
+100170,Ms,Louise Maree,Kingston
+100180,Hon,Ayor,Makur Chuot
+100210,Ms,Sophia,Moermond
+100220,Mrs,Shelley Nicole,Payne
+100230,Hon Dr,Brad,Pettitt
+100240,Mr,Stephen,Pratt
+100250,Hon,Martin Brian,Pritchard
+100270,Ms,Rosetta,Sahanna
+100280,Hon,Tjorn,Sibma
+100310,Hon,Neil,Thomson
+100320,Mr,Wilson Robert,Tucker
+100330,Hon Dr,Brian,Walker
+100340,Ms,Victoria,Helps
+100360,Hon,Kenneth Charles,Baston
+100370,Ms,Jacqui Ellen,Boydell
+100380,Hon,Robin Howard,Chapple
+100390,Hon,James Edward,Chown
+100400,Hon,Tim,Clifford
+100410,Ms,Diane Marie,Evers
+100420,Hon,Adele,Farina
+100430,Mr,Laurie William,Graham
+100440,Hon,Colin James,Holt
+100450,Mr,Ricky John,Mazza
+100460,Hon,Michael,Mischin
+100470,Hon,Simon McDonnell,O'Brien
+100480,Mr,Robin David,Scott
+100490,Mr,Charles Leonard,Smith
+100500,Mr,Aaron,Stonehouse
+100510,Mr,Colin Richard,Tincknell
+100520,Ms,Alison Marie,Xamon
+100530,Ms,Elizabeth Lloyd,Behjat
+100540,Mr,Paul John,Brown
+100550,Mr,Phillip John,Edman
+100560,Mr,Brian Charles,Ellis
+100570,Mr,Dave,Grills
+100580,Hon,Nigel Charles,Hallett
+100590,Hon,Barry John,House
+100600,Mr,Mark William,Lewis
+100610,Ms,Lynn Ellen,MacLaren
+100620,Ms,Laine Courtney,McDonald
+100630,Hon,Robyn Mary,McSweeney
+100640,Hon,Helen Margaret,Morton
+100650,Hon,Ljiljanna Maria,Ravlich
+100660,Hon,Kenneth Dunstan Elder,Travers
+100670,Mr,Matthew Francis,Benson-Lidholm
+100680,Ms,Helen Hong Hui,Bullock
+100690,Hon,Edmund Rupert Joseph,Dermer
+100700,Mr,John Kilday,Ferguson
+100710,Hon,Jonathan Robert,Ford
+100720,Mr,Philip Warren,Gardiner
+100730,Hon,Norman Frederick,Moore
+100740,Ms,Linda Rosemary,Savage
+100750,Hon,Giz,Watson
+100760,Ms,Shelley Frances,Archer
+100770,Ms,Carolyn Anne,Burton
+100790,Hon,Kimberley Maurice,Chance
+100800,Hon,Murray John,Criddle
+100810,Hon,Bruce Kirwan,Donaldson
+100820,Ms,Shelley Elizabeth,Eaton
+100830,Mr,Anthony James,Fels
+100840,Mr,Graham Thomas,Giffard
+100850,Hon,Nicholas David,Griffiths
+100860,Hon,Raymond James,Halligan
+100870,Mr,Paul Vincent,Llewellyn
+100880,Ms,Sheila,Mills
+100890,Mr,Batong Vu,Pham
+100900,Ms,Louise Clare,Pratt
+100910,Ms,Margaret Anne Bernadette,Rowe
+100920,Hon,Barbara Mary,Scott
+100930,Mr,Alan Alfred,Cadby
+100940,Hon,John Alexander,Cowdell
+100950,Mr,Patrick Paul Elliot,Embry
+100960,Mr,John Duncombe,Fischer
+100970,Hon,Peter Gilbert da Conceicao,Foss
+100980,Mr,Francis Carson,Hough
+101000,Ms,Diane Elizabeth,Margetts
+101010,Hon,James Alan,Scott
+101020,Dr,Christine,Sharp
+101030,Hon,William Noel,Stretch
+101040,Hon,Derrick Gordon,Tomlinson
+101050,Hon,Eric James,Charlton
+101060,Hon,Cheryl May,Davenport
+101070,Mr,Dexter Melvyn,Davies
+101080,Hon,George Maxwell,Evans
+101090,Hon,Stanley John,Halden
+101100,Hon,Thomas Richard,Helm
+101110,Ms,Helen Margaret,Hodgson
+101120,Mr,Norman John Patrick,Kelly
+101130,Hon,Murray Scott,Montgomery
+101140,Hon,Mark Warriedar,Nevill
+101150,Mr,Murray Davidson,Nixon
+101160,Hon,Samuel Mathew,Piantadosi
+101170,Mr,Gregory David,Smith
+101180,Hon,Robert John,Thomas
+101190,Hon,Alan MacMillan,Carstairs
+101200,,Reginald Elliott,Davies
+101210,Hon,Graham John,Edwards
+101220,Hon,Valma Eileen,Ferguson
+101230,Mrs,Elise Maxine,Irwin
+101240,Dr,William Lewis,Leadbetter
+101260,Hon,Philip Harry,Lockyer
+101270,Hon,Muriel Grace,Patterson
+101280,Mr,Paul,Sulc
+101290,Hon,Douglas William,Wenn
+101400,Hon,Simon,Ehrenfeld
+101410,Hon,Julie,Freeman
+101420,Hon,Rod,Caddies
+101430,Hon,Maryka,Groenewald
+101440,Hon,Sophie,McNeill
+101450,Hon,Rob,Horstman
+101460,Hon,Phil,Twiss
+101470,Hon,Jess,Beckerling
+101480,Hon,Michelle,Hofmann
+101490,Hon,Andrew,O'Donnell
+101500,Hon,Michelle,Boylan
+101510,Hon,Anthony,Spagnolo
+101520,Hon,Lauren,Cayoun
+101530,Hon Dr,Parwinder,Kaur
+101540,Hon,Philip,Scott
+101550,Hon,Klasey,Hirst
+101560,Hon,Amanda,Dorn
+500000,Hon,Charles Roy,Abbey
+500010,Hon,Diane Phyllis,Airey
+500020,Hon,William,Alexander
+500030,Hon,Joseph Francis,Allen
+500040,,Frederick William,Allsop
+500050,Hon,Josceline George Herbert,Amherst
+500060,Hon,Harry Francis,Anstey
+500070,Hon,Richard George,Ardagh
+500080,Hon,William Gordon,Atkinson
+500090,Hon,Frederick Arthur,Baglin
+500100,Hon,Charles William Donald,Barker
+500110,,Frederick Palgrave,Barlee
+500120,Hon,Charles Farquharson,Baxter
+500130,Hon,Norman Eric,Baxter
+500140,Hon,Colin John,Bell
+500150,Hon,George Henry John,Bellingham
+500160,Hon,George,Bennetts
+500170,Hon,Joseph Max,Berinson
+500180,Hon,George William,Berry
+500190,,Wallace Alexander,Bickley
+500200,,Edmund,Birch
+500210,Hon,Henry,Boan
+500220,Hon,Leonard Burlington,Bolton
+500230,Hon,Robert Joseph,Boylen
+500240,Hon,George Edmund Dowd,Brand
+500250,Hon,Henry,Briggs
+500260,Hon,Thomas Frederick Outridge,Brimage
+500270,,Charles Edward,Broadhurst
+500280,Mr,Edmund Ralph,Brockman
+500290,Mr,Henry,Brockman
+500300,,William Locke,Brockman
+500310,Hon,William Gordon,Brookman
+500320,Hon,John Reid,Brown
+500330,,Maitland,Brown
+500340,,Lockier Clere,Burges
+500350,Hon,Thomas,Burges
+500360,,William,Burges
+500370,Hon,Alfred,Burvill
+500380,Hon,Robert Edwin,Bush
+500390,,Alfred Pickmore,Bussell
+500400,,John Garrett,Bussell
+500410,Hon,Thomas George,Butler
+500420,Hon,John Norman,Caldwell
+500430,,Thomas Campbell,Carey
+500440,,Julian George Charles,Carr
+500450,Hon,William,Carroll
+500460,Hon,Ephraim Mayo,Clarke
+500470,,Roy Frederick,Claughton
+500480,,Thomas,Cockburn-Campbell
+500490,,Hal Pateshall,Colebatch
+500500,,Daniel Keen,Congdon
+500510,,Donald Walter,Cooley
+500520,,James,Cornell
+500530,,Cyril Richard,Cornish
+500540,,Leslie,Craig
+500550,,Frederick Thomas,Crowder
+500560,,Charles,Crowther
+500570,,Joseph Francis,Cullen
+500580,,John Michael Adrenne,Cunningham
+500590,,Harold Arthur Charles,Daffen
+500600,,Desmond Keith,Dans
+500610,,Edward William,Davies
+500620,,Evan Morris,Davies
+500630,,Frederick,Davis
+500640,,Thomas Arthur Lewis,Davy
+500650,,David Peter,Dellar
+500660,,Stanley James,Dellar
+500670,,Andrew,Dempster
+500680,,Charles Edward,Dempster
+500690,,James Albert,Dimmitt
+500700,,Leslie Charles,Diver
+500710,,Jabez Edward,Dodd
+500720,,John,Dolan
+500730,,James Alfred,Doland
+500740,,John Michael,Drew
+500750,,James,Drummond
+500760,,Joseph,Duffell
+500770,,Charles George,Elliott
+500780,,Lyla Daphne,Elliott
+500790,,Theodore,Fawcett
+500800,,Victor Jasper,Ferry
+500810,,Robert Mervyn,Forrest
+500820,,James Thomas,Franklin
+500830,,Gilbert,Fraser
+500840,,Malcolm,Fraser
+500850,,Richard,Gale
+500860,,James Joseph,Garrigan
+500870,,Douglas George,Gawler
+500880,,James,George
+500890,,Edric Frederick,Gifford
+500900,,William Thomas,Glasheen
+500910,,John Thomas,Glowrey
+500920,,George,Glyde
+500930,,Roger Tuckfield,Goldsworthy
+500940,,McKenzie,Grant
+500950,,Edmund Harry,Gray
+500960,,James Alexander,Greig
+500970,,Clive Edward,Griffiths
+500980,,James Baillie,Griffiths
+500990,,Thomas Courthope,Gull
+501000,,John Winthrop,Hackett
+501010,,William Reaper,Hall
+501020,,Edward,Hamersley
+501030,,Samuel Richard,Hamersley
+501040,,Vernon,Hamersley
+501050,,Richard Watson,Hardey
+501060,,Edgar Henry,Harris
+501070,,David Alexander,Hay
+501080,,Richard Septimus,Haynes
+501090,,Samuel Johnson,Haynes
+501100,,Harry,Hearn
+501110,,Eric Michael,Heenan
+501120,,Jack,Heitman
+501130,,Andrew Harriot,Henning
+501140,,Charles Harriot,Henning
+501150,,Alfred Peach,Hensman
+501160,,Ernest George,Henty
+501170,,Robert,Hetherington
+501180,,James William,Hickey
+501190,,Edward Henry,Higham
+501200,,James Gordon,Hislop
+501210,,Henry Hicks,Hocking
+501220,,John,Horgan
+501230,,Edward Charles,House
+501240,,Clive Matthew,Hughes
+501250,,John Leslie,Hunt
+501260,,Ruby Florence,Hutchison
+501270,,John Charles Horsey,James
+501280,,Adam,Jameson
+501290,,George Edward,Jeffery
+501300,,Arthur George,Jenkins
+501310,,Arthur Raymond,Jones
+501320,,Beryl Lillian,Jones
+501330,,Garry Kenneth,Kelly
+501340,,George Adam,Kempton
+501350,,Alfred Bowman,Kidson
+501360,,John Waters,Kirwan
+501370,,William Henry,Kitson
+501380,,Thomas,Knight
+501390,,Zebina Bartholomew,Lane
+501400,,Joseph Wood,Langsford
+501410,,William Francis,Lathlain
+501420,,Robert,Laurie
+501430,,Frederick Richard Hugh,Lavery
+501440,,George,Layman
+501450,,George Walpole,Leake
+501460,,Luke Samuel,Leake
+501470,,Ronald Thomas,Leeson
+501480,,Anthony O’Grady,Lefroy
+501490,,Leslie Arthur,Logan
+501500,,Major,Logue
+501510,,Anthony Lloyd,Loton
+501520,,Arthur,Lovekin
+501530,,Henry,Lukin
+501540,,Robert John,Lynn
+501550,,James Patterson,MacFarlane
+501560,,Donald McDonald,MacKay
+501570,,Graham Charles,MacKinnon
+501580,,Wesley,Maley
+501590,,William Joseph,Mann
+501600,,Thomas Henry,Marshall
+501610,,Warren,Marwick
+501620,,Clayton Turner,Mason
+501630,,Gordon Edgar,Masters
+501640,,Alexander Perceval,Matheson
+501650,,Reginald Clair,Mattiske
+501660,,Margaret,McAleer
+501670,,John,McKail
+501680,,Cuthbert,McKenzie
+501690,,Fred Evan,McKenzie
+501700,,Robert Donald,McKenzie
+501710,,Hugh,McKernan
+501720,,Edward,McLarty
+501730,,Thomas,McNeil
+501740,,Neil,McNeill
+501750,,Alexander Joseph,McRae
+501760,,Ian George,Medcalf
+501770,,George James Gallop Warden,Miles
+501780,,Joshua,Mills
+501790,,John Henry,Monger
+501800,,Joseph Taylor,Monger
+501810,,Richard Greenslade,Moore
+501820,,William Dalgety,Moore
+501830,,James,Morrison
+501840,,Charles Samuel,Nathan
+501850,,Edward,Newman
+501860,,John,Nicholson
+501870,,Bartholomew Cornelius,O'Brien
+501880,,Oscar Blackburne,Oliver
+501890,,Howard William,Olney
+501900,,Alexander Campbell,Onslow
+501910,,Walter,Padbury
+501920,,Stephen Stanley,Parker
+501930,,Harold George,Parsons
+501940,,Robert John,Pearce
+501950,,Thomas Oswald,Perry
+501960,,Samuel Pole,Phillips
+501970,,Charles Austin,Piesse
+501980,,Harold Vivian,Piesse
+501990,,Winifred Margaret,Piesse
+502000,,Robert Gerald,Pike
+502010,,George,Potter
+502020,,Ian George,Pratt
+502030,,George Henry,Rainsford
+502040,,John Elliott,Richardson
+502050,,Edward,Robinson
+502060,,Herbert,Robinson
+502070,,Hugh Lewis,Roche
+502080,,Edwin,Rose
+502090,,Archibald,Sanderson
+502100,,Henry John,Saunders
+502110,,Athelstan John Henton,Saw
+502120,,Harold,Seddon
+502130,,George Malakoff,Sewell
+502140,,George,Shenton
+502150,,Charles Herbert,Simpson
+502160,,Matthew Skinner,Smith
+502170,,Charles,Sommers
+502180,,James Montgomery,Speed
+502190,,William,Spencer
+502200,,Henry Alfred,Stephenson
+502210,,Hector Joseph,Stewart
+502220,,Edward Albert,Stone
+502230,,Frank Mends,Stone
+502240,,Harry Charles,Strickland
+502250,,Robert Henry Claude,Stubbs
+502270,,John Howard,Taylor
+502280,,John Denis,Teahan
+502290,,James Henry English,Thomas
+502300,,Ronald,Thompson
+502310,,Sydney Thomas Joseph,Thompson
+502320,,Jack McIntosh,Thomson
+502330,,Joseph Angus,Thomson
+502340,,Arthur Raymond,Tonkin
+502350,,John Carmichael,Tozer
+502360,,Hobart,Tuckey
+502370,,Grace Sydney,Vaughan
+502380,,Robert John,Walcott
+502390,,Charles Nicholas,Warton
+502400,,Henry Keith,Watson
+502410,,Peter Henry,Wells
+502420,,Frederic,Whitcombe
+502430,,Frederick Richard,White
+502440,,Thomas Henry,Wilding
+502450,,William Francis,Willesee
+502460,,Charles Bennett,Williams
+502470,,Richard John Lloyd,Williams
+502480,,Francis Drake,Willmott
+502490,,William Robert,Withers
+502500,,Charles Horne,Wittenoom
+502510,,Edward Horne,Wittenoom
+502520,,Garnet Barrington,Wood
+502530,,David John,Wordsworth
+502540,,James William,Wright
+502550,,John Arthur,Wright
+502560,,Herbert John,Yelland
+900010,,James,Stirling
+900020,,Frederick Chidley,Irwin
+900030,,Peter,Broun
+900040,,John Septimus,Roe
+900050,,William Henry,Mackie
+900060,,Richard,Daniell
+900070,,George Marmaduke,Reeves
+900080,,John,Bruce
+900090,,Henry Charles,Sutherland
+900100,,Edward Pomeroy,Barrett-Lennard
+900110,,George,Leake
+900120,,Lionel,Samson
+900130,,Edward,Hamersley
+900140,,Thomas,Peel
+900150,,Thomas Newte,Yule
+900160,,Richard West,Nash
+900170,,Thomas,Brown
+900180,,William Pearce,Clifton
+900190,,John Wall,Hardey
+900200,,William,Tanner
+900210,,Francis Corbet,Singleton
+900220,,Walter Boyd,Andrews
+900230,,Samuel,Moore
+900240,,Marshall Waller,Clifton
+900250,,Walter,Bateman
+900260,,John,Hutt
+900270,,Andrew,Clarke
+900280,,Charles,Fitzgerald
+900290,,Arthur Edward,Kennedy
+900300,,John Stephen,Hampton
+900310,,Frederick Aloysius,Weld
+900320,,George Fletcher,Moore
+900330,,Bartholomew Urban,Vigors
+900340,,Richard,Birnie
+900350,,George Frederick,Stone
+900360,,Richard Robert,Madden
+900370,,Revett Henry,Bland
+900380,,Charles Alexander John,Piesse
+900390,,William Ashford,Sanford
+900400,,Richard McBride,Broun
+900410,,Alfred,McFarland
+900420,,Alfred,Hillman
+900430,,Frederick Dirck,Wittenoom
+900440,,William,Knight
+900450,,Robert Henry,Crampton

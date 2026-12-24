@@ -10,6 +10,8 @@ require "sentry-ruby"
 require "uri"
 require "zlib"
 
+require_relative "year_by_year_fetch"
+
 # Fetches Parliament of Victoria Hansard from the Parliament's website and saves every response untouched under
 # <output_dir>/orig, one folder per chamber per sitting day:
 #
@@ -27,6 +29,8 @@ require "zlib"
 # contents has been fetched and checked, as fetch-nsw.rb does.
 # See https://www.parliament.vic.gov.au/parliamentary-activity/hansard/hansard-debate/
 class VicHansardFetcher
+  include YearByYearFetch
+
   class Error < StandardError; end
 
   BASE_URL = "https://www.parliament.vic.gov.au"
@@ -45,6 +49,8 @@ class VicHansardFetcher
   # month at a time, which is always fewer.
   PAGE_SIZE = 100
 
+  LISTING_DIRECTORY = "vic_listings"
+
   RETRIES = 4
 
   # Trouble with the connection, which a later try can get past.
@@ -56,63 +62,90 @@ class VicHansardFetcher
 
   # delay: seconds to wait before each request, so a long run stays gentle on the Parliament's server.
   # sleeper: called with the seconds to wait, replaced in specs.
-  def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep))
+  # check: list the days with no file yet, making no requests.
+  # refetch: :all to ask for the listings and fetch every day again, or :proof to fetch again the days still a proof.
+  # progress: a FetchProgress, shown for each year's days to fetch.
+  # today: the last day there can be anything for, replaced in specs.
+  def initialize(output_dir:, delay: 0.5, logger: Logger.new($stdout), sleeper: Kernel.method(:sleep), check: false,
+                 refetch: nil, progress: nil, today: Date.today)
     @orig_dir = File.join(output_dir, "orig")
+    @today = today
+    @check = check
+    @refetch = refetch
+    @progress = progress
     @delay = delay
     @logger = logger
     @sleeper = sleeper
   end
 
-  # Fetches every chamber's sitting days from from_date to to_date inclusive. Returns how many chamber days were
-  # fetched, how many were already saved and unchanged, and how many are only published as PDF.
+  # Fetches every chamber's sitting days from from_date to to_date inclusive, and marks the days with nothing to
+  # fetch: no sitting, or only published as PDF. Returns the counts. With check, only counts the days with no file yet.
   def fetch(from_date, to_date)
-    result = { fetched: 0, skipped: 0, pdf_only: 0 }
-    months(from_date, to_date).each do |first, last|
-      sitting_days(first, last).each do |entry|
-        date = entry_date(entry)
-        next unless (from_date..to_date).cover?(date)
-
-        outcome = entry["onlineButton"] ? fetch_chamber_day(date, entry) : :pdf_only
-        result[outcome] += 1
-      end
-    end
-    result
+    fetch_years(from_date, to_date)
   end
 
-  # Only download a listed day if the shared update selects it.
+  # Offers the days from first to last that can be read online to the shared update (StateBackfill), which picks the
+  # ones to download.
   def offer_month(plan, first, last)
-    sitting_days(first, last).each do |entry|
-      next unless entry["onlineButton"]
+    key = listing_key(first)
+    path = File.join(@orig_dir, LISTING_DIRECTORY, "#{key}.json")
+    save_listing(path, key)
+    listed_days(key, File.read(path)).each do |date, chamber, entry|
+      next unless entry && (first..last).cover?(date)
 
-      date = entry_date(entry)
-      plan.offer(date, house_directory(entry), current(entry), draft: entry["status"] != "Final") do
-        fetch_chamber_day(date, entry, refresh: true)
-      end
+      plan.offer(date, chamber, current(entry), draft: entry["status"] != "Final") { fetch_chamber_day(date, entry) }
     end
   end
 
   private
 
-  # The first and last day of each month the range touches, clipped to the range.
-  def months(from_date, to_date)
-    starts = []
-    month = Date.new(from_date.year, from_date.month, 1)
-    while month <= to_date
-      starts << [[month, from_date].max, [month.next_month - 1, to_date].min]
-      month = month.next_month
-    end
-    starts
+  def chambers
+    HOUSE_DIRECTORIES.values
   end
 
-  # The listing's entries for the days from first to last, both chambers.
-  def sitting_days(first, last)
-    query = URI.encode_www_form(page: 1, pageSize: PAGE_SIZE, startDate: first.to_s, endDate: last.to_s)
-    result = JSON.parse(get("/api/search/debate?#{query}"))["result"]
-    raise Error, "The listing for #{first} to #{last} has more than #{PAGE_SIZE} days" if result["totalMatching"] > PAGE_SIZE
+  # The listing is asked for a month at a time, as it answers at most PAGE_SIZE days a request.
+  def listing_key(date)
+    date.strftime("%Y-%m")
+  end
 
-    result["hits"]
+  def request_listing(key)
+    first = Date.strptime(key, "%Y-%m")
+    query = URI.encode_www_form(page: 1, pageSize: PAGE_SIZE, startDate: first.to_s, endDate: (first.next_month - 1).to_s)
+    get("/api/search/debate?#{query}")
+  end
+
+  # The month's entries, both chambers. A PDF-only entry has no "Read online" link (onlineButton), so nothing to fetch.
+  # A PDF-only entry for both houses at once has no house, so it is left out.
+  def listed_days(key, body)
+    result = JSON.parse(body)["result"]
+    raise Error, "The listing for #{key} has more than #{PAGE_SIZE} days" if result["totalMatching"] > PAGE_SIZE
+
+    result["hits"].filter_map do |entry|
+      online = entry["onlineButton"]
+      next if !online && entry["house"].nil?
+
+      [online ? entry_date(entry) : pdf_date(entry), house_directory(entry), online && entry]
+    end
   rescue JSON::ParserError, NoMethodError, TypeError => e
-    raise Error, "The listing for #{first} to #{last} was not what was expected: #{e.message}"
+    raise Error, "The listing for #{key} was not what was expected: #{e.message}"
+  end
+
+  # As twfy's loader reads it, a day is a proof unless the listing says Final, or while any of its pages is marked as a
+  # proof.
+  def proof?(directory)
+    read_json(File.join(directory, "event.json"))&.fetch("status", nil) != "Final" ||
+      Dir[File.join(directory, "pages", "*.html.gz")].any? { |path| Zlib.gunzip(File.binread(path)).include?('data-is-proof="true"') }
+  end
+
+  # A PDF-only entry can cover several days, with a title such as "8–10 May 2018". Then it is placed by its first day.
+  def pdf_date(entry)
+    entry_date(entry)
+  rescue Error
+    begin
+      Date.parse(entry["date1"].to_s)
+    rescue Date::Error
+      raise Error, "The PDF-only listing entry #{entry['id']} has no date: #{entry['date1'].inspect}"
+    end
   end
 
   # The sitting date. The title is the date as the Parliament prints it, such as "24 September 2026".
@@ -130,17 +163,15 @@ class VicHansardFetcher
     File.join(@orig_dir, house_directory(entry), date.to_s)
   end
 
-  # Returns :fetched or :skipped. A day is complete when its folder's event.json matches the listing's entry, and is
-  # fetched again when the listing has changed since, for example when a proof becomes the final transcript.
-  def fetch_chamber_day(date, entry, refresh: false)
+  def fetch_chamber_day(date, entry)
     directory = day_directory(date, entry)
-    saved = read_json(File.join(directory, "event.json"))
-    return :skipped if !refresh && saved && current(saved) == current(entry)
-
-    @logger.info "#{date} #{house_directory(entry)}: fetching#{' again, the listing changed' if saved}"
+    saved = File.directory?(directory)
+    @logger.info "#{date} #{house_directory(entry)}: fetching#{refetch_reason(saved)}"
+    @doing = "fetching #{date} #{entry['category']}"
+    @progress&.doing(@doing)
     Sentry.with_child_span(op: "vic.fetch_day", description: "#{date} #{entry['category']}") do |span|
-      span&.set_data(:refetch, !saved.nil?)
-      staging = stage_day(directory, entry)
+      span&.set_data(:refetch, saved)
+      staging = stage_day(directory, entry, fresh: saved)
       ids = fetch_into(staging, entry)
       span&.set_data(:pages, ids.size)
       remove_unlisted_pages(staging, ids)
@@ -148,7 +179,12 @@ class VicHansardFetcher
       File.delete(File.join(staging, "listing.json"))
       swap_in(staging, directory)
     end
-    :fetched
+  end
+
+  def refetch_reason(saved)
+    return "" unless saved
+
+    { all: " again, as forced", proof: " again, it is still a proof" }.fetch(@refetch, " again")
   end
 
   def current(entry)
@@ -156,12 +192,12 @@ class VicHansardFetcher
   end
 
   # The folder a day is fetched into. A folder left by an interrupted run is only kept for the same listing entry, as
-  # its pages could otherwise be a proof that has since been corrected.
-  def stage_day(directory, entry)
+  # its pages could otherwise be a proof that has since been corrected. A fresh fetch keeps none.
+  def stage_day(directory, entry, fresh: false)
     staging = File.join(File.dirname(directory), ".#{File.basename(directory)}.partial")
     listing = File.join(staging, "listing.json")
     saved = read_json(listing)
-    FileUtils.rm_rf(staging) unless saved && current(saved) == current(entry)
+    FileUtils.rm_rf(staging) if fresh || !(saved && current(saved) == current(entry))
     FileUtils.mkdir_p(File.join(staging, "pages"))
     save(listing, JSON.pretty_generate(entry))
     staging
@@ -174,7 +210,10 @@ class VicHansardFetcher
     first_page = page(staging, first)
     ids = contents_ids(first_page)
     ids.unshift(first) unless ids.include?(first)
-    ids.each { |id| page(staging, id) }
+    ids.each.with_index(1) do |id, number|
+      @progress&.doing("#{@doing}: page #{number} of #{ids.size}", part: (number - 1).fdiv(ids.size))
+      page(staging, id)
+    end
     ids
   end
 
@@ -274,7 +313,7 @@ class VicHansardFetcher
   def timed_request(uri, path)
     response = nil
     Sentry.with_child_span(op: "http.client", description: "GET #{path}") do |span|
-      response = request(uri)
+      response = watched(uri.to_s) { request(uri) }
       span&.set_http_status(response.code.to_i)
     end
     response
@@ -282,7 +321,7 @@ class VicHansardFetcher
 
   # One connection is kept open for the whole run, as a new one for every request is slow.
   def request(uri)
-    @http ||= Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 20, read_timeout: 120)
+    @http ||= Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 20, read_timeout: 30)
     @http.request(Net::HTTP::Get.new(uri, "User-Agent" => USER_AGENT))
   end
 

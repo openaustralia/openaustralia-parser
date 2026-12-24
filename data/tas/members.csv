@@ -19,6 +19,7 @@ member id,tas id,name,chamber,electorate,party,date of election,type of election
 9000093,9,Raymond Bailey,Legislative Council,Rosevears,Independent,1.7.1999,,4.5.2002,general_election_not_standing
 9000102,10,Geoff Squibb,Legislative Council,Mersey,Independent,26.5.1990,general_election,1.5.1997,resigned
 9000103,10,Geoff Squibb,Legislative Council,Mersey,Independent,31.5.1997,general_election,3.5.2003,general_election_standing
+9000111,11,David Crean,House of Assembly,Denison,Australian Labor Party,13.5.1989,general_election,1.2.1992,general_election_standing
 9000112,11,David Crean,Legislative Council,Buckingham,Australian Labor Party,23.5.1992,general_election,1.7.1999,
 9000113,11,David Crean,Legislative Council,Elwick,Australian Labor Party,1.7.1999,,1.5.2004,general_election_not_standing
 9000122,12,Colin Rattray,Legislative Council,South Esk,Independent,23.5.1992,general_election,1.7.1999,
@@ -26,6 +27,8 @@ member id,tas id,name,chamber,electorate,party,date of election,type of election
 9000132,13,Doug Parkinson,Legislative Council,Hobart,Australian Labor Party,28.5.1994,general_election,1.7.1999,
 9000133,13,Doug Parkinson,Legislative Council,Wellington,Australian Labor Party,1.7.1999,,14.6.2008,
 9000134,13,Doug Parkinson,Legislative Council,Hobart,Australian Labor Party,14.6.2008,,5.5.2012,general_election_not_standing
+9000141,14,Michael Aird,House of Assembly,Franklin,Australian Labor Party,28.7.1979,general_election,8.2.1986,general_election_standing
+9000143,14,Michael Aird,House of Assembly,Franklin,Australian Labor Party,13.5.1989,general_election,28.3.1995,resigned
 9000142,14,Michael Aird,Legislative Council,Derwent,Australian Labor Party,27.5.1995,by_election,31.3.2011,resigned
 9000152,15,Des Hiscutt,Legislative Council,West Devon,Independent,27.5.1995,general_election,1.5.1997,
 9000153,15,Des Hiscutt,Legislative Council,Emu Bay,Independent,1.5.1997,,1.7.1999,
@@ -38,32 +41,37 @@ member id,tas id,name,chamber,electorate,party,date of election,type of election
 9000192,19,Sue Smith,Legislative Council,Leven,Independent,31.5.1997,by_election,1.7.1999,
 9000193,19,Sue Smith,Legislative Council,Montgomery,Independent,1.7.1999,,4.5.2013,general_election_not_standing
 9000202,20,Russell Anderson,Legislative Council,Macquarie,Independent,23.5.1998,general_election,1.7.1999,
-9000211,21,Jim Bacon,House of Assembly,Denison,Australian Labor Party,29.8.1998,general_election,21.3.2004,resigned
+9000211,21,Jim Bacon,House of Assembly,Denison,Australian Labor Party,24.2.1996,general_election,21.3.2004,resigned
 9000221,22,Ken Bacon,House of Assembly,Lyons,Australian Labor Party,29.8.1998,general_election,29.4.2005,resigned
-9000231,23,Brenton Best,House of Assembly,Braddon,Australian Labor Party,29.8.1998,general_election,15.3.2014,general_election_standing
-9000241,24,Fran Bladel,House of Assembly,Franklin,Australian Labor Party,29.8.1998,general_election,9.4.2002,resigned
-9000251,25,Bill Bonde,House of Assembly,Braddon,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
-9000261,26,Bob Cheek,House of Assembly,Denison,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_standing
-9000271,27,Jim Cox,House of Assembly,Bass,Australian Labor Party,29.8.1998,general_election,20.3.2010,general_election_not_standing
+9000231,23,Brenton Best,House of Assembly,Braddon,Australian Labor Party,24.2.1996,general_election,15.3.2014,general_election_standing
+9000241,24,Fran Bladel,House of Assembly,Franklin,Australian Labor Party,8.2.1986,general_election,9.4.2002,resigned
+9000251,25,Bill Bonde,House of Assembly,Braddon,Liberal Party,8.2.1986,general_election,20.7.2002,general_election_not_standing
+9000261,26,Bob Cheek,House of Assembly,Denison,Liberal Party,24.2.1996,general_election,20.7.2002,general_election_standing
+9000273,27,Jim Cox,House of Assembly,Bass,Australian Labor Party,13.5.1989,general_election,1.2.1992,general_election_standing
+9000271,27,Jim Cox,House of Assembly,Bass,Australian Labor Party,24.2.1996,general_election,20.3.2010,general_election_not_standing
 9000281,28,Bryan Green,House of Assembly,Braddon,Australian Labor Party,29.8.1998,general_election,17.3.2017,resigned
-9000291,29,Ray Groom,House of Assembly,Denison,Liberal Party,29.8.1998,general_election,9.8.2001,resigned
-9000301,30,Rene Hidding,House of Assembly,Lyons,Liberal Party,29.8.1998,general_election,25.2.2019,resigned
-9000311,31,Peter Hodgman,House of Assembly,Franklin,Liberal Party,29.8.1998,general_election,8.10.2001,resigned
-9000321,32,Judy Jackson,House of Assembly,Denison,Australian Labor Party,29.8.1998,general_election,18.3.2006,general_election_not_standing
-9000331,33,Gill James,House of Assembly,Bass,Australian Labor Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
+9000291,29,Ray Groom,House of Assembly,Denison,Liberal Party,8.2.1986,general_election,9.8.2001,resigned
+9000301,30,Rene Hidding,House of Assembly,Lyons,Liberal Party,24.2.1996,general_election,25.2.2019,resigned
+9000312,31,Peter Hodgman,Legislative Council,Huon,Independent,25.5.1974,by_election,14.1.1986,resigned
+9000311,31,Peter Hodgman,House of Assembly,Franklin,Liberal Party,8.2.1986,general_election,8.10.2001,resigned
+9000321,32,Judy Jackson,House of Assembly,Denison,Australian Labor Party,8.2.1986,general_election,18.3.2006,general_election_not_standing
+9000333,33,Gill James,House of Assembly,Bass,Australian Labor Party,11.12.1976,general_election,13.5.1989,general_election_standing
+9000331,33,Gill James,House of Assembly,Bass,Australian Labor Party,1.2.1992,general_election,20.7.2002,general_election_not_standing
 9000341,34,Steven Kons,House of Assembly,Braddon,Australian Labor Party,29.8.1998,general_election,20.3.2010,general_election_not_standing
-9000351,35,Paul Lennon,House of Assembly,Franklin,Australian Labor Party,29.8.1998,general_election,27.5.2008,resigned
-9000361,36,David Llewellyn,House of Assembly,Lyons,Australian Labor Party,29.8.1998,general_election,20.3.2010,general_election_standing
+9000351,35,Paul Lennon,House of Assembly,Franklin,Australian Labor Party,16.10.1990,,27.5.2008,resigned
+9000361,36,David Llewellyn,House of Assembly,Lyons,Australian Labor Party,8.2.1986,general_election,20.3.2010,general_election_standing
 9000363,36,David Llewellyn,House of Assembly,Lyons,Australian Labor Party,15.3.2014,general_election,3.3.2018,general_election_not_standing
-9000371,37,Frank Madill,House of Assembly,Bass,Liberal Party,29.8.1998,general_election,1.3.2000,resigned
-9000381,38,Sue Napier,House of Assembly,Bass,Liberal Party,29.8.1998,general_election,20.3.2010,general_election_not_standing
-9000391,39,Peter Patmore,House of Assembly,Bass,Australian Labor Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
-9000401,40,Michael Polley,House of Assembly,Lyons,Australian Labor Party,29.8.1998,general_election,15.3.2014,general_election_not_standing
-9000411,41,Peg Putt,House of Assembly,Denison,Tasmanian Greens,29.8.1998,general_election,7.7.2008,resigned
-9000421,42,Tony Rundle,House of Assembly,Braddon,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
+9000371,37,Frank Madill,House of Assembly,Bass,Liberal Party,8.2.1986,general_election,1.3.2000,resigned
+9000381,38,Sue Napier,House of Assembly,Bass,Liberal Party,1.2.1992,general_election,20.3.2010,general_election_not_standing
+9000391,39,Peter Patmore,House of Assembly,Bass,Australian Labor Party,15.8.1984,,20.7.2002,general_election_not_standing
+9000403,40,Michael Polley,House of Assembly,Wilmot,Australian Labor Party,22.4.1972,general_election,12.9.1984,
+9000401,40,Michael Polley,House of Assembly,Lyons,Australian Labor Party,12.9.1984,,15.3.2014,general_election_not_standing
+9000411,41,Peg Putt,House of Assembly,Denison,Tasmanian Greens,2.3.1993,,7.7.2008,resigned
+9000421,42,Tony Rundle,House of Assembly,Braddon,Liberal Party,8.2.1986,general_election,20.7.2002,general_election_not_standing
 9000431,43,Matt Smith,House of Assembly,Franklin,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_not_standing
-9000441,44,Denise Swan,House of Assembly,Lyons,Liberal Party,29.8.1998,general_election,20.7.2002,general_election_standing
-9000451,45,Paula Wriedt,House of Assembly,Franklin,Australian Labor Party,29.8.1998,general_election,19.1.2009,resigned
+9000441,44,Denise Swan,House of Assembly,Lyons,Liberal Party,12.12.1995,,20.7.2002,general_election_standing
+9000451,45,Paula Wriedt,House of Assembly,Franklin,Australian Labor Party,24.2.1996,general_election,19.1.2009,resigned
+9000461,46,John White,House of Assembly,Denison,Australian Labor Party,8.2.1986,general_election,29.8.1998,resigned
 9000462,46,John White,Legislative Council,Newdegate,Australian Labor Party,19.9.1998,by_election,1.7.1999,
 9000472,47,Cathy Edwards,Legislative Council,Pembroke,Independent,28.8.1999,by_election,5.5.2001,general_election_standing
 9000482,48,Lin Thorp,Legislative Council,Rumney,Australian Labor Party,28.8.1999,general_election,7.5.2011,general_election_standing
@@ -72,11 +80,14 @@ member id,tas id,name,chamber,electorate,party,date of election,type of election
 9000503,50,Greg Hall,Legislative Council,Western Tiers,Independent,14.6.2008,,5.8.2017,
 9000504,50,Greg Hall,Legislative Council,McIntyre,Independent,5.8.2017,,5.5.2018,general_election_not_standing
 9000512,51,Allison Ritchie,Legislative Council,Pembroke,Australian Labor Party,5.5.2001,general_election,23.6.2009,resigned
+9000522,52,Michael Hodgman,Legislative Council,Huon,Independent,14.5.1966,general_election,25.5.1974,resigned
+9000523,52,Michael Hodgman,House of Assembly,Denison,Liberal Party,1.2.1992,general_election,29.8.1998,general_election_standing
 9000521,52,Michael Hodgman,House of Assembly,Denison,Liberal Party,21.8.2001,,20.3.2010,general_election_not_standing
 9000531,53,Martin McManus,House of Assembly,Franklin,Liberal Party,19.10.2001,,20.7.2002,general_election_standing
 9000541,54,Neville Oliver,House of Assembly,Franklin,Australian Labor Party,22.4.2002,,20.7.2002,general_election_standing
 9000552,55,Kerry Finch,Legislative Council,Rosevears,Independent,4.5.2002,general_election,1.8.2020,general_election_not_standing
 9000561,56,Kim Booth,House of Assembly,Bass,Tasmanian Greens,20.7.2002,general_election,22.5.2015,resigned
+9000573,57,Lara Giddings,House of Assembly,Lyons,Australian Labor Party,24.2.1996,general_election,29.8.1998,general_election_standing
 9000571,57,Lara Giddings,House of Assembly,Franklin,Australian Labor Party,20.7.2002,general_election,3.3.2018,general_election_not_standing
 9000581,58,Peter Gutwein,House of Assembly,Bass,Liberal Party,20.7.2002,general_election,8.4.2022,resigned
 9000591,59,Kathryn Hay,House of Assembly,Bass,Australian Labor Party,20.7.2002,general_election,18.3.2006,general_election_not_standing
@@ -205,3 +216,1042 @@ member id,tas id,name,chamber,electorate,party,date of election,type of election
 9001531,153,George Razay,House of Assembly,Bass,Independent,19.7.2025,general_election,,
 9001541,154,Marcus Vermey,House of Assembly,Clark,Liberal Party,19.7.2025,general_election,,
 9001552,155,Clare Glade-Wright,Legislative Council,Huon,Independent,2.5.2026,general_election,,
+9001561,156,Edward Abbott,House of Assembly,Clarence,Independent,15.9.1856,general_election,15.1.1864,resigned
+9001562,156,Edward Abbott,Legislative Council,Cambridge,Independent,18.1.1864,by_election,13.8.1867,resigned
+9001571,157,Nigel Drury Gresley Abbott,House of Assembly,Denison,Liberal Party,2.5.1964,general_election,22.4.1972,general_election_standing
+9001581,158,Godfrey Harry Adams,House of Assembly,Franklin,Australian Labor Party,28.7.1979,general_election,15.5.1982,general_election_standing
+9001591,159,Robert Patten Adams,House of Assembly,Hobart Town,,30.6.1859,by_election,15.10.1866,general_election
+9001602,160,James Wilson Agnew,Legislative Council,Hobart,Independent,16.7.1877,general_election,2.3.1881,resigned
+9001603,160,James Wilson Agnew,Legislative Council,Jordan,Independent,18.2.1884,by_election,15.12.1885,
+9001604,160,James Wilson Agnew,Legislative Council,Macquarie,Independent,18.2.1886,,26.7.1887,retired
+9001612,161,James Aikenhead,Legislative Council,Tamar,,10.6.1870,by_election,15.12.1885,resigned
+9001621,162,William Aikenhead,House of Assembly,Latrobe,,25.10.1898,by_election,3.4.1902,died
+9001631,163,Charles Winnett Allen,House of Assembly,Westbury,,2.4.1903,general_election,30.4.1909,general_election
+9001642,164,William Race Allison,Legislative Council,Nominated,,15.4.1846,appointed,15.3.1847,
+9001643,164,William Race Allison,Legislative Council,Nominated,,15.8.1848,appointed,15.9.1851,
+9001644,164,William Race Allison,Legislative Council,Nominated,,15.12.1851,appointed,15.12.1855,
+9001645,164,William Race Allison,Legislative Council,Campbell Town,,29.12.1855,by_election,15.7.1856,
+9001641,164,William Race Allison,House of Assembly,Campbell Town,,16.9.1856,general_election,7.11.1862,general_election_standing
+9001646,164,William Race Allison,House of Assembly,Hobart Town,,7.11.1862,general_election,26.9.1865,died
+9001651,165,Julian John Amos,House of Assembly,Denison,Australian Labor Party,11.12.1976,general_election,8.2.1986,general_election_standing
+9001653,165,Julian John Amos,House of Assembly,Denison,Australian Labor Party,1.2.1992,general_election,24.2.1996,general_election_standing
+9001661,166,Arthur Anderson,House of Assembly,Bass,Australian Labor Party,23.1.1913,general_election,5.5.1915,died
+9001671,167,William Anderson,House of Assembly,Wilmot,Australian Labor Party,2.5.1964,general_election,22.4.1972,general_election_standing
+9001682,168,Henry Frampton Anstey,Legislative Council,Oatlands,,31.7.1851,appointed,15.8.1856,
+9001681,168,Henry Frampton Anstey,House of Assembly,Oatlands,,4.9.1856,general_election,11.11.1859,
+9001691,169,Basil Archer,House of Assembly,Ringwood,Independent,13.9.1871,general_election,15.3.1872,
+9001702,170,Compton Abbott Archer,Legislative Council,Macquarie,Independent,2.5.1944,general_election,13.5.1950,general_election_standing
+9001711,171,Frank Archer,House of Assembly,Selby,,19.12.1893,general_election,26.5.1902,died
+9001721,172,John Kinder Archer,House of Assembly,Norfolk Plains,,6.6.1859,by_election,15.6.1861,general_election
+9001732,173,Joseph Archer,Legislative Council,Longford,Independent,13.10.1851,general_election,28.6.1853,died
+9001742,174,Richard Clive Archer,Legislative Council,South Esk,Independent,24.5.1980,general_election,23.5.1992,retired
+9001751,175,Robert Joseph Archer,House of Assembly,Ringwood,,30.6.1869,by_election,15.9.1871,general_election
+9001761,176,William Henry Davies Archer,House of Assembly,Norfolk Plains,,29.5.1882,general_election,15.7.1886,general_election
+9001772,177,William Archer,Legislative Council,Westbury,,1.12.1851,general_election,15.7.1855,resigned
+9001771,177,William Archer,House of Assembly,Devon,,28.4.1860,by_election,15.5.1862,resigned
+9001773,177,William Archer,House of Assembly,Deloraine,,5.10.1866,general_election,15.4.1868,resigned
+9001781,178,Lance John Edward Armstrong,House of Assembly,Bass,Tasmanian Greens,13.5.1989,general_election,24.2.1996,general_election_standing
+9001791,179,Alexander Charles Atkins,House of Assembly,Bass,Australian Labor Party,23.11.1946,general_election,21.8.1948,general_election_standing
+9001793,179,Alexander Charles Atkins,House of Assembly,Bass,Australian Labor Party,13.10.1956,general_election,2.4.1972,retired
+9001801,180,Charles Norman Atkins,House of Assembly,Denison,,13.12.1941,general_election,21.8.1948,retired
+9001811,181,Llewellyn Atkinson,House of Assembly,Wilmot,Nationalist,9.5.1931,general_election,9.6.1934,general_election_standing
+9001821,182,Terrence Gordon Aulich,House of Assembly,Wilmot,Australian Labor Party,11.12.1976,general_election,15.5.1982,general_election_standing
+9001831,183,Kenneth Ernest Austin,House of Assembly,Denison,Australian Labor Party,2.5.1964,general_election,11.12.1976,general_election_standing
+9001841,184,John Charlton Avram,House of Assembly,Lyons,Liberal Party,13.5.1989,general_election,1.2.1992,general_election_standing
+9001851,185,Charley Bischoff Aylett,House of Assembly,Darwin,Australian Labor Party,23.11.1946,general_election,1.1.1955,
+9001853,185,Charley Bischoff Aylett,House of Assembly,Braddon,Australian Labor Party,1.1.1955,,2.5.1959,resigned
+9001854,185,Charley Bischoff Aylett,House of Assembly,Denison,Australian Labor Party,2.5.1959,general_election,2.5.1964,general_election_standing
+9001861,186,Henry Seymour Baker,House of Assembly,Franklin,Nationalist,30.5.1928,general_election,23.11.1946,retired
+9001862,186,Henry Seymour Baker,Legislative Council,Queenborough,Independent,5.5.1948,by_election,20.7.1968,died
+9001871,187,Robert Wilfred Baker,House of Assembly,Denison,Liberal Party,10.5.1969,general_election,16.2.1980,general_election_standing
+9001881,188,Thomas Jerome Kingston Bakhap,House of Assembly,Bass,,30.4.1909,general_election,23.1.1913,resigned
+9001891,189,Darrel John Baldock,House of Assembly,Wilmot,Australian Labor Party,22.4.1972,general_election,12.9.1984,
+9001893,189,Darrel John Baldock,House of Assembly,Lyons,Australian Labor Party,12.9.1984,,30.6.1987,resigned
+9001901,190,John Donnellan Balfe,House of Assembly,Franklin,,27.2.1857,by_election,15.7.1870,
+9001903,190,John Donnellan Balfe,House of Assembly,West Hobart,,1.9.1871,general_election,15.1.1872,
+9001904,190,John Donnellan Balfe,House of Assembly,South Launceston,,1.6.1874,by_election,15.4.1877,resigned
+9001905,190,John Donnellan Balfe,House of Assembly,West Hobart,,18.4.1877,by_election,13.12.1880,died
+9001911,191,Howard Charles Linney Barber,House of Assembly,Bass,Nationalist,9.5.1931,general_election,26.5.1933,resigned
+9001921,192,John Scott Barker,House of Assembly,Denison,Liberal Party,29.9.1987,,24.2.1996,general_election_standing
+9001931,193,Vincent William Barker,House of Assembly,Denison,Australian Labor Party,30.4.1912,general_election,25.3.1916,retired
+9001941,194,Wilfred George Barker,House of Assembly,Braddon,Liberal Party,2.5.1964,general_election,11.12.1976,retired
+9001951,195,Eric Walter Barnard,House of Assembly,Franklin,Australian Labor Party,2.5.1959,general_election,15.9.1979,resigned
+9001961,196,Herbert Claude Barnard,House of Assembly,Bass,Australian Labor Party,6.5.1950,general_election,6.12.1957,died
+9001971,197,Michael Thomas Claude Barnard,House of Assembly,Bass,Australian Labor Party,10.5.1969,general_election,10.8.1984,retired
+9001981,198,William Barnes,House of Assembly,George Town,,29.9.1866,general_election,15.6.1869,resigned
+9001991,199,Timothy Alan Barrenger,House of Assembly,Bass,Liberal Party,10.5.1969,general_election,2.4.1972,retired
+9002001,200,Hugh Sunderland Barrett,House of Assembly,Hobart Town,,27.10.1866,general_election,26.1.1871,died
+9002011,201,Peter Barrett,House of Assembly,North Launceston,,26.7.1886,general_election,20.1.1897,general_election
+9002021,202,William Eastgate Batchelor,House of Assembly,North Launceston,Anti-Socialist,2.4.1903,general_election,29.3.1906,general_election_standing
+9002031,203,Gerard Maxwell Bates,House of Assembly,Franklin,,8.2.1986,general_election,4.5.1995,resigned
+9002041,204,Charles Leo Batt,House of Assembly,Wilmot,Australian Labor Party,26.7.1974,,11.12.1976,general_election_standing
+9002042,204,Charles Leo Batt,Legislative Council,Derwent,Australian Labor Party,26.5.1979,general_election,27.5.1995,retired
+9002051,205,Christopher Lawrence Batt,House of Assembly,Lyons,Australian Labor Party,14.7.1987,,13.5.1989,general_election_standing
+9002061,206,Neil Leonard Charles Batt,House of Assembly,Denison,Australian Labor Party,10.5.1969,general_election,29.8.1980,resigned
+9002063,206,Neil Leonard Charles Batt,House of Assembly,Denison,Australian Labor Party,8.2.1986,general_election,13.5.1989,retired
+9002071,207,Eric William Beattie,House of Assembly,Bass,Liberal Party,23.11.1946,general_election,5.5.1950,general_election_standing
+9002073,207,Eric William Beattie,House of Assembly,Bass,Liberal Party,5.4.1954,,28.7.1979,retired
+9002081,208,John Maxwell Beattie,House of Assembly,Franklin,Liberal Party,22.4.1972,general_election,13.5.1989,retired
+9002091,209,George Godfrey Becker,House of Assembly,Bass,,30.4.1912,general_election,9.5.1931,general_election_standing
+9002093,209,George Godfrey Becker,House of Assembly,Wilmot,,9.6.1934,general_election,23.4.1941,died
+9002102,210,Edward Samuel Pickard Bedford,Legislative Council,Hobart,,6.10.1856,general_election,15.10.1859,retired
+9002111,211,William Belbin,House of Assembly,South Hobart,,6.9.1871,general_election,15.5.1891,general_election
+9002121,212,James Belton,House of Assembly,Darwin,Australian Labor Party,30.4.1909,general_election,21.3.1917,resigned
+9002123,212,James Belton,House of Assembly,Darwin,Australian Labor Party,7.7.1917,by_election,9.5.1931,general_election_standing
+9002131,213,Albert William Bendall,House of Assembly,Wilmot,,10.6.1922,general_election,3.6.1925,general_election_standing
+9002132,213,Albert William Bendall,Legislative Council,Macquarie,Independent,3.5.1932,general_election,2.5.1944,general_election_standing
+9002142,214,Phyllis Jean Benjamin,Legislative Council,Hobart,Australian Labor Party,10.5.1952,general_election,22.5.1976,retired
+9002151,215,John Myles Bennett,House of Assembly,Denison,Liberal Party,8.2.1986,general_election,30.1.1990,resigned
+9002161,216,William Henry Bennett,House of Assembly,Campbell Town,Anti-Socialist,30.4.1889,by_election,19.12.1893,general_election_standing
+9002163,216,William Henry Bennett,House of Assembly,Cambria,Anti-Socialist,2.4.1903,general_election,30.4.1909,general_election
+9002171,217,Anthony John Benneworth,House of Assembly,Bass,Liberal Party,1.2.1992,general_election,29.8.1998,general_election_standing
+9002181,218,Leonard Hubert Bessell,House of Assembly,Wilmot,Liberal Party,13.10.1956,general_election,11.12.1976,general_election_standing
+9002191,219,Amelia Martha Best,House of Assembly,Wilmot,Liberal Party,19.2.1955,general_election,13.10.1956,general_election_standing
+9002193,219,Amelia Martha Best,House of Assembly,Wilmot,Liberal Party,24.11.1958,,2.5.1959,general_election_standing
+9002201,220,Charles Robinson Best,House of Assembly,Wilmot,Liberal Party,6.5.1950,general_election,24.11.1958,resigned
+9002202,220,Charles Robinson Best,Legislative Council,Meander,Independent,6.12.1958,by_election,22.5.1971,general_election_standing
+9002211,221,Jonathan Best,House of Assembly,Deloraine,Anti-Socialist,25.5.1894,by_election,15.1.1897,general_election_standing
+9002213,221,Jonathan Best,House of Assembly,Deloraine,Anti-Socialist,10.11.1899,by_election,15.4.1909,general_election
+9002214,221,Jonathan Best,House of Assembly,Wilmot,Anti-Socialist,30.4.1909,general_election,30.4.1912,general_election_standing
+9002215,221,Jonathan Best,House of Assembly,Wilmot,Anti-Socialist,23.1.1913,general_election,13.5.1913,died
+9002221,222,Percival Clarence Best,House of Assembly,Wilmot,Nationalist,30.5.1928,general_election,9.5.1931,general_election_standing
+9002222,222,Percival Clarence Best,Legislative Council,Meander,Independent,7.5.1935,general_election,14.4.1943,died
+9002231,223,Richard John Beswick,House of Assembly,Bass,Liberal Party,28.7.1979,general_election,29.8.1998,retired
+9002241,224,Walter Angus Bethune,House of Assembly,Wilmot,Liberal Party,23.11.1946,general_election,30.6.1975,resigned
+9002251,225,Eardley Max Bingham,House of Assembly,Denison,Liberal Party,10.5.1969,general_election,13.6.1984,resigned
+9002261,226,Bolton Stafford Bird,House of Assembly,Franklin,Revenue Tariffs,27.5.1882,general_election,2.4.1903,general_election_standing
+9002263,226,Bolton Stafford Bird,House of Assembly,South Hobart,Revenue Tariffs,30.7.1904,by_election,30.4.1909,general_election
+9002262,226,Bolton Stafford Bird,Legislative Council,Huon,Independent,4.5.1909,by_election,6.5.1924,retired
+9002272,227,Edward Bisdee,Legislative Council,Nominated,,15.12.1845,appointed,15.3.1847,
+9002273,227,Edward Bisdee,Legislative Council,Nominated,,15.4.1851,appointed,15.9.1851,
+9002274,227,Edward Bisdee,Legislative Council,Nominated,,15.12.1851,appointed,15.8.1856,
+9002275,227,Edward Bisdee,Legislative Council,Jordan,,9.10.1856,general_election,15.4.1858,resigned
+9002282,228,Isaac Bisdee,Legislative Council,Jordan,,15.5.1858,by_election,21.6.1868,resigned
+9002292,229,Louis Fenn Bisdee,Legislative Council,Monmouth,Independent,4.7.1959,by_election,23.5.1981,general_election_standing
+9002302,230,Archibald Clifford Blacklow,Legislative Council,Pembroke,Independent,3.10.1936,by_election,2.5.1953,retired
+9002311,231,Ernest Frederick Burns Blyth,House of Assembly,Wilmot,,24.6.1913,by_election,3.6.1925,general_election_standing
+9002321,232,Frank Bond,House of Assembly,East Hobart,,2.4.1903,general_election,15.3.1906,general_election_standing
+9002322,232,Frank Bond,Legislative Council,Hobart,Independent,14.5.1909,general_election,3.5.1921,general_election_standing
+9002331,233,Raymond Claude Bonney,House of Assembly,Braddon,Liberal Party,22.3.1972,general_election,8.2.1986,retired
+9002341,234,William Boys,House of Assembly,Hobart Town,,5.5.1857,by_election,15.5.1861,general_election
+9002351,235,Edward Nicholas Coventry Braddon,House of Assembly,West Devon,Free Trade,31.7.1879,by_election,29.10.1888,resigned
+9002353,235,Edward Nicholas Coventry Braddon,House of Assembly,West Devon,Free Trade,13.12.1893,general_election,29.3.1901,resigned
+9002361,236,John Bradley,House of Assembly,South Hobart,,19.12.1893,general_election,15.12.1896,
+9002363,236,John Bradley,House of Assembly,Hobart,,20.1.1897,general_election,14.11.1900,died
+9002372,237,Henry William Braid,Legislative Council,Mersey,Independent,25.5.1972,general_election,27.5.1990,retired
+9002381,238,Ian Maxwell Braid,House of Assembly,Wilmot,Liberal Party,10.5.1969,general_election,22.4.1972,general_election_standing
+9002383,238,Ian Maxwell Braid,House of Assembly,Wilmot,Liberal Party,10.7.1975,,12.9.1984,
+9002384,238,Ian Maxwell Braid,House of Assembly,Lyons,Liberal Party,12.9.1984,,22.11.1995,resigned
+9002391,239,Carrol Athelstone Bramich,House of Assembly,Darwin,,23.11.1946,general_election,1.1.1955,
+9002393,239,Carrol Athelstone Bramich,House of Assembly,Braddon,,1.1.1955,,2.5.1964,retired
+9002401,240,John Gerald Breheny,House of Assembly,Darwin,Liberal Party,2.4.1951,,1.1.1955,
+9002403,240,John Gerald Breheny,House of Assembly,Braddon,Liberal Party,1.1.1955,,22.3.1972,general_election_standing
+9002411,241,Joseph James Britton,House of Assembly,Braddon,Australian Labor Party,2.5.1959,general_election,2.5.1964,general_election_standing
+9002413,241,Joseph James Britton,House of Assembly,Braddon,Australian Labor Party,12.4.1975,,11.12.1976,general_election_standing
+9002422,242,Albert John Broadby,Legislative Council,Gordon,Independent,29.6.1968,by_election,28.5.1988,retired
+9002431,243,William Brock,House of Assembly,Richmond,,30.5.1882,general_election,15.7.1885,
+9002441,244,Charles Hamilton Bromby,House of Assembly,Central Launceston,,24.4.1876,by_election,15.5.1877,
+9002443,244,Charles Hamilton Bromby,House of Assembly,Norfolk Plains,,28.8.1877,by_election,15.7.1878,resigned
+9002444,244,Charles Hamilton Bromby,House of Assembly,Richmond,,16.7.1881,by_election,15.5.1882,general_election
+9002451,245,Edward Brooker,House of Assembly,Franklin,Australian Labor Party,9.6.1934,general_election,18.6.1948,died
+9002462,246,Harry George Brookes,Legislative Council,Westmorland,Independent,25.5.1991,general_election,31.5.1997,general_election_standing
+9002471,247,George Deas Brown,House of Assembly,Denison,Liberal Party,10.7.1965,,10.5.1969,general_election_standing
+9002481,248,John Harold Brown,House of Assembly,Franklin,Australian Labor Party,1.7.1948,,21.8.1948,general_election_standing
+9002491,249,Julian George Brown,House of Assembly,New Norfolk,,2.4.1903,general_election,29.3.1906,general_election_standing
+9002501,250,Nicholas John Brown,House of Assembly,Cumberland,,29.1.1875,by_election,22.9.1903,died
+9002511,251,Robert James Brown,House of Assembly,Denison,,4.1.1983,,12.2.1993,resigned
+9002522,252,Ronald Herbert Brown,Legislative Council,Huon,Independent,8.5.1948,general_election,14.5.1966,general_election_standing
+9002531,253,William Thomas Henry Brown,House of Assembly,Campbell Town,,28.7.1882,general_election,1.4.1889,retired
+9002533,253,William Thomas Henry Brown,House of Assembly,Campbell Town,,19.12.1893,general_election,30.4.1903,resigned
+9002541,254,William Percival Brownell,House of Assembly,Franklin,,2.4.1903,general_election,30.4.1909,general_election
+9002551,255,James Phillip Bugg,House of Assembly,Darwin,Australian Labor Party,13.12.1941,general_election,23.11.1946,general_election_standing
+9002561,256,Alfred William Burbury,House of Assembly,Wilmot,Nationalist,9.5.1931,general_election,9.6.1934,general_election_standing
+9002571,257,Frederick Burbury,House of Assembly,Franklin,Liberal Party,25.3.1916,general_election,31.5.1919,retired
+9002581,258,William Burbury,House of Assembly,Oatlands,,19.5.1899,by_election,15.4.1903,general_election
+9002592,259,Francis Burgess,Legislative Council,Nominated,,15.7.1847,appointed,15.9.1851,
+9002593,259,Francis Burgess,Legislative Council,Cambridge,,8.10.1856,general_election,15.4.1859,resigned
+9002601,260,William Henry Burgess,House of Assembly,West Hobart,Liberal Party,5.1.1881,by_election,15.8.1891,
+9002603,260,William Henry Burgess,House of Assembly,Denison,Liberal Party,25.3.1916,general_election,1.5.1917,died
+9002611,261,Daniel Burke,House of Assembly,Cressy,,16.5.1893,by_election,15.4.1903,general_election
+9002621,262,George Mason Burns,House of Assembly,Queenstown,Australian Labor Party,2.4.1903,general_election,1.11.1906,resigned
+9002631,263,Maxwell Holmes Bushby,House of Assembly,Bass,Liberal Party,1.12.1961,,8.2.1986,general_election_standing
+9002642,264,Gamaliel Henry Butler,Legislative Council,Hobart,Independent,6.5.1896,by_election,15.7.1914,died
+9002652,265,Henry Butler,Legislative Council,Brighton,Independent,8.3.1854,by_election,15.7.1856,
+9002651,265,Henry Butler,House of Assembly,Brighton,,12.9.1856,general_election,13.11.1862,general_election_standing
+9002653,265,Henry Butler,House of Assembly,Brighton,,20.10.1866,general_election,22.8.1885,died
+9002661,266,Thomas John Butler,House of Assembly,Darwin,Nationalist,9.5.1931,general_election,9.6.1934,general_election_standing
+9002672,267,William Stammers Button,Legislative Council,Tamar,,11.10.1856,general_election,5.6.1863,resigned
+9002681,268,Carole Susan Cains,House of Assembly,Braddon,Liberal Party,1.2.1992,general_election,24.2.1996,general_election_standing
+9002683,268,Carole Susan Cains,House of Assembly,Braddon,Liberal Party,17.7.1997,,29.8.1998,general_election_standing
+9002692,269,David Charles Hedley Calvert,Legislative Council,Huon,Independent,6.5.1924,general_election,17.10.1924,died
+9002702,270,William Henry Fairfax Calvert,Legislative Council,Huon,Independent,2.12.1924,by_election,5.5.1942,retired
+9002711,271,Donald Keith Cameron,House of Assembly,Wilmot,Nationalist,9.6.1934,general_election,20.2.1937,general_election_standing
+9002721,272,Donald Norman Cameron,House of Assembly,Deloraine,Anti-Socialist,19.12.1893,general_election,15.5.1894,general_election_standing
+9002723,272,Donald Norman Cameron,House of Assembly,Deloraine,Independent,20.1.1897,general_election,21.10.1899,resigned
+9002724,272,Donald Norman Cameron,House of Assembly,Wilmot,,30.4.1912,general_election,23.1.1913,general_election_standing
+9002725,272,Donald Norman Cameron,House of Assembly,Wilmot,,3.6.1925,general_election,30.5.1928,general_election_standing
+9002732,273,Donald Cameron,Legislative Council,North Esk,Independent,18.7.1868,by_election,13.7.1886,general_election_standing
+9002741,274,Neil Campbell,House of Assembly,Wilmot,,10.6.1922,general_election,19.2.1955,resigned
+9002742,274,Neil Campbell,Legislative Council,Tamar,,14.5.1955,general_election,25.4.1960,died
+9002751,275,Charles Stuart Cansdell,House of Assembly,Hobart Town,Independent,19.8.1867,by_election,15.5.1869,
+9002762,276,Lloyd Horton Carins,Legislative Council,South Esk,Independent,12.5.1962,general_election,24.5.1980,retired
+9002771,277,George Simpson Carruthers,House of Assembly,Denison,Independent,9.6.1934,general_election,20.2.1937,general_election_standing
+9002782,278,William Carter,Legislative Council,Hobart,Independent,18.10.1859,general_election,15.6.1865,resigned
+9002791,279,Douglas Alfred Cashion,House of Assembly,Wilmot,Australian Labor Party,19.9.1949,,22.4.1972,general_election_standing
+9002801,280,James Castley,House of Assembly,South Launceston,Independent,5.9.1872,general_election,15.4.1874,resigned
+9002811,281,John Hartley Chamberlain,House of Assembly,Darwin,Liberal Party,9.6.1934,general_election,22.3.1951,resigned
+9002822,282,William Thomas Napier Champ,Legislative Council,Nominated,,15.12.1852,appointed,15.8.1856,
+9002821,282,William Thomas Napier Champ,House of Assembly,Launceston,,8.9.1856,general_election,15.5.1857,resigned
+9002832,283,James Robison Chapman,Legislative Council,Hobart,Independent,2.5.1922,general_election,12.4.1925,died
+9002842,284,Thomas Daniel Chapman,Legislative Council,Hobart Town,,28.10.1851,general_election,15.8.1856,resigned
+9002841,284,Thomas Daniel Chapman,House of Assembly,Hobart Town,,15.9.1856,general_election,31.5.1861,general_election
+9002843,284,Thomas Daniel Chapman,House of Assembly,Queenborough,,11.6.1861,general_election,8.11.1862,general_election
+9002844,284,Thomas Daniel Chapman,House of Assembly,Campbell Town,,8.11.1862,general_election,15.5.1864,resigned
+9002845,284,Thomas Daniel Chapman,House of Assembly,Hobart Town,,27.10.1866,general_election,3.12.1866,
+9002846,284,Thomas Daniel Chapman,House of Assembly,Launceston,,31.12.1866,by_election,15.8.1871,resigned
+9002847,284,Thomas Daniel Chapman,House of Assembly,East Hobart,,1.9.1871,general_election,8.8.1873,
+9002848,284,Thomas Daniel Chapman,Legislative Council,Buckingham,,8.8.1873,by_election,17.2.1884,died
+9002852,285,John William Cheek,Legislative Council,Westmorland,Independent,7.5.1907,general_election,6.5.1913,resigned
+9002853,285,John William Cheek,Legislative Council,Westmorland,Independent,15.11.1919,by_election,26.2.1942,died
+9002862,286,Thomas Lefroy Cheek,Legislative Council,Macquarie,Independent,13.5.1950,general_election,24.5.1968,retired
+9002872,287,Darryl Osmond Chellis,Legislative Council,Westmorland,Independent,26.5.1985,general_election,25.5.1991,retired
+9002881,288,Geoffrey Donald Chisholm,House of Assembly,Braddon,Australian Labor Party,2.5.1964,general_election,28.7.1979,retired
+9002891,289,Andrew Inglis Clark,House of Assembly,Norfolk Plains,Independent,26.7.1878,by_election,29.5.1882,general_election_standing
+9002893,289,Andrew Inglis Clark,House of Assembly,South Hobart,Independent,4.3.1887,by_election,20.1.1897,general_election
+9002894,289,Andrew Inglis Clark,House of Assembly,Hobart,Independent,20.1.1897,general_election,17.6.1898,resigned
+9002901,290,Douglas Frank Clark,House of Assembly,Franklin,Liberal Party,2.5.1964,general_election,11.12.1976,general_election_standing
+9002911,291,Matthew John Clarke,House of Assembly,Launceston,,20.1.1897,general_election,9.3.1900,retired
+9002921,292,John Henry Cleary,House of Assembly,Denison,Australian Labor Party,25.3.1916,general_election,30.5.1928,general_election_standing
+9002931,293,Thomas John Cleary,House of Assembly,Franklin,Liberal Party,28.7.1979,general_election,8.2.1986,general_election_standing
+9002933,293,Thomas John Cleary,House of Assembly,Franklin,Liberal Party,14.11.1988,,29.8.1998,retired
+9002942,294,Richard Cleburne,Legislative Council,Huon,,1.11.1851,general_election,31.8.1856,
+9002943,294,Richard Cleburne,Legislative Council,Huon,Independent,13.5.1857,by_election,29.10.1864,died
+9002952,295,Alexander Clerke,Legislative Council,Longford,Independent,12.8.1853,by_election,15.7.1856,
+9002951,295,Alexander Clerke,House of Assembly,Launceston,,16.11.1857,by_election,15.4.1860,
+9002953,295,Alexander Clerke,House of Assembly,Ringwood,,20.11.1862,general_election,15.9.1863,
+9002954,295,Alexander Clerke,Legislative Council,Meander,Independent,21.5.1869,by_election,24.10.1871,resigned
+9002955,295,Alexander Clerke,House of Assembly,Ringwood,,9.10.1872,general_election,15.4.1874,resigned
+9002962,296,Jeffrey Allan Coates,Legislative Council,Meander,Independent,22.5.1971,general_election,15.7.1982,
+9002963,296,Jeffrey Allan Coates,Legislative Council,Tamar,Independent,15.7.1982,,27.5.1989,retired
+9002971,297,Joseph Cohen,House of Assembly,Launceston,,19.5.1860,by_election,15.5.1861,general_election
+9002981,298,Ian Kenneth Cole,House of Assembly,Denison,Australian Labor Party,27.4.1974,,11.12.1976,general_election_standing
+9002992,299,George Thomas Collins,Legislative Council,Tamar,Independent,7.5.1895,general_election,6.5.1919,retired
+9003001,300,William John Connell,House of Assembly,Wilmot,Liberal Party,16.1.1919,,31.5.1919,general_election_standing
+9003012,301,James Bell Connolly,Legislative Council,Buckingham,Australian Labor Party,2.10.1948,by_election,25.5.1968,retired
+9003021,302,Harry Conway,House of Assembly,George Town,,26.7.1886,general_election,15.12.1893,general_election_standing
+9003031,303,Henry Cook,House of Assembly,Hobart Town,Independent,22.6.1869,by_election,15.9.1871,general_election
+9003041,304,Audley Coote,House of Assembly,George Town,Independent,11.1.1879,by_election,13.7.1886,resigned
+9003042,304,Audley Coote,Legislative Council,Tamar,Independent,13.7.1886,by_election,7.5.1895,resigned
+9003052,305,Thomas Corbett,Legislative Council,Tamar,,5.6.1863,by_election,2.5.1865,resigned
+9003061,306,Kevin Patrick Corby,House of Assembly,Denison,Australian Labor Party,22.4.1972,general_election,5.8.1974,resigned
+9003071,307,Ronald Cornish,House of Assembly,Braddon,Liberal Party,11.12.1976,general_election,29.8.1998,retired
+9003081,308,Robert Cosgrove,House of Assembly,Denison,Australian Labor Party,31.5.1919,general_election,10.6.1922,general_election_standing
+9003083,308,Robert Cosgrove,House of Assembly,Denison,Australian Labor Party,3.6.1925,general_election,9.5.1931,general_election_standing
+9003084,308,Robert Cosgrove,House of Assembly,Denison,Australian Labor Party,9.6.1934,general_election,25.8.1958,resigned
+9003091,309,Lloyd Edwin Albert Costello,House of Assembly,Braddon,Australian Labor Party,2.5.1959,general_election,16.5.1975,resigned
+9003101,310,Arthur Cotton,House of Assembly,Franklin,Liberal Party,23.1.1913,general_election,25.3.1916,general_election_standing
+9003103,310,Arthur Cotton,House of Assembly,Franklin,Liberal Party,14.4.1917,by_election,31.5.1919,general_election_standing
+9003111,311,John Anthony Coughlan,House of Assembly,Braddon,Australian Labor Party,16.5.1975,,8.2.1986,general_election_standing
+9003122,312,James Cox,Legislative Council,Nominated,,15.8.1829,appointed,15.8.1834,
+9003123,312,James Cox,Legislative Council,Morven,Independent,31.10.1851,general_election,15.7.1854,retired
+9003131,313,Andrew Crawford,House of Assembly,West Devon,Independent,29.7.1876,by_election,15.6.1877,general_election
+9003141,314,Brian Peter Crawford,House of Assembly,Franklin,Australian Labor Party,13.10.1956,general_election,2.5.1959,general_election_standing
+9003151,315,Alfred Crisp,House of Assembly,North Hobart,Independent,26.7.1886,general_election,15.1.1897,general_election
+9003153,315,Alfred Crisp,House of Assembly,Hobart,Independent,20.1.1897,general_election,15.3.1900,general_election_standing
+9003162,316,William Crooke,Legislative Council,Buckingham,,15.3.1855,by_election,15.7.1856,
+9003161,316,William Crooke,House of Assembly,Franklin,,15.9.1856,general_election,15.2.1857,
+9003171,317,John Crookes,House of Assembly,Launceston,,8.6.1857,by_election,15.11.1862,general_election
+9003173,317,John Crookes,House of Assembly,Launceston,,15.10.1866,general_election,15.12.1866,
+9003182,318,William Crosby,Legislative Council,Hobart,Independent,4.5.1885,by_election,4.5.1909,retired
+9003191,319,Edward Lodewyk Crowther,House of Assembly,Queenborough,Anti-Socialist,26.11.1878,by_election,15.7.1886,general_election
+9003193,319,Edward Lodewyk Crowther,House of Assembly,Kingborough,Anti-Socialist,26.7.1886,general_election,8.1.1897,general_election
+9003194,319,Edward Lodewyk Crowther,House of Assembly,Queenborough,Anti-Socialist,8.1.1897,general_election,15.4.1909,general_election
+9003195,319,Edward Lodewyk Crowther,House of Assembly,Denison,Anti-Socialist,30.4.1909,general_election,30.4.1912,retired
+9003201,320,William Lodewyk Crowther,House of Assembly,Hobart Town,,27.10.1866,general_election,15.12.1866,resigned
+9003202,320,William Lodewyk Crowther,Legislative Council,Hobart,,22.3.1869,by_election,12.4.1885,died
+9003211,321,Charles Ernest Culley,House of Assembly,Denison,Australian Labor Party,10.6.1922,general_election,30.5.1928,general_election_standing
+9003213,321,Charles Ernest Culley,House of Assembly,Denison,Australian Labor Party,9.6.1934,general_election,21.8.1948,retired
+9003222,322,Arthur Thomas Cutts,Legislative Council,Tamar,,4.5.1937,general_election,14.5.1955,retired
+9003231,323,Thomas George de Largie D'Alton,House of Assembly,Darwin,Australian Labor Party,9.5.1931,general_election,26.4.1944,resigned
+9003232,323,Thomas George de Largie D'Alton,Legislative Council,Gordon,Australian Labor Party,22.11.1947,by_election,7.5.1968,died
+9003242,324,Joseph Darling,Legislative Council,Cambridge,Independent,3.5.1921,general_election,2.1.1946,died
+9003252,325,Charles Ellis Davies,Legislative Council,Cambridge,Independent,4.5.1897,general_election,1.2.1921,died
+9003261,326,John Davies,House of Assembly,Hobart Town,,15.5.1861,general_election,15.10.1861,general_election_standing
+9003263,326,John Davies,House of Assembly,Devon,,16.6.1862,by_election,15.9.1871,general_election
+9003264,326,John Davies,House of Assembly,Franklin,,27.9.1871,general_election,11.6.1872,died
+9003271,327,Ronald Glen Davies,House of Assembly,Braddon,Australian Labor Party,22.3.1972,general_election,8.2.1986,retired
+9003281,328,John George Davies,House of Assembly,Fingal,Anti-Socialist,27.8.1884,by_election,30.4.1909,general_election
+9003283,328,John George Davies,House of Assembly,Denison,,30.4.1909,general_election,12.11.1913,died
+9003291,329,Thomas Henry Davies,House of Assembly,Bass,Australian Labor Party,5.10.1929,,11.9.1942,died
+9003301,330,Geoffrey Bertrand Davis,House of Assembly,Denison,Liberal Party,15.5.1982,general_election,8.7.1987,resigned
+9003312,331,Walter John Torley Davis,Legislative Council,West Devon,Independent,2.5.1953,general_election,7.10.1971,died
+9003321,332,Brian Fettes Davison,House of Assembly,Franklin,Liberal Party,7.8.1990,,24.2.1996,general_election_standing
+9003332,333,Ellis Dean,Legislative Council,Derwent,Independent,7.5.1901,general_election,8.11.1920,died
+9003341,334,Charles Degraves,House of Assembly,Hobart Town,,27.5.1864,by_election,15.10.1866,general_election
+9003351,335,John Herbert Devine,House of Assembly,Denison,Australian Labor Party,28.7.1979,general_election,30.6.1984,resigned
+9003361,336,David Edward Dicker,House of Assembly,Franklin,Australian Labor Party,30.4.1909,general_election,10.6.1922,general_election_standing
+9003371,337,Thomas Dillon,House of Assembly,Brighton,,22.5.1891,general_election,25.7.1891,declared_void
+9003382,338,Joseph Henry Dixon,Legislative Council,Derwent,Independent,14.5.1955,general_election,13.5.1961,general_election_standing
+9003383,338,Joseph Henry Dixon,Legislative Council,Derwent,Independent,13.5.1967,general_election,26.5.1979,general_election_standing
+9003391,339,Alfred Dobson,House of Assembly,Glenorchy,,14.6.1877,general_election,15.5.1887,resigned
+9003401,340,Henry Dobson,House of Assembly,Brighton,,12.8.1891,by_election,9.3.1900,retired
+9003411,341,William Lambert Dobson,House of Assembly,Hobart Town,,31.5.1861,general_election,7.11.1862,general_election_standing
+9003413,341,William Lambert Dobson,House of Assembly,Campbell Town,,15.6.1864,by_election,15.2.1870,resigned
+9003421,342,John Stokell Dodds,House of Assembly,East Hobart,,26.11.1878,by_election,15.7.1886,general_election
+9003423,342,John Stokell Dodds,House of Assembly,South Hobart,,26.7.1886,general_election,15.2.1887,resigned
+9003431,343,William Dodery,House of Assembly,Norfolk Plains,,4.6.1861,general_election,15.7.1870,resigned
+9003432,343,William Dodery,Legislative Council,Longford,Independent,7.3.1877,by_election,15.12.1885,
+9003433,343,William Dodery,Legislative Council,Westmorland,Independent,15.12.1885,,7.5.1907,retired
+9003441,344,James Monaghan Dooley,House of Assembly,East Devon,,1.10.1872,general_election,5.2.1891,died
+9003451,345,Henry Douglas,House of Assembly,Deloraine,Independent,6.2.1869,by_election,15.9.1871,general_election
+9003462,346,Adye Douglas,Legislative Council,Launceston,Independent,20.3.1855,by_election,15.8.1856,resigned
+9003461,346,Adye Douglas,House of Assembly,Launceston,Independent,8.9.1856,general_election,15.7.1857,resigned
+9003463,346,Adye Douglas,House of Assembly,Westbury,Independent,24.5.1862,by_election,15.9.1871,general_election_standing
+9003464,346,Adye Douglas,House of Assembly,Norfolk Plains,Independent,15.9.1871,general_election,15.9.1872,general_election
+9003465,346,Adye Douglas,House of Assembly,Fingal,Independent,24.9.1872,general_election,15.8.1884,resigned
+9003466,346,Adye Douglas,Legislative Council,South Esk,Independent,21.8.1884,by_election,26.3.1886,resigned
+9003467,346,Adye Douglas,Legislative Council,Launceston,Independent,17.6.1890,by_election,3.5.1904,retired
+9003471,347,Henry Dowling,House of Assembly,Launceston,,31.5.1861,general_election,15.11.1862,retired
+9003481,348,George Leo Doyle,House of Assembly,Franklin,Nationalist,20.2.1937,general_election,26.10.1940,died
+9003492,349,Richard Dry,Legislative Council,Nominated,,15.2.1844,appointed,15.11.1845,
+9003493,349,Richard Dry,Legislative Council,Nominated,,15.3.1847,appointed,15.9.1851,
+9003494,349,Richard Dry,Legislative Council,Launceston,Independent,24.10.1851,general_election,15.7.1855,resigned
+9003495,349,Richard Dry,Legislative Council,Tamar,Independent,23.12.1862,by_election,1.8.1869,died
+9003501,350,Roland Henry Gascoigne Dumaresq,House of Assembly,Longford,,26.7.1886,general_election,12.5.1903,resigned
+9003511,351,Henry Arthur Dumbleton,House of Assembly,Devonport,Anti-Socialist,2.4.1903,general_election,15.3.1906,general_election_standing
+9003522,352,William Dunbabin,Legislative Council,Pembroke,Independent,2.5.1953,general_election,9.5.1959,general_election_standing
+9003531,353,James Alfred Dunn,House of Assembly,Hobart Town,,15.9.1856,general_election,15.5.1861,general_election
+9003532,353,James Alfred Dunn,Legislative Council,Cambridge,Independent,13.8.1867,by_election,28.8.1873,retired
+9003541,354,John James Dwyer,House of Assembly,Franklin,Australian Labor Party,9.5.1931,general_election,17.1.1962,died
+9003551,355,Edmund Dwyer-Gray,House of Assembly,Denison,Australian Labor Party,30.5.1928,general_election,6.12.1945,died
+9003562,356,Charles John Eady,Legislative Council,Hobart,Independent,23.6.1925,by_election,20.12.1945,died
+9003571,357,John Earle,House of Assembly,Waratah,Australian Labor Party,29.3.1906,general_election,30.4.1909,general_election
+9003573,357,John Earle,House of Assembly,Franklin,Australian Labor Party,30.4.1909,general_election,1.3.1917,resigned
+9003582,358,Frank Bathurst Edwards,Legislative Council,Russell,Independent,3.5.1921,general_election,2.5.1933,general_election_standing
+9003581,358,Frank Bathurst Edwards,House of Assembly,Darwin,Nationalist,9.6.1934,general_election,31.8.1940,resigned
+9003592,359,Alexander Arthur Evans,Legislative Council,Launceston,Independent,5.5.1936,general_election,5.5.1942,general_election_standing
+9003601,360,John William Evans,House of Assembly,Kingborough,Anti-Socialist,20.1.1897,general_election,15.4.1909,general_election
+9003603,360,John William Evans,House of Assembly,Franklin,,15.4.1909,general_election,20.2.1937,retired
+9003611,361,Mervyn George Everett,House of Assembly,Denison,Australian Labor Party,2.5.1964,general_election,12.4.1974,resigned
+9003621,362,Nicholas Clive Kurt Evers,House of Assembly,Franklin,Liberal Party,8.2.1986,general_election,23.7.1990,resigned
+9003631,363,Norman Kirkwood Ewing,House of Assembly,Franklin,,30.4.1909,general_election,22.9.1915,resigned
+9003641,364,Roy Frederick Fagan,House of Assembly,Wilmot,Australian Labor Party,23.11.1946,general_election,15.7.1974,retired
+9003651,365,John William Falkiner,House of Assembly,Morven,,23.5.1882,general_election,15.7.1886,general_election
+9003653,365,John William Falkiner,House of Assembly,Evandale,,26.7.1886,general_election,15.5.1891,general_election_standing
+9003661,366,Hedley David Farquhar,House of Assembly,Bass,Australian Labor Party,2.4.1972,general_election,11.12.1976,general_election_standing
+9003671,367,Charles Edwin Featherstone,House of Assembly,Sorell,,11.2.1889,by_election,15.3.1893,
+9003682,368,Arthur Benjamin Fenton,Legislative Council,Russell,Independent,2.5.1933,general_election,11.5.1957,retired
+9003692,369,Charles Balfour Marcus Fenton,Legislative Council,Russell,Independent,11.5.1957,general_election,23.5.1981,retired
+9003701,370,Charles Benjamin Monds Fenton,House of Assembly,Wellington,Protectionist,19.12.1893,general_election,15.1.1897,general_election
+9003712,371,Michael Fenton,Legislative Council,Nominated,,15.8.1840,appointed,15.11.1845,
+9003713,371,Michael Fenton,Legislative Council,Nominated,,15.3.1847,appointed,15.9.1851,
+9003714,371,Michael Fenton,Legislative Council,New Norfolk,,4.11.1851,general_election,15.8.1856,
+9003711,371,Michael Fenton,House of Assembly,New Norfolk,,13.9.1856,general_election,15.6.1861,general_election_standing
+9003721,372,John Roy Fidler,House of Assembly,Darwin,Liberal Party,23.11.1946,general_election,1.1.1955,
+9003723,372,John Roy Fidler,House of Assembly,Braddon,Liberal Party,1.1.1955,,13.10.1956,general_election_standing
+9003731,373,Michael Walter Field,House of Assembly,Braddon,Australian Labor Party,11.12.1976,general_election,3.7.1997,resigned
+9003741,374,Richard Charles Field,House of Assembly,Wilmot,Anti-Socialist,30.4.1909,general_election,30.4.1912,general_election_standing
+9003752,375,Thomas William Field,Legislative Council,Westbury,Independent,17.3.1855,by_election,15.8.1856,resigned
+9003751,375,Thomas William Field,House of Assembly,Westbury,,13.9.1856,general_election,15.4.1862,resigned
+9003753,375,Thomas William Field,Legislative Council,Meander,Independent,1.7.1875,by_election,12.1.1881,died
+9003761,376,Arthur Reginald Fisher,House of Assembly,Wilmot,Australian Labor Party,13.10.1956,general_election,29.12.1958,died
+9003772,377,Thomas Moore Fisher,Legislative Council,Huon,,2.5.1905,by_election,15.2.1909,died
+9003782,378,William Fisher,Legislative Council,Huon,Independent,3.8.1881,by_election,3.4.1882,died
+9003791,379,George Parker Fitzgerald,House of Assembly,West Hobart,,26.7.1886,general_election,22.5.1891,general_election_standing
+9003802,380,George Lenthorn Flowers,Legislative Council,Westmorland,Independent,5.5.1942,by_election,7.12.1958,died
+9003811,381,Michael Bernard Foley,House of Assembly,Franklin,Tasmanian Greens,16.5.1995,,29.8.1998,general_election_standing
+9003822,382,Geoffrey James Foot,Legislative Council,Cornwall,Independent,16.12.1961,by_election,27.5.1972,general_election_standing
+9003831,383,Allan John Foster,House of Assembly,Bass,Australian Labor Party,10.5.1969,general_election,11.12.1976,retired
+9003841,384,Francis Henry Foster,House of Assembly,Wilmot,Nationalist,20.2.1937,general_election,13.12.1941,general_election_standing
+9003851,385,George Matthew Foster,House of Assembly,Denison,Nationalist,23.6.1917,by_election,31.5.1919,general_election_standing
+9003862,386,John Foster,Legislative Council,Huon,Independent,23.7.1868,by_election,16.7.1874,retired
+9003871,387,Alexander Richard Fowler,House of Assembly,North Launceston,,31.1.1893,by_election,15.12.1893,general_election_standing
+9003873,387,Alexander Richard Fowler,House of Assembly,Launceston,,20.1.1897,general_election,4.10.1901,resigned
+9003881,388,Richard Franks,House of Assembly,Darwin,Country,10.6.1922,general_election,3.6.1925,retired
+9003891,389,Wallace Harcourt Fraser,House of Assembly,Bass,Australian Labor Party,15.11.1961,,10.5.1969,general_election_standing
+9003902,390,Ernest William Freeland,Legislative Council,Tamar,UAP,6.5.1919,general_election,4.5.1937,general_election_standing
+9003911,391,Stewart Charles Hilton Frost,House of Assembly,Franklin,Australian Labor Party,2.5.1964,general_election,11.12.1976,general_election_standing
+9003922,392,William Hector Maxwell Fry,Legislative Council,Launceston,,10.5.1958,general_election,19.12.1965,died
+9003931,393,William James Fullerton,House of Assembly,Denison,Liberal Party,25.1.1913,general_election,31.5.1919,retired
+9003942,394,Philip Oakley Fysh,Legislative Council,Hobart,,15.6.1866,general_election,22.3.1869,resigned
+9003943,394,Philip Oakley Fysh,Legislative Council,Buckingham,,9.11.1870,by_election,8.8.1873,resigned
+9003941,394,Philip Oakley Fysh,House of Assembly,East Hobart,,8.8.1873,by_election,15.11.1878,
+9003944,394,Philip Oakley Fysh,Legislative Council,Buckingham,,15.3.1884,by_election,15.4.1894,resigned
+9003945,394,Philip Oakley Fysh,House of Assembly,North Hobart,,24.4.1894,by_election,15.1.1897,general_election
+9003946,394,Philip Oakley Fysh,House of Assembly,Hobart,,20.1.1897,general_election,30.12.1898,
+9003951,395,James Joseph Gaffney,House of Assembly,Lyell,,10.4.1899,by_election,2.4.1903,retired
+9003962,396,John Francis Gaha,Legislative Council,Hobart,Australian Labor Party,2.5.1933,general_election,10.7.1943,resigned
+9003961,396,John Francis Gaha,House of Assembly,Denison,Australian Labor Party,6.5.1950,general_election,2.5.1964,retired
+9003972,397,Tetley Gant,Legislative Council,Buckingham,Independent,7.5.1901,by_election,1.8.1927,resigned
+9003981,398,Michael Shane Gard,House of Assembly,Braddon,Australian Labor Party,12.8.1997,,29.8.1998,general_election_standing
+9003991,399,Robert Gayer,House of Assembly,Queenborough,,21.7.1876,by_election,15.11.1878,resigned
+9004002,400,Philip Hoskins Gell,Legislative Council,South Esk,Independent,19.3.1858,by_election,30.10.1862,resigned
+9004011,401,Thomas Lloyd Gellibrand,House of Assembly,Cumberland,,16.9.1856,general_election,15.6.1861,general_election_standing
+9004022,402,Walter Angus Bethune Gellibrand,Legislative Council,Derwent,Independent,8.12.1871,general_election,7.5.1901,general_election_standing
+9004031,403,William St Paul Gellibrand,House of Assembly,Fingal,,11.9.1871,general_election,15.9.1872,general_election_standing
+9004033,403,William St Paul Gellibrand,House of Assembly,Ringwood,,9.5.1874,by_election,15.7.1886,retired
+9004041,404,Edward Owen Giblin,House of Assembly,South Hobart,,22.5.1891,general_election,19.12.1893,general_election_standing
+9004051,405,Lyndhurst Falkiner Giblin,House of Assembly,Denison,Australian Labor Party,23.1.1913,general_election,25.3.1916,retired
+9004061,406,William Robert Giblin,House of Assembly,Hobart Town,Independent,13.3.1869,by_election,15.8.1871,general_election
+9004063,406,William Robert Giblin,House of Assembly,Central Hobart,Independent,1.9.1871,general_election,22.6.1877,general_election_standing
+9004064,406,William Robert Giblin,House of Assembly,Wellington,Independent,22.8.1877,by_election,11.2.1885,resigned
+9004071,407,Christopher Arthur Gibson,House of Assembly,Denison,Liberal Party,19.2.1990,,1.2.1992,general_election_standing
+9004081,408,George Gibson,House of Assembly,Ringwood,,3.10.1866,general_election,15.6.1869,resigned
+9004092,409,James Alexander Gibson,Legislative Council,Wellington,,21.3.1855,by_election,15.8.1856,
+9004091,409,James Alexander Gibson,House of Assembly,Devon,,16.9.1856,general_election,15.4.1860,resigned
+9004102,410,James Gibson,Legislative Council,South Esk,Independent,26.3.1886,by_election,16.3.1899,resigned
+9004111,411,John Blackler Gibson,House of Assembly,North Esk,,2.4.1903,general_election,29.3.1906,general_election_standing
+9004122,412,William George Gibson,Legislative Council,Hobart,Independent,22.10.1901,by_election,29.11.1905,died
+9004132,413,William Gibson,Legislative Council,North Esk,Independent,30.9.1859,by_election,13.6.1864,resigned
+9004141,414,Henry Horatio Gill,House of Assembly,Kingborough,Independent,15.3.1887,by_election,15.1.1897,general_election
+9004151,415,George Crosby Gilmore,House of Assembly,George Town,,19.12.1893,general_election,15.3.1900,general_election
+9004153,415,George Crosby Gilmore,House of Assembly,Waratah,,2.4.1903,general_election,15.3.1906,resigned
+9004161,416,George Gilmore,House of Assembly,Central Launceston,Independent,17.5.1875,by_election,15.4.1876,general_election_standing
+9004163,416,George Gilmore,House of Assembly,George Town,Independent,11.6.1877,general_election,15.12.1878,general_election_standing
+9004171,417,Stephen Bernard Gilmour,House of Assembly,Franklin,Liberal Party,11.12.1976,general_election,28.7.1979,general_election_standing
+9004182,418,John Ward Gleadow,Legislative Council,Cornwall,,24.10.1851,general_election,15.7.1855,resigned
+9004181,418,John Ward Gleadow,House of Assembly,Morven,,8.10.1866,general_election,15.6.1869,resigned
+9004191,419,Bruce John Goodluck,House of Assembly,Franklin,Independent,24.2.1996,general_election,22.7.1998,resigned
+9004201,420,Stanley William Gough,House of Assembly,Franklin,Liberal Party,10.5.1969,general_election,22.4.1972,general_election_standing
+9004211,421,Robert James Graham,House of Assembly,Denison,Australian Labor Party,8.9.1980,,15.5.1982,general_election_standing
+9004213,421,Robert James Graham,House of Assembly,Denison,Australian Labor Party,12.7.1984,,8.2.1986,general_election_standing
+9004222,422,Charles Henry Grant,Legislative Council,Hobart,Independent,24.6.1892,by_election,30.9.1901,died
+9004231,423,Charles William Grant,House of Assembly,Denison,Nationalist,10.6.1922,general_election,3.6.1925,general_election_standing
+9004233,423,Charles William Grant,House of Assembly,Denison,Nationalist,30.5.1928,general_election,2.3.1932,
+9004241,424,Charles Grant,House of Assembly,Deloraine,,18.5.1863,by_election,15.10.1866,general_election
+9004251,425,"James, Jun Grant",House of Assembly,Fingal,,11.6.1861,general_election,15.7.1863,resigned
+9004261,426,George Herbert Gray,House of Assembly,Franklin,Independent,23.11.1946,general_election,6.5.1950,general_election_standing
+9004262,426,George Herbert Gray,Legislative Council,Newdegate,Independent,12.5.1951,general_election,11.5.1957,general_election_standing
+9004271,427,James Gray,House of Assembly,West Hobart,Independent,31.8.1872,general_election,15.4.1877,
+9004273,427,James Gray,House of Assembly,Sorell,Independent,30.5.1882,general_election,21.1.1889,died
+9004281,428,Robin Trevor Gray,House of Assembly,Wilmot,Liberal Party,11.12.1976,general_election,12.9.1984,
+9004283,428,Robin Trevor Gray,House of Assembly,Lyons,Liberal Party,12.9.1984,,1.12.1995,retired
+9004292,429,Geoffrey Arthur Hewett Green,Legislative Council,Monmouth,Independent,23.2.1946,by_election,21.4.1959,died
+9004301,430,John Edward Green,House of Assembly,Denison,Australian Labor Party,17.8.1974,,16.2.1980,general_election_standing
+9004312,431,Richard Kenneth Green,Legislative Council,Launceston,Independent,7.5.1946,general_election,13.5.1950,resigned
+9004322,432,Oliver Harold Gregory,Legislative Council,Westmorland,Independent,16.2.1959,by_election,26.5.1985,retired
+9004331,433,John Compton Gregson,House of Assembly,Norfolk Plains,Independent,13.9.1856,general_election,11.5.1859,resigned
+9004332,433,John Compton Gregson,Legislative Council,Cambridge,Independent,11.5.1859,by_election,18.1.1864,retired
+9004342,434,Thomas George Gregson,Legislative Council,Nominated,,15.7.1842,appointed,15.11.1845,
+9004343,434,Thomas George Gregson,Legislative Council,Nominated,,15.3.1847,appointed,15.9.1851,
+9004344,434,Thomas George Gregson,Legislative Council,Richmond,,31.10.1851,general_election,15.8.1856,resigned
+9004341,434,Thomas George Gregson,House of Assembly,Richmond,,19.9.1856,general_election,30.9.1872,retired
+9004351,435,Francis Roger Groom,House of Assembly,Braddon,Liberal Party,11.12.1976,general_election,3.7.1997,resigned
+9004362,436,Arthur Edwin Ernest Grounds,Legislative Council,Launceston,Australian Labor Party,13.5.1950,by_election,29.7.1951,died
+9004372,437,Lucy Margaret Grounds,Legislative Council,Launceston,Australian Labor Party,29.9.1951,by_election,10.5.1958,general_election_standing
+9004381,438,Charles Beaumont Barnes Grubb,House of Assembly,Selby,,23.5.1882,general_election,15.2.1885,
+9004392,439,Frederick William Grubb,Legislative Council,Tamar,,6.3.1879,by_election,15.11.1880,disqualified
+9004393,439,Frederick William Grubb,Legislative Council,Meander,,12.2.1881,by_election,1.5.1911,retired
+9004402,440,William Dawson Grubb,Legislative Council,Tamar,,14.7.1869,by_election,15.2.1879,retired
+9004411,441,William Algernon Guesdon,House of Assembly,Central Hobart,,25.5.1882,general_election,15.7.1886,general_election
+9004413,441,William Algernon Guesdon,House of Assembly,Hobart,,9.3.1900,general_election,15.4.1903,resigned
+9004421,442,James Arndell Gunn,House of Assembly,Sorell,Independent,20.9.1872,general_election,15.5.1882,general_election_standing
+9004432,443,Ronald Campbell Gunn,Legislative Council,Launceston,Independent,27.7.1855,by_election,15.7.1856,
+9004431,443,Ronald Campbell Gunn,House of Assembly,Selby,,13.9.1856,general_election,15.6.1860,resigned
+9004441,444,James Allan Guy,House of Assembly,Bass,Australian Labor Party,25.3.1916,general_election,13.9.1929,resigned
+9004451,445,James Guy,House of Assembly,Bass,Australian Labor Party,30.4.1909,general_election,23.1.1913,general_election_standing
+9004461,446,D'Arcy Haggitt,House of Assembly,Hobart Town,,7.11.1862,general_election,15.7.1864,resigned
+9004471,447,Charles Henry Hall,House of Assembly,Waratah,,20.1.1897,general_election,15.4.1903,general_election
+9004472,447,Charles Henry Hall,Legislative Council,Russell,Independent,4.5.1909,general_election,3.5.1921,general_election_standing
+9004481,448,John Hamilton,House of Assembly,Glenorchy,,20.6.1887,by_election,2.4.1903,general_election_standing
+9004491,449,Charles Henry Hand,House of Assembly,Franklin,Australian Labor Party,21.8.1948,general_election,13.10.1956,general_election_standing
+9004501,450,Gabriel George Haros,House of Assembly,Denison,Liberal Party,16.2.1980,by_election,8.2.1986,general_election_standing
+9004512,451,Frank Percy Hart,Legislative Council,Launceston,Independent,2.5.1916,general_election,7.5.1940,general_election_standing
+9004521,452,John Hart,House of Assembly,Deloraine,,26.7.1886,general_election,15.12.1893,general_election_standing
+9004531,453,William Hart,House of Assembly,Central Launceston,,30.5.1877,general_election,15.12.1885,
+9004532,453,William Hart,Legislative Council,Launceston,Independent,21.12.1885,by_election,7.2.1904,died
+9004541,454,William Hartnoll,House of Assembly,South Launceston,Free Trade,12.11.1884,by_election,15.1.1897,resigned
+9004543,454,William Hartnoll,House of Assembly,Launceston,Free Trade,20.1.1897,general_election,15.3.1902,resigned
+9004551,455,Robert John Rankin Harvey,House of Assembly,Denison,Nationalist,24.4.1946,,23.11.1946,general_election_standing
+9004561,456,Samuel Hawkes,House of Assembly,Ringarooma,,26.7.1886,general_election,15.12.1893,general_election
+9004572,457,William Keeler Hawkes,Legislative Council,Mersey,Independent,21.10.1871,by_election,13.9.1877,retired
+9004581,458,Herbert Hays,House of Assembly,Wilmot,,8.6.1911,by_election,10.6.1922,resigned
+9004591,459,John Blyth Hayes,House of Assembly,Bass,,23.1.1913,general_election,12.9.1923,
+9004601,460,John Hayes,House of Assembly,Brighton,,18.11.1862,general_election,15.10.1866,general_election
+9004611,461,Alexander Hean,House of Assembly,Sorell,Anti-Socialist,2.4.1903,general_election,30.4.1909,general_election
+9004613,461,Alexander Hean,House of Assembly,Franklin,,30.4.1909,general_election,23.1.1913,general_election_standing
+9004614,461,Alexander Hean,House of Assembly,Franklin,,25.3.1916,general_election,3.6.1925,retired
+9004621,462,Lynda Agnes Victoria Heaven,House of Assembly,Franklin,Australian Labor Party,9.3.1962,,2.5.1964,general_election_standing
+9004631,463,Francis Xavier Heerey,House of Assembly,Denison,Australian Labor Party,20.2.1937,general_election,13.12.1941,general_election_standing
+9004633,463,Francis Xavier Heerey,House of Assembly,Denison,Australian Labor Party,20.12.1945,,23.11.1946,general_election_standing
+9004641,464,John Henry,House of Assembly,East Devon,,22.5.1891,general_election,8.1.1897,general_election
+9004643,464,John Henry,House of Assembly,Devonport,,8.1.1897,general_election,15.6.1898,
+9004642,464,John Henry,Legislative Council,Mersey,Independent,16.8.1901,by_election,18.7.1902,resigned
+9004651,465,Samuel Henry,House of Assembly,Deloraine,,25.9.1872,general_election,15.4.1880,resigned
+9004661,466,Charles Shum Henty,House of Assembly,George Town,,12.9.1856,general_election,28.11.1862,retired
+9004671,467,James Wilson Henty,House of Assembly,Bass,Liberal Party,25.10.1968,,2.4.1972,general_election_standing
+9004682,468,William Henty,Legislative Council,Tamar,,11.10.1856,general_election,18.10.1862,resigned
+9004691,469,George Hiddlestone,House of Assembly,West Hobart,,22.5.1891,general_election,15.1.1897,resigned
+9004701,470,Samuel Prout Hill,House of Assembly,Hobart Town,,31.5.1861,general_election,23.10.1861,died
+9004712,471,Hugh James Hiscutt,Legislative Council,West Devon,Independent,28.5.1983,general_election,27.5.1995,retired
+9004722,472,Daniel Hitchcock,Legislative Council,Tamar,Independent,9.7.1960,by_election,26.5.1979,retired
+9004731,473,Edward Hobbs,House of Assembly,Darwin,,25.3.1916,general_election,9.6.1934,general_election_standing
+9004741,474,Thomas Christopher Hodgman,House of Assembly,Brighton,Anti-Socialist,9.3.1900,general_election,2.4.1903,general_election
+9004743,474,Thomas Christopher Hodgman,House of Assembly,Monmouth,Anti-Socialist,2.4.1903,general_election,30.4.1909,general_election
+9004744,474,Thomas Christopher Hodgman,House of Assembly,Franklin,Anti-Socialist,30.4.1909,general_election,30.4.1912,retired
+9004751,475,William Clark Hodgman,House of Assembly,Denison,,19.2.1955,general_election,2.5.1964,general_election_standing
+9004752,475,William Clark Hodgman,Legislative Council,Queenborough,,22.5.1971,general_election,28.5.1983,retired
+9004761,476,William Hodgson,House of Assembly,Sorell,,7.6.1861,general_election,15.9.1872,general_election
+9004763,476,William Hodgson,House of Assembly,Richmond,,30.9.1872,general_election,15.6.1881,resigned
+9004762,476,William Hodgson,Legislative Council,Pembroke,Independent,2.7.1881,by_election,19.3.1891,died
+9004771,477,Charles Davenport Hoggins,House of Assembly,Hobart,Nationalist,17.6.1898,by_election,15.3.1900,general_election_standing
+9004773,477,Charles Davenport Hoggins,House of Assembly,Hobart,Nationalist,15.12.1900,by_election,15.4.1903,general_election_standing
+9004774,477,Charles Davenport Hoggins,House of Assembly,Denison,Nationalist,7.7.1917,by_election,31.5.1919,general_election_standing
+9004781,478,Harold Norman Holgate,House of Assembly,Bass,Australian Labor Party,26.7.1974,,1.2.1992,retired
+9004791,479,Allen Hollingsworth,House of Assembly,Bass,Nationalist,9.6.1934,general_election,13.12.1941,general_election_standing
+9004801,480,Dianne Lesley Hollister,House of Assembly,Braddon,Tasmanian Greens,13.5.1989,general_election,29.8.1998,general_election_standing
+9004811,481,Carmel Maude Holmes,House of Assembly,Denison,Liberal Party,25.6.1984,,8.2.1986,general_election_standing
+9004821,482,Henry James Hope,House of Assembly,Franklin,Australian Labor Party,13.12.1941,general_election,23.11.1946,general_election_standing
+9004823,482,Henry James Hope,House of Assembly,Denison,Australian Labor Party,28.8.1948,general_election,6.5.1950,general_election_standing
+9004831,483,John Hope,House of Assembly,Devonport,Anti-Socialist,9.3.1900,general_election,2.4.1903,resigned
+9004833,483,John Hope,House of Assembly,Kentish,Anti-Socialist,2.4.1903,general_election,15.4.1909,resigned
+9004834,483,John Hope,House of Assembly,Wilmot,Anti-Socialist,30.4.1909,general_election,14.4.1911,resigned
+9004832,483,John Hope,Legislative Council,Meander,Independent,2.5.1911,general_election,12.5.1926,died
+9004842,484,Reginald Thomas Hope,Legislative Council,Tamar,Independent,26.5.1979,general_election,15.7.1982,
+9004843,484,Reginald Thomas Hope,Legislative Council,Meander,Independent,15.7.1982,,31.5.1997,retired
+9004851,485,Alfred John Horne,House of Assembly,Ringwood,,21.11.1863,by_election,15.7.1865,resigned
+9004862,486,Thomas Horne,Legislative Council,Nominated,,15.6.1841,appointed,15.11.1841,
+9004863,486,Thomas Horne,Legislative Council,Nominated,,15.3.1844,appointed,15.12.1847,
+9004864,486,Thomas Horne,Legislative Council,Hobart,,15.10.1856,general_election,15.5.1860,resigned
+9004861,486,Thomas Horne,House of Assembly,Hobart Town,,31.5.1861,general_election,15.10.1866,general_election
+9004871,487,Frederick James Houghton,House of Assembly,Ringwood,,5.7.1859,by_election,15.6.1861,general_election_standing
+9004873,487,Frederick James Houghton,House of Assembly,Ringwood,,15.4.1872,by_election,9.9.1872,general_election
+9004874,487,Frederick James Houghton,House of Assembly,Norfolk Plains,,9.9.1872,general_election,15.8.1876,resigned
+9004881,488,Charles Richard Howroyd,House of Assembly,North Launceston,Australian Labor Party,29.3.1906,general_election,30.4.1909,general_election
+9004883,488,Charles Richard Howroyd,House of Assembly,Bass,Australian Labor Party,30.4.1909,general_election,20.3.1917,resigned
+9004891,489,Eric Richard Aldred Howroyd,House of Assembly,Bass,Australian Labor Party,20.2.1937,general_election,5.5.1950,general_election_standing
+9004893,489,Eric Richard Aldred Howroyd,House of Assembly,Denison,Australian Labor Party,4.9.1958,,2.5.1959,general_election_standing
+9004901,490,James Abraham Hurst,House of Assembly,Darwin,Australian Labor Party,8.6.1910,by_election,30.4.1912,general_election_standing
+9004903,490,James Abraham Hurst,House of Assembly,Darwin,Australian Labor Party,31.5.1919,general_election,30.6.1926,resigned
+9004911,491,George Francis Huston,House of Assembly,New Norfolk,,26.7.1886,general_election,18.12.1890,died
+9004922,492,William James Hutchins,Legislative Council,Tamar,,23.8.1869,by_election,10.6.1870,resigned
+9004931,493,Eric Clifton Iles,House of Assembly,Franklin,Liberal Party,27.11.1966,,10.5.1969,general_election_standing
+9004941,494,Christopher Robert Ingamells,House of Assembly,Wilmot,Liberal Party,2.5.1959,general_election,11.12.1976,general_election_standing
+9004951,495,Frederick Maitland Innes,House of Assembly,Morven,Independent,12.9.1856,general_election,15.11.1862,resigned
+9004952,495,Frederick Maitland Innes,Legislative Council,South Esk,Independent,12.12.1862,by_election,12.11.1872,resigned
+9004953,495,Frederick Maitland Innes,House of Assembly,Selby,Independent,12.11.1872,by_election,15.11.1873,general_election_standing
+9004954,495,Frederick Maitland Innes,House of Assembly,North Launceston,Independent,26.3.1874,by_election,15.5.1877,
+9004955,495,Frederick Maitland Innes,Legislative Council,South Esk,Independent,22.9.1877,by_election,11.5.1882,died
+9004961,496,John Alexander Jackson,House of Assembly,Queenborough,Independent,8.9.1871,general_election,15.7.1876,resigned
+9004971,497,William Jackson,House of Assembly,Franklin,Liberal Party,23.11.1946,general_election,2.5.1964,general_election_standing
+9004981,498,Claude Ernest Weymouth James,House of Assembly,Bass,,3.6.1925,general_election,20.2.1937,retired
+9004991,499,William Robert Charles Jarvis,House of Assembly,East Hobart,,29.3.1906,general_election,30.4.1909,general_election
+9005001,500,Jens August Jensen,House of Assembly,George Town,Independent,2.4.1903,general_election,30.4.1909,general_election
+9005003,500,Jens August Jensen,House of Assembly,Wilmot,Independent Labor,30.4.1909,general_election,25.2.1910,resigned
+9005004,500,Jens August Jensen,House of Assembly,Bass,Australian Labor Party,10.6.1922,general_election,3.6.1925,general_election_standing
+9005005,500,Jens August Jensen,House of Assembly,Wilmot,,30.5.1928,general_election,9.6.1934,retired
+9005011,501,Thomas Cook Just,House of Assembly,Selby,,25.6.1877,general_election,15.5.1882,general_election
+9005021,502,George William Keach,House of Assembly,Campbell Town,,10.3.1870,by_election,15.5.1882,general_election
+9005031,503,Philip Louis Kelly,House of Assembly,Darwin,Australian Labor Party,14.11.1922,,23.11.1946,general_election_standing
+9005042,504,Alfred Kennerley,Legislative Council,Hobart,Independent,15.6.1865,by_election,16.7.1877,retired
+9005052,505,Robert Quayle Kermode,Legislative Council,Campbell Town,Independent,28.10.1851,general_election,15.7.1855,resigned
+9005053,505,Robert Quayle Kermode,Legislative Council,Longford,Independent,10.10.1856,general_election,15.5.1857,resigned
+9005051,505,Robert Quayle Kermode,House of Assembly,Ringwood,Independent,16.5.1857,by_election,15.7.1859,
+9005054,505,Robert Quayle Kermode,House of Assembly,Ringwood,Independent,17.6.1861,general_election,15.7.1862,
+9005055,505,Robert Quayle Kermode,Legislative Council,North Esk,Independent,13.6.1864,by_election,18.7.1868,retired
+9005061,506,Douglas Thomas Kilburn,House of Assembly,Hobart Town,,31.5.1861,general_election,15.7.1862,resigned
+9005072,507,Frank Bernard King,Legislative Council,Cornwall,Independent,27.5.1972,general_election,27.5.1978,retired
+9005082,508,Alexander Kissock,Legislative Council,Huon,,19.11.1864,by_election,24.5.1866,died
+9005092,509,Thomas John Knight,Legislative Council,Nominated,,15.7.1855,appointed,15.11.1855,
+9005093,509,Thomas John Knight,Legislative Council,Huon,,14.10.1856,general_election,15.5.1857,general_election_standing
+9005091,509,Thomas John Knight,House of Assembly,George Town,,22.11.1862,general_election,15.10.1865,resigned
+9005101,510,Robert Herbert Lacey,House of Assembly,Denison,Australian Labor Party,27.1.1959,,2.5.1959,general_election_standing
+9005112,511,Mervyn George Lakin,Legislative Council,Mersey,Independent,8.5.1954,general_election,19.6.1954,died
+9005121,512,Henry Lamb,House of Assembly,Clarence,,30.5.1877,general_election,15.7.1886,general_election
+9005122,512,Henry Lamb,Legislative Council,Pembroke,Independent,14.4.1891,by_election,2.5.1899,general_election_standing
+9005131,513,William Lamerton,House of Assembly,Zeehan,,2.4.1903,general_election,29.3.1906,general_election_standing
+9005141,514,Henry Thomas Lane,House of Assembly,Darwin,Australian Labor Party,30.6.1926,,30.5.1928,general_election_standing
+9005143,514,Henry Thomas Lane,House of Assembly,Darwin,Australian Labor Party,5.4.1937,,23.11.1946,general_election_standing
+9005152,515,William Langdon,Legislative Council,Nominated,,15.8.1853,appointed,15.8.1856,
+9005153,515,William Langdon,Legislative Council,Derwent,Independent,10.10.1856,general_election,8.12.1871,retired
+9005162,516,Andrew Lawson,Legislative Council,Gordon,Independent,2.5.1922,general_election,8.5.1928,general_election_standing
+9005171,517,Vernon Mackenzie Le Fevre,House of Assembly,Bass,Australian Labor Party,2.5.1959,general_election,10.5.1969,general_election_standing
+9005173,517,Vernon Mackenzie Le Fevre,House of Assembly,Bass,Australian Labor Party,2.4.1972,general_election,11.12.1976,retired
+9005172,517,Vernon Mackenzie Le Fevre,Legislative Council,Cornwall,Independent,27.5.1978,general_election,26.5.1984,retired
+9005182,518,Charles Henry Leake,Legislative Council,South Esk,Independent,30.6.1882,by_election,21.8.1884,resigned
+9005191,519,George Leatham,House of Assembly,New Norfolk,Anti-Socialist,13.1.1891,by_election,2.4.1903,general_election_standing
+9005193,519,George Leatham,House of Assembly,New Norfolk,Anti-Socialist,29.3.1906,general_election,30.4.1909,general_election
+9005201,520,Walter Henry Lee,House of Assembly,Wilmot,,30.4.1909,general_election,23.11.1946,resigned
+9005211,521,Henry Elms Lette,House of Assembly,Launceston,,3.11.1862,general_election,15.8.1871,general_election
+9005213,521,Henry Elms Lette,House of Assembly,Central Launceston,,1.9.1871,general_election,15.4.1875,resigned
+9005214,521,Henry Elms Lette,House of Assembly,North Launceston,,30.5.1877,general_election,5.8.1892,died
+9005221,522,Arndell Neil Lewis,House of Assembly,Denison,Nationalist,14.3.1932,,9.6.1934,general_election_standing
+9005223,522,Arndell Neil Lewis,House of Assembly,Denison,Nationalist,20.2.1937,general_election,2.6.1941,resigned
+9005231,523,David Lewis,House of Assembly,Clarence,,24.2.1864,by_election,15.5.1877,resigned
+9005233,523,David Lewis,House of Assembly,Central Hobart,,22.6.1877,general_election,15.5.1882,resigned
+9005241,524,Neil Elliot Lewis,House of Assembly,Richmond,Anti-Socialist,26.7.1886,general_election,15.4.1903,retired
+9005243,524,Neil Elliot Lewis,House of Assembly,Denison,,30.4.1909,general_election,10.6.1922,retired
+9005252,525,Alexander Elliot Davidson Lillico,Legislative Council,Meander,Independent,19.6.1943,by_election,6.12.1958,resigned
+9005262,526,Alexander Lillico,Legislative Council,Mersey,Independent,6.5.1924,general_election,8.5.1954,retired
+9005271,527,Frederick Lipscombe,House of Assembly,Kingborough,,1.8.1859,by_election,15.5.1861,general_election
+9005281,528,Andrew Barnard Keith Lohrey,House of Assembly,Wilmot,Australian Labor Party,22.4.1972,general_election,12.9.1984,
+9005283,528,Andrew Barnard Keith Lohrey,House of Assembly,Lyons,Australian Labor Party,12.9.1984,,8.2.1986,general_election_standing
+9005292,529,Dennis Gannon Lonergan,Legislative Council,Hobart,Independent,8.5.1945,general_election,23.2.1946,
+9005293,529,Dennis Gannon Lonergan,Legislative Council,Newdegate,Independent,23.2.1946,,12.5.1951,general_election_standing
+9005301,530,James Joseph Long,House of Assembly,Lyell,Australian Labor Party,2.4.1903,general_election,30.4.1909,general_election
+9005303,530,James Joseph Long,House of Assembly,Darwin,Australian Labor Party,30.4.1909,general_election,28.2.1910,resigned
+9005312,531,Arthur William Loone,Legislative Council,South Esk,Independent,3.5.1910,by_election,30.10.1919,resigned
+9005313,531,Arthur William Loone,Legislative Council,South Esk,Independent,31.1.1920,by_election,4.5.1920,general_election_standing
+9005321,532,Alfred Edwin Lord,House of Assembly,Brighton,,16.9.1885,by_election,15.7.1886,general_election
+9005322,532,Alfred Edwin Lord,Legislative Council,Cambridge,,29.1.1890,by_election,4.5.1897,retired
+9005331,533,James Lord,House of Assembly,Oatlands,,12.11.1862,general_election,15.9.1871,general_election
+9005332,533,James Lord,Legislative Council,Pembroke,Independent,26.4.1876,general_election,22.5.1881,died
+9005342,534,John Lord,Legislative Council,Hobart Town,Independent,10.5.1855,by_election,15.8.1856,
+9005341,534,John Lord,House of Assembly,Hobart Town,,27.5.1864,by_election,15.10.1866,
+9005343,534,John Lord,House of Assembly,Hobart Town,,3.12.1866,by_election,15.9.1871,general_election
+9005344,534,John Lord,Legislative Council,Cambridge,Independent,28.8.1873,general_election,13.1.1890,died
+9005351,535,Douglas Ackley Lowe,House of Assembly,Franklin,,10.5.1969,general_election,8.2.1986,retired
+9005352,535,Douglas Ackley Lowe,Legislative Council,Buckingham,Independent,24.5.1986,general_election,2.5.1992,resigned
+9005362,536,Thomas Yardley Lowes,Legislative Council,Buckingham,Independent,10.10.1856,general_election,5.10.1870,died
+9005372,537,Kenneth Francis Lowrie,Legislative Council,Buckingham,Independent,25.5.1968,general_election,24.5.1986,general_election_standing
+9005381,538,Richard James Lucas,House of Assembly,Kingborough,,20.1.1883,by_election,15.3.1887,general_election_standing
+9005391,539,Carmichael Lyne,House of Assembly,Ringarooma,,9.3.1900,general_election,15.3.1906,general_election
+9005401,540,John Lyne,House of Assembly,Glamorgan,Independent,8.12.1880,by_election,15.12.1893,general_election
+9005411,541,Brendan Aloysius Lyons,House of Assembly,Hobart,Liberal Party,15.5.1982,general_election,8.2.1986,general_election_standing
+9005421,542,Joseph Aloysius Lyons,House of Assembly,Wilmot,Australian Labor Party,30.4.1909,general_election,13.9.1929,resigned
+9005431,543,Kevin Orchard Lyons,House of Assembly,Darwin,,21.8.1948,general_election,1.1.1955,
+9005433,543,Kevin Orchard Lyons,House of Assembly,Braddon,,1.1.1955,,22.4.1972,retired
+9005441,544,Allan Macdonald,House of Assembly,North Launceston,Independent,19.12.1893,general_election,15.1.1897,general_election_standing
+9005451,545,Charles John Mackenzie,House of Assembly,Wellington,,26.7.1886,general_election,15.4.1909,general_election
+9005461,546,James Maclanachan,House of Assembly,Oatlands,,11.11.1859,by_election,15.11.1862,general_election_standing
+9005462,546,James Maclanachan,Legislative Council,Jordan,Independent,21.7.1868,by_election,22.1.1884,died
+9005471,547,John Lewis Madden,House of Assembly,Bass,Australian Labor Party,26.6.1936,,13.10.1956,general_election_standing
+9005473,547,John Lewis Madden,House of Assembly,Bass,Australian Labor Party,23.12.1957,,10.5.1969,general_election_standing
+9005481,548,Gerald William Mahoney,House of Assembly,Denison,,9.5.1931,general_election,9.6.1934,resigned
+9005491,549,Robert Geoffrey Mainwaring,House of Assembly,Lyons,Liberal Party,8.2.1986,general_election,13.5.1989,general_election_standing
+9005493,549,Robert Geoffrey Mainwaring,House of Assembly,Lyons,Liberal Party,1.2.1992,general_election,29.8.1998,general_election_standing
+9005502,550,Donald Keith Marriott,Legislative Council,Derwent,Australian Labor Party,13.5.1961,general_election,13.5.1967,general_election_standing
+9005511,551,Francis Marriott,House of Assembly,Darwin,National,10.6.1922,general_election,13.12.1941,retired
+9005513,551,Francis Marriott,House of Assembly,Bass,Liberal Party,13.12.1941,general_election,23.11.1946,retired
+9005521,552,Frederick Arthur Marriott,House of Assembly,Bass,Liberal Party,23.11.1946,general_election,30.10.1961,resigned
+9005531,553,Alexander Tasman Marshall,House of Assembly,Bass,,21.11.1914,by_election,3.6.1925,general_election_standing
+9005541,554,George Marshall,House of Assembly,Sorell,,26.6.1860,by_election,15.6.1861,general_election
+9005551,555,George Frederick Martin,House of Assembly,Franklin,Australian Labor Party,30.4.1912,general_election,25.3.1916,general_election_standing
+9005561,556,Terence Norman Martin,House of Assembly,Franklin,Australian Labor Party,2.5.1964,general_election,10.5.1969,general_election_standing
+9005571,557,Thomas William Massey,House of Assembly,Selby,,11.6.1902,by_election,15.4.1903,general_election
+9005581,558,Robert Mather,House of Assembly,Denison,Liberal Party,2.5.1964,general_election,15.5.1982,retired
+9005591,559,James Matthews,House of Assembly,Launceston,,11.9.1857,by_election,15.5.1861,general_election
+9005602,560,John Hair McCall,Legislative Council,Mersey,Independent,8.5.1888,general_election,22.7.1901,died
+9005611,561,John McCall,House of Assembly,West Devon,Protectionist,12.11.1888,by_election,15.12.1893,general_election
+9005613,561,John McCall,House of Assembly,West Devon,Protectionist,30.4.1901,by_election,15.4.1909,general_election
+9005621,562,Peter McCrackan,House of Assembly,Launceston,,9.3.1900,general_election,15.4.1903,general_election
+9005622,562,Peter McCrackan,Legislative Council,Launceston,Independent,3.5.1904,general_election,2.5.1916,general_election_standing
+9005631,563,Francis McDermott,House of Assembly,Franklin,Australian Labor Party,28.6.1939,,13.12.1941,general_election_standing
+9005641,564,James McDonald,House of Assembly,Bass,Australian Labor Party,26.6.1915,by_election,25.3.1916,general_election_standing
+9005642,564,James McDonald,Legislative Council,Gordon,Australian Labor Party,2.5.1916,general_election,2.5.1922,general_election_standing
+9005643,564,James McDonald,Legislative Council,Gordon,Australian Labor Party,8.5.1928,general_election,17.10.1947,died
+9005651,565,John Joseph McDonald,House of Assembly,Bass,Australian Labor Party,9.6.1934,general_election,16.4.1945,resigned
+9005661,566,Thomas Raymond McDonald,House of Assembly,Wilmot,Australian Labor Party,2.5.1959,general_election,10.5.1969,general_election_standing
+9005672,567,George Johnston McElwee,Legislative Council,Launceston,Australian Labor Party,7.5.1940,general_election,7.5.1946,general_election_standing
+9005682,568,Hector McFie,Legislative Council,Mersey,Independent,4.9.1954,by_election,25.5.1972,retired
+9005691,569,Henry Hector McFie,House of Assembly,Darwin,Liberal Party,3.6.1925,general_election,9.6.1934,general_election_standing
+9005693,569,Henry Hector McFie,House of Assembly,Darwin,Liberal Party,13.12.1941,general_election,21.8.1948,retired
+9005701,570,James Sinclair Taylor McGowen,House of Assembly,Bass,Liberal Party,15.11.1961,,2.5.1964,general_election_standing
+9005711,571,Joseph William McGrath,House of Assembly,Darwin,Australian Labor Party,9.6.1934,general_election,16.3.1937,died
+9005722,572,Alexander McGregor,Legislative Council,Hobart,Independent,22.3.1880,by_election,6.5.1896,resigned
+9005732,573,Margaret Edgeworth McIntyre,Legislative Council,Cornwall,Independent,8.5.1948,general_election,2.9.1948,died
+9005742,574,Eric Charles McKay,Legislative Council,Pembroke,Independent,9.5.1959,general_election,11.7.1976,died
+9005752,575,Robin Lee McKendrick,Legislative Council,Cornwall,Independent,26.5.1984,general_election,26.5.1990,general_election_standing
+9005762,576,James Albert McKenzie,Legislative Council,Hobart,Independent,3.5.1927,general_election,2.5.1933,general_election_standing
+9005771,577,Richard John Stevenson McKenzie,House of Assembly,North Esk,Anti-Socialist,29.3.1906,general_election,30.4.1909,general_election
+9005773,577,Richard John Stevenson McKenzie,House of Assembly,Bass,,30.4.1909,general_election,23.1.1913,general_election_standing
+9005772,577,Richard John Stevenson McKenzie,Legislative Council,Westmorland,Independent,6.5.1913,general_election,13.10.1919,died
+9005781,578,Thomas Joseph McKinley,House of Assembly,Franklin,Australian Labor Party,13.12.1941,general_election,23.11.1946,general_election_standing
+9005791,579,William Gillies McKinnon,House of Assembly,Franklin,Australian Labor Party,12.12.1977,,28.7.1979,general_election_standing
+9005793,579,William Gillies McKinnon,House of Assembly,Franklin,Australian Labor Party,28.9.1979,,8.2.1986,general_election_standing
+9005801,580,Henry Joseph McLoughlin,House of Assembly,Denison,Australian Labor Party,2.5.1959,general_election,10.5.1969,general_election_standing
+9005811,581,William Donald McNeil,House of Assembly,Wilmot,Australian Labor Party,15.1.1959,,2.5.1964,general_election_standing
+9005821,582,Leo Vincent McPartlan,House of Assembly,Denison,Independent,24.10.1953,,19.2.1955,general_election_standing
+9005831,583,John Cameron McPhee,House of Assembly,Denison,Nationalist,31.5.1919,general_election,14.3.1934,resigned
+9005833,583,John Cameron McPhee,House of Assembly,Franklin,Nationalist,13.12.1941,general_election,23.11.1946,retired
+9005841,584,Duncan McPherson,House of Assembly,Queenborough,,15.9.1856,general_election,11.6.1861,retired
+9005851,585,William James McWilliams,House of Assembly,Ringarooma,Anti-Socialist,19.12.1893,general_election,15.12.1900,
+9005861,586,Fergus Michael Medwin,House of Assembly,Darwin,,30.5.1928,general_election,9.5.1931,general_election_standing
+9005872,587,Charles Meredith,Legislative Council,Glamorgan,Independent,19.3.1855,by_election,15.7.1856,
+9005871,587,Charles Meredith,House of Assembly,Glamorgan,,12.9.1856,general_election,15.6.1861,general_election_standing
+9005873,587,Charles Meredith,House of Assembly,Hobart Town,,15.10.1861,by_election,15.11.1862,resigned
+9005874,587,Charles Meredith,House of Assembly,Glamorgan,,26.11.1862,general_election,15.10.1866,general_election
+9005875,587,Charles Meredith,House of Assembly,Kingborough,,26.10.1866,general_election,11.9.1871,general_election
+9005876,587,Charles Meredith,House of Assembly,West Devon,,11.9.1871,general_election,15.7.1876,
+9005877,587,Charles Meredith,House of Assembly,Norfolk Plains,,19.8.1876,by_election,5.6.1877,general_election
+9005878,587,Charles Meredith,House of Assembly,West Devon,,5.6.1877,general_election,15.6.1879,
+9005881,588,John Meredith,House of Assembly,Glamorgan,,8.6.1861,general_election,15.11.1862,resigned
+9005883,588,John Meredith,House of Assembly,Deloraine,,15.11.1862,general_election,15.3.1863,resigned
+9005884,588,John Meredith,House of Assembly,Ringwood,,15.6.1865,by_election,15.10.1866,resigned
+9005885,588,John Meredith,House of Assembly,Glamorgan,,15.10.1866,general_election,15.3.1871,resigned
+9005891,589,Charles Metz,House of Assembly,West Launceston,,29.3.1906,general_election,30.4.1909,general_election
+9005902,590,Athol Yardley Meyer,Legislative Council,Huon,Independent,12.4.1986,by_election,31.1.1996,resigned
+9005911,591,Edward Thomas Miles,House of Assembly,Glamorgan,Free Trade,19.12.1893,general_election,25.10.1899,resigned
+9005913,591,Edward Thomas Miles,House of Assembly,Hobart,Free Trade,9.3.1900,general_election,17.4.1900,resigned
+9005921,592,John Millar,House of Assembly,Westbury,Independent,20.9.1871,general_election,15.4.1874,resigned
+9005932,593,Brian Kirkwall Miller,Legislative Council,Newdegate,Australian Labor Party,11.5.1957,general_election,15.1.1986,resigned
+9005941,594,Dame Mabel Flora Miller,House of Assembly,Franklin,Liberal Party,19.2.1955,general_election,2.5.1964,general_election_standing
+9005951,595,Maxwell Miller,House of Assembly,Hobart Town,,17.9.1856,general_election,15.5.1861,resigned
+9005953,595,Maxwell Miller,House of Assembly,Hobart Town,,15.5.1862,by_election,15.5.1864,resigned
+9005961,596,Robert Byron Miller,House of Assembly,Launceston,,31.5.1861,general_election,3.10.1866,resigned
+9005963,596,Robert Byron Miller,House of Assembly,Hobart Town,,26.10.1866,general_election,19.8.1867,resigned
+9005971,597,Christine Ann Milne,House of Assembly,Lyons,Tasmanian Greens,13.5.1989,general_election,29.8.1998,general_election_standing
+9005981,598,John Mitchell,House of Assembly,Glamorgan,,13.9.1871,general_election,16.11.1880,died
+9005991,599,Laurence James Mooney,House of Assembly,Bass,Liberal Party,11.12.1976,general_election,28.7.1979,general_election_standing
+9006001,600,George Edward Brettingham Moore,House of Assembly,West Hobart,,2.4.1903,general_election,30.4.1909,general_election
+9006012,601,Jean Mary Moore,Legislative Council,Hobart,Independent,11.4.1992,by_election,28.5.1994,general_election_standing
+9006021,602,William Moore,House of Assembly,Wellington,Independent,14.9.1871,general_election,15.8.1877,resigned
+9006022,602,William Moore,Legislative Council,Mersey,Independent,13.9.1877,general_election,15.7.1885,
+9006023,602,William Moore,Legislative Council,Russell,Independent,20.11.1885,,4.5.1909,retired
+9006032,603,Arthur Morrisby,Legislative Council,Gordon,Independent,10.4.1899,by_election,2.5.1916,general_election_standing
+9006042,604,Askin Morrison,Legislative Council,Sorell,,24.10.1851,general_election,15.8.1856,
+9006041,604,Askin Morrison,House of Assembly,Sorell,,10.9.1856,general_election,26.6.1860,resigned
+9006051,605,Henry Boyes Mugliston,House of Assembly,Brighton,,26.7.1886,general_election,15.5.1891,general_election_standing
+9006061,606,Edward Mulcahy,House of Assembly,West Hobart,Anti-Socialist,19.8.1891,by_election,20.1.1897,general_election
+9006063,606,Edward Mulcahy,House of Assembly,Hobart,Anti-Socialist,20.1.1897,general_election,25.10.1899,resigned
+9006064,606,Edward Mulcahy,House of Assembly,Hobart,Anti-Socialist,25.10.1899,by_election,2.4.1903,general_election_standing
+9006065,606,Edward Mulcahy,House of Assembly,Wilmot,,8.6.1910,by_election,23.7.1914,resigned
+9006066,606,Edward Mulcahy,House of Assembly,Wilmot,,7.11.1914,by_election,15.1.1919,resigned
+9006072,607,"James, Jnr Murdoch",Legislative Council,Pembroke,Independent,28.7.1925,by_election,27.10.1935,died
+9006082,608,"James, Snr Murdoch",Legislative Council,Pembroke,Independent,7.2.1903,by_election,29.5.1925,died
+9006092,609,John Murdoch,Legislative Council,Pembroke,Independent,17.12.1935,by_election,17.8.1936,died
+9006101,610,Peter Murdoch,House of Assembly,Franklin,,10.6.1922,general_election,30.5.1928,general_election_standing
+9006112,611,Thomas Murdoch,Legislative Council,Hobart,Independent,18.8.1914,by_election,2.5.1916,general_election_standing
+9006113,611,Thomas Murdoch,Legislative Council,Hobart,Independent,3.5.1921,general_election,20.9.1927,
+9006114,611,Thomas Murdoch,Legislative Council,Buckingham,Independent,20.9.1927,by_election,2.5.1944,general_election_standing
+9006121,612,Robert Murphy,House of Assembly,Bass,Nationalist,9.5.1931,general_election,9.6.1934,general_election_standing
+9006131,613,D'Arcy Wentworth Lathrop Murray,House of Assembly,Launceston,,3.11.1862,general_election,15.10.1866,general_election_standing
+9006141,614,David Murray,House of Assembly,Selby,Independent,16.12.1873,by_election,15.6.1877,general_election_standing
+9006151,615,Henry Murray,House of Assembly,East Devon,,15.2.1891,by_election,8.1.1897,general_election
+9006153,615,Henry Murray,House of Assembly,Latrobe,,8.1.1897,general_election,15.10.1898,
+9006154,615,Henry Murray,House of Assembly,Devonport,,15.10.1898,by_election,15.3.1900,general_election
+9006155,615,Henry Murray,House of Assembly,Latrobe,,19.4.1902,by_election,30.4.1909,general_election
+9006162,616,William Edward Nairn,Legislative Council,Meander,,17.10.1856,general_election,15.7.1869,resigned
+9006171,617,William Arthur Neilson,House of Assembly,Franklin,Australian Labor Party,23.11.1946,general_election,1.12.1977,resigned
+9006181,618,James Corcoran Newton,House of Assembly,Bass,,7.7.1917,by_election,30.5.1928,retired
+9006191,619,Alfred Nicholas,House of Assembly,Kingborough,,17.9.1856,general_election,15.7.1859,resigned
+9006201,620,Herbert Nicholls,House of Assembly,Hobart,,15.5.1900,by_election,2.4.1903,general_election
+9006203,620,Herbert Nicholls,House of Assembly,Central Hobart,,2.4.1903,general_election,15.1.1909,
+9006212,621,Hubert Allan Nichols,Legislative Council,Mersey,Independent,18.7.1902,by_election,6.5.1924,
+9006213,621,Hubert Allan Nichols,Legislative Council,Meander,Independent,22.7.1926,by_election,7.5.1935,general_election_standing
+9006222,622,Robert William Nutt,Legislative Council,Buckingham,Independent,28.10.1851,general_election,15.7.1853,resigned
+9006221,622,Robert William Nutt,House of Assembly,Hobart Town,,17.9.1856,general_election,15.6.1859,resigned
+9006231,623,David John O'Keefe,House of Assembly,Wilmot,Australian Labor Party,9.6.1934,general_election,21.7.1943,died
+9006241,624,Michael Ignatius O'Keefe,House of Assembly,Wilmot,Australian Labor Party,30.4.1912,general_election,2.10.1926,died
+9006251,625,Christopher O'Reilly,House of Assembly,Kingborough,,28.9.1871,general_election,15.12.1882,resigned
+9006253,625,Christopher O'Reilly,House of Assembly,Ringarooma,,29.3.1906,general_election,30.4.1909,resigned
+9006252,625,Christopher O'Reilly,Legislative Council,South Esk,Independent,4.5.1909,general_election,11.1.1910,died
+9006261,626,John Featherstone Ockerby,House of Assembly,Bass,Nationalist,30.5.1928,general_election,23.11.1946,general_election_standing
+9006272,627,Robert Officer,Legislative Council,Buckingham,,11.11.1853,by_election,15.7.1856,
+9006271,627,Robert Officer,House of Assembly,Glenorchy,,10.9.1856,general_election,14.6.1877,retired
+9006281,628,James Ernest Ogden,House of Assembly,Zeehan,Australian Labor Party,29.3.1906,general_election,30.4.1909,general_election
+9006283,628,James Ernest Ogden,House of Assembly,Darwin,Australian Labor Party,30.4.1909,general_election,14.4.1913,resigned
+9006284,628,James Ernest Ogden,House of Assembly,Darwin,Australian Labor Party,5.8.1913,by_election,1.11.1922,resigned
+9006291,629,Albert George Ogilvie,House of Assembly,Franklin,Australian Labor Party,31.5.1919,general_election,10.6.1939,died
+9006301,630,Eric James Ogilvie,House of Assembly,Wilmot,Australian Labor Party,30.5.1928,general_election,15.8.1940,resigned
+9006311,631,John Raymond Orchard,House of Assembly,Bass,Liberal Party,21.8.1948,general_election,25.3.1954,resigned
+9006312,631,John Raymond Orchard,Legislative Council,Cornwall,Liberal Party,8.5.1954,general_election,16.12.1961,resigned
+9006313,631,John Raymond Orchard,Legislative Council,Launceston,Liberal Party,29.1.1966,by_election,21.12.1968,disqualified
+9006322,632,Alfred Page,Legislative Council,Macquarie,Independent,26.7.1887,by_election,4.5.1909,retired
+9006331,633,Graeme Reginald Page,House of Assembly,Wilmot,Liberal Party,11.12.1976,general_election,12.9.1984,
+9006333,633,Graeme Reginald Page,House of Assembly,Lyons,Liberal Party,12.9.1984,,24.2.1996,general_election_standing
+9006341,634,William Humphrey Page,House of Assembly,Hobart,,20.1.1897,general_election,9.3.1900,general_election_standing
+9006351,635,John Richard Palamountain,House of Assembly,Wilmot,Australian Labor Party,22.10.1926,,30.5.1928,general_election_standing
+9006361,636,Archibald Richard Park,House of Assembly,Franklin,Liberal Party,7.11.1949,,19.2.1955,resigned
+9006363,636,Archibald Richard Park,House of Assembly,Denison,Liberal Party,2.5.1959,general_election,18.11.1959,died
+9006371,637,Robert Charles Patterson,House of Assembly,Hobart,Free Trade,9.3.1900,general_election,2.4.1903,general_election
+9006373,637,Robert Charles Patterson,House of Assembly,South Hobart,Free Trade,2.4.1903,general_election,15.7.1904,
+9006381,638,Herbert James Mockford Payne,House of Assembly,Burnie,Anti-Socialist,2.4.1903,general_election,30.4.1909,general_election
+9006383,638,Herbert James Mockford Payne,House of Assembly,Darwin,,30.4.1909,general_election,28.1.1920,resigned
+9006391,639,Leslie Herbert Payne,House of Assembly,Denison,Nationalist,23.7.1924,,3.6.1925,general_election_standing
+9006401,640,William Warburton Frederick Pearce,House of Assembly,Franklin,Australian Labor Party,10.6.1922,general_election,26.6.1922,died
+9006411,641,Benjamin James Pearsall,House of Assembly,Franklin,Independent,30.5.1928,general_election,9.5.1931,general_election_standing
+9006413,641,Benjamin James Pearsall,House of Assembly,Franklin,Independent,9.6.1934,general_election,20.2.1937,general_election_standing
+9006421,642,Geoffrey Alan Pearsall,House of Assembly,Franklin,Liberal Party,10.5.1969,general_election,1.11.1988,resigned
+9006431,643,Thomas Gordon Pearsall,House of Assembly,Franklin,Liberal Party,6.5.1950,general_election,27.11.1966,resigned
+9006441,644,Gregory John Peart,House of Assembly,Braddon,Australian Labor Party,8.2.1986,general_election,13.5.1989,general_election_standing
+9006451,645,John Perkins,House of Assembly,Kingborough,,29.5.1861,general_election,15.10.1866,general_election
+9006462,646,William Watchorn Perkins,Legislative Council,Pembroke,Independent,2.5.1899,general_election,19.1.1903,died
+9006472,647,Hendrick Petrusma,Legislative Council,Hobart,Independent,22.5.1982,general_election,15.1.1992,resigned
+9006481,648,Frederick William Piesse,House of Assembly,North Hobart,Free Trade,19.12.1893,general_election,15.4.1894,
+9006482,648,Frederick William Piesse,Legislative Council,Buckingham,Independent,8.5.1894,by_election,7.5.1901,resigned
+9006491,649,John Peters Piggott,House of Assembly,Franklin,,10.6.1922,general_election,9.5.1931,general_election_standing
+9006501,650,Peter Percy Fowler Pike,House of Assembly,Wilmot,Australian Labor Party,5.8.1943,,3.9.1949,died
+9006511,651,Alfred Thomas Pillinger,House of Assembly,Oatlands,,17.7.1876,by_election,6.5.1899,died
+9006522,652,George Henry Pitt,Legislative Council,Macquarie,Independent,4.5.1920,general_election,16.4.1932,died
+9006531,653,Neil Henry Pitt,House of Assembly,Bass,Liberal Party,2.4.1972,general_election,11.12.1976,general_election_standing
+9006541,654,Basil Owen Plummer,House of Assembly,Franklin,Australian Labor Party,20.2.1937,general_election,13.12.1941,general_election_standing
+9006551,655,Percy George Pollard,House of Assembly,Darwin,Nationalist,7.7.1917,by_election,31.5.1919,general_election_standing
+9006553,655,Percy George Pollard,House of Assembly,Darwin,Nationalist,29.1.1920,,10.6.1922,general_election_standing
+9006561,656,Herbert Thomas Postle,House of Assembly,Bass,Nationalist,6.6.1933,,9.6.1934,general_election_standing
+9006571,657,Josiah Courtney Pratt,House of Assembly,Hobart Town,,2.1.1867,by_election,15.10.1870,
+9006582,658,Leslie Arthur Procter,Legislative Council,South Esk,Independent,7.3.1939,by_election,12.5.1962,retired
+9006591,659,William Bispham Propsting,House of Assembly,Hobart,Liberal-Democrat,16.2.1899,by_election,2.4.1903,general_election
+9006593,659,William Bispham Propsting,House of Assembly,North Hobart,Liberal-Democrat,2.4.1903,general_election,15.12.1905,resigned
+9006592,659,William Bispham Propsting,Legislative Council,Hobart,Independent,22.12.1905,by_election,3.12.1937,died
+9006601,660,George Gerald Pullen,House of Assembly,Darwin,Liberal Party,30.4.1912,general_election,25.3.1916,general_election_standing
+9006603,660,George Gerald Pullen,House of Assembly,Wilmot,Nationalist,31.5.1919,general_election,10.6.1922,general_election_standing
+9006611,661,John Moresby Quintal,House of Assembly,Bass,Australian Labor Party,23.9.1942,,23.11.1946,general_election_standing
+9006621,662,Peter Elliott Rae,House of Assembly,Bass,Liberal Party,8.2.1986,general_election,13.5.1989,general_election_standing
+9006631,663,Frederick Bowes Rattle,House of Assembly,Glenorchy,Anti-Socialist,2.4.1903,general_election,30.4.1909,general_election
+9006633,663,Frederick Bowes Rattle,House of Assembly,Denison,Anti-Socialist,30.4.1909,general_election,30.4.1912,general_election
+9006642,664,Ernest George Record,Legislative Council,Cornwall,Independent,16.10.1948,by_election,8.5.1954,retired
+9006651,665,Eric Elliot Reece,House of Assembly,Darwin,Australian Labor Party,23.11.1946,general_election,1.1.1955,
+9006653,665,Eric Elliot Reece,House of Assembly,Braddon,Australian Labor Party,1.1.1955,,31.3.1975,resigned
+9006661,666,Thomas Reibey,House of Assembly,Westbury,,18.5.1874,by_election,15.4.1903,retired
+9006671,667,Alexander Riddoch,House of Assembly,New Norfolk,Independent,23.9.1872,general_election,15.5.1882,general_election_standing
+9006681,668,Joseph Edward Risby,House of Assembly,Franklin,,22.6.1877,general_election,15.5.1882,retired
+9006692,669,James Thomas Robertson,Legislative Council,Huon,Independent,16.7.1874,general_election,23.6.1880,retired
+9006701,670,Robert Shorthouse Robertson,House of Assembly,Wilmot,Liberal Party,23.11.1946,general_election,6.5.1950,general_election_standing
+9006711,671,Matthew Edward Robinson,House of Assembly,West Launceston,Liberal Party,10.12.1903,by_election,29.3.1906,general_election_standing
+9006721,672,Maxwell Keith Robinson,House of Assembly,Denison,Liberal Party,11.12.1976,general_election,28.7.1979,general_election_standing
+9006732,673,William Robinson,Legislative Council,Launceston,Independent,5.5.1942,general_election,15.7.1946,
+9006733,673,William Robinson,Legislative Council,Cornwall,Independent,15.7.1946,,8.5.1948,general_election_standing
+9006741,674,Neil Maxwell Robson,House of Assembly,Bass,Liberal Party,11.12.1976,general_election,1.2.1992,retired
+9006751,675,Charles Alexander William Rocher,House of Assembly,Norfolk Plains,Independent,2.8.1870,by_election,15.9.1871,general_election
+9006761,676,Charles William Rocher,House of Assembly,North Launceston,Independent,1.9.1871,general_election,15.6.1872,resigned
+9006772,677,John Warrington Rogers,Legislative Council,Nominated,,15.8.1855,appointed,15.8.1856,
+9006771,677,John Warrington Rogers,House of Assembly,Launceston,,8.9.1856,general_election,16.11.1857,resigned
+9006781,678,Adolphus Frederick Rooke,House of Assembly,Deloraine,,15.9.1856,general_election,15.11.1862,resigned
+9006783,678,Adolphus Frederick Rooke,House of Assembly,Deloraine,,18.6.1868,by_election,15.1.1869,resigned
+9006784,678,Adolphus Frederick Rooke,House of Assembly,East Devon,,8.9.1871,general_election,15.9.1872,resigned
+9006791,679,Henry Isidore Joachim Raphael Rooke,House of Assembly,Deloraine,,25.5.1882,general_election,13.7.1886,general_election
+9006792,679,Henry Isidore Joachim Raphael Rooke,Legislative Council,North Esk,Independent,13.7.1886,general_election,15.7.1901,
+9006801,680,Alexander Rose,House of Assembly,Morven,,25.11.1862,general_election,15.10.1866,general_election_standing
+9006812,681,Charles Russen,Legislative Council,Launceston,Independent,3.5.1904,by_election,11.12.1914,died
+9006821,682,Daniel Edward Ryan,House of Assembly,Franklin,Liberal Party,27.10.1915,by_election,25.3.1916,retired
+9006831,683,Robert James Sadler,House of Assembly,Launceston,Liberal Democrat,9.3.1900,general_election,2.4.1903,general_election_standing
+9006833,683,Robert James Sadler,House of Assembly,Central Launceston,,2.4.1903,general_election,15.4.1909,general_election_standing
+9006834,683,Robert James Sadler,House of Assembly,Bass,,30.4.1909,general_election,30.4.1912,general_election_standing
+9006835,683,Robert James Sadler,House of Assembly,Bass,,23.1.1913,general_election,10.6.1922,general_election_standing
+9006841,684,George Salier,House of Assembly,Hobart Town,,27.10.1866,general_election,15.3.1869,
+9006843,684,George Salier,House of Assembly,Hobart Town,,15.11.1870,by_election,6.9.1871,general_election
+9006844,684,George Salier,House of Assembly,North Hobart,,6.9.1871,general_election,8.2.1886,
+9006842,684,George Salier,Legislative Council,Hobart,,8.2.1886,by_election,11.6.1892,died
+9006851,685,Stephen Gordon Salter,House of Assembly,Wilmot,Liberal Party,15.5.1982,general_election,12.9.1984,
+9006853,685,Stephen Gordon Salter,House of Assembly,Lyons,Liberal Party,12.9.1984,,8.2.1986,general_election_standing
+9006861,686,Norman Karl Sanders,House of Assembly,Denison,Australian Democrats,16.2.1980,by_election,23.12.1982,resigned
+9006871,687,David Scott,House of Assembly,South Launceston,,26.7.1886,general_election,15.5.1891,general_election_standing
+9006873,687,David Scott,House of Assembly,North Launceston,,9.9.1892,by_election,11.1.1893,died
+9006881,688,James Reid Scott,House of Assembly,Selby,,26.10.1866,general_election,13.11.1872,
+9006882,688,James Reid Scott,Legislative Council,South Esk,Independent,13.11.1872,by_election,25.8.1877,died
+9006891,689,James Scott,House of Assembly,George Town,,9.7.1869,by_election,15.6.1877,general_election
+9006893,689,James Scott,House of Assembly,South Launceston,,16.7.1878,by_election,15.10.1884,died
+9006901,690,John Scott,House of Assembly,George Town,,15.11.1865,by_election,15.9.1866,resigned
+9006903,690,John Scott,House of Assembly,Launceston,,15.10.1866,general_election,15.9.1871,general_election
+9006902,690,John Scott,Legislative Council,Tamar,,30.11.1880,by_election,13.7.1886,
+9006904,690,John Scott,Legislative Council,Launceston,,13.7.1886,general_election,3.6.1890,died
+9006912,691,Robert Steel Scott,Legislative Council,South Esk,Independent,16.3.1899,by_election,4.5.1909,general_election_standing
+9006921,692,Alfred Charles Seabrook,House of Assembly,Franklin,Nationalist,9.5.1931,general_election,9.6.1934,general_election_standing
+9006931,693,John Frederick Sharland,House of Assembly,Cumberland,,13.11.1862,general_election,15.7.1865,resigned
+9006942,694,William Stanley Sharland,Legislative Council,Nominated,,15.9.1848,appointed,15.9.1851,
+9006943,694,William Stanley Sharland,Legislative Council,Cumberland,,4.11.1851,general_election,15.8.1856,
+9006941,694,William Stanley Sharland,House of Assembly,New Norfolk,,6.6.1861,general_election,23.9.1872,resigned
+9006951,695,Edward Carr Shaw,House of Assembly,Glamorgan,,11.4.1871,by_election,19.9.1871,resigned
+9006961,696,Frederick Shaw,House of Assembly,Glamorgan,,25.10.1899,by_election,15.4.1903,general_election
+9006971,697,Victor James Shaw,House of Assembly,Bass,Australian Labor Party,3.6.1925,general_election,14.6.1936,died
+9006981,698,John Charles Sheppard,House of Assembly,Franklin,Australian Labor Party,11.4.1995,,24.2.1996,general_election_standing
+9006991,699,William Sheridan,House of Assembly,Denison,Australian Labor Party,30.4.1909,general_election,23.1.1913,general_election_standing
+9006993,699,William Sheridan,House of Assembly,Denison,Australian Labor Party,10.1.1914,by_election,3.6.1925,resigned
+9006994,699,William Sheridan,House of Assembly,Franklin,Australian Labor Party,3.6.1925,general_election,30.5.1928,general_election_standing
+9007001,700,Raymond Henry Sherry,House of Assembly,Franklin,Australian Labor Party,11.12.1976,general_election,28.7.1979,retired
+9007011,701,Isaac Sherwin,House of Assembly,Selby,,9.7.1860,by_election,26.10.1866,general_election_standing
+9007012,701,Isaac Sherwin,Legislative Council,Tamar,,30.11.1866,by_election,27.6.1869,died
+9007021,702,George Shields,House of Assembly,Bass,Nationalist,24.9.1923,,3.6.1925,general_election_standing
+9007032,703,Tasman Shields,Legislative Council,Launceston,Independent,22.1.1915,by_election,5.5.1936,general_election_standing
+9007042,704,Raymond William Shipp,Legislative Council,Launceston,Independent,21.12.1968,by_election,22.5.1982,general_election_standing
+9007051,705,Ebenezer Shoobridge,House of Assembly,New Norfolk,,27.5.1882,general_election,15.7.1886,general_election_standing
+9007062,706,Louis Manton Shoobridge,Legislative Council,Derwent,Independent,3.2.1921,by_election,4.5.1937,retired
+9007072,707,Louis Manton Shoobridge,Legislative Council,Queenborough,Independent,28.9.1968,by_election,22.5.1971,general_election_standing
+9007082,708,Rupert Oakley Shoobridge,Legislative Council,Derwent,Independent,4.5.1937,general_election,14.5.1955,retired
+9007091,709,Vincent William Shoobridge,House of Assembly,Franklin,Nationalist,8.11.1940,,13.12.1941,general_election_standing
+9007101,710,William Ebenezer Shoobridge,House of Assembly,Franklin,,25.3.1916,general_election,31.5.1919,general_election_standing
+9007103,710,William Ebenezer Shoobridge,House of Assembly,Franklin,,11.7.1922,,3.6.1925,general_election_standing
+9007104,710,William Ebenezer Shoobridge,House of Assembly,Wilmot,,3.6.1925,general_election,30.5.1928,general_election_standing
+9007105,710,William Ebenezer Shoobridge,House of Assembly,Wilmot,,27.9.1929,,9.5.1931,general_election_standing
+9007111,711,Samuel Shorey,House of Assembly,Deloraine,,20.9.1871,general_election,25.9.1872,general_election_standing
+9007121,712,William Sibley,House of Assembly,Cumberland,,20.6.1865,by_election,27.9.1871,general_election_standing
+9007131,713,William Sidebottom,House of Assembly,Selby,,25.2.1885,by_election,15.12.1893,general_election
+9007141,714,William Campbell Sleigh,House of Assembly,Deloraine,,24.4.1880,by_election,15.5.1882,general_election
+9007152,715,Thomas Christie Smart,Legislative Council,Hobart,,8.3.1881,by_election,8.2.1886,resigned
+9007162,716,Francis Smith,Legislative Council,Nominated,,15.12.1851,appointed,15.8.1856,
+9007161,716,Francis Smith,House of Assembly,Hobart Town,,15.9.1856,general_election,14.5.1857,resigned
+9007163,716,Francis Smith,House of Assembly,Fingal,,14.5.1857,by_election,1.11.1860,resigned
+9007171,717,James William Norton Smith,House of Assembly,Wellington,,2.3.1885,by_election,15.7.1886,general_election
+9007182,718,James Smith,Legislative Council,Mersey,Independent,13.7.1886,by_election,8.5.1888,retired
+9007191,719,Michael Adye Smith,House of Assembly,Darwin,Australian Labor Party,24.4.1944,,23.11.1946,general_election_standing
+9007202,720,Philip Thomas Smith,Legislative Council,South Esk,Independent,13.10.1856,general_election,15.2.1858,resigned
+9007211,721,Ronald Whitefoord Smith,House of Assembly,Launceston,,20.1.1897,general_election,9.3.1900,general_election_standing
+9007221,722,Vincent John Smith,House of Assembly,Braddon,Liberal Party,15.5.1982,general_election,8.2.1986,general_election_standing
+9007231,723,Robert Eccles Snowden,House of Assembly,Denison,Liberal Party,31.5.1919,general_election,1.7.1924,resigned
+9007241,724,Albert Edgar Solomon,House of Assembly,Bass,,30.4.1909,general_election,5.10.1914,died
+9007252,725,Joseph Solomon,Legislative Council,Huon,Independent,23.6.1880,general_election,15.10.1880,declared_void
+9007253,725,Joseph Solomon,Legislative Council,Huon,Independent,5.11.1880,by_election,9.6.1881,resigned
+9007261,726,John Soundy,House of Assembly,Denison,Nationalist,3.6.1925,general_election,24.4.1946,resigned
+9007262,726,John Soundy,Legislative Council,Hobart,Independent,7.5.1946,general_election,10.5.1952,retired
+9007271,727,Lancelot Thomas Spurr,House of Assembly,Wilmot,Australian Labor Party,8.5.1941,,13.10.1956,general_election_standing
+9007281,728,Windle Hill St Hill,House of Assembly,North Hobart,,26.7.1886,general_election,15.12.1893,general_election
+9007291,729,John Leslie Steer,House of Assembly,Bass,Liberal Party,6.5.1950,general_election,22.11.1961,resigned
+9007293,729,John Leslie Steer,House of Assembly,Bass,Liberal Party,2.5.1964,general_election,10.10.1968,died
+9007301,730,Charles Lennox Stewart,House of Assembly,East Launceston,,2.4.1903,general_election,30.4.1909,general_election
+9007311,731,George Stokell,House of Assembly,Richmond,,1.8.1885,by_election,15.7.1886,general_election
+9007322,732,Eric John Chancellor Stopp,Legislative Council,Queenborough,Independent,28.5.1983,general_election,23.5.1995,retired
+9007331,733,David Storrer,House of Assembly,Launceston,,22.4.1902,by_election,2.4.1903,general_election
+9007333,733,David Storrer,House of Assembly,West Launceston,,2.4.1903,general_election,15.11.1903,
+9007341,734,Horace William Strutt,House of Assembly,Denison,Liberal Party,23.11.1946,general_election,2.5.1959,general_election_standing
+9007343,734,Horace William Strutt,House of Assembly,Denison,Liberal Party,4.12.1959,,10.5.1969,general_election_standing
+9007352,735,William Henry Strutt,Legislative Council,Hobart,Independent,15.2.1938,by_election,15.7.1946,
+9007353,735,William Henry Strutt,Legislative Council,Queenborough,Independent,10.5.1947,general_election,5.3.1948,died
+9007361,736,Edmund Henry Sutton,House of Assembly,Cressy,,26.7.1886,general_election,24.4.1893,died
+9007371,737,Samuel John Sutton,House of Assembly,South Launceston,Independent,22.5.1891,general_election,15.1.1897,general_election_standing
+9007373,737,Samuel John Sutton,House of Assembly,Launceston,Independent,4.10.1901,by_election,15.4.1903,general_election
+9007381,738,John Swan,House of Assembly,Fingal,,22.7.1863,by_election,11.9.1871,general_election_standing
+9007383,738,John Swan,House of Assembly,Cumberland,,27.9.1871,general_election,29.1.1875,resigned
+9007391,739,Frederick Synnott,House of Assembly,Cumberland,,12.6.1861,general_election,15.11.1862,general_election
+9007402,740,Arthur William Tattersall,Legislative Council,West Devon,Independent,10.5.1947,general_election,2.5.1953,retired
+9007411,741,William Percy Taylor,House of Assembly,Wilmot,Australian Labor Party,28.8.1940,,23.11.1946,general_election_standing
+9007421,742,Thomas William Thomas,House of Assembly,South Launceston,Independent,1.9.1871,general_election,15.9.1872,general_election
+9007431,743,Henry Mangles Denham Thomson,House of Assembly,Bass,Nationalist,3.6.1925,general_election,9.5.1931,general_election_standing
+9007442,744,John Thomson,Legislative Council,Meander,Independent,24.10.1871,by_election,1.7.1875,resigned
+9007451,745,Reginald Colin Townley,House of Assembly,Denison,,23.11.1946,general_election,30.6.1965,resigned
+9007461,746,Samuel Tulloch,House of Assembly,South Launceston,Independent,25.5.1877,general_election,15.7.1878,
+9007471,747,Reginald John David Turnbull,House of Assembly,Bass,,23.11.1946,general_election,30.10.1961,resigned
+9007481,748,Ernest William Turner,House of Assembly,Denison,Nationalist,9.5.1931,general_election,20.2.1937,general_election_standing
+9007483,748,Ernest William Turner,House of Assembly,Denison,Nationalist,2.6.1941,,13.12.1941,general_election_standing
+9007492,749,Arthur James Tyler,Legislative Council,Hobart,Australian Labor Party,14.9.1943,by_election,8.5.1945,general_election_standing
+9007501,750,Donald Campbell Urquhart,House of Assembly,Cumberland,Free Trade,19.12.1893,general_election,31.12.1893,declared_void
+9007503,750,Donald Campbell Urquhart,House of Assembly,Montagu,Free Trade,2.3.1894,by_election,9.3.1900,general_election
+9007504,750,Donald Campbell Urquhart,House of Assembly,Zeehan,Free Trade,9.3.1900,general_election,2.4.1903,general_election_standing
+9007505,750,Donald Campbell Urquhart,House of Assembly,Devonport,Free Trade,29.3.1906,general_election,30.4.1909,general_election
+9007511,751,Francis David Valentine,House of Assembly,Denison,Liberal Party,30.4.1912,general_election,23.1.1913,general_election_standing
+9007522,752,Kathleen Joan Venn,Legislative Council,Hobart,Australian Labor Party,22.5.1976,general_election,27.5.1982,general_election_standing
+9007531,753,Francis Walter Von Stieglitz,House of Assembly,Fingal,,6.12.1860,by_election,15.6.1861,general_election_standing
+9007542,754,Frederick Lewis Von Stieglitz,Legislative Council,Nominated,,15.12.1845,appointed,15.3.1847,
+9007541,754,Frederick Lewis Von Stieglitz,House of Assembly,Fingal,,17.9.1856,general_election,18.5.1857,resigned
+9007551,755,John Charles Von Stieglitz,House of Assembly,Evandale,,22.5.1891,general_election,2.4.1903,general_election
+9007561,756,Thomas Henry Walduck,House of Assembly,George Town,,9.3.1900,general_election,15.4.1903,general_election_standing
+9007572,757,John Walker,Legislative Council,Brighton,Independent,4.11.1851,general_election,15.7.1854,resigned
+9007573,757,John Walker,Legislative Council,Hobart,Independent,6.10.1856,general_election,15.7.1859,resigned
+9007581,758,Peter Benson Walker,House of Assembly,Denison,Liberal Party,15.5.1982,general_election,8.2.1986,general_election_standing
+9007591,759,Robert Walker,House of Assembly,Queenborough,,12.11.1862,general_election,15.9.1871,general_election_standing
+9007601,760,Sydney Victor Ward,House of Assembly,Braddon,Australian Labor Party,13.10.1956,general_election,11.12.1976,retired
+9007612,761,Alan Lindsay Wardlaw,Legislative Council,South Esk,Independent,4.5.1920,general_election,24.12.1938,died
+9007622,762,John Watchorn,Legislative Council,Huon,,25.6.1881,by_election,3.8.1881,declared_void
+9007623,762,John Watchorn,Legislative Council,Huon,,29.4.1882,by_election,4.3.1905,died
+9007631,763,Benjamin Watkins,House of Assembly,Queenstown,,19.11.1906,by_election,15.4.1909,general_election
+9007633,763,Benjamin Watkins,House of Assembly,Darwin,,30.4.1909,general_election,21.3.1917,resigned
+9007634,763,Benjamin Watkins,House of Assembly,Franklin,,31.5.1919,general_election,10.6.1922,general_election_standing
+9007635,763,Benjamin Watkins,House of Assembly,Franklin,,3.6.1925,general_election,9.6.1934,general_election_standing
+9007642,764,William George Wedd,Legislative Council,Buckingham,Independent,2.5.1944,general_election,2.8.1948,resigned
+9007641,764,William George Wedd,House of Assembly,Denison,Independent,21.8.1948,general_election,24.10.1953,resigned
+9007643,764,William George Wedd,House of Assembly,Denison,Independent,2.5.1959,general_election,2.5.1964,general_election_standing
+9007652,765,John Helder Wedge,Legislative Council,Morven,Independent,30.3.1855,by_election,15.7.1856,
+9007653,765,John Helder Wedge,Legislative Council,North Esk,Independent,9.10.1856,general_election,1.6.1860,
+9007654,765,John Helder Wedge,Legislative Council,Hobart,Independent,1.6.1860,by_election,15.6.1866,
+9007655,765,John Helder Wedge,Legislative Council,Huon,Independent,22.6.1866,by_election,23.7.1868,resigned
+9007662,766,Charles James Weedon,Legislative Council,Tamar,,2.5.1865,by_election,30.11.1866,resigned
+9007671,767,Michael William Weldon,House of Assembly,Braddon,Australian Labor Party,28.7.1979,general_election,15.5.1982,general_election_standing
+9007673,767,Michael William Weldon,House of Assembly,Braddon,Australian Labor Party,8.2.1986,general_election,1.2.1992,general_election_standing
+9007681,768,Alan Henry Welsh,House of Assembly,Bass,Australian Labor Party,26.4.1945,,23.11.1946,general_election_standing
+9007691,769,Ernest Newton West,House of Assembly,Wilmot,Australian Labor Party,13.12.1941,general_election,23.11.1946,general_election_standing
+9007702,770,Edward Weston,Legislative Council,Longford,Independent,21.6.1872,by_election,14.2.1877,died
+9007711,771,William Pritchard Weston,House of Assembly,Ringwood,,17.9.1856,general_election,19.5.1857,resigned
+9007712,771,William Pritchard Weston,Legislative Council,Longford,Independent,19.5.1857,by_election,14.8.1861,resigned
+9007721,772,Alfred John White,House of Assembly,Denison,Australian Labor Party,13.12.1941,general_election,27.1.1959,resigned
+9007731,773,John Whitehead,House of Assembly,Morven,,1.6.1869,by_election,2.6.1880,resigned
+9007741,774,Joshua Thomas Hoskins Whitsitt,House of Assembly,Darwin,,30.4.1909,general_election,10.6.1922,general_election_standing
+9007752,775,James Whyte,Legislative Council,Pembroke,Independent,13.10.1856,general_election,26.4.1876,retired
+9007761,776,Mary Lindsay Caroline Willey,House of Assembly,Bass,Independent,28.7.1979,general_election,27.5.1982,general_election_standing
+9007772,777,William Micah Williams,Legislative Council,Hobart,Independent,2.5.1916,general_election,2.5.1922,general_election_standing
+9007781,778,George Wilson,House of Assembly,Oatlands,Independent,9.9.1871,general_election,15.6.1876,resigned
+9007792,779,James Milne Wilson,Legislative Council,Hobart,Independent,18.10.1859,general_election,29.2.1880,died
+9007801,780,John Dennistoun Wood,House of Assembly,Cumberland,,9.10.1903,by_election,30.4.1909,general_election
+9007811,781,Walter Alan Woods,House of Assembly,North Hobart,Australian Labor Party,29.3.1906,general_election,30.4.1909,general_election
+9007813,781,Walter Alan Woods,House of Assembly,Denison,Australian Labor Party,30.4.1909,general_election,21.3.1917,resigned
+9007814,781,Walter Alan Woods,House of Assembly,Denison,Australian Labor Party,3.6.1925,general_election,9.5.1931,general_election_standing
+9007821,782,Joseph Boss Williams Woollnough,House of Assembly,Sorell,Free Trade,15.4.1893,by_election,2.4.1903,general_election
+9007832,783,Rowland Leonard Worsley,Legislative Council,Huon,Australian Labor Party,5.5.1942,general_election,8.5.1948,general_election_standing
+9007841,784,Kenneth Shaw Wriedt,House of Assembly,Franklin,Australian Labor Party,15.5.1982,general_election,5.10.1990,resigned
+9007851,785,John Forsyth Wright,House of Assembly,Darwin,Nationalist,31.8.1940,,13.12.1941,general_election_standing
+9007861,786,Reginald Charles Wright,House of Assembly,Franklin,Liberal Party,23.11.1946,general_election,8.11.1949,resigned
+9007871,787,Alfred Youl,House of Assembly,Longford,,22.5.1903,by_election,30.4.1909,general_election
+9007872,787,Alfred Youl,Legislative Council,Macquarie,Independent,4.5.1909,general_election,4.5.1920,general_election_standing
+9007881,788,Aretas William Overton Young,House of Assembly,Franklin,Liberal Party,2.5.1959,general_election,10.5.1969,general_election_standing
+9007891,789,Arthur Young,House of Assembly,East Devon,,26.7.1886,general_election,15.5.1891,general_election
+9007901,790,Russell Young,House of Assembly,Hobart Town,Independent,15.2.1871,by_election,6.9.1871,general_election
+9007903,790,Russell Young,House of Assembly,Franklin,Independent,9.9.1872,general_election,15.6.1877,general_election_standing
+9007912,791,William Thomson Young,Legislative Council,West Devon,Independent,11.12.1971,by_election,28.5.1983,retired
+9007922,792,Edward Abbott,Legislative Council,Nominated,,3.12.1825,appointed,15.4.1827,
+9007923,792,Edward Abbott,Legislative Council,Nominated,,15.1.1828,appointed,31.7.1832,died
+9007932,793,John L Pedder,Legislative Council,Nominated,,3.12.1825,appointed,15.9.1851,
+9007942,794,William H Hamilton,Legislative Council,Nominated,,3.12.1825,appointed,15.1.1832,
+9007952,795,Adolarius W H Humphrey,Legislative Council,Nominated,,3.12.1825,appointed,11.5.1829,died
+9007962,796,Edward Curr,Legislative Council,Nominated,,3.12.1825,appointed,15.1.1828,
+9007972,797,John Burnett,Legislative Council,Nominated,,15.12.1826,appointed,15.8.1834,
+9007982,798,Thomas Anstey,Legislative Council,Nominated,,15.2.1827,appointed,15.7.1844,
+9007992,799,Thomas Archer,Legislative Council,Nominated,,15.4.1827,appointed,15.1.1845,
+9008002,800,Algernon Montagu,Legislative Council,Nominated,,15.8.1829,appointed,15.2.1833,
+9008012,801,Jocelyn Thomas,Legislative Council,Nominated,,15.8.1829,appointed,15.10.1832,
+9008022,802,William Bedford,Legislative Council,Nominated,,15.8.1829,appointed,15.8.1834,
+9008032,803,Rolla O'Ferrall,Legislative Council,Nominated,,15.8.1829,appointed,15.1.1833,
+9008042,804,John Kerr,Legislative Council,Nominated,,15.8.1829,appointed,15.8.1840,
+9008043,804,John Kerr,Legislative Council,Nominated,,15.5.1841,appointed,15.11.1845,
+9008044,804,John Kerr,Legislative Council,Nominated,,15.3.1847,appointed,29.8.1850,died
+9008052,805,James Gordon,Legislative Council,Nominated,,15.8.1829,appointed,15.8.1834,
+9008062,806,Richard Willis,Legislative Council,Nominated,,15.8.1829,appointed,15.10.1838,
+9008072,807,Edward Macdowell,Legislative Council,Nominated,,15.8.1833,appointed,15.11.1833,
+9008073,807,Edward Macdowell,Legislative Council,Nominated,,15.11.1837,appointed,15.6.1841,
+9008074,807,Edward Macdowell,Legislative Council,Nominated,,15.7.1855,appointed,15.8.1855,
+9008082,808,John Montagu,Legislative Council,Nominated,,15.12.1832,appointed,15.12.1833,
+9008083,808,John Montagu,Legislative Council,Nominated,,15.8.1834,appointed,15.2.1839,
+9008084,808,John Montagu,Legislative Council,Nominated,,15.6.1841,appointed,15.1.1842,
+9008092,809,William Proctor,Legislative Council,Nominated,,15.8.1833,appointed,15.12.1834,
+9008102,810,Charles Swanston,Legislative Council,Nominated,,15.7.1832,appointed,15.11.1845,
+9008103,810,Charles Swanston,Legislative Council,Nominated,,15.3.1847,appointed,15.8.1848,
+9008112,811,Charles McLachlan,Legislative Council,Nominated,,15.8.1832,appointed,15.3.1842,
+9008122,812,Alfred Stephen,Legislative Council,Nominated,,15.12.1833,appointed,15.9.1837,
+9008132,813,John Gregory,Legislative Council,Nominated,,15.12.1833,appointed,15.8.1840,
+9008142,814,Philip Palmer,Legislative Council,Nominated,,15.8.1834,appointed,15.1.1837,
+9008152,815,Matthew Forster,Legislative Council,Nominated,,15.8.1834,appointed,15.3.1841,
+9008153,815,Matthew Forster,Legislative Council,Nominated,,15.5.1841,appointed,15.7.1842,
+9008154,815,Matthew Forster,Legislative Council,Nominated,,15.12.1843,appointed,11.1.1846,died
+9008162,816,Walter A Bethune,Legislative Council,Nominated,,15.8.1834,appointed,15.6.1838,
+9008172,817,William Hutchins,Legislative Council,Nominated,,15.7.1837,appointed,4.6.1841,died
+9008182,818,George H Barnes,Legislative Council,Nominated,,15.3.1835,appointed,15.12.1845,
+9008192,819,William Ashburner,Legislative Council,Nominated,,15.10.1838,appointed,15.2.1844,
+9008202,820,William E Lawrence,Legislative Council,Nominated,,15.6.1838,appointed,18.4.1841,died
+9008212,821,Josiah Spode,Legislative Council,Nominated,,15.2.1839,appointed,15.3.1841,
+9008222,822,Adam Turnbull,Legislative Council,Nominated,,15.8.1840,appointed,15.1.1843,
+9008223,822,Adam Turnbull,Legislative Council,Nominated,,15.7.1847,appointed,15.6.1849,
+9008224,822,Adam Turnbull,Legislative Council,Nominated,,15.4.1851,appointed,15.9.1851,
+9008225,822,Adam Turnbull,Legislative Council,Nominated,,15.12.1851,appointed,15.10.1852,
+9008232,823,George W T B Boyes,Legislative Council,Nominated,,15.2.1840,appointed,15.9.1851,
+9008242,824,Thomas Welsh,Legislative Council,Nominated,,15.8.1842,appointed,15.3.1844,
+9008252,825,Samuel Carr,Legislative Council,Nominated,,15.8.1842,appointed,15.4.1843,
+9008262,826,William Kermode,Legislative Council,Nominated,,15.3.1842,appointed,15.11.1845,
+9008263,826,William Kermode,Legislative Council,Nominated,,15.3.1847,appointed,15.9.1848,
+9008272,827,James E Bicheno,Legislative Council,Nominated,,15.4.1843,appointed,25.2.1851,died
+9008282,828,Peter Fraser,Legislative Council,Nominated,,15.1.1843,appointed,15.12.1843,
+9008283,828,Peter Fraser,Legislative Council,Nominated,,15.12.1845,appointed,15.1.1847,
+9008284,828,Peter Fraser,Legislative Council,Nominated,,15.7.1849,appointed,15.9.1851,
+9008285,828,Peter Fraser,Legislative Council,Nominated,,15.12.1851,appointed,15.6.1852,
+9008286,828,Peter Fraser,Legislative Council,Nominated,,15.7.1853,appointed,15.8.1856,
+9008292,829,Roderic O'Connor,Legislative Council,Nominated,,15.7.1844,appointed,15.8.1848,
+9008293,829,Roderic O'Connor,Legislative Council,Nominated,,15.6.1852,appointed,15.8.1853,
+9008302,830,John Dunn,Legislative Council,Nominated,,15.1.1845,appointed,15.9.1851,
+9008303,830,John Dunn,Legislative Council,Hobart Town,,15.10.1851,general_election,15.4.1855,
+9008312,831,John Leake,Legislative Council,Nominated,,15.12.1845,appointed,15.3.1847,
+9008313,831,John Leake,Legislative Council,Nominated,,15.8.1848,appointed,15.9.1851,
+9008314,831,John Leake,Legislative Council,Nominated,,15.12.1851,appointed,15.8.1856,
+9008322,832,Cornelius Driscoll,Legislative Council,Nominated,,15.12.1845,appointed,15.3.1847,
+9008332,833,Henry Hopkins,Legislative Council,Nominated,,15.12.1845,appointed,15.4.1846,
+9008342,834,Henry Reed,Legislative Council,Nominated,,15.12.1845,appointed,15.4.1846,
+9008352,835,Valentine Fleming,Legislative Council,Nominated,,15.1.1848,appointed,15.9.1851,
+9008353,835,Valentine Fleming,Legislative Council,Nominated,,15.12.1851,appointed,15.8.1854,
+9008362,836,Henry S Chapman,Legislative Council,Nominated,,15.6.1852,appointed,15.12.1852,
+9008372,837,Richard G Talbot,Legislative Council,Nominated,,15.12.1851,appointed,15.6.1852,
+9008382,838,William G Elliston,Legislative Council,Nominated,,15.7.1855,appointed,15.8.1856,
+9008392,839,Andrew Clarke,Legislative Council,Nominated,,15.10.1852,appointed,15.7.1853,
+9008402,840,Henry D'Arch,Legislative Council,Nominated,,15.8.1854,appointed,15.8.1856,
+9008412,841,Alexander Orr,Legislative Council,Nominated,,15.4.1846,appointed,15.3.1847,
+9008422,842,Herbert George Jones,Legislative Council,Nominated,,15.9.1839,appointed,15.9.1839,
+9008432,843,John Sinclair,Legislative Council,Morven,,15.8.1854,by_election,15.2.1855,
+9008442,844,Arthur Perry,Legislative Council,Hobart Town,,15.3.1855,by_election,24.11.1855,died
+9008452,845,Charles B Brewer,Legislative Council,Hobart Town,,15.12.1855,by_election,15.8.1856,
+9008462,846,William L Goodwin,Legislative Council,Cornwall,,15.3.1855,by_election,15.8.1856,
+9008472,847,Joseph Bonney,Legislative Council,Cornwall,,15.7.1855,by_election,15.8.1856,
