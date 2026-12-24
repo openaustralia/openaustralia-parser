@@ -46,6 +46,6 @@ class SaChromeClient
   private
 
   def browser
-    @browser ||= Ferrum::Browser.new(browser_path: @browser_path, timeout: 60)
+    @browser ||= Ferrum::Browser.new(browser_path: @browser_path, timeout: 30)
   end
 end
