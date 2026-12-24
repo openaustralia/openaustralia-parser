@@ -1,4 +1,4 @@
-vic id,title,first name,last name
+vic id,title,first name,last name,dob
 1,The Hon,Jacinta Marie,Allan
 2,The Hon,Louise,Asher
 3,Mr,John,Pesutto
@@ -168,7 +168,7 @@ vic id,title,first name,last name
 167,"",Michael,John
 168,"",Garry Howard,Spry
 169,"",Denise Frances,McGill
-170,"",John Francis,McGrath
+170,"",John Francis,McGrath,1939-09-07
 171,"",Jean,McLean
 172,"",William Arthur Callander à,Beckett
 173,"",Frederick,McLellan
@@ -378,11 +378,11 @@ vic id,title,first name,last name
 399,"",James Gattie,Carr
 400,"",Michael Byrne,Carroll
 401,"",Godfrey Downes,Carter
-402,"",William Thomas,Carter
+402,"",William Thomas,Carter,1846-08-05
 403,"",James Joseph,Casey
 404,"",James Horatio Nelson,Cassell
 406,"",William Thomas Napier,Champ
-407,"",Henry Samuel,Chapman
+407,"",Henry Samuel,Chapman,1803-07-21
 408,"",James,Chapman
 410,"",James,Cheetham
 411,"",Hugh Culling Eardley,Childers
@@ -392,7 +392,7 @@ vic id,title,first name,last name
 415,"",Robert,Clark
 416,"",William McGregor,Clark
 417,Sir,Rupert Turner Havelock,Clarke
-418,Sir,Andrew,Clarke
+418,Sir,Andrew,Clarke,1824-07-27
 419,"",William,Clarke
 420,Sir,William John,Clarke
 421,"",William John Turner,Clarke
@@ -421,9 +421,9 @@ vic id,title,first name,last name
 449,"",John,Dane
 450,"",Benjamin George,Davies
 451,"",David Mortimer,Davies
-452,"",John,Davies
+452,"",John,Davies,1820-01-22
 453,Sir,Matthew Henry,Davies
-454,Sir,John Mark,Davies
+454,Sir,John Mark,Davies,1840-02-08
 455,"",George,Davis
 457,"",William,Degraves
 458,"",William Dixon Campbell,Denovan
@@ -484,12 +484,12 @@ vic id,title,first name,last name
 521,"",Tharp Mountain,Girdlestone
 522,"",Frederick Race,Godfrey
 523,"",George,Godfrey
-525,"",William James Sutherland,Gordon
+525,"",William James Sutherland,Gordon,1832-09-13
 526,"",Henry,Gore
 528,"",George,Graham
 529,"",James,Graham
 530,"",William,Grattan
-531,"",James Macpherson,Grant
+531,"",James Macpherson,Grant,1821-06-01
 532,"",James Abraham Howlin,Graves
 533,"",Frederick Charles,Gray
 534,"",Moses Wilson,Gray
@@ -531,7 +531,7 @@ vic id,title,first name,last name
 577,"",George Frederick,Holden
 578,"",John,Hood
 579,"",Robert Culbertson,Hope
-580,"",John Rout,Hopkins
+580,"",John Rout,Hopkins,1828-08-18
 581,"",George Samuel Wegg,Horne
 583,"",Robert Frederick,Howard
 585,"",William Henry,Hull
@@ -545,7 +545,7 @@ vic id,title,first name,last name
 594,"",John Alfred,Isaacs
 596,Sir,William Hill,Irvine
 597,Sir,Isaac Alfred,Isaacs
-598,"",John,James
+598,"",John,James,1828-06-30
 599,"",Caleb Joshua,Jenner
 600,"",George Walker,Johnson
 601,"",John [Knud Olai Boe],Johnson
@@ -610,7 +610,7 @@ vic id,title,first name,last name
 666,Sir,James,McCulloch
 667,"",William,McCulloch
 668,"",Townsend,McDermott
-669,"",John Young,McDonald
+669,"",John Young,McDonald,1837-08-08
 670,"",Robert,MacDonald
 671,"",Morgan Augustine,McDonnell
 674,"",Robert,McGregor
@@ -721,13 +721,13 @@ vic id,title,first name,last name
 798,"",Robert,Reid
 799,"",Robert Dyce,Reid
 800,"",Sylvanus Partridge,Reynolds
-802,"",John,Richardson
+802,"",John,Richardson,1819-06-07
 803,"",Richard,Richardson
 804,"",John Carre,Riddell
 806,"",Francis,Robertson
 807,"",William,Robertson
 808,"",Robert,Robinson
-810,"",John William Foster,Rogers
+810,"",John William Foster,Rogers,1842-07-16
 811,"",George,Rolfe
 812,"",William,Roope
 813,"",James Marmaduke,Rose
@@ -754,7 +754,7 @@ vic id,title,first name,last name
 842,"",George,Simmie
 843,"",William,Shiels
 845,"",Robert,Simson
-846,"",John,Sinclair
+846,"",John,Sinclair,1806-02-20
 848,"",William,Skene
 849,Sir,Charles,Sladen
 850,"",Alexander John,Smith
@@ -762,7 +762,7 @@ vic id,title,first name,last name
 852,"",George Verney,Smith
 853,"",Alexander Kennedy,Smith
 854,"",George Paton,Smith
-855,"",John Thomas,Smith
+855,"",John Thomas,Smith,1816-05-28
 856,"",Louis Lawrence,Smith
 857,"",Robert Murray,Smith
 858,"",Thomas,Smith
@@ -800,7 +800,7 @@ vic id,title,first name,last name
 894,"",David,Thomas
 895,"",Alexander,Thomson
 896,"",James,Thomson
-897,"",John,Thomson
+897,"",John,Thomson,1853-08-23
 899,"",Robert,Thomson
 900,"",Nathan,Thornley
 901,"",Daniel Joseph,Tierney
@@ -820,7 +820,7 @@ vic id,title,first name,last name
 917,"",William Mountford Kinsey,Vale
 918,"",Charles,Vaughan
 919,Sir,George Frederick,Verdon
-920,"",Robert,Walker
+920,"",Robert,Walker,1837-05-02
 921,"",William Froggatt,Walker
 922,"",Donald Smith,Wallace
 923,"",John Alston,Wallace
@@ -844,7 +844,7 @@ vic id,title,first name,last name
 948,"",Edward David,Williams
 949,Sir,Edward Eyre,Williams
 950,"",Henry Roberts,Williams
-951,"",William,Williams
+951,"",William,Williams,1828-09-17
 953,"",Samuel,Williamson
 954,"",Horatio Spencer Howe,Wills
 955,Sir,Samuel,Wilson
@@ -901,7 +901,7 @@ vic id,title,first name,last name
 1011,"",Henry Elisha,Beard
 1012,"",Hilda Gracia,Baylor
 1013,"",Henry,Beardmore
-1015,"",William,Hall
+1015,"",William,Hall,1859-10-23
 1016,Sir,Francis Joseph Edmund,Beaurepaire
 1017,"",Robert,Beckett
 1018,"",William James,Beckett
@@ -929,10 +929,10 @@ vic id,title,first name,last name
 1047,"",William John,Lewis
 1048,"",Ronald Graham Henry,McAlister
 1050,"",William Archibald,Borthwick
-1052,"",James,McDonald
+1052,"",James,McDonald,1856-05-20
 1053,"",Buckley,Machin
 1054,Sir,Murray William James,Bourchier
-1057,"",John Davidson,Mitchell
+1057,"",John Davidson,Mitchell,1869-11-05
 1058,"",Edmund Leo,Morrissey
 1059,"",James Arthur,Boyd
 1060,"",William James,Boyland
@@ -1031,7 +1031,7 @@ vic id,title,first name,last name
 1188,Sir,Frederic William,Eggleston
 1189,"",Douglas George,Elliot
 1190,"",Graham Keith,Ernst
-1191,"",Thomas,Evans
+1191,"",Thomas,Evans,1917-02-14
 1192,"",Bruce James,Evans
 1193,"",David Mylor,Evans
 1195,"",William Hugh,Everard
@@ -1052,7 +1052,7 @@ vic id,title,first name,last name
 1218,"",Alexander John,Fraser
 1220,"",George Clement,Frost
 1221,"",William Oliver,Fulton
-1222,Sir,William Gordon,Fry
+1222,Sir,William Gordon,Fry,1909-06-12
 1223,"",Richard John,Gainey
 1224,"",Frank,Groves
 1225,"",John William,Galbally
@@ -1176,7 +1176,7 @@ vic id,title,first name,last name
 1397,"",Allan Elliott,McDonald
 1399,"",James David,MacDonald
 1400,"",Thomas Patrick,McInerney
-1401,Sir,John Gladstone Black,McDonald
+1401,Sir,John Gladstone Black,McDonald,1898-12-06
 1402,"",Maxwell John,McDonald
 1404,"",David Charles,McGrath
 1405,The Hon,Stuart Richard,McDonald
@@ -1210,7 +1210,7 @@ vic id,title,first name,last name
 1443,Sir,Chester,Manifold
 1444,Sir,Walter Synnot,Manifold
 1447,"",James Williamson,Manson
-1448,"",George,Martin
+1448,"",George,Martin,1839-12-22
 1450,"",Robert William,May
 1451,"",Charles Thorson Race,Mathews
 1452,"",Edward Raymond,Meagher
@@ -1295,7 +1295,7 @@ vic id,title,first name,last name
 1559,"",James Lionel,Simmonds
 1560,"",John Hamilton,Simpson
 1561,"",Bruce Albert Edward,Skeggs
-1564,"",Edmund Edmonds,Smith
+1564,"",Edmund Edmonds,Smith,1847-01-17
 1565,"",William,Slater
 1567,"",Aurel Vernon,Smith
 1568,"",Herbert Henry,Smith
@@ -1321,7 +1321,7 @@ vic id,title,first name,last name
 1596,"",Archie Lionel,Tanner
 1597,"",Edgar Miles Ponsonby,Tanner
 1598,Sir,Edgar Stephen,Tanner
-1599,"",Alexander William,Taylor
+1599,"",Alexander William,Taylor,1906-10-23
 1600,"",James Allister,Taylor
 1601,"",William,Templeton
 1602,"",Geoffrey Walter,Thom

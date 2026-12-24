@@ -1,4 +1,4 @@
-person id,state,state id,name
+person id,state,state id,name,source
 10318,ACT,6,Gary Humphries
 10197,ACT,22,Annette Ellis
 10596,ACT,38,Brendan Smyth
@@ -116,3 +116,4 @@ person id,state,state id,name
 10906,NSW,2171,Kristina Kerscher Keneally
 10858,NSW,19,Linda Jean Burney
 10720,NSW,2142,Robert James Murray Oakeshott
+5003650,WA,700,William Henry Carpenter,parliament.sa.gov.au/Search/Member?type=member&id=3650 and parliament.wa.gov.au/parliament/library/mphistoricaldata.nsf/viewMemberFMID/700 (both born 5 April 1863)

@@ -1,4 +1,4 @@
-wa id,title,first name,last name
+wa id,title,first name,last name,dob
 10,Mr,Arthur Valentine Rutherford,Abbott
 20,Mr,Peter,Abetz
 30,Mr,John Hugh,Ackland
@@ -50,7 +50,7 @@ wa id,title,first name,last name
 490,,Henry James,Brown
 500,Hon,James McMillan,Brown
 510,Mr,Samuel McConnell,Brown
-520,Mr,Thomas Leishman,Brown
+520,Mr,Thomas Leishman,Brown,1862-11-05
 530,Mr,Malcolm John,Bryce
 540,Mrs,Pamela Ann,Buchanan
 550,Hon,Richard Goldsmith,Burges
@@ -68,7 +68,7 @@ wa id,title,first name,last name
 670,,Florence Gillies,Cardell-Oliver
 680,Ms,Adele Simone,Carles
 690,Hon,Alan John,Carpenter
-700,Mr,William Henry,Carpenter
+700,Mr,William Henry,Carpenter,1863-04-05
 710,Mr,Jeffrey Phillip,Carr
 720,Hon,Henry,Carson
 730,,Lionel Lewin,Carter
@@ -84,7 +84,7 @@ wa id,title,first name,last name
 830,,Robert Ernest,Clothier
 840,,Alexander McAllister,Clydesdale
 850,,Philip,Collier
-860,,James Daniel,Connolly
+860,,James Daniel,Connolly,1869-12-02
 870,,Francis,Connor
 880,,John Richard Arthur,Conolly
 890,Hon Dr,Elizabeth,Constable
@@ -118,7 +118,7 @@ wa id,title,first name,last name
 1170,,Arthur Elvin,Davies
 1180,,Joseph Thomas,Davies
 1190,Hon,Mia Jane,Davies
-1200,,Ronald,Davies
+1200,,Ronald,Davies,1926-04-11
 1210,,John Sydney,Davis
 1220,Hon,John Howard Dadley,Day
 1230,,Lancel Victor,De Hamel
@@ -149,11 +149,11 @@ wa id,title,first name,last name
 1480,Ms,Eleni,Evangel
 1490,,Edward Thomas,Evans
 1500,,Hywel David,Evans
-1510,,Thomas Daniel,Evans
+1510,,Thomas Daniel,Evans,1929-04-18
 1520,,John,Ewing
-1530,,Norman Kirkwood,Ewing
+1530,,Norman Kirkwood,Ewing,1870-12-06
 1540,Ms,Josephine,Farrer
-1550,,John Maxwell,Ferguson
+1550,,John Maxwell,Ferguson,1841-04-28
 1560,,Percy Douglas,Ferguson
 1570,,Harry Arthur,Fletcher
 1580,,George James,Foley
@@ -167,14 +167,14 @@ wa id,title,first name,last name
 1660,,William James,Gaffy
 1670,Hon Dr,Geoffrey Ian,Gallop
 1680,,James,Gardiner
-1690,,Joseph Peter,Gardiner
+1690,,Joseph Peter,Gardiner,1886-07-04
 1700,,Harry Walter,Gayfer
 1710,,William James,George
 1720,,Frank Ernest,Gibson
 1730,,Archibald,Gilchrist
 1740,,Frederick,Gill
 1750,Mrs,Glenys Jenolan,Godfrey
-1760,,William Beattie,Gordon
+1760,,William Beattie,Gordon,1862-10-20
 1770,,Hugh Alexander,Gourley
 1780,,Herbert Ernst,Graham
 1790,Mr,Larry,Graham
@@ -184,7 +184,7 @@ wa id,title,first name,last name
 1830,,Henry,Gregory
 1840,,Robert William,Greig
 1850,,Geoffrey Royden,Grewar
-1860,,Arthur Frederick,Griffith
+1860,,Arthur Frederick,Griffith,1913-04-22
 1870,,Harry Albert,Griffiths
 1880,Hon,Julian Fletcher,Grill
 1890,Hon,Brendon John,Grylls
@@ -243,7 +243,7 @@ wa id,title,first name,last name
 2420,,George Yorke,Hubble
 2430,,Charles Arthur,Hudson
 2450,Mrs,Judith,Hughes
-2460,,"Thomas John ""Diver""",Hughes
+2460,,"Thomas John ""Diver""",Hughes,1892-09-08
 2470,,Robert David,Hutchinson
 2480,,Ross,Hutchinson
 2490,Mr,John Norman,Hyde
@@ -330,7 +330,7 @@ wa id,title,first name,last name
 3300,,Alexander,McCallum
 3310,,Herbert Alexander,McCulloch
 3320,,Francis,McDonald
-3330,,John James,McDonald
+3330,,John James,McDonald,1869-07-21
 3340,,Ross,McDonald
 3350,,Charles,McDowall
 3360,Hon,James Andrew,McGinty
@@ -354,7 +354,7 @@ wa id,title,first name,last name
 3540,Ms,Andrea Ruth,Mitchell
 3550,,Clayton Clealand Bickley,Mitchell
 3560,,Samuel,Mitchell
-3570,,James,Mitchell
+3570,,James,Mitchell,1866-04-27
 3580,,James,Moiler
 3590,,Arthur McAlister,Moir
 3600,,Thomas George Anstruther,Molloy
@@ -362,7 +362,7 @@ wa id,title,first name,last name
 3620,,Griffin Cant,Money
 3630,,Frederick Charles,Monger
 3640,,Thomas James,Moore
-3650,,Samuel Joseph Fortescue,Moore
+3650,,Samuel Joseph Fortescue,Moore,1846-04-03
 3660,,Newton James,Moore
 3670,,Frederick William,Moorhead
 3680,,Charles John,Moran
@@ -428,7 +428,7 @@ wa id,title,first name,last name
 4280,Hon,Charles Christian,Porter
 4290,,Percival George Charles,Potter
 4300,,James,Price
-4310,,Richard William,Price
+4310,,Richard William,Price,1869-04-16
 4320,Hon,Antony Royston,Prince
 4330,,William Morton,Purkiss
 4340,Hon,John Robert,Quigley
@@ -478,16 +478,16 @@ wa id,title,first name,last name
 4780,,Robert Frederick,Sholl
 4790,,John,Sibson
 4800,,John Joseph,Simons
-4810,,George Thomas,Simpson
+4810,,George Thomas,Simpson,1856-06-07
 4820,Hon,Anthony James,Simpson
 4830,,John Edward,Skidmore
 4840,,Joseph Bertram,Sleeman
-4850,,John Henry,Smith
-4860,Mr,David Lawrence,Smith
-4870,,Edmund Horace,Smith
+4850,,John Henry,Smith,1881-06-16
+4860,Mr,David Lawrence,Smith,1943-10-12
+4870,,Edmund Horace,Smith,1855-04-08
 4880,,Frederick Charles Lee,Smith
-4890,,Henry Teesdale,Smith
-4900,,James MacCallum,Smith
+4890,,Henry Teesdale,Smith,1858-12-22
+4900,,James MacCallum,Smith,1868-04-26
 4910,,Philip John,Smith
 4920,Mr,Wayde Shannon,Smith
 4930,Mr,Gary,Snook
@@ -500,7 +500,7 @@ wa id,title,first name,last name
 5000,,Matthew Ernest,Stephens
 5010,Hon Dr,Thomas Gregory,Stephens
 5020,,Jack McKay,Stewart
-5030,,John,Stewart
+5030,,John,Stewart,1868-05-23
 5040,,Patrick,Stone
 5050,Hon,George Joseph,Strickland
 5060,,Julian Alexander Salmon,Stuart
@@ -512,7 +512,7 @@ wa id,title,first name,last name
 5120,Mr,Rodney Noel,Sweetman
 5130,,David,Symon
 5140,Mr,Christopher John,Tallentire
-5150,,Alexander Donald,Taylor
+5150,,Alexander Donald,Taylor,1928-01-24
 5160,,George,Taylor
 5170,,Ian Frederick,Taylor
 5180,Mr,Matthew Howard,Taylor
@@ -530,7 +530,7 @@ wa id,title,first name,last name
 5300,,George,Throssell
 5310,Hon,Peter Charles,Tinley
 5320,,John Mervin,Toms
-5340,,John Trezise,Tonkin
+5340,,John Trezise,Tonkin,1902-02-02
 5350,,Joseph,Totterdell
 5360,,William,Traylen
 5370,Mr,Maxwell Wayne,Trenorden
@@ -563,7 +563,7 @@ wa id,title,first name,last name
 5640,Dr,Judyth,Watson
 5650,Hon,Peter Bruce,Watson
 5660,,Leon Harold,Watt
-5670,,Alfred John Henry,Watts
+5670,,Alfred John Henry,Watts,1873-10-14
 5680,,Arthur Frederick,Watts
 5690,,Herbert Edward,Wells
 5700,,Frank Robert,Welsh
@@ -590,7 +590,7 @@ wa id,title,first name,last name
 5910,,George Henry,Yates
 5920,,Henry John,Yelverton
 5930,,Raymond Laurence,Young
-5940,,William Gordon,Young
+5940,,William Gordon,Young,1918-08-28
 6290,Hon,Peter Charles,Collier
 6370,Hon,Kate,Doust
 6630,Hon,David,Michael
@@ -836,7 +836,7 @@ wa id,title,first name,last name
 500290,Mr,Henry,Brockman
 500300,,William Locke,Brockman
 500310,Hon,William Gordon,Brookman
-500320,Hon,John Reid,Brown
+500320,Hon,John Reid,Brown,1867-12-30
 500330,,Maitland,Brown
 500340,,Lockier Clere,Burges
 500350,Hon,Thomas,Burges
@@ -866,7 +866,7 @@ wa id,title,first name,last name
 500590,,Harold Arthur Charles,Daffen
 500600,,Desmond Keith,Dans
 500610,,Edward William,Davies
-500620,,Evan Morris,Davies
+500620,,Evan Morris,Davies,1892-06-22
 500630,,Frederick,Davis
 500640,,Thomas Arthur Lewis,Davy
 500650,,David Peter,Dellar
@@ -905,7 +905,7 @@ wa id,title,first name,last name
 500980,,James Baillie,Griffiths
 500990,,Thomas Courthope,Gull
 501000,,John Winthrop,Hackett
-501010,,William Reaper,Hall
+501010,,William Reaper,Hall,1902-05-03
 501020,,Edward,Hamersley
 501030,,Samuel Richard,Hamersley
 501040,,Vernon,Hamersley
@@ -931,7 +931,7 @@ wa id,title,first name,last name
 501240,,Clive Matthew,Hughes
 501250,,John Leslie,Hunt
 501260,,Ruby Florence,Hutchison
-501270,,John Charles Horsey,James
+501270,,John Charles Horsey,James,1841-01-30
 501280,,Adam,Jameson
 501290,,George Edward,Jeffery
 501300,,Arthur George,Jenkins
@@ -986,11 +986,11 @@ wa id,title,first name,last name
 501790,,John Henry,Monger
 501800,,Joseph Taylor,Monger
 501810,,Richard Greenslade,Moore
-501820,,William Dalgety,Moore
+501820,,William Dalgety,Moore,1834-08-30
 501830,,James,Morrison
 501840,,Charles Samuel,Nathan
 501850,,Edward,Newman
-501860,,John,Nicholson
+501860,,John,Nicholson,1868-11-02
 501870,,Bartholomew Cornelius,O'Brien
 501880,,Oscar Blackburne,Oliver
 501890,,Howard William,Olney
@@ -1008,7 +1008,7 @@ wa id,title,first name,last name
 502010,,George,Potter
 502020,,Ian George,Pratt
 502030,,George Henry,Rainsford
-502040,,John Elliott,Richardson
+502040,,John Elliott,Richardson,1843-05-31
 502050,,Edward,Robinson
 502060,,Herbert,Robinson
 502070,,Hugh Lewis,Roche
@@ -1058,7 +1058,7 @@ wa id,title,first name,last name
 502520,,Garnet Barrington,Wood
 502530,,David John,Wordsworth
 502540,,James William,Wright
-502550,,John Arthur,Wright
+502550,,John Arthur,Wright,1841-11-25
 502560,,Herbert John,Yelland
 900010,,James,Stirling
 900020,,Frederick Chidley,Irwin
