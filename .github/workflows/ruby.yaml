@@ -24,7 +24,7 @@ jobs:
     steps:
     - uses: actions/checkout@v6
     - run: sudo apt-get update && sudo apt-get install -y libmagickwand-dev # needed to build the rmagick native extension
-    - uses: ruby/setup-ruby@v1
+    - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
       with:
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - run: cp configuration.yml.example configuration.yml
@@ -57,7 +57,7 @@ jobs:
     steps:
     - uses: actions/checkout@v6
     - run: sudo apt-get update && sudo apt-get install -y libmagickwand-dev # needed to build the rmagick native extension
-    - uses: ruby/setup-ruby@v1
+    - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
       with:
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
     - run: cp configuration.yml.example configuration.yml
@@ -69,7 +69,7 @@ jobs:
   #   steps:
   #   - uses: actions/checkout@v6
   #   - run: sudo apt-get update && sudo apt-get install -y libmagickwand-dev # needed to build the rmagick native extension
-  #   - uses: ruby/setup-ruby@v1
+  #   - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
   #     with:
   #       bundler-cache: true # runs 'bundle install' and caches installed gems automatically
   #   - run: bundle exec rubocop
