@@ -27,7 +27,7 @@ class StateDuplicates
   end
 
   def self.parse_args(args)
-    options = { data_dir: File.join(__dir__, "data"), states: ["nsw"], kinds: ["full name", "middle name"], all: false, check: false }
+    options = { data_dir: File.join(__dir__, "data"), states: ["nsw"], kinds: ["full name", "middle name"], all: false, check: false, summary: false }
     OptionParser.new do |opts|
       opts.banner = "Usage: find-state-duplicates.rb [options]"
       opts.on("--state=STATE", ID_OFFSETS.keys + ["all"], "The state to check, or all (default nsw)") do |state|
@@ -37,6 +37,7 @@ class StateDuplicates
       opts.on("--surnames", "Also list people with the same surname and first initial") { options[:kinds] << "surname only" }
       opts.on("--linked", "Also list pairs already in person-links.csv, person-not-links.csv or person-unsure.csv") { options[:all] = true }
       opts.on("--check", "Exit 1 if any pair is in none of those files") { options[:check] = true }
+      opts.on("--summary", "Print only how many pairs are unchecked in each house") { options[:summary] = true }
     end.parse!(args)
     options
   end
@@ -50,9 +51,9 @@ class StateDuplicates
   end
 
   # Reports on every state given that has a people.csv, and with check, exits 1 if any pair is unchecked.
-  def self.run(data_dir:, states:, check:, **)
+  def self.run(data_dir:, states:, check:, summary: false, **)
     found = states.select { |state| File.exist?(File.join(data_dir, state, "people.csv")) }
-                  .sum { |state| new(data_dir: data_dir, state: state, **).report }
+                  .sum { |state| new(data_dir: data_dir, state: state, **).then { |d| summary ? d.summary : d.report } }
     exit 1 if check && found.positive?
   end
 
@@ -71,12 +72,21 @@ class StateDuplicates
       group.each do |m|
         puts "  #{@state} #{m.state_id} #{m.state_name} (#{m.state_service}#{born(m.state_dob)})"
         other = m.other == "federal" ? "federal person #{m.person_id}" : "#{m.other} #{m.other_id} (person #{m.person_id})"
-        puts "    #{other} #{m.other_name} (#{m.other_service || "no #{m.other} service listed"}#{born(m.other_dob)})" \
-             "#{' [linked]' if m.linked}#{' [different]' if m.different}#{' [unsure]' if m.unsure}" \
-             "#{' [born apart]' if m.born_apart? && !(m.linked || m.different || m.unsure)}"
+        puts "    #{other} #{m.other_name} (#{m.other_service || "no #{m.other} service listed"}#{born(m.other_dob)})#{tags(m)}"
       end
     end
     unchecked
+  end
+
+  # Prints how many unchecked pairs each of the state's houses has, counting a pair under every house its member sat in,
+  # and returns how many are unchecked.
+  def summary
+    unchecked = matches.select { |m| @kinds.include?(m.kind) }.reject(&:settled?)
+    counts = unchecked.flat_map { |m| chambers(@state)[m.state_id] || ["no house listed"] }.tally
+    puts "#{@state}: #{unchecked.size} unchecked"
+    puts "::warning title=Possible duplicates::#{@state} has #{unchecked.size} unchecked name matches" if ENV["GITHUB_ACTIONS"] && unchecked.any?
+    counts.sort.each { |house, count| puts "  #{house}: #{count}" }
+    unchecked.size
   end
 
   # Matches of three kinds, strongest first:
@@ -94,6 +104,13 @@ class StateDuplicates
   end
 
   private
+
+  # " [linked]" and the like, for how a pair was settled.
+  def tags(match)
+    labels = { "linked" => match.linked, "different" => match.different, "unsure" => match.unsure }.select { |_, v| v }.keys
+    labels << "born apart" if labels.empty? && match.born_apart?
+    labels.map { |label| " [#{label}]" }.join
+  end
 
   def born(dob)
     dob ? ", born #{dob.iso8601}" : ""
@@ -199,6 +216,17 @@ class StateDuplicates
 
   def pairs(file)
     read(file).to_set { |row| [row["state"], row["state id"].to_i, row["person id"].to_i] }
+  end
+
+  # The houses each person in a state sat in.
+  def chambers(state)
+    @chambers ||= {}
+    @chambers[state] ||= stints(state).transform_values { |rows| rows.map { |row| row["chamber"] }.uniq.sort }
+  end
+
+  # Each person's rows in a state's members.csv, by state id.
+  def stints(state)
+    read("#{state}/members.csv").group_by { |row| row["#{state} id"].to_i }
   end
 
   # The first and last years each person in a state sat, by chamber, so a match can be judged against the other's.
