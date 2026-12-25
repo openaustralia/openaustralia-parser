@@ -76,6 +76,11 @@ class PeopleXMLWriter
     VALID_TO_WHY.include?(to_why) ? to_why : "unknown"
   end
 
+  # The person's date of birth as an attribute, left out when it isn't known.
+  def self.dob(person)
+    person.birthday ? { dob: person.birthday.iso8601 } : {}
+  end
+
   def self.write_members(people, filename)
     xml = File.open(filename, "w")
     x = Builder::XmlMarkup.new(target: xml, indent: 1)
@@ -88,7 +93,8 @@ class PeopleXMLWriter
           x.member(id: period.id,
                    house: "representatives", title: period.person.name.title, firstname: period.person.name.first,
                    lastname: period.person.name.last, division: period.division, party: period.party,
-                   fromdate: period.from_date, todate: period.to_date, fromwhy: from_why, towhy: to_why)
+                   fromdate: period.from_date, todate: period.to_date, fromwhy: from_why, towhy: to_why,
+                   **dob(period.person))
         end
       end
     end
@@ -107,7 +113,8 @@ class PeopleXMLWriter
           x.member(id: period.id,
                    house: "senate", title: period.person.name.title, firstname: period.person.name.first,
                    lastname: period.person.name.last, division: period.state, party: period.party,
-                   fromdate: period.from_date, todate: period.to_date, fromwhy: from_why, towhy: to_why)
+                   fromdate: period.from_date, todate: period.to_date, fromwhy: from_why, towhy: to_why,
+                   **dob(period.person))
         end
       end
     end
