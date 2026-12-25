@@ -515,10 +515,10 @@ Check the files with:
 bundle exec ./find-state-duplicates.rb --state=all --check
 ```
 
-It lists the full-name and middle-name matches that are in none of the three files, and exits 1 if there are any. CI
-runs it on every pull request, so new members' data fails until each new match is checked. `--linked` also lists
-the pairs already settled, tagged `[linked]`, `[different]` or `[unsure]`. Only `person-links.csv` changes what
-twfy loads.
+It lists the full-name and middle-name matches that are in none of the three files, and exits 1 if there are any.
+`--summary` prints only how many of those each house has; CI runs it that way on every pull request, so the count
+shows there as a warning without failing the build. `--linked` also lists the pairs already settled, tagged
+`[linked]`, `[different]` or `[unsure]`. Only `person-links.csv` changes what twfy loads.
 
 Workflows, as for the federal files:
 - **Someone leaves:** fill in the end date and reason on their last row.

@@ -106,7 +106,26 @@ RSpec.describe StateDuplicates do
     end
   end
 
+  describe "#summary" do
+    it "counts the unchecked pairs in each house" do
+      expect { described_class.new(data_dir: directory, state: "nsw").summary }
+        .to output("nsw: 2 unchecked\n  Legislative Assembly: 2\n").to_stdout
+    end
+
+    it "warns on GitHub Actions" do
+      stub_const("ENV", ENV.to_h.merge("GITHUB_ACTIONS" => "true"))
+      expect { described_class.new(data_dir: directory, state: "nsw").summary }.to output(/::warning title=Possible duplicates::nsw has 2/).to_stdout
+    end
+  end
+
   describe ".run" do
+    context "with summary and an unchecked pair" do
+      it "prints the counts without exiting" do
+        expect { described_class.run(data_dir: directory, states: ["nsw"], check: false, summary: true) }
+          .to output(/Legislative Assembly: 2/).to_stdout
+      end
+    end
+
     context "with check and an unchecked pair" do
       it "exits 1" do
         expect { described_class.run(data_dir: directory, states: ["nsw"], check: true) }
@@ -133,6 +152,10 @@ RSpec.describe StateDuplicates do
   describe ".parse_args" do
     it "checks every state with --state=all" do
       expect(described_class.parse_args(["--state=all"])[:states]).to eq(described_class::ID_OFFSETS.keys)
+    end
+
+    it "prints only the counts with --summary" do
+      expect(described_class.parse_args(["--summary"])[:summary]).to be(true)
     end
   end
 end
