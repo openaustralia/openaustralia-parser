@@ -71,6 +71,11 @@ name = "bandit"
 name = "editorconfig-checker"
 mode = "comment"
 
+# RuboCop formats Ruby and gofmt formats Go; the XML under spec/ is parser output and published source documents.
+[[exclude]]
+plugins = ["editorconfig-checker"]
+file_patterns = ["**/*.rb", "**/*.go", "spec/expected/**", "spec/fixtures/**"]
+
 [[plugin]]
 name = "gofmt"
 
