@@ -18,7 +18,7 @@ RSpec.describe DobFetcher do
     end
 
     it "reads the WA register" do
-      body = %(<td class="label"><label for="BirthDate">Date of Birth</label></td>\n<td></td>\n<td>27 April 1866</td>)
+      body = %(<table><tr><td class="label"><label for="BirthDate">Date of Birth</label></td>\n<td></td>\n<td>27 April 1866</td></tr></table>)
       expect(described_class.parse("wa", body)).to eq(Date.new(1866, 4, 27))
     end
 
@@ -37,6 +37,10 @@ RSpec.describe DobFetcher do
 
     it "ignores an impossible date" do
       expect(described_class.parse("vic", "Born: 30 February 1850")).to be_nil
+    end
+
+    it "gives nil for a page with no date of birth" do
+      expect(described_class.parse("wa", "<p>No register entry</p>")).to be_nil
     end
 
     it "ignores a year alone" do
@@ -180,10 +184,15 @@ RSpec.describe DobFetcher do
       it "reads the page through it, and closes it after" do
         expect { fetcher.run }.to output(/sa 2 Samuel Example: 1850-03-03\nCouldn't close the browser: gone/).to_stdout
       end
+
+      it "stops when the site refuses" do
+        allow(client).to receive(:get).and_return([429, "Too many requests"])
+        expect { fetcher.run }.to output(/sa: stopping, .* answered 429/).to_stdout
+      end
     end
 
     context "with a WA member" do
-      let(:wa_page) { %(<label for="BirthDate">Date of Birth</label></td>\n<td></td>\n<td>27 April 1866</td>) }
+      let(:wa_page) { %(<table><tr><td><label for="BirthDate">Date of Birth</label></td><td></td><td>27 April 1866</td></tr></table>) }
       let(:fetcher) { described_class.new(data_dir: directory, states: ["wa"], dry_run: false, delay: 0) }
 
       before do
