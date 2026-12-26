@@ -12,7 +12,7 @@ require "optparse"
 class StateDuplicates
   HONORIFICS = %w[the hon mr mrs ms miss dr prof professor senator sir dame ac ao am oam mp mlc mla rev].freeze
   # Each state's person ids start here, as twfy numbers them.
-  ID_OFFSETS = { "nsw" => 3_000_000, "vic" => 4_000_000, "sa" => 5_000_000, "wa" => 8_000_000, "tas" => 9_000_000, "act" => 10_000_000 }.freeze
+  ID_OFFSETS = { "nsw" => 3_000_000, "vic" => 4_000_000, "sa" => 5_000_000, "nt" => 6_000_000, "wa" => 8_000_000, "tas" => 9_000_000, "act" => 10_000_000 }.freeze
 
   Match = Struct.new(:kind, :state_id, :state_name, :other, :other_id, :person_id, :other_name, :linked, :different, :unsure,
                      :state_service, :other_service, :state_dob, :other_dob, keyword_init: true) do
