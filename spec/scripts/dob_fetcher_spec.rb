@@ -142,6 +142,18 @@ RSpec.describe DobFetcher do
       end
     end
 
+    context "when a page redirects to another site" do
+      before do
+        stub_request(:get, vic_url).to_return(status: 302, headers: { "Location" => "https://example.com/members/2" })
+        stub_request(:get, "https://example.com/members/2").to_return(body: "Born: 21 July 1903")
+      end
+
+      it "notes it without following" do
+        expect { fetcher.run }.to output(/vic 2: RuntimeError: .* redirected to another site, example\.com/).to_stdout
+        expect(WebMock).not_to have_requested(:get, "https://example.com/members/2")
+      end
+    end
+
     context "when a page fails" do
       before { stub_request(:get, vic_url).to_return(status: 500) }
 

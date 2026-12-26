@@ -185,7 +185,12 @@ class DobFetcher
     response = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 30, read_timeout: 60) do |http|
       http.get(uri.request_uri, "User-Agent" => USER_AGENT)
     end
-    return http_get(URI.join(url, response["location"]).to_s, redirects - 1) if response.is_a?(Net::HTTPRedirection) && redirects.positive?
+    if response.is_a?(Net::HTTPRedirection) && redirects.positive?
+      target = URI.join(url, response["location"])
+      raise "#{url} redirected to another site, #{target.host}" unless target.host == uri.host
+
+      return http_get(target.to_s, redirects - 1)
+    end
     raise Refused, "#{url} answered #{response.code}" if %w[403 429].include?(response.code)
     raise "#{url} answered #{response.code}" unless response.is_a?(Net::HTTPSuccess)
 
