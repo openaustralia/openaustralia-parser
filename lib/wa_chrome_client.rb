@@ -61,7 +61,8 @@ class WaChromeClient
   end
 
   def close
-    @browser&.quit
+    # Not quit: AppArmor refuses its kill signal when a snap Chromium was started from VS Code.
+    @browser&.shutdown
     @browser = nil
     @checked = false
   end
