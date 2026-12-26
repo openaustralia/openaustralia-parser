@@ -1,4 +1,4 @@
-tas id,title,first name,last name,dob
+tas id,title,first name,last name,dob,date of death,positions held,source
 1,,George,Shaw
 2,,Peter,McKay
 3,,Tony,Fletcher
@@ -97,7 +97,7 @@ tas id,title,first name,last name,dob
 96,,Leonie,Hiscutt
 97,,Guy,Barnett
 98,,Sarah,Courtney
-99,,Roger,Jaensch
+99,,Roger,Jaensch,1971-04-22,,"Minister 2018 - 2025, 2026",https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/jaensch_r_ha_772
 100,,Madeleine,Ogilvie
 101,,Joan,Rylah
 102,,Robert,Armstrong
@@ -105,21 +105,21 @@ tas id,title,first name,last name,dob
 104,,Rosalie,Woodruff
 105,,Nic,Street
 106,,Josh,Willie
-107,,Shane,Broad
+107,,Shane,Broad,1974-08-21,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/broads782
 108,,Sarah,Lovell
 109,,Jo,Siejka
 110,,Jen,Butler
-111,,Anita,Dow
+111,,Anita,Dow,,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/dow_a_ha_788
 112,,Ella,Haddad
 113,,Sue,Hickey
 114,,Jennifer,Houston
 115,,Alison,Standen
-116,,Jane,Howlett
+116,,Jane,Howlett,,,"Minister 2020 - 2022, Deputy Leader of the Government in the Legislative Council 2023 - 2024 | Minister 2024 - 2026",https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/howlett_j_lc_792
 117,,John,Tucker
 118,,Meg,Webb
 119,,Jo,Palmer
 120,,Bastian,Seidel
-121,,Felix,Ellis
+121,,Felix,Ellis,1990-01-22,,(2) Minister 2022 -,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/ellis_f_ha_797
 122,,Nick,Duigan
 123,,Janie,Finlay
 124,,Kristie,Johnston
@@ -129,15 +129,15 @@ tas id,title,first name,last name,dob
 128,,Dean,Harriss
 129,,Dean,Young
 130,,Luke,Edmunds
-131,,Vica,Bayley
+131,,Vica,Bayley,1971-06-16,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/parliament-of-tasmania-vica-bayley
 132,,Simon,Behrakis
 133,,Eric,Abetz
-134,,Tabatha,Badger
+134,,Tabatha,Badger,1993-06-08,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/parliament-of-tasmania-tabatha-badger
 135,,Miriam,Beswick
-136,,Meg,Brown
-137,,Helen,Burnet
+136,,Meg,Brown,1992-06-18,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/parliament-of-tasmania-meg-brown
+137,,Helen,Burnet,1964-12-12,,Deputy Speaker and Chair of Committees 2025 -,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/parliament-of-tasmania-helen-burnet
 138,,Rob,Fairs
-139,,Craig,Garland
+139,,Craig,Garland,1964-07-09,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/parliament-of-tasmania-craig-garland
 140,,Andrew,Jenner
 141,,Rebekah,Pentland
 142,,Cecily,Rosol
@@ -147,7 +147,7 @@ tas id,title,first name,last name,dob
 146,,Casey,Hiscutt
 147,,Bridget,Archer
 148,,Carlo,Di Falco
-149,,Peter,George
+149,,Peter,George,1951-06-04,,,https://www.parliament.tas.gov.au/visit-and-learn/historyindex/members/peter-george
 150,,Jess,Greene
 151,,Brian,Mitchell
 152,,Gavin,Pearce
