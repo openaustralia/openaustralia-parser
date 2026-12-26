@@ -4,6 +4,7 @@
 require "csv"
 require "date"
 require "net/http"
+require "nokogiri"
 require "optparse"
 require "uri"
 require_relative "find-state-duplicates"
@@ -52,12 +53,23 @@ class DobFetcher
     text = case state
            when "nsw" then body[%r{<DateOfBirth>([^<]*)</DateOfBirth>}, 1]
            when "vic" then body[/Born:\s*(\d{1,2} [A-Z][a-z]+ \d{4})/, 1]
-           when "wa" then body[%r{<label for="BirthDate">[^<]*</label></td>\s*<td></td>\s*<td>([^<]*)</td>}, 1]
-           when "sa" then body[%r{>Date of Birth</div>\s*<div class="detail-value">([^<]*)</div>}, 1] ||
-                          body[/\bBorn (?:on )?(\d{1,2} [A-Z][a-z]+ \d{4})\b/, 1]
+           when "wa" then wa_dob(Nokogiri::HTML(body))
+           when "sa" then sa_dob(Nokogiri::HTML(body))
            end
     date = full_date(text)
     date unless state == "nsw" && date&.day == 1
+  end
+
+  # The register's row has the label, an empty cell, then the date.
+  def self.wa_dob(page)
+    page.at_xpath('//label[@for="BirthDate"]/ancestor::td[1]/following-sibling::td[2]')&.text
+  end
+
+  # The profile's "Date of Birth" field, or else a "Born 3 March 1850" in its activities.
+  def self.sa_dob(page)
+    label = page.css(".detail-label").find { |node| node.text.strip == "Date of Birth" }
+    field = label&.at_xpath('following-sibling::div[contains(@class, "detail-value")][1]')&.text
+    field || page.css(".detail-value").map(&:text).join("\n")[/\bBorn (?:on )?(\d{1,2} [A-Z][a-z]+ \d{4})\b/, 1]
   end
 
   # Writes each date into the dob column of the person's row, leaving every other line as it is.
