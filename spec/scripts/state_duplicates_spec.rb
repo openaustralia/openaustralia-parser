@@ -155,6 +155,7 @@ RSpec.describe StateDuplicates do
 
   describe "#summary" do
     it "counts the unchecked pairs in each house" do
+      stub_const("ENV", ENV.to_h.except("GITHUB_ACTIONS"))
       expect { described_class.new(data_dir: directory, state: "nsw").summary }
         .to output("nsw: 2 unchecked\n  Legislative Assembly: 2\n").to_stdout
     end
