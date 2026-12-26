@@ -77,14 +77,19 @@ class VicMembersFetcher
     [people.sort_by(&:id), review]
   end
 
-  # The address of each member's photo in the members list, by their number. The address leaves out the list's
-  # resizing, so it gives the Parliament's original.
-  def photos
+  # The address of each numbered member's profile page, by their number.
+  def profiles
     listing.each_value.filter_map do |entry|
-      path = entry.dig("image", "src").to_s.sub(/\?.*/, "")
-      id = path[%r{member-photo/(\d+)\.}, 1]
-      [id.to_i, path] if id
+      id = entry.dig("image", "src").to_s[%r{member-photo/(\d+)\.}, 1]
+      [id.to_i, entry["url"]] if id
     end.to_h
+  end
+
+  # The address of the photo a member's profile page shows, larger than the members list's, or nil if it has none.
+  # refresh: fetch the profile page again even if it's saved.
+  def profile_photo(id, profile, refresh: false)
+    image = Nokogiri::HTML(cached_page(id, profile, refresh: refresh)).at_css("meta[property='og:image']")&.[]("content")
+    URI(image).path if image&.include?("member-photo/")
   end
 
   # A photo's bytes.
@@ -312,9 +317,9 @@ class VicMembersFetcher
     node ? node.text.gsub(/[[:space:]]+/, " ").strip : ""
   end
 
-  def cached_page(id, path)
+  def cached_page(id, path, refresh: false)
     file = File.join(@cache_dir, "#{id}.html")
-    return File.read(file) if File.exist?(file)
+    return File.read(file) if !refresh && File.exist?(file)
 
     body = get(path)
     FileUtils.mkdir_p(@cache_dir)
@@ -326,6 +331,7 @@ class VicMembersFetcher
   def get(path, redirects = 3)
     @sleeper.call(@delay) if @delay.positive?
     uri = URI(path.start_with?("http") ? path : BASE_URL + path)
+    @logger.info "Fetching #{uri}"
     response = request(uri)
     return get(URI.join(uri, response["location"]).to_s, redirects - 1) if response.is_a?(Net::HTTPRedirection) && redirects.positive?
 
