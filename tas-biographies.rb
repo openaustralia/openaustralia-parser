@@ -205,6 +205,9 @@ class TasBiographies
       directory = File.join(@cache, type)
       FileUtils.mkdir_p(directory)
       path = File.join(directory, "#{Digest::SHA256.hexdigest(url)}.json")
+      # An interrupted download never replaces a saved photo.
+      next if record["photo_pending"] && File.exist?(path) && JSON.parse(File.read(path))["photo"]
+
       File.write("#{path}.tmp", JSON.generate(record))
       File.rename("#{path}.tmp", path)
     end

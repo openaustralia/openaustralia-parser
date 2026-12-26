@@ -115,6 +115,12 @@ RSpec.describe TasBiographies do
       )
     end
 
+    it "keeps a saved photo when a repeat download is interrupted" do
+      complete = profile("example", "Alex Example MP", "Braddon")
+      export([index, complete, complete.merge(photo: nil, photo_pending: true)])
+      expect { importer(ids: ["1"]).run }.to output(/staged 1 photos/).to_stdout
+    end
+
     it "refuses to replace an alternative image format" do
       export([index, profile("example", "Alex Example MP", "Braddon")])
       FileUtils.mkdir_p(File.join(output_dir, "mps"))
