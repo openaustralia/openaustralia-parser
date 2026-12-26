@@ -1,4 +1,4 @@
-sa id,title,first name,last name
+sa id,title,first name,last name,dob
 526,The Hon,Patrick,Conlon
 527,Mr,Kris,Hanna
 528,Mr,Murray,De Laine
@@ -313,14 +313,14 @@ sa id,title,first name,last name
 3647,Mr,James,Cock
 3648,The Hon,Sir Herbert,Hudd
 3649,Mr,Donald,Campbell
-3650,Mr,William,Carpenter
+3650,Mr,William,Carpenter,1863-04-05
 3651,Mr,Richard,Hooper
 3652,Mr,Frank,Carroll
 3653,Mr,Reginald,Carter
 3654,The Hon,Sir John,Bray
 3655,Mr,Thomas,Brooker
 3656,The Hon,David,Brookman
-3657,Mr,John,Brown
+3657,Mr,John,Brown,1852-01-08
 3658,Dr,William,Browne
 3659,Mr,Frederick,Bucknall
 3660,The Hon,Sir William,Bundey
@@ -347,7 +347,7 @@ sa id,title,first name,last name
 3681,Mr,Henry,Mildred
 3682,Mr,John,Miller
 3683,Mr,William,Miller
-3684,Mr,Samuel,Mitchell
+3684,Mr,Samuel,Mitchell,1852-05-11
 3685,Mr,Roy,Moir
 3686,Mr,David,Moody
 3687,Mr,Matthew,Moorhouse
@@ -682,7 +682,7 @@ sa id,title,first name,last name
 4016,Mr,Herbert,Dunn
 4017,Mr,John,Fletcher
 4018,Mr,William,Macgillivray
-4019,Mr,Richard,McKenzie
+4019,Mr,Richard,McKenzie,1883-01-08
 4020,Mr,Joseph,Anderson
 4021,Mr,George,Anstey
 4022,The Hon,Sir Henry,Ayers
@@ -707,7 +707,7 @@ sa id,title,first name,last name
 4041,Mr,Henry,Thompson
 4042,Mr,George,Tinline
 4043,Mr,William,Robinson
-4044,The Hon,William,Robinson
+4044,The Hon,William,Robinson,1888-06-23
 4045,Mr,Colin,Rowe
 4046,Mr,John,Hodgkiss
 4047,Mr,Thomas,Hogarth
@@ -815,7 +815,7 @@ sa id,title,first name,last name
 4150,Mr,John,Dunn Jnr
 4151,Mr,John,Dunn Snr
 4152,Mr,Thomas,Williams
-4153,Mr,James,Wilson
+4153,Mr,James,Wilson,1853-10-05
 4154,The Hon,Robert,Wilson
 4155,Mr,Charles,Young
 4156,Mr,William,Younghusband
@@ -872,7 +872,7 @@ sa id,title,first name,last name
 4207,The Hon,Sir William,Milne
 4208,Mr,Beaumont,Moulden
 4209,Mr,Alexander,Murray
-4210,Mr,David,Murray
+4210,Mr,David,Murray,1829-12-28
 4211,Mr,John,Neales
 4212,The Hon,James,O'Loghlin
 4213,Mr,William,Parkin
@@ -880,7 +880,7 @@ sa id,title,first name,last name
 4215,Mr,Joseph,Fisher
 4216,Mr,Henry,Fuller
 4217,Mr,Charles,Hare
-4218,The Hon,John,Hart
+4218,The Hon,John,Hart,1809-02-25
 4219,Mr,Alfred,Watts
 4220,Mr,William,West-Erskine
 4221,Mr,Reginald,Rudall

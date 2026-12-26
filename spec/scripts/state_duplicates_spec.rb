@@ -88,6 +88,53 @@ RSpec.describe StateDuplicates do
       end
     end
 
+    context "with different dates of birth on both sides" do
+      before do
+        add_victoria
+        File.write(File.join(directory, "nsw", "people.csv"), "nsw id,title,first name,last name,dob\n2,Mr,Samuel,Example,1901-02-03\n")
+        File.write(File.join(directory, "vic", "people.csv"), "vic id,title,first name,last name,dob\n2,Mr,Samuel,Example,1931-04-05\n")
+      end
+
+      it "settles the pair" do
+        expect(described_class.new(data_dir: directory, state: "nsw").matches.find { |m| m.other == "vic" }.settled?).to be(true)
+      end
+    end
+
+    context "with the same date of birth on both sides" do
+      before do
+        add_victoria
+        File.write(File.join(directory, "nsw", "people.csv"), "nsw id,title,first name,last name,dob\n2,Mr,Samuel,Example,1901-02-03\n")
+        File.write(File.join(directory, "vic", "people.csv"), "vic id,title,first name,last name,dob\n2,Mr,Samuel,Example,1901-02-03\n")
+      end
+
+      it "leaves the pair unchecked" do
+        expect(described_class.new(data_dir: directory, state: "nsw").matches.find { |m| m.other == "vic" }.settled?).to be(false)
+      end
+    end
+
+    context "with an impossible date of birth" do
+      before { File.write(File.join(directory, "nsw", "people.csv"), "nsw id,title,first name,last name,dob\n2,Mr,Samuel,Example,1901-02-30\n") }
+
+      it "takes it as unknown" do
+        expect(check.state_dob).to be_nil
+      end
+    end
+
+    context "with a federal birthday and a state year alone" do
+      let(:federal_people) do
+        <<~CSV
+          person count,aph id,name,birthday,alt name,,,,,
+          2,BBB,Samuel Example,1901-2-3,,,,,,
+        CSV
+      end
+
+      before { File.write(File.join(directory, "nsw", "people.csv"), "nsw id,title,first name,last name,dob\n2,Mr,Samuel,Example,1931\n") }
+
+      it "leaves the pair unchecked" do
+        expect(check.settled?).to be(false)
+      end
+    end
+
     context "with the other state's person linked to this one" do
       before do
         add_victoria
@@ -106,7 +153,27 @@ RSpec.describe StateDuplicates do
     end
   end
 
+  describe "#summary" do
+    it "counts the unchecked pairs in each house" do
+      stub_const("ENV", ENV.to_h.except("GITHUB_ACTIONS"))
+      expect { described_class.new(data_dir: directory, state: "nsw").summary }
+        .to output("nsw: 2 unchecked\n  Legislative Assembly: 2\n").to_stdout
+    end
+
+    it "warns on GitHub Actions" do
+      stub_const("ENV", ENV.to_h.merge("GITHUB_ACTIONS" => "true"))
+      expect { described_class.new(data_dir: directory, state: "nsw").summary }.to output(/::warning title=Possible duplicates::nsw has 2/).to_stdout
+    end
+  end
+
   describe ".run" do
+    context "with summary and an unchecked pair" do
+      it "prints the counts without exiting" do
+        expect { described_class.run(data_dir: directory, states: ["nsw"], check: false, summary: true) }
+          .to output(/Legislative Assembly: 2/).to_stdout
+      end
+    end
+
     context "with check and an unchecked pair" do
       it "exits 1" do
         expect { described_class.run(data_dir: directory, states: ["nsw"], check: true) }
@@ -127,12 +194,23 @@ RSpec.describe StateDuplicates do
       it "doesn't exit when settled pairs are shown too" do
         expect { described_class.run(data_dir: directory, states: ["nsw"], check: true, all: true) }.to output(/\[different\]/).to_stdout
       end
+
+      it "shows a pair born apart" do
+        add_victoria
+        File.write(File.join(directory, "nsw", "people.csv"), "nsw id,title,first name,last name,dob\n2,Mr,Samuel,Example,1901-02-03\n")
+        File.write(File.join(directory, "vic", "people.csv"), "vic id,title,first name,last name,dob\n2,Mr,Samuel,Example,1931-04-05\n")
+        expect { described_class.run(data_dir: directory, states: ["nsw"], check: false, all: true) }.to output(/\[born apart\]/).to_stdout
+      end
     end
   end
 
   describe ".parse_args" do
     it "checks every state with --state=all" do
       expect(described_class.parse_args(["--state=all"])[:states]).to eq(described_class::ID_OFFSETS.keys)
+    end
+
+    it "prints only the counts with --summary" do
+      expect(described_class.parse_args(["--summary"])[:summary]).to be(true)
     end
   end
 end

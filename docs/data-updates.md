@@ -16,19 +16,19 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/senators.csv` | period of service (stint) in the Senate | `d.m.yyyy` |
 | `data/ministers.csv` | person-portfolio period in the ministry | `dd/mm/yyyy` |
 | `data/shadow-ministers.csv` | person-portfolio period in the shadow ministry | `dd/mm/yyyy` |
-| `data/nsw/people.csv` | NSW member | |
+| `data/nsw/people.csv` | NSW member | `yyyy-mm-dd` (dob) |
 | `data/nsw/members.csv` | period of service in a NSW chamber | `d.m.yyyy` |
-| `data/wa/people.csv` | Western Australian member | |
+| `data/wa/people.csv` | Western Australian member | `yyyy-mm-dd` (dob) |
 | `data/wa/members.csv` | period of service in a Western Australian chamber | `d.m.yyyy` |
 | `data/wa/sources.csv` | supplementary sources for a period of service | |
 | `data/wa/review.csv` | Western Australian record or party history to check | |
-| `data/vic/people.csv` | Victorian member | |
+| `data/vic/people.csv` | Victorian member | `yyyy-mm-dd` (dob) |
 | `data/vic/members.csv` | period of service in a Victorian chamber | `d.m.yyyy` |
-| `data/act/people.csv` | ACT member | |
+| `data/act/people.csv` | ACT member | `yyyy-mm-dd` (dob) |
 | `data/act/members.csv` | period of service in the ACT Legislative Assembly | `d.m.yyyy` |
-| `data/sa/people.csv` | South Australian member | |
+| `data/sa/people.csv` | South Australian member | `yyyy-mm-dd` (dob) |
 | `data/sa/members.csv` | period of service in a South Australian chamber | `d.m.yyyy` |
-| `data/tas/people.csv` | Tasmanian member | |
+| `data/tas/people.csv` | Tasmanian member | `yyyy-mm-dd` (dob) |
 | `data/tas/members.csv` | period of service in a Tasmanian chamber | `d.m.yyyy` |
 | `data/tas/tec-results.txt` | Tasmanian Electoral Commission result page already used | |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
@@ -105,13 +105,16 @@ The Parliament publishes spreadsheets of current and former members, ministers a
 page. Use them as the source for the party, dates and offices in these files. The page is behind a browser check, so
 download the files by hand; the parser can't fetch them.
 
-`data/nsw/people.csv` has one row per person. Columns: `nsw id, title, first name, last name`.
+`data/nsw/people.csv` has one row per person. Columns: `nsw id, title, first name, last name, dob`.
 
 - **nsw id** - the number in `data-value` on the speaker's name in the saved Hansard (`MemberSpeech-H`). It never
   changes, so it is the key. twfy derives the person's id from it (3,000,000 plus the id), so there is no id of our
   own to allocate.
 - **title, first name, last name** - as Hansard prints them, with the case fixed (`The Hon`, `Mr`, `Ms`, `Dr`). Split
   the name by hand where the last name has several words, such as `Di Pasqua`.
+- **dob** - date of birth as `yyyy-mm-dd`, from the member's page on the parliament's website. Every state's
+  `people.csv` has this column. Leave it blank when the page gives no date or only a year, and leave the comma off a
+  row without one. `find-state-duplicates.rb` settles a pair as different people when both dates are known and differ.
 
 Hansard prints the Speaker and the President by office, not by name. `bundle exec ./fill-nsw-names.rb` fills each
 blank name in both files from the Parliament's Hansard "by speaker" search, which gives the preferred first name, last
@@ -304,7 +307,7 @@ Include only people covered by the record, excluding absentees. A missing entry 
 yet to be verified. Never infer a date from the sitting calendar alone.
 
 Members of the ACT Legislative Assembly, laid out as the South Australian files are, with an `act id` column.
-`people.csv` has `act id, title, first name, last name`; the **member id** is 10,000,000 plus the act id times ten plus a
+`people.csv` has `act id, title, first name, last name, dob`; the **member id** is 10,000,000 plus the act id times ten plus a
 digit. `fetch-act.rb` matches Hansard's names to these files:
 
 - A label gives the title and surname ("MS LEE", "Mr Parton"), and a division the first name and surname ("Elizabeth
@@ -449,7 +452,7 @@ Tasmanian debate source in this job. To load the files alone, run `php artisan h
 ### data/person-links.csv
 
 Marks people in different parliaments as the same person: a state member who was also federal, or who moved from one
-state to another. One row per state member who is linked. Columns: `person id, state, state id, name`.
+state to another. One row per state member who is linked. Columns: `person id, state, state id, name, source`.
 
 - **person id** - the id the person keeps on the site (`member.person_id`), which is the id of the person they are
   linked to. For someone who was ever federal, that is `10000` plus their `person count` in `data/people.csv`, so
@@ -458,6 +461,8 @@ state to another. One row per state member who is linked. Columns: `person id, s
 - **state** - the upper-case code for the corresponding data folder.
 - **state id** - the person's id in that state's own files, such as the `nsw id` in `data/nsw/people.csv`.
 - **name** - the person's name, so the file can be checked by eye. For NSW it must match `people.csv`.
+- **source** - where the link was checked, such as a parliament's former member page or the Australian Dictionary of
+  Biography. Older rows leave it blank.
 
 Federal members need no row, because their id is already the one in **person id**. Load the state's members again
 after changing this file (`hansard:load-state-members` with the state, such as `nsw`), which re-points their rows.
@@ -476,7 +481,8 @@ the state member by **state** and **state id**, and the other person by the **pe
 the script prints it. A pair between two states can be written from either side. Cite the source in the last
 column, such as a parliament's former member page or the Australian Dictionary of Biography, and say why the two
 can't be one person: dates of birth or death, or both sitting at the same time. In `person-unsure.csv`, say what
-would settle it instead.
+would settle it instead. A pair needs no row when both people have a **dob** and the dates differ, in a state's
+`people.csv` or the federal `birthday`.
 
 Check the files with:
 
@@ -484,10 +490,10 @@ Check the files with:
 bundle exec ./find-state-duplicates.rb --state=all --check
 ```
 
-It lists the full-name and middle-name matches that are in none of the three files, and exits 1 if there are any. CI
-runs it on every pull request, so new members' data fails until each new match is checked. `--linked` also lists
-the pairs already settled, tagged `[linked]`, `[different]` or `[unsure]`. Only `person-links.csv` changes what
-twfy loads.
+It lists the full-name and middle-name matches that are in none of the three files, and exits 1 if there are any.
+`--summary` prints only how many of those each house has; CI runs it that way on every pull request, so the count
+shows there as a warning without failing the build. `--linked` also lists the pairs already settled, tagged
+`[linked]`, `[different]` or `[unsure]`. Only `person-links.csv` changes what twfy loads.
 
 Workflows, as for the federal files:
 - **Someone leaves:** fill in the end date and reason on their last row.

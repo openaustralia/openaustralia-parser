@@ -167,7 +167,7 @@ RSpec.describe SaMembersFetcher do
     after { FileUtils.rm_rf(output) }
 
     it "heads people.csv with the sa id" do
-      expect(File.readlines(File.join(output, "people.csv")).first.chomp).to eq("sa id,title,first name,last name")
+      expect(File.readlines(File.join(output, "people.csv")).first.chomp).to eq("sa id,title,first name,last name,dob")
     end
   end
 end

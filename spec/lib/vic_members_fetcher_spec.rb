@@ -153,4 +153,16 @@ RSpec.describe VicMembersFetcher do
       expect(described_class.member_rows(people[1])[0][6..8]).to eq(["2.3.1999", "", "28.11.2014"])
     end
   end
+
+  describe ".write" do
+    let(:output) { Dir.mktmpdir }
+
+    before { described_class.write(output, people, review) }
+
+    after { FileUtils.rm_rf(output) }
+
+    it "heads people.csv with the vic id" do
+      expect(File.readlines(File.join(output, "people.csv")).first.chomp).to eq("vic id,title,first name,last name,dob")
+    end
+  end
 end
