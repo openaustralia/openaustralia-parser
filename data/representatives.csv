@@ -164,7 +164,7 @@ member count,person count,name,Division,State/Territory,Date of election,Type of
 166,,Warren George Entsch,Leichhardt,Qld,2.3.1996,,17.10.2007,retired,LIB
 167,,Gareth John Evans,Holt,Vic.,2.3.1996,,30.9.1999,resigned,ALP
 168,,Martyn John Evans,Bonython,SA,19.3.1994,by_election,9.10.2004,defeated,ALP
-169,,Richard David Conroy Evans,Capricornia,Qld,10.12.1977,,26.10.1984,retired,ALP
+169,,Douglas Nixon Everingham,Capricornia,Qld,10.12.1977,,26.10.1984,retired,ALP
 170,,Richard David Conroy Evans,Cowan,WA,13.3.1993,,3.10.1998,defeated,LIB
 171,,Paul Anthony Edward Everingham,Northern Territory,NT,1.12.1984,,5.6.1987,retired,LIB
 172,,John Joseph Fahey,Macarthur,NSW,2.3.1996,,8.10.2001,retired,LIB
@@ -868,3 +868,5 @@ member count,person count,name,Division,State/Territory,Date of election,Type of
 857,,Barnaby Joyce,New England,NSW,8.12.2025,changed_party,,still_in_office,PHON
 # Farrer By-Election
 858,,David Farley,Farrer,NSW,09.05.2026,by_election,,still_in_office,PHON
+# Doug Everingham's first term. His second is row 169
+859,,Douglas Nixon Everingham,Capricornia,Qld,30.9.1967,by_election,13.12.1975,defeated,ALP
