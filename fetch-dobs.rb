@@ -150,9 +150,15 @@ class DobFetcher
   def body(state, url)
     case state
     when "vic" then http_get(url)
-    when "wa" then client("wa") { WaChromeClient.new }.get(url).last
-    when "sa" then client("sa") { SaChromeClient.new }.get(url).last
+    when "wa" then checked(url, *client("wa") { WaChromeClient.new }.get(url))
+    when "sa" then checked(url, *client("sa") { SaChromeClient.new }.get(url))
     end
+  end
+
+  def checked(url, status, body)
+    raise Refused, "#{url} answered #{status}" if [403, 429].include?(status.to_i)
+
+    body
   end
 
   def client(state)

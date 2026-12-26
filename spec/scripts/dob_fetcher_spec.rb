@@ -180,6 +180,11 @@ RSpec.describe DobFetcher do
       it "reads the page through it, and closes it after" do
         expect { fetcher.run }.to output(/sa 2 Samuel Example: 1850-03-03\nCouldn't close the browser: gone/).to_stdout
       end
+
+      it "stops when the site refuses" do
+        allow(client).to receive(:get).and_return([429, "Too many requests"])
+        expect { fetcher.run }.to output(/sa: stopping, .* answered 429/).to_stdout
+      end
     end
 
     context "with a WA member" do
