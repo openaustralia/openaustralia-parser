@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewentries toplevelentries="5">
+  <viewentry>
+    <entrydata columnnumber="0" name="filemakermemberid"><text>500010</text></entrydata>
+    <entrydata columnnumber="1" name="$11"><text>Example, Ms Adelaide (Ada)</text></entrydata>
+  </viewentry>
+  <viewentry>
+    <entrydata columnnumber="0" name="filemakermemberid"><text>20</text></entrydata>
+    <entrydata columnnumber="1" name="$11"><text>Sample, Hon Bo</text></entrydata>
+  </viewentry>
+  <viewentry>
+    <entrydata columnnumber="0" name="filemakermemberid"><text>30</text></entrydata>
+    <entrydata columnnumber="1" name="$11"><text>Former, Cy</text></entrydata>
+  </viewentry>
+  <viewentry>
+    <entrydata columnnumber="0" name="filemakermemberid"><text>40</text></entrydata>
+    <entrydata columnnumber="1" name="$11"><text>Unclear, Dee</text></entrydata>
+  </viewentry>
+  <viewentry>
+    <entrydata columnnumber="0" name="filemakermemberid"><text>40</text></entrydata>
+    <entrydata columnnumber="1" name="$11"><text>Duplicate, Eli</text></entrydata>
+  </viewentry>
+</viewentries>

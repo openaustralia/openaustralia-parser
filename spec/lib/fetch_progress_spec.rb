@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "spec_helper"
+require "io/console"
 require "stringio"
 require "fetch_progress"
 
@@ -30,6 +31,7 @@ RSpec.describe FetchProgress do
   context "when the output is a terminal" do
     before do
       def output.tty? = true
+      def output.winsize = [24, 200]
       run
     end
 
@@ -77,6 +79,7 @@ RSpec.describe FetchProgress do
   context "when part of a day is fetched" do
     before do
       def output.tty? = true
+      def output.winsize = [24, 200]
       progress.plan("2011" => 2)
       progress.year("2011")
       now[0] += 60
@@ -93,6 +96,19 @@ RSpec.describe FetchProgress do
 
     it "says roughly how long the whole run has left" do
       expect(output.string).to include("About 3m left for all 2 chamber days")
+    end
+  end
+
+  context "when lines are wider than the terminal" do
+    before do
+      def output.tty? = true
+      def output.winsize = [24, 20]
+      progress.doing("x" * 30)
+      progress.write("a log line\n")
+    end
+
+    it "moves up over every row they wrapped onto" do
+      expect(output.string).to include("\e[3F\e[J")
     end
   end
 end

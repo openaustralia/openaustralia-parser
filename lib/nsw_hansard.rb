@@ -24,6 +24,9 @@ class NswHansard
     "Legislative Council" => "nsw_legislative_council_debates"
   }.freeze
 
+  # Topic ids name files and go into request URLs, so nothing else is accepted from the table of contents.
+  TOPIC_ID = /\AHANSARD-[0-9-]+\z/
+
   def code = "nsw"
   def name = "New South Wales"
   def delay = 0.5
@@ -78,6 +81,9 @@ class NswHansard
   def fragment_ids(toc)
     ids = Nokogiri::XML(toc).xpath("//topic[@uid]").map { |topic| topic["uid"] }.uniq
     raise Error, "The table of contents lists no topics" if ids.empty?
+
+    unexpected = ids.grep_v(TOPIC_ID)
+    raise Error, "The table of contents lists an unexpected topic id #{unexpected.first.inspect}" unless unexpected.empty?
 
     ids
   end

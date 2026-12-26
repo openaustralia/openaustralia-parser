@@ -84,17 +84,22 @@ bundle exec ./parse-members.rb --no-load   # data-file sanity checks, no DB writ
 bundle exec ./postcodes.rb --no-load
 bundle exec rake db:stats / db:backup / db:validate_encoding
 script/console                       # loads lib/**/*.rb into IRB
+qlty check --upstream origin/main    # the issues the PR's "qlty check" status counts
+qlty check --all                     # every file, not just this branch's changes
 ```
+
+Qlty checks every PR with the linters in `.qlty/qlty.toml` (zizmor, RuboCop, osv-scanner and others), and the `test` job
+uploads coverage to it. Its results page on qlty.sh needs a sign-in, so run the Qlty CLI (`curl https://qlty.sh | sh`)
+to see the issues behind a failing status.
 
 `bin/run <script>` is the production wrapper (picks the Ruby manager, dispatches .rb/.pl/.php); you don't need it
 locally.
 
 ## CI
 
-`.github/workflows/ruby.yaml` runs on every push/PR **on this branch** (`convert/hpricot-nokogiri`) - not yet on
-`main`, see the Gotchas entry below for why that matters. Two jobs: `test` (`bundle exec rspec` against a real
-MySQL service container) and `scripts` (`parse-members.rb --no-load`, `postcodes.rb --no-load`). A third, `lint`
-(RuboCop), exists in the file but is commented out - run `make lint` yourself, CI won't catch it.
+`.github/workflows/ruby.yaml` runs on every pull request and on pushes to `main`. Two jobs: `test` (`bundle exec rspec`
+against a real MySQL service container) and `scripts` (`parse-members.rb --no-load`, `postcodes.rb --no-load`). A third,
+`lint` (RuboCop), is in the file but commented out, so run `make lint` yourself.
 
 ## Structure
 
@@ -110,15 +115,10 @@ MySQL service container) and `scripts` (`parse-members.rb --no-load`, `postcodes
 
 ## Gotchas
 
-- **Hpricot is gone, Nokogiri is the HTML parser throughout** (PR #253 converted it fully, not just
-  `parse-member-links.rb` as earlier noted here). Titles/subtitles built by hand for raw XML insertion (eg
-  `lib/hansard_day.rb`'s `title`/`subtitle`/`title_tag_value`) go through `numeric_entities` before use - Nokogiri's
-  entity output is inconsistent (numeric ref, named HTML entity, or literal UTF-8 char depending on the surrounding
+- **Nokogiri is the HTML parser throughout.** Titles and subtitles built by hand for raw XML insertion (for example
+  `lib/hansard_day.rb`'s `title`/`subtitle`/`title_tag_value`) go through `numeric_entities` before use. Nokogiri's
+  entity output is inconsistent (numeric ref, named HTML entity or literal UTF-8 character, depending on the surrounding
   markup), and raw-appended text has to be deterministically XML-safe regardless.
-- **CI (see above) is branch-specific, not yet on `main`.** It was added directly on `convert/hpricot-nokogiri`;
-  a separate, earlier attempt at GitHub Actions (PR #252) closed unmerged. `.travis.yml` is gone entirely now too
-  (removed, not just dead). Once this branch merges, check `.github/workflows/` directly rather than trusting this
-  note - it'll be stale the moment `main`'s CI story changes again.
 - `APP_ENV` is inferred from the working directory path (`/production/` or `/staging/` in `Dir.pwd`), defaulting to
   development; specs force `test`.
 - `export-comments.rb` / `import-comments.rb` `require "mysql"`, which isn't in the Gemfile (`mysql2` is), and

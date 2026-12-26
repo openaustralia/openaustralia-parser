@@ -186,13 +186,67 @@ bundle exec ./fetch-vic-members.rb tmp/vic-data
 
 In twfy, `make docker-load-vic-members` then `make docker-load-vic` load them into the dev database.
 
-`vic-photos.rb` puts the Parliament's photo of each person in `data/vic` into twfy's images folder (`FILEIMAGEPATH`),
-in the three sizes `member-images.rb` makes for federal members, named by their OpenAustralia person id. A linked
-person's federal photo is kept, and, as for federal members, a photo already there in every size isn't fetched again.
-Pass `--output-dir` to write somewhere else.
+`vic-photos.rb` puts the photo from each `data/vic` person's profile page on the Parliament's site into twfy's images
+folder (`FILEIMAGEPATH`), in the three sizes `member-images.rb` makes for federal members, named by their OpenAustralia
+person id. A linked person's federal photo is kept, and, as for federal members, a photo already there in every size
+isn't fetched again, so a rerun on the server only fetches the missing ones. Pass `--force` to fetch every photo again,
+and `--output-dir` to write somewhere else.
 
 ```
 bundle exec ./vic-photos.rb
+```
+
+### Western Australian Hansard
+
+The Parliament of Western Australia publishes each chamber's sitting day as one XML file, from April 2021 on (earlier
+days are PDFs only). Its whole site is behind the same kind of firewall as South Australia's, and sends the XML as a
+download, so `fetch-wa.rb` opens a page in a headless Chrome to pass the firewall's check and asks for each file from
+inside it. It saves the day, with the sitting calendar's entry for it, under `orig/wa_*_debates`. A day saved in its
+final form is not fetched again unless you pass `--refetch`; one saved as a draft is fetched again until it is final.
+
+```
+bundle exec ./fetch-wa.rb 2026-11-01 2026-11-30
+```
+
+The scheduled update starts in 2021, preferring XML to full-day PDFs. Three Assembly links in
+2021–23 are multi-day estimates supplements. On 23 May 2024 it uses the published XML in place of the supplement.
+For a manual earlier run set STATE_FIRST_YEAR or use the offline archive option. Availability varies by
+year. The [historical archive](https://www.parliament.wa.gov.au/hansard/hansard1870to1995.nsf/)
+and the modern calendar are separate systems. An empty calendar does not establish that the house did not sit.
+A December 2026 calendar check found 7,400 PDF-only Council days from 5 December 1870 and 7,695
+PDF-only Assembly days from 20 January 1891. The 1890 calendar was empty. Both houses first listed XML
+on 29 April 2021. The calendar still has PDF-only days in 2024. Fetch those at
+`/hansard/daily/{houseCode}/{date}`. A listing does not guarantee readable text or accurate OCR.
+
+```sh
+DRY_RUN=1 ../twfy/scripts/stateupdate wa
+STATE_BACKFILL_LIMIT=3 ../twfy/scripts/stateupdate wa
+WA_OFFLINE=1 WA_ARCHIVE_DIR=/absolute/path/to/full-days ../twfy/scripts/stateupdate wa
+```
+
+Manual and scheduled WA downloads share the same lock under `state-imports/wa.lock`. If another update is running, retry after it finishes.
+The first run rechecks older PDF receipts. For pages without text, Poppler’s `pdftoppm` must confirm a blank page. A visible scan requires manual OCR review.
+
+For offline imports, save complete original sitting days as `YYYYMMDD_Council.pdf` or
+`YYYYMMDD_Assembly.pdf`, one per chamber and date. Session filenames such as
+`A38 S1 20100223 All.pdf` are also recognised. The directory can have subdirectories and mix older and newer PDFs,
+including dates from April 2021 onwards. Omit `WA_OFFLINE` to supplement the live index. For each chamber
+and date, the update prefers live XML, then a live full-day PDF, then a local PDF if the calendar has neither.
+The update needs Poppler's `pdftotext` and `pdftoppm`. It keeps each PDF,
+writes page headings, recognises named speeches and preserves unrecognised text without assigning it
+to a speaker. Check scans and multi-column pages against the originals before publishing. Scans without
+a usable text layer need OCR and review before import. Never substitute a single speech or a proof for a day.
+
+In twfy, `make docker-load-wa-members` then `make docker-load-wa` load the members and Hansard into the dev database.
+
+`wa-photos.rb` puts the photo each member's Biographical Register entry shows into twfy's images folder
+(`FILEIMAGEPATH`), as `vic-photos.rb` does for Victoria, for each person in `data/wa`. It reads the entries
+`fetch-wa-members.rb` kept in `tmp/wa-members` and fetches only those missing, a second apart. A linked person's
+federal photo is kept, and a photo already there in every size isn't read again. Pass `--output-dir` to write
+somewhere else.
+
+```
+bundle exec ./wa-photos.rb
 ```
 
 ### South Australian Hansard and members
@@ -215,6 +269,20 @@ bundle exec ./fetch-sa-members.rb tmp/sa-data
 ```
 
 In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into the dev database.
+
+### Northern Territory Assembly documents
+
+See [Northern Territory Assembly documents](docs/nt-assembly-documents.md) for downloading the ministry and shadow
+ministry PDFs and the suspended-members spreadsheet, including the browser-assisted approach. Download Territory
+Stories debate PDFs with their source metadata, CC BY terms and citations using:
+
+```sh
+ruby fetch-nt-pdfs.rb ../nt-assembly-documents/nt-debates
+```
+
+NT Hansard runs by hand only, with `fetch-nt-pdfs.rb` then `parse-nt.rb`: `sync-state.rb` refuses `nt`, so twfy's
+`scripts/stateupdate` won't fetch or parse NT PDFs on the server until the PDF parsing is sandboxed
+([openaustralia/openaustralia#1187](https://github.com/openaustralia/openaustralia/issues/1187)).
 
 ### ACT Hansard
 
@@ -330,6 +398,15 @@ make services-up                 # Start MySQL via Docker, if it isn't running
 EXCLUDE_NEWS=1 bundle exec rspec # as CI does; the sitemap's news section needs PHP
 bundle exec rubocop
 make down                        # Stop MySQL (make clobber also deletes its data)
+```
+
+[Qlty](https://qlty.sh) checks every pull request and shows its test coverage. To see the issues it finds without
+signing in to qlty.sh, install the [Qlty CLI](https://qlty.sh/docs) and run it:
+
+```bash
+curl https://qlty.sh | sh          # install the Qlty CLI
+qlty check --upstream origin/main  # the issues the pull request's check reports
+qlty check --all                   # every file, not just your branch's changes
 ```
 
 The specs load the schema from `../twfy/db/schema.sql` if you have it, else from `spec/fixtures/schema.sql`.

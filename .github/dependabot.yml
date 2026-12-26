@@ -1,0 +1,13 @@
+---
+version: 2
+updates:
+  - package-ecosystem: "gomod"
+    directory: "/tools/pull-xml"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    groups:
+      go:
+        patterns:
+          - "*"

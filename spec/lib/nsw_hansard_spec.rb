@@ -356,6 +356,15 @@ RSpec.describe NswHansard do
       end
     end
 
+    context "when a topic id is not a Hansard document id" do
+      before { stub_request(:get, "#{base}/daily/tableofcontents/HANSARD-1-10").to_return(body: toc("../../../evil")) }
+
+      it "stops without asking for it" do
+        expect { fetch_day }.to raise_error(described_class::Error, /unexpected topic id/)
+        expect(WebMock).not_to have_requested(:get, %r{daily/fragment})
+      end
+    end
+
     context "when a fragment is not XML" do
       before { stub_request(:get, "#{base}/daily/fragment/HANSARD-1-11").to_return(body: "<p>Service unavailable") }
 
@@ -471,6 +480,13 @@ RSpec.describe NswHansard do
       expect(refetch_day(:proof)).to eq(counts(fetched: 1, skipped: 1))
     end
 
+    it "asks for the listing again, so a finalised day is no longer a proof" do
+      correct_the_draft
+      refetch_day(:proof)
+
+      expect(JSON.parse(File.read(File.join(assembly_day, "event.json")))["Uncorrected"]).to be(false)
+    end
+
     it "asks for the proof day's topics again" do
       WebMock.reset_executed_requests!
       refetch_day(:proof)
@@ -524,6 +540,15 @@ RSpec.describe NswHansard do
         WebMock.reset_executed_requests!
         fetcher_on(Date.new(2026, 12, 21), refetch: :all).fetch(Date.new(2026, 2, 1), Date.new(2026, 2, 28))
         expect(WebMock).to have_requested(:get, "#{base}/year/2026").once
+      end
+    end
+
+    context "when the Parliament answers with something that is not a listing" do
+      before { stub_request(:get, "#{base}/year/2026").to_return(body: "<html>Unavailable</html>") }
+
+      it "does not cache it" do
+        expect { fetch_day }.to raise_error(described_class::Error, /not JSON/)
+        expect(File).not_to exist(File.join(output_dir, "orig", "nsw_listings", "2026.json"))
       end
     end
 

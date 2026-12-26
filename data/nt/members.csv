@@ -1,0 +1,187 @@
+member id,nt id,name,chamber,electorate,party,date of election,type of election,date ceased to be a member,reason
+6000011,1,Bernard Kilgariff,Legislative Assembly,Alice Springs,Country Liberal Party,19.10.1974,"",12.11.1975,""
+6000021,2,George Manuell,Legislative Assembly,Alice Springs,Country Liberal Party,7.2.1976,"",12.8.1977,general_election
+6000031,3,Rupert Kentish,Legislative Assembly,Arnhem,Country Liberal Party,19.10.1974,"",12.8.1977,general_election
+6000041,4,Ian Tuxworth,Legislative Assembly,Barkly,Country Liberal Party,19.10.1974,"",6.3.1987,general_election
+6000043,4,Ian Tuxworth,Legislative Assembly,Barkly,National Party,7.3.1987,"",26.10.1990,general_election
+6000051,5,Nicholas Dondas,Legislative Assembly,Casuarina,Country Liberal Party,19.10.1974,"",3.6.1994,general_election
+6000061,6,John MacFarlane,Legislative Assembly,Elsey,Country Liberal Party,19.10.1974,"",2.12.1983,general_election
+6000071,7,Grant Tambling,Legislative Assembly,Fannie Bay,Country Liberal Party,19.10.1974,"",12.8.1977,general_election
+6000081,8,James Robertson,Legislative Assembly,Gillen,Country Liberal Party,19.10.1974,"",2.12.1983,general_election
+6000083,8,James Robertson,Legislative Assembly,Araluen,Country Liberal Party,3.12.1983,"",27.3.1986,resigned
+6000091,9,Paul Everingham,Legislative Assembly,Jingili,Country Liberal Party,19.10.1974,"",22.10.1984,""
+6000101,10,Roger Steele,Legislative Assembly,Ludmilla,Country Liberal Party,19.10.1974,"",2.12.1983,general_election
+6000103,10,Roger Steele,Legislative Assembly,Elsey,Country Liberal Party,3.12.1983,"",6.3.1987,general_election
+6000111,11,David Pollock,Legislative Assembly,Macdonnell,Country Liberal Party,19.10.1974,"",12.8.1977,general_election
+6000121,12,Roger Ryan,Legislative Assembly,Millner,Country Liberal Party,19.10.1974,"",12.8.1977,general_election
+6000131,13,Dawn Lawrie,Legislative Assembly,Nightcliff,Independent,19.10.1974,"",2.12.1983,general_election
+6000141,14,Milton Ballantyne,Legislative Assembly,Nhulunbuy,Country Liberal Party,19.10.1974,"",6.6.1980,general_election
+6000151,15,Ronald Withnall,Legislative Assembly,Port Darwin,Independent,19.10.1974,"",12.8.1977,general_election
+6000161,16,Elizabeth Andrew,Legislative Assembly,Sanderson,Country Liberal Party,19.10.1974,"",12.8.1977,general_election
+6000171,17,Roger Vale,Legislative Assembly,Stuart,Country Liberal Party,19.10.1974,"",2.12.1983,general_election
+6000173,17,Roger Vale,Legislative Assembly,Braitling,Country Liberal Party,3.12.1983,"",3.6.1994,general_election
+6000181,18,Marshall Perron,Legislative Assembly,Stuart Park,Country Liberal Party,19.10.1974,"",2.12.1983,general_election
+6000183,18,Marshall Perron,Legislative Assembly,Fannie Bay,Country Liberal Party,3.12.1983,"",29.5.1995,""
+6000191,19,Hyacinth Tungutalum,Legislative Assembly,Tiwi,Country Liberal Party,19.10.1974,"",12.8.1977,general_election
+6000201,20,Goff Letts,Legislative Assembly,Victoria River,Country Liberal Party,19.10.1974,"",12.8.1977,general_election
+6000211,21,Rod Oliver,Legislative Assembly,Alice Springs,Country Liberal Party,13.8.1977,"",6.6.1980,general_election
+6000221,22,Bob Collins,Legislative Assembly,Arnhem,Australian Labor Party,13.8.1977,"",2.12.1983,general_election
+6000223,22,Bob Collins,Legislative Assembly,Arafura,Australian Labor Party,3.12.1983,"",6.3.1987,general_election
+6000231,23,Pamela O’Neil,Legislative Assembly,Fannie Bay,Australian Labor Party,13.8.1977,"",2.12.1983,general_election
+6000241,24,Neville Perkins,Legislative Assembly,Macdonnell,Australian Labor Party,13.8.1977,"",6.3.1981,resigned
+6000251,25,Jonathan Isaacs,Legislative Assembly,Millner,Australian Labor Party,13.8.1977,"",2.11.1981,""
+6000261,26,Tom Harris,Legislative Assembly,Port Darwin,Country Liberal Party,13.8.1977,"",26.10.1990,general_election
+6000271,27,June D’Rozario,Legislative Assembly,Sanderson,Australian Labor Party,13.8.1977,"",2.12.1983,general_election
+6000281,28,Noel Purich,Legislative Assembly,Tiwi,Country Liberal Party,13.8.1977,"",2.12.1983,general_election
+6000283,28,Noel Purich,Legislative Assembly,Koolpinyah,Country Liberal Party,3.12.1983,"",6.3.1987,general_election
+6000284,28,Noel Purich,Legislative Assembly,Nelson,Independent,4.6.1994,"",29.8.1997,general_election
+6000291,29,Jack Doolan,Legislative Assembly,Victoria River,Australian Labor Party,13.8.1977,"",2.12.1983,general_election
+6000301,30,Denis Collins,Legislative Assembly,Alice Springs,Country Liberal Party,7.6.1980,"",2.12.1983,general_election
+6000303,30,Denis Collins,Legislative Assembly,Sadadeen,Country Liberal Party,3.12.1983,"",6.3.1987,general_election
+6000304,30,Denis Collins,Legislative Assembly,Sadadeen,Independent,7.3.1987,"",26.10.1990,general_election
+6000305,30,Denis Collins,Legislative Assembly,Greatorex,Independent,27.10.1990,"",3.6.1994,general_election
+6000311,31,Neil Bell,Legislative Assembly,Macdonnell,Australian Labor Party,28.3.1981,"",29.8.1997,general_election
+6000321,32,Terry Smith,Legislative Assembly,Millner,Australian Labor Party,21.11.1981,"",21.11.1991,resigned
+6000331,33,Daniel Leo,Legislative Assembly,Nhulunbuy,Australian Labor Party,7.6.1980,"",26.10.1990,general_election
+6000341,34,Eric Poole,Legislative Assembly,Araluen,Country Liberal Party,19.4.1986,"",17.8.2001,general_election
+6000351,35,Wesley Lanhupuy,Legislative Assembly,Arnhem,Australian Labor Party,3.12.1983,"",29.8.1997,resigned
+6000361,36,Barry Coulter,Legislative Assembly,Berrimah,Country Liberal Party,3.12.1983,"",6.3.1987,general_election
+6000363,36,Barry Coulter,Legislative Assembly,Palmerston,Country Liberal Party,7.3.1987,"",29.8.1997,general_election
+6000364,36,Barry Coulter,Legislative Assembly,Blain,Country Liberal Party,30.8.1997,"",18.6.1999,resigned
+6000371,37,Ray Hanrahan,Legislative Assembly,Flynn,Country Liberal Party,3.12.1983,"",15.8.1988,resigned
+6000381,38,Rick Setter,Legislative Assembly,Jingili,Country Liberal Party,15.12.1984,"",29.8.1997,general_election
+6000391,39,Michael Palmer,Legislative Assembly,Leanyer,Country Liberal Party,3.12.1983,"",6.3.1987,general_election
+6000393,39,Michael Palmer,Legislative Assembly,Karama,Country Liberal Party,7.3.1987,"",17.8.2001,general_election
+6000401,40,Colin Firmin,Legislative Assembly,Ludmilla,Country Liberal Party,3.12.1983,"",26.10.1990,general_election
+6000411,41,Stephen Hatton,Legislative Assembly,Nightcliff,Country Liberal Party,3.12.1983,"",17.8.2001,general_election
+6000421,42,Daryl Manzie,Legislative Assembly,Sanderson,Country Liberal Party,3.12.1983,"",17.8.2001,general_election
+6000431,43,Brian Ede,Legislative Assembly,Stuart,Australian Labor Party,3.12.1983,"",29.8.1997,general_election
+6000441,44,Terry McCarthy,Legislative Assembly,Victoria River,Country Liberal Party,3.12.1983,"",26.10.1990,general_election
+6000443,44,Terry McCarthy,Legislative Assembly,Goyder,Country Liberal Party,27.10.1990,"",17.8.2001,general_election
+6000451,45,Frederick Finch,Legislative Assembly,Wagaman,Country Liberal Party,3.12.1983,"",6.3.1987,general_election
+6000453,45,Frederick Finch,Legislative Assembly,Leanyer,Country Liberal Party,7.3.1987,"",29.8.1997,general_election
+6000461,46,Donald Dale,Legislative Assembly,Wanguri,Country Liberal Party,3.12.1983,"",27.7.1989,resigned
+6000471,47,Stanley Tipiloura,Legislative Assembly,Arafura,Australian Labor Party,7.3.1987,"",20.9.1992,died
+6000481,48,Enzo Floreani,Legislative Assembly,Flynn,National Party,10.9.1988,"",26.10.1990,general_election
+6000491,49,Michael Reed,Legislative Assembly,Katherine,Country Liberal Party,7.3.1987,"",17.6.2005,resigned
+6000501,50,Noel Padgham-Purich,Legislative Assembly,Koolpinyah,Independent,7.3.1987,"",26.10.1990,general_election
+6000503,50,Noel Padgham-Purich,Legislative Assembly,Nelson,Independent,27.10.1990,"",3.6.1994,general_election
+6000511,51,John Bailey,Legislative Assembly,Wanguri,Australian Labor Party,19.8.1989,"",18.6.1999,resigned
+6000521,52,Maurice Rioli,Legislative Assembly,Arafura,Australian Labor Party,7.11.1992,"",17.8.2001,general_election
+6000531,53,Maggie Hickey,Legislative Assembly,Barkly,Australian Labor Party,27.10.1990,"",17.8.2001,general_election
+6000541,54,Maxwell Ortmann,Legislative Assembly,Brennan,Country Liberal Party,27.10.1990,"",3.6.1994,general_election
+6000551,55,Kenneth Parish,Legislative Assembly,Millner,Australian Labor Party,7.12.1991,"",3.6.1994,general_election
+6000561,56,Sydney Stirling,Legislative Assembly,Nhulunbuy,Australian Labor Party,27.10.1990,"",8.8.2008,retired
+6000571,57,Shane Stone,Legislative Assembly,Port Darwin,Country Liberal Party,27.10.1990,"",21.2.2000,""
+6000581,58,Gary Cartwright,Legislative Assembly,Victoria River,Australian Labor Party,27.10.1990,"",3.6.1994,general_election
+6000591,59,Jack Ah Kit,Legislative Assembly,Arnhem,Australian Labor Party,7.10.1995,"",17.6.2005,general_election
+6000601,60,Loraine Braham,Legislative Assembly,Braitling,Country Liberal Party,4.6.1994,"",17.8.2001,general_election
+6000603,60,Loraine Braham,Legislative Assembly,Braitling,Independent,18.8.2001,"",8.8.2008,retired
+6000611,61,Denis Burke,Legislative Assembly,Brennan,Country Liberal Party,4.6.1994,"",17.6.2005,general_election
+6000621,62,Peter Adamson,Legislative Assembly,Casuarina,Country Liberal Party,4.6.1994,"",17.8.2001,general_election
+6000631,63,Clare Martin,Legislative Assembly,Fannie Bay,Australian Labor Party,17.6.1995,"",8.8.2008,general_election
+6000641,64,Richard Lim,Legislative Assembly,Greatorex,Country Liberal Party,4.6.1994,"",9.7.2007,resigned
+6000651,65,Philip Mitchell,Legislative Assembly,Millner,Country Liberal Party,4.6.1994,"",17.8.2001,general_election
+6000661,66,Peter Toyne,Legislative Assembly,Stuart,Australian Labor Party,28.9.1996,"",4.9.2006,resigned
+6000671,67,Timothy Baldwin,Legislative Assembly,Victoria River,Country Liberal Party,4.6.1994,"",17.8.2001,general_election
+6000673,67,Timothy Baldwin,Legislative Assembly,Daly,Country Liberal Party,18.8.2001,"",17.6.2005,general_election
+6000681,68,Terry Mills,Legislative Assembly,Blain,Country Liberal Party,31.7.1999,"",21.2.2014,resigned
+6000683,68,Terry Mills,Legislative Assembly,Blain,Independent,27.8.2016,"",22.8.2020,general_election_standing
+6000691,69,Stephen Dunham,Legislative Assembly,Drysdale,Country Liberal Party,30.8.1997,"",17.6.2005,general_election
+6000701,70,Steve Balch,Legislative Assembly,Jingili,Country Liberal Party,30.8.1997,"",17.8.2001,general_election
+6000711,71,John Elferink,Legislative Assembly,Macdonnell,Country Liberal Party,30.8.1997,"",17.8.2001,general_election
+6000713,71,John Elferink,Legislative Assembly,MacDonnell,Country Liberal Party,18.8.2001,"",17.6.2005,general_election
+6000714,71,John Elferink,Legislative Assembly,Port Darwin,Country Liberal Party,9.8.2008,"",26.8.2016,retired
+6000721,72,Chris Lugg,Legislative Assembly,Nelson,Country Liberal Party,30.8.1997,"",17.8.2001,general_election
+6000731,73,Susan Carter,Legislative Assembly,Port Darwin,Country Liberal Party,30.8.1997,"",17.6.2005,general_election
+6000741,74,Paul Henderson,Legislative Assembly,Wanguri,Australian Labor Party,30.8.1997,"",25.1.2013,retired
+6000751,75,Marion Scrymgour,Legislative Assembly,Arafura,Australian Labor Party,18.8.2001,"",24.8.2012,retired
+6000761,76,Jodeen Carney,Legislative Assembly,Araluen,Country Liberal Party,18.8.2001,"",3.9.2010,resigned
+6000771,77,Elliot McAdam,Legislative Assembly,Barkly,Australian Labor Party,18.8.2001,"",8.8.2008,retired
+6000781,78,Kon Vatskalis,Legislative Assembly,Casuarina,Australian Labor Party,18.8.2001,"",18.9.2014,retired
+6000791,79,Peter Maley,Legislative Assembly,Goyder,Country Liberal Party,18.8.2001,"",17.6.2005,general_election
+6000801,80,Christopher Burns,Legislative Assembly,Johnston,Australian Labor Party,18.8.2001,"",24.8.2012,retired
+6000811,81,Delia Lawrie,Legislative Assembly,Karama,Australian Labor Party,18.8.2001,"",26.8.2016,general_election
+6000821,82,Christina Miller,Legislative Assembly,Katherine,Country Liberal Party,4.10.2003,"",21.7.2008,retired
+6000831,83,Matthew Bonson,Legislative Assembly,Millner,Australian Labor Party,18.8.2001,"",8.8.2008,general_election
+6000841,84,Gerry Wood,Legislative Assembly,Nelson,Independent,18.8.2001,"",22.8.2020,retired
+6000851,85,Jane Aagaard,Legislative Assembly,Nightcliff,Australian Labor Party,18.8.2001,"",24.8.2012,retired
+6000861,86,Len Kiely,Legislative Assembly,Sanderson,Australian Labor Party,18.8.2001,"",8.8.2008,general_election
+6000871,87,Malandirri McCarthy,Legislative Assembly,Arnhem,Australian Labor Party,18.6.2005,"",24.8.2012,general_election
+6000881,88,James Burke,Legislative Assembly,Brennan,Australian Labor Party,18.6.2005,"",8.8.2008,general_election
+6000891,89,Rob Knight,Legislative Assembly,Daly,Australian Labor Party,18.6.2005,"",24.8.2012,general_election
+6000901,90,Chris Natt,Legislative Assembly,Drysdale,Australian Labor Party,18.6.2005,"",8.8.2008,general_election
+6000911,91,Ted Warren,Legislative Assembly,Goyder,Australian Labor Party,18.6.2005,"",8.8.2008,general_election
+6000921,92,Mathew Conlan,Legislative Assembly,Greatorex,Country Liberal Party,18.6.2005,"",26.8.2016,retired
+6000931,93,Alison Anderson,Legislative Assembly,Macdonnell,Australian Labor Party,18.6.2005,"",24.8.2012,general_election
+6000933,93,Alison Anderson,Legislative Assembly,Namatjira,Independent,25.8.2012,"",26.8.2016,resigned
+6000941,94,Kerry Sacilotto,Legislative Assembly,Port Darwin,Australian Labor Party,18.6.2005,"",8.8.2008,general_election
+6000951,95,Karl Hampton,Legislative Assembly,Stuart,Australian Labor Party,23.9.2006,"",24.8.2012,general_election
+6000961,96,Robyn Lambley,Legislative Assembly,Araluen,Country Liberal Party,9.10.2010,"",24.8.2012,general_election
+6000963,96,Robyn Lambley,Legislative Assembly,Araluen,Independent,25.8.2012,"",21.8.2020,general_election
+6000964,96,Robyn Lambley,Legislative Assembly,Araluen,Territory Alliance,22.8.2020,"",23.8.2024,general_election
+6000965,96,Robyn Lambley,Legislative Assembly,Araluen,Independent,24.8.2024,"","",""
+6000971,97,Gerald McCarthy,Legislative Assembly,Barkly,Australian Labor Party,9.8.2008,"",22.8.2020,retired
+6000981,98,Adam Giles,Legislative Assembly,Braitling,Country Liberal Party,9.8.2008,"",26.8.2016,general_election
+6000991,99,Peter Chandler,Legislative Assembly,Brennan,Country Liberal Party,9.8.2008,"",26.8.2016,general_election
+6001001,100,Ross Bohlin,Legislative Assembly,Drysdale,Country Liberal Party,9.8.2008,"",24.8.2012,general_election
+6001011,101,Michael Gunner,Legislative Assembly,Fannie Bay,Australian Labor Party,9.8.2008,"",27.7.2024,resigned
+6001021,102,David Tollner,Legislative Assembly,Fong Lim,Country Liberal Party,9.8.2008,"",26.8.2016,general_election
+6001031,103,Kezia Purick,Legislative Assembly,Goyder,Country Liberal Party,9.8.2008,"",24.8.2012,general_election
+6001033,103,Kezia Purick,Legislative Assembly,Goyder,Independent,25.8.2012,"",24.8.2024,general_election
+6001041,104,Willem Holthe,Legislative Assembly,Katherine,Country Liberal Party,9.8.2008,"",26.8.2016,general_election
+6001051,105,Lynne Walker,Legislative Assembly,Nhulunbuy,Australian Labor Party,9.8.2008,"",26.8.2016,general_election
+6001061,106,Peter Styles,Legislative Assembly,Sanderson,Country Liberal Party,9.8.2008,"",26.8.2016,general_election
+6001071,107,Francis Kurrupuwu,Legislative Assembly,Arafura,Country Liberal Party,25.8.2012,"",26.8.2016,resigned
+6001081,108,Larisa Lee,Legislative Assembly,Arnhem,Independent,25.8.2012,"",26.8.2016,resigned
+6001091,109,Nathan Barrett,Legislative Assembly,Blain,Country Liberal Party,12.4.2014,"",26.8.2016,general_election
+6001101,110,Lauren Moss,Legislative Assembly,Casuarina,Australian Labor Party,18.10.2014,"",24.8.2024,general_election
+6001111,111,Gary Higgins,Legislative Assembly,Daly,Country Liberal Party,25.8.2012,"",22.8.2020,retired
+6001121,112,Lia Finocchiaro,Legislative Assembly,Drysdale,Country Liberal Party,25.8.2012,"",26.8.2016,general_election
+6001123,112,Lia Finocchiaro,Legislative Assembly,Spillett,Country Liberal Party,27.8.2016,"","",""
+6001131,113,Ken Vowles,Legislative Assembly,Johnston,Australian Labor Party,25.8.2012,"",31.1.2020,resigned
+6001141,114,Natasha Fyles,Legislative Assembly,Nightcliff,Australian Labor Party,25.8.2012,"",24.8.2024,general_election
+6001151,115,Bess Price,Legislative Assembly,Stuart,Country Liberal Party,25.8.2012,"",26.8.2016,general_election
+6001161,116,Nicole Manison,Legislative Assembly,Wanguri,Australian Labor Party,16.2.2013,"",24.8.2024,general_election
+6001171,117,Lawrence Costa,Legislative Assembly,Arafura,Australian Labor Party,27.8.2016,"",17.12.2022,died
+6001181,118,Selena Uibo,Legislative Assembly,Arnhem,Australian Labor Party,27.8.2016,"","",""
+6001191,119,Dale Wakefield,Legislative Assembly,Braitling,Australian Labor Party,27.8.2016,"",22.8.2020,general_election_standing
+6001201,120,Tony Sievers,Legislative Assembly,Brennan,Australian Labor Party,27.8.2016,"",22.8.2020,general_election_standing
+6001211,121,Eva Lawler,Legislative Assembly,Drysdale,Australian Labor Party,27.8.2016,"",24.8.2024,general_election
+6001221,122,Jeff Collins,Legislative Assembly,Fong Lim,Australian Labor Party,27.8.2016,"",22.8.2020,general_election_standing
+6001231,123,Joel Bowden,Legislative Assembly,Johnston,Australian Labor Party,29.2.2020,"",24.8.2024,general_election
+6001241,124,Ngaree Ah Kit,Legislative Assembly,Karama,Australian Labor Party,27.8.2016,"",24.8.2024,general_election
+6001251,125,Sandra Nelson,Legislative Assembly,Katherine,Australian Labor Party,27.8.2016,"",22.8.2020,retired
+6001261,126,Chansey Paech,Legislative Assembly,Namatjira,Australian Labor Party,27.8.2016,"",21.8.2020,general_election
+6001263,126,Chansey Paech,Legislative Assembly,Gwoja,Australian Labor Party,22.8.2020,"","",""
+6001271,127,Yingiya Guyula,Legislative Assembly,Nhulunbuy,Independent,27.8.2016,"",21.8.2020,general_election
+6001273,127,Yingiya Guyula,Legislative Assembly,Mulka,Independent,22.8.2020,"",19.8.2026,resigned
+6001281,128,Paul Kirby,Legislative Assembly,Port Darwin,Australian Labor Party,27.8.2016,"",24.8.2024,general_election
+6001291,129,Kate Worden,Legislative Assembly,Sanderson,Australian Labor Party,27.8.2016,"",24.8.2024,general_election
+6001301,130,Scott McConnell,Legislative Assembly,Stuart,Independent,27.8.2016,"",22.8.2020,general_election_standing
+6001311,131,Manuel Brown,Legislative Assembly,Arafura,Australian Labor Party,24.8.2024,"","",""
+6001321,132,Steven Edgington,Legislative Assembly,Barkly,Country Liberal Party,22.8.2020,"","",""
+6001331,133,Mark Turner,Legislative Assembly,Blain,Australian Labor Party,22.8.2020,"",24.8.2024,general_election
+6001341,134,Marie-Clare Boothby,Legislative Assembly,Brennan,Country Liberal Party,22.8.2020,"","",""
+6001351,135,Josh Burgoyne,Legislative Assembly,Braitling,Country Liberal Party,22.8.2020,"","",""
+6001361,136,Ian Sloan,Legislative Assembly,Daly,Country Liberal Party,22.8.2020,"",19.8.2021,resigned
+6001371,137,Dheran Young,Legislative Assembly,Daly,Australian Labor Party,11.9.2021,"","",""
+6001381,138,Brent Potter,Legislative Assembly,Fannie Bay,Australian Labor Party,30.7.2022,"",24.8.2024,general_election
+6001391,139,Mark Monaghan,Legislative Assembly,Fong Lim,Australian Labor Party,22.8.2020,"",24.8.2024,general_election
+6001401,140,Jo Hersey,Legislative Assembly,Katherine,Country Liberal Party,22.8.2020,"","",""
+6001411,141,Bill Yan,Legislative Assembly,Namatjira,Country Liberal Party,22.8.2020,"","",""
+6001421,142,Gerard Maley,Legislative Assembly,Nelson,Country Liberal Party,22.8.2020,"","",""
+6001431,143,Matthew Kerle,Legislative Assembly,Blain,Country Liberal Party,24.8.2024,"","",""
+6001441,144,Khoda Patel,Legislative Assembly,Casuarina,Country Liberal Party,24.8.2024,"","",""
+6001451,145,Clinton Howe,Legislative Assembly,Drysdale,Country Liberal Party,24.8.2024,"","",""
+6001461,146,Laurie Zio,Legislative Assembly,Fannie Bay,Country Liberal Party,24.8.2024,"","",""
+6001471,147,Tanzil Rahman,Legislative Assembly,Fong Lim,Country Liberal Party,24.8.2024,"","",""
+6001481,148,Andrew Mackay,Legislative Assembly,Goyder,Country Liberal Party,24.8.2024,"","",""
+6001491,149,Justine Davis,Legislative Assembly,Johnston,Independent,24.8.2024,"","",""
+6001501,150,Brian O’Gallagher,Legislative Assembly,Karama,Country Liberal Party,24.8.2024,"","",""
+6001511,151,Yiwarr McGrath,Legislative Assembly,Mulka,Australian Labor Party,16.9.2026,"","",""
+6001521,152,Kat McNamara,Legislative Assembly,Nightcliff,NT Greens,24.8.2024,"",9.2.2026,resigned
+6001531,153,Edward Smelt,Legislative Assembly,Nightcliff,Australian Labor Party,23.3.2026,"","",""
+6001541,154,Robyn Cahill,Legislative Assembly,Port Darwin,Country Liberal Party,24.8.2024,"","",""
+6001551,155,Jinson Charls,Legislative Assembly,Sanderson,Country Liberal Party,24.8.2024,"","",""
+6001561,156,Oly Carlson,Legislative Assembly,Wanguri,Country Liberal Party,24.8.2024,"","",""
