@@ -21,6 +21,12 @@ class TasBiographies
   SIZES = { "mps" => [44, 59], "mpsL" => [88, 118], "mpsXL" => [150, 200] }.freeze
   COLUMNS = ["dob", "date of death", "positions held", "source"].freeze
 
+  def self.run(args)
+    options = parse_args(args)
+    importer = options.delete(:current) ? CurrentPhotos : self
+    importer.new(**options).run
+  end
+
   def self.parse_args(args)
     options = { cache: File.join(__dir__, "tmp/tas-members"), data: File.join(__dir__, "data") }
     OptionParser.new do |opts|
@@ -390,8 +396,4 @@ class TasBiographies
   end
 end
 
-if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
-  options = TasBiographies.parse_args(ARGV)
-  importer = options.delete(:current) ? TasBiographies::CurrentPhotos : TasBiographies
-  importer.new(**options).run
-end
+TasBiographies.run(ARGV) if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
