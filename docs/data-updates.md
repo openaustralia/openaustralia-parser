@@ -465,6 +465,17 @@ after changing this file (`hansard:load-state-members` with the state, such as `
 The spec in `spec/lib/person_links_spec.rb` fails if a row names a person who is missing from the files, points at an
 id that no federal or state person has, has the wrong name, or lists a state person twice.
 
+### Publishing the state files
+
+`bundle exec ./parse-state-members.rb` writes `people.xml`, `members.xml` and `divisions.xml` for each state into
+`<members_xml_path>/<state>/`, in the shape of the federal files. Add `--state=vic` for one state, or `--output-dir=PATH`
+to look at the files without publishing them. It loads no database. Run it after changing any state file.
+
+- Person ids follow `data/person-links.csv`, so someone in two parliaments has the same id in both.
+- `house` is the state and chamber, such as `nsw_council`. SA and Tasmania's House of Assembly is `sa_assembly` or `tas_assembly`.
+- An unknown start date is `1000-01-01`. A `todate` of `9999-12-31` means still sitting.
+- Electorate ids can change when an electorate is added, so match electorates on `house` and name.
+
 ### data/person-not-links.csv and data/person-unsure.csv
 
 `find-state-duplicates.rb` lists people whose names match across parliaments. Every pair it finds goes in one of three
