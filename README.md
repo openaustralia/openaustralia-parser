@@ -280,6 +280,10 @@ Stories debate PDFs with their source metadata, CC BY terms and citations using:
 ruby fetch-nt-pdfs.rb ../nt-assembly-documents/nt-debates
 ```
 
+NT Hansard runs by hand only, with `fetch-nt-pdfs.rb` then `parse-nt.rb`: `sync-state.rb` refuses `nt`, so twfy's
+`scripts/stateupdate` won't fetch or parse NT PDFs on the server until the PDF parsing is sandboxed
+([openaustralia/openaustralia#1187](https://github.com/openaustralia/openaustralia/issues/1187)).
+
 ### ACT Hansard
 
 The shared state update scans PDFs from the Eleventh Assembly opening on 6 November 2024.

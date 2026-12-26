@@ -39,9 +39,8 @@ class StateListings
                             speakers: ActSpeakers.new("data/act/members.csv"), offline: ENV.fetch("ACT_OFFLINE", nil))
       source.offer_days(@plan)
     when "nt"
-      check_files(state, %w[fetch-nt-pdfs.rb lib/nt_hansard_days.rb])
-      require_relative "../adapters/nt_state_listings"
-      NtStateListings.new(@root).offer_days(@plan)
+      # NT Hansard runs by hand until its PDF parsing is sandboxed: openaustralia/openaustralia#1187.
+      raise ArgumentError, "nt Hansard runs by hand only: use fetch-nt-pdfs.rb and parse-nt.rb (openaustralia/openaustralia#1187)"
     else
       raise ArgumentError, "No Hansard listing adapter for #{state}"
     end
