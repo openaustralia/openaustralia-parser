@@ -16,6 +16,7 @@ RSpec.describe NtHansardDays do
       <text top="80" left="400"><b>MOTION</b></text>
       <text top="100" left="108"><b>Ms SAMPLE (Southpoint):</b></text><text top="100" left="300">I thank the member.</text>
       <text top="120" left="108">The Assembly divided:</text>
+      <text top="130" left="129">Ayes 1</text><text top="130" left="270">Noes 1</text>
       <text top="140" left="129">Mr EXAMPLE</text><text top="140" left="270">Ms PLACEHOLDER</text>
       </page></pdf2xml>
     XML
@@ -76,6 +77,12 @@ RSpec.describe NtHansardDays do
 
     it "lists the names it couldn't match" do
       expect(unmatched).to eq("Ms PLACEHOLDER" => 1)
+    end
+
+    it "warns when a division's total doesn't match its names" do
+      misprint = page.sub("Noes 1", "Noes 2")
+      writer = described_class.new(pdf_dir: pdf_dir, output_dir: output_dir, speakers: speakers, pdftohtml: ->(_pdf) { misprint })
+      expect { writer.write(writer.days.first) }.to output(/2025-05-13: a division lists 1 ayes and 1 noes/).to_stderr
     end
 
     it "links the PDF" do

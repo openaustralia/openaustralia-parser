@@ -112,6 +112,7 @@ class NtHansardDays
     when :procedural
       xml.procedural { paragraphs(xml, item) }
     when :division
+      check_totals(item, date)
       xml.division do
         xml.ayes { item[:ayes].each { |name| member(xml, name, date, chair, unmatched) } }
         xml.noes { item[:noes].each { |name| member(xml, name, date, chair, unmatched) } }
@@ -119,6 +120,14 @@ class NtHansardDays
     when :speech
       speech(xml, item, date, chair, unmatched)
     end
+  end
+
+  def check_totals(item, date)
+    listed = item.slice(:ayes, :noes).transform_values(&:size)
+    return if listed == item[:totals]
+
+    warn "WARNING: #{date}: a division lists #{listed[:ayes]} ayes and #{listed[:noes]} noes, " \
+         "but its totals are #{item[:totals][:ayes]} and #{item[:totals][:noes]}"
   end
 
   def speech(xml, item, date, chair, unmatched)
