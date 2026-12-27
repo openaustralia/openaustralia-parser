@@ -18,6 +18,8 @@ RSpec.describe NtHansardDays do
       <text top="120" left="108">The Assembly divided:</text>
       <text top="130" left="129">Ayes 1</text><text top="130" left="270">Noes 1</text>
       <text top="140" left="129">Mr EXAMPLE</text><text top="140" left="270">Ms PLACEHOLDER</text>
+      <text top="160" left="108"> </text>
+      <text top="180" left="108">Motion agreed to; Bill read a third time.</text>
       </page></pdf2xml>
     XML
   end
@@ -73,6 +75,17 @@ RSpec.describe NtHansardDays do
 
     it "gives a division member their nt id" do
       expect(xml.at_xpath("//ayes/member")["ntid"]).to eq("1")
+    end
+
+    it "gives a division its id, number and result" do
+      expect(xml.at_xpath("//division").to_h).to eq("id" => "au.org.openaustralia.nt.assembly.division.2025-05-13.1", "number" => "1",
+                                                    "result" => "Motion agreed to; Bill read a third time.")
+    end
+
+    it "warns when parsing the day again changes a division" do
+      changed = page.sub("Motion agreed to; Bill read a third time.", "Motion not agreed to.")
+      writer = described_class.new(pdf_dir: pdf_dir, output_dir: output_dir, speakers: speakers, pdftohtml: ->(_pdf) { changed })
+      expect { writer.write(writer.days.first) }.to output(/division.2025-05-13.1 has different result/).to_stderr
     end
 
     it "lists the names it couldn't match" do
