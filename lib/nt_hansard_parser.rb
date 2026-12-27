@@ -186,8 +186,8 @@ class NtHansardParser
     middle = line.segments.reject { |s| s.text.strip.empty? }.map(&:left).minmax.sum / 2
     votes = { ayes: [], noes: [] }
     index += 1
-    # Hansard can misprint a total, so the list also ends at a line that isn't names.
-    while votes.values.sum(&:size) < totals.values.sum && (line = @lines[index]) && (line.blank? || voters?(line))
+    # Hansard can misprint a total: names can stop short of it, or run past it with no blank line between.
+    while (line = @lines[index]) && (line.blank? ? votes.values.sum(&:size) < totals.values.sum : voters?(line))
       line.segments.each { |segment| add_votes(votes, segment, middle) }
       index += 1
     end

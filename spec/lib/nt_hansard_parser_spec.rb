@@ -63,6 +63,10 @@ RSpec.describe NtHansardParser do
       expect(division([[129, "Ayes 2"], [270, "Noes 3"]]).first).to include(**votes, totals: { ayes: 2, noes: 3 })
     end
 
+    it "keeps names past a total that is too low" do
+      expect(division([[129, "Ayes 1"], [270, "Noes 1"]]).first).to include(**votes, totals: { ayes: 1, noes: 1 })
+    end
+
     it "raises an error without totals" do
       expect { division([129, "Mr EXAMPLE"]) }.to raise_error(described_class::Error, /No totals/)
     end
