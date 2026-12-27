@@ -7,6 +7,7 @@ require "fileutils"
 require "logger"
 require "nokogiri"
 require_relative "wa_chrome_client"
+require_relative "state_people_csv"
 
 # The WA Parliamentary Library's Biographical Register covers both current and former members.
 # Its FileMaker number identifies a person across changes of seat, party and house.
@@ -89,10 +90,7 @@ class WaMembersFetcher
     raise Error, "Export to a separate directory and compare with the reviewed files" if File.exist?(File.join(directory, "sources.csv"))
 
     FileUtils.mkdir_p(directory)
-    CSV.open(File.join(directory, "people.csv"), "w") do |csv|
-      csv << ["wa id", "title", "first name", "last name"]
-      people.each { |p| csv << [p.id, p.title, p.first_name, p.last_name] }
-    end
+    StatePeopleCsv.write(File.join(directory, "people.csv"), "wa id", people)
     CSV.open(File.join(directory, "members.csv"), "w") do |csv|
       csv << ["member id", "wa id", "name", "chamber", "electorate", "party", "date of election", "type of election",
               "date ceased to be a member", "reason"]

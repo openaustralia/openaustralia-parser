@@ -8,6 +8,7 @@ require "logger"
 require "net/http"
 require "nokogiri"
 require "uri"
+require_relative "state_people_csv"
 
 require_relative "hansard_http_client"
 
@@ -85,10 +86,7 @@ class SaMembersFetcher
   # Writes people.csv, members.csv and review.csv into a folder.
   def self.write(directory, people, review)
     FileUtils.mkdir_p(directory)
-    CSV.open(File.join(directory, "people.csv"), "w") do |csv|
-      csv << ["sa id", "title", "first name", "last name"]
-      people.each { |p| csv << [p.id, p.title, p.first_name, p.last_name] }
-    end
+    StatePeopleCsv.write(File.join(directory, "people.csv"), "sa id", people)
     CSV.open(File.join(directory, "members.csv"), "w") do |csv|
       csv << ["member id", "sa id", "name", "chamber", "electorate", "party", "date of election", "type of election",
               "date ceased to be a member", "reason"]
