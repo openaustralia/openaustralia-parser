@@ -78,6 +78,7 @@ class StateMembersXML
   def term(row, where)
     state_id = row["#{@state} id"].to_i
     person = people[state_id] || raise(Error, "#{where}: #{@state} id #{state_id} is not in people.csv")
+    check_name(row["name"], person, state_id, where)
     chamber = CHAMBERS[row["chamber"]] || raise(Error, "#{where}: unknown chamber '#{row['chamber']}'")
     from = date(row["date of election"], where) || UNKNOWN_START
     ended = date(row["date ceased to be a member"], where)
@@ -89,6 +90,14 @@ class StateMembersXML
              electorate: row["electorate"].to_s, party: row["party"].to_s, from: from, to: to,
              from_why: PeopleXMLWriter.limit_from_why(row["type of election"]),
              to_why: ended.nil? && row["reason"].to_s.empty? ? "still_in_office" : PeopleXMLWriter.limit_to_why(row["reason"]))
+  end
+
+  # The name is only there for people reading the file, but it catches a mistyped id, as twfy's StateMembersCsv does.
+  def check_name(written, person, state_id, where)
+    expected = "#{person['first name']} #{person['last name']}".strip
+    return if written.to_s.downcase == expected.downcase
+
+    raise Error, "#{where}: the name '#{written}' is not #{@state} id #{state_id}'s name in people.csv, '#{expected}'"
   end
 
   def people

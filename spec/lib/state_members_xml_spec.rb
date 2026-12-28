@@ -64,6 +64,7 @@ RSpec.describe StateMembersXML do
 
   {
     "a member missing from people.csv" => ["4000031,3,No One,Legislative Assembly,,,,,,", /line 2: vic id 3 is not in people.csv/],
+    "another person's id" => ["4000011,2,Pat Placeholder,Legislative Assembly,,,,,,", /'Pat Placeholder' is not vic id 2's name in people.csv, 'Sam Specimen'/],
     "an unknown chamber" => ["4000011,1,Pat Placeholder,Legislative Assemby,,,,,,", /unknown chamber 'Legislative Assemby'/],
     "a two-digit year" => ["4000011,1,Pat Placeholder,Legislative Assembly,,,1.2.90,,,", /'1.2.90' is not a d.m.yyyy date/],
     "a date that doesn't exist" => ["4000011,1,Pat Placeholder,Legislative Assembly,,,31.2.1990,,,", /'31.2.1990' is not a real date/]
