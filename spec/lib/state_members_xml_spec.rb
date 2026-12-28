@@ -62,6 +62,29 @@ RSpec.describe StateMembersXML do
     )
   end
 
+  describe "#write" do
+    def output = File.join(directory, "out")
+
+    def published = Dir[File.join(output, "*")].to_h { |path| [File.basename(path), File.read(path)] }
+
+    before do
+      FileUtils.mkdir_p(output)
+      %w[people.xml members.xml divisions.xml].each { |name| File.write(File.join(output, name), "old") }
+    end
+
+    it "replaces the files, leaving nothing else behind" do
+      xml.write(output)
+      expect(published).to eq("people.xml" => xml.people_xml, "members.xml" => xml.members_xml, "divisions.xml" => xml.divisions_xml)
+    end
+
+    it "keeps the old files when it stops part way" do
+      allow(File).to receive(:write).and_call_original
+      allow(File).to receive(:write).with(/divisions/, anything).and_raise(Errno::ENOSPC)
+      expect { xml.write(output) }.to raise_error(Errno::ENOSPC)
+      expect(published).to include("people.xml" => "old", "members.xml" => "old", "divisions.xml" => "old")
+    end
+  end
+
   {
     "a member missing from people.csv" => ["4000031,3,No One,Legislative Assembly,,,,,,", /line 2: vic id 3 is not in people.csv/],
     "another person's id" => ["4000011,2,Pat Placeholder,Legislative Assembly,,,,,,", /'Pat Placeholder' is not vic id 2's name in people.csv, 'Sam Specimen'/],

@@ -29,12 +29,12 @@ class StateMembersXML
   end
 
   def write(directory)
-    # Reads everything first, so a mistake in the data leaves the published files alone.
-    terms
+    # Builds everything first, so a mistake in the data leaves the published files alone.
+    files = { "people.xml" => people_xml, "members.xml" => members_xml, "divisions.xml" => divisions_xml }
     FileUtils.mkdir_p(directory)
-    File.write(File.join(directory, "people.xml"), people_xml)
-    File.write(File.join(directory, "members.xml"), members_xml)
-    File.write(File.join(directory, "divisions.xml"), divisions_xml)
+    # Swaps in finished files, so nobody downloads a half-written one.
+    files.each { |name, xml| File.write(File.join(directory, "#{name}.tmp"), xml) }
+    files.each_key { |name| File.rename(File.join(directory, "#{name}.tmp"), File.join(directory, name)) }
   end
 
   def terms
