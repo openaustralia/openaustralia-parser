@@ -160,7 +160,8 @@ class StateHansardFetcher
   end
 
   # Fetches every chamber's sitting days from from_date to to_date inclusive, and marks the days with nothing to fetch.
-  # Plans every year from the files, then reads every year's listings, before fetching. Returns the counts. With check, only counts the days with no file yet.
+  # Plans every year from the files, then reads every year's listings, before fetching. Returns the counts. With check,
+  # only counts the days with no file yet. If a year's listings fail, the earlier years are fetched before it raises.
   def fetch(from_date, to_date)
     to_date = [to_date, @today].min
     result = @check ? { missing: 0, skipped: 0, no_sitting: 0 } : { fetched: 0, skipped: 0, no_sitting: 0, too_recent: 0 }
@@ -169,7 +170,14 @@ class StateHansardFetcher
     end
     return result if @check
 
-    sittings = plans.map { |year, todo| [year, settle_year(year, todo, result)] }
+    sittings = []
+    failure = nil
+    plans.each do |year, todo|
+      sittings << [year, settle_year(year, todo, result)]
+    rescue StandardError => e
+      failure = e
+      break
+    end
     @progress&.plan(sittings.to_h { |year, days| [year.to_s, days.size] })
     sittings.each do |year, days|
       next if days.empty?
@@ -181,6 +189,8 @@ class StateHansardFetcher
         @progress&.step(year.to_s)
       end
     end
+    raise failure if failure
+
     result
   ensure
     @progress&.finish

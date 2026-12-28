@@ -392,6 +392,20 @@ RSpec.describe NswHansard do
         expect { fetcher.fetch(Date.new(2026, 3, 5), Date.new(2026, 3, 5)) }.to raise_error(described_class::Error, /Joint Sitting/)
       end
     end
+
+    context "when a later year's listing fails" do
+      before do
+        listing.each { |day| day["date"] = day["date"].sub("2026", "2025") }
+        stub_request(:get, "#{base}/year/2025").to_return(body: JSON.generate(listing))
+        stub_request(:get, "#{base}/year/2026").to_return(status: 500)
+      end
+
+      it "fetches the earlier years before raising" do
+        expect { fetcher.fetch(Date.new(2025, 3, 5), Date.new(2026, 3, 5)) }
+          .to raise_error(StateHansardFetcher::Error, /500/)
+        expect(File).to exist(File.join(assembly_day.sub("2026-03-05", "2025-03-05"), "event.json"))
+      end
+    end
   end
 
   describe "Sentry instrumentation" do
