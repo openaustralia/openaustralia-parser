@@ -89,6 +89,23 @@ Called from the OpenAustralia.org web application (twfy - another git submodule 
   * 4:23am Sunday — weeklyupdate (staging + production)
   * 10:00am Mon-Fri — alertmailer (staging + production)
 
+### Updating a state by hand
+
+On the server, `make update-<state>` does every step for `nsw`, `vic`, `sa`, `wa`, `act` or `nt`: it loads the state's
+members, then fetches, parses and loads the days that are missing from the database or have changed. It runs twfy's
+`scripts/stateupdate`, so it needs twfy beside this checkout, with its database settings in `conf/general`.
+
+```sh
+make update-vic DRY_RUN=1                       # list the days, and change nothing
+make update-vic                                 # the newest 20 chamber days
+make update-vic FROM=2026-09-01 TO=2026-09-30   # every one in the range
+make update-vic FROM=2026-09-01                 # every one since
+```
+
+A day this has already loaded is skipped unless it has changed, even when it is in the range. A day loaded some other
+way is loaded once more. `LIMIT=5` sets how many chamber days to do,
+and `LIMIT=0` does them all. Search results include the new days after the next `morningupdate`.
+
 ## Dependencies
 
 * `#{web_root}/rblib/config.rb` - required by `lib/configuration.rb`
@@ -283,6 +300,7 @@ ruby fetch-nt-pdfs.rb ../nt-assembly-documents/nt-debates
 NT Hansard runs by hand only, with `fetch-nt-pdfs.rb` then `parse-nt.rb`: `sync-state.rb` refuses `nt`, so twfy's
 `scripts/stateupdate` won't fetch or parse NT PDFs on the server until the PDF parsing is sandboxed
 ([openaustralia/openaustralia#1187](https://github.com/openaustralia/openaustralia/issues/1187)).
+A person can do every step with `make update-nt`, which `sync-state.rb` allows.
 
 ### Tasmanian member biographies and photos
 
