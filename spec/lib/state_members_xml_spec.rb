@@ -23,6 +23,8 @@ RSpec.describe StateMembersXML do
   before do
     FileUtils.mkdir_p(File.join(directory, "vic"))
     File.write(File.join(directory, "person-links.csv"), "person id,state,state id,name\n10555,VIC,1,Pat Placeholder\n10556,NSW,2,Someone Else\n")
+    File.write(File.join(directory, "person-guids.csv"), "guid,parliament,id,name\nguid-pat,VIC,1,Pat Placeholder\nguid-sam,VIC,2,Sam Specimen\n")
+    File.write(File.join(directory, "person-guid-redirects.csv"), "old guid,new guid\nguid-old-pat,guid-pat\n")
     File.write(File.join(directory, "vic", "people.csv"), "vic id,title,first name,last name\n1,The Hon,Pat,Placeholder\n2,,Sam,Specimen\n")
     File.write(File.join(directory, "vic", "members.csv"), "#{header}\n#{rows}")
   end
@@ -47,6 +49,17 @@ RSpec.describe StateMembersXML do
 
   it "gives linked people their person id in the other parliament, and everyone else their state one" do
     expect(people.search("person").map { |p| p[:id] }).to eq(%w[uk.org.publicwhip/person/10555 uk.org.publicwhip/person/4000002])
+  end
+
+  it "gives each person their permanent id, and the ids it replaced" do
+    expect(people.search("person").to_h { |p| [p[:guid], p.search("guidredirect").map(&:to_h)] }).to eq(
+      "guid-pat" => [{ "oldguid" => "guid-old-pat", "newguid" => "guid-pat" }], "guid-sam" => []
+    )
+  end
+
+  it "stops when someone has no permanent id" do
+    File.write(File.join(directory, "person-guids.csv"), "guid,parliament,id,name\nguid-pat,VIC,1,Pat Placeholder\n")
+    expect { people }.to raise_error(PersonGuids::Error, /VIC person 2 has no row in person-guids.csv/)
   end
 
   it "lists each person's terms, marking the current one" do

@@ -34,6 +34,8 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/tas/members.csv` | period of service in a Tasmanian chamber | `d.m.yyyy` |
 | `data/tas/tec-results.txt` | Tasmanian Electoral Commission result page already used | |
 | `data/person-links.csv` | state member who is also someone in another parliament | |
+| `data/person-guids.csv` | person in each parliament they served in, with their permanent id | |
+| `data/person-guid-redirects.csv` | permanent id that another one replaced | |
 | `data/person-not-links.csv` | pair of people with matching names, checked and found to be different | |
 | `data/person-unsure.csv` | pair of people with matching names that the sources don't settle | |
 
@@ -506,6 +508,33 @@ after changing this file (`hansard:load-state-members` with the state, such as `
 The spec in `spec/lib/person_links_spec.rb` fails if a row names a person who is missing from the files, points at an
 id that no federal or state person has, has the wrong name, or lists a state person twice.
 
+### data/person-guids.csv and data/person-guid-redirects.csv
+
+Each person's permanent id, `au.org.openaustralia.person.` and a random UUID. It is the same in every parliament they
+served in, and stays the same when a new link changes their person id. After adding or renaming anyone in a `people.csv`,
+or adding a link, run this and commit the result:
+
+```
+bundle exec ./add-person-guids.rb
+```
+
+`person-guids.csv` has the columns `guid, parliament, id, name`. **parliament** is `federal` or a state's upper-case
+code. **id** is the `person count` for `federal`, and otherwise the id in that state's own files, such as the `nsw id`.
+Never change a **guid** by hand, except to undo a link as below.
+
+When a new link joins two people who each have a permanent id, the script keeps the one belonging to the person that
+`person-links.csv` points at. It adds the other to `person-guid-redirects.csv`, with the columns `old guid, new guid`.
+Both files' ids are published in `people.xml`: `guid` on each `person`, with a `guidredirect` inside for each id it
+replaced.
+
+If a link was a mistake, take it out of `person-links.csv`. Then, for the person who was wrongly linked:
+
+- If `person-guid-redirects.csv` has the id they had before, put it back in `person-guids.csv` and remove the redirect.
+- Otherwise delete their row from `person-guids.csv` and run the script, which gives them a new id.
+
+The spec in `spec/lib/person_guids_spec.rb` fails if anyone has no permanent id, or if the ids disagree with
+`person-links.csv`.
+
 ### Publishing the state files
 
 `bundle exec ./parse-state-members.rb` writes `people.xml`, `members.xml` and `divisions.xml` for each state into
@@ -513,6 +542,7 @@ id that no federal or state person has, has the wrong name, or lists a state per
 to look at the files without publishing them. It loads no database. Run it after changing any state file.
 
 - Person ids follow `data/person-links.csv`, so someone in two parliaments has the same id in both.
+- `guid` is the person's permanent id, from `data/person-guids.csv`.
 - `house` is the state and chamber, such as `nsw_council`. SA and Tasmania's House of Assembly is `sa_assembly` or `tas_assembly`.
 - An unknown start date is `1000-01-01`. A `todate` of `9999-12-31` means still sitting.
 - Electorate ids can change when an electorate is added, so match electorates on `house` and name.
@@ -547,7 +577,8 @@ Workflows, as for the federal files:
 - **Someone changes party, or becomes Speaker or President:** fill in the end date on their current row with reason
   `changed_party`, and add a new row starting the same date with type of election `changed_party` and the new party.
 - **Someone enters (a by-election, or a vacancy filled):** add them to `people.csv` if they are new, and a new row to
-  `members.csv` with the type `by_election`, or whatever applies, and the next member id.
+  `members.csv` with the type `by_election`, or whatever applies, and the next member id. Then run
+  `bundle exec ./add-person-guids.rb` for their permanent id.
 
 The first rows came from the speakers in the Hansard saved so far, so a member who has not spoken yet is missing.
 Two ids, 23 (the Speaker) and 133 (the President), only ever appear labelled by office, so their names are blank. A
@@ -564,13 +595,14 @@ consequent reshuffle).
 
 ### Someone enters parliament (by-election, Senate casual vacancy)
 
-Two records:
+Two records, then the permanent id:
 
 1. A new person row at the bottom of `data/people.csv` (next `person count`, their `aph id`, name, birthday,
    alt names).
 2. A new stint row at the bottom of the chamber file with `Type of election` set to `by_election` or `section_15`.
+3. Run `bundle exec ./add-person-guids.rb`, which adds them to `data/person-guids.csv`.
 
-Make both edits in the same PR so the data can't land half-applied.
+Make all the edits in the same PR so the data can't land half-applied.
 
 ### Someone changes party (or becomes Speaker/President)
 
@@ -582,7 +614,7 @@ starting the same date with `Type of election` `changed_party` and the new party
 Lots of the above at once, plus a hard ordering constraint: the files are parsed as people → members → ministers,
 and each layer must name-match against the previous one. Land the changes in this order:
 
-1. `data/people.csv` — all new entrants
+1. `data/people.csv` — all new entrants, with `data/person-guids.csv` from `bundle exec ./add-person-guids.rb`
 2. `data/representatives.csv` and `data/senators.csv` — closed and new stints
 3. `data/ministers.csv` / `data/shadow-ministers.csv` — the new ministry, once sworn in
 

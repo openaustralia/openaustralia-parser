@@ -21,6 +21,10 @@ The permanent identifier of a Person. Despite the name it is not a count: gaps a
 reused.
 _Avoid_: person id (in prose about the CSV files; the column is literally named "person count")
 
+**guid (person)**:
+A Person's permanent id in every parliament they served in, `au.org.openaustralia.person.` and a UUID, kept in
+`data/person-guids.csv`. Unlike the person id, it doesn't depend on a parliament.
+
 **member count**:
 The permanent identifier of a stint. Same caveat: an identifier, not a count.
 
