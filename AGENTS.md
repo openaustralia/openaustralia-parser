@@ -95,6 +95,23 @@ to see the issues behind a failing status.
 `bin/run <script>` is the production wrapper (picks the Ruby manager, dispatches .rb/.pl/.php); you don't need it
 locally.
 
+## Writing specs
+
+Follow [Better Specs](https://www.betterspecs.org/) in new specs, and in the
+examples you change. In particular:
+
+- Name the method in `describe`: `.finish` for a class method, `#finish` for an
+  instance method.
+- Start each `context` with "when", "with" or "without".
+- Keep descriptions under 40 characters, in the present tense, without "should".
+- Check one thing per example.
+- Use `subject` and `let` rather than instance variables.
+- Mock only what the specs can't use, such as external websites (use VCR
+  cassettes), and run this repository's own code for real.
+
+Many older specs don't follow this yet. Leave them alone unless you're changing
+them anyway.
+
 ## CI
 
 `.github/workflows/ruby.yaml` runs on every pull request and on pushes to `main`. Two jobs: `test` (`bundle exec rspec`
