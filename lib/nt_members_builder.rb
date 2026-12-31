@@ -4,6 +4,7 @@ require "csv"
 require "date"
 require "fileutils"
 require_relative "nt_members_spreadsheet"
+require_relative "state_people_csv"
 
 # Builds the Northern Territory members files, data/nt/people.csv and data/nt/members.csv, from the Legislative
 # Assembly's members workbook (NtMembersSpreadsheet).
@@ -28,7 +29,12 @@ class NtMembersBuilder
   NAME_PARTICLES = %w[Ah].freeze
 
   Period = Struct.new(:division, :party, :entered, :left, :reason, :remarks, keyword_init: true)
-  Person = Struct.new(:id, :key, :first_name, :last_name, :full_names, :periods, keyword_init: true)
+  Person = Struct.new(:id, :key, :first_name, :last_name, :full_names, :periods, keyword_init: true) do
+    # twfy needs a title column. The workbook gives no titles.
+    def title
+      ""
+    end
+  end
 
   attr_reader :review
 
@@ -50,11 +56,7 @@ class NtMembersBuilder
 
   def self.write(directory, people, review)
     FileUtils.mkdir_p(directory)
-    CSV.open(File.join(directory, "people.csv"), "w") do |csv|
-      # twfy needs a title column. The workbook gives no titles.
-      csv << ["nt id", "title", "first name", "last name"]
-      people.each { |p| csv << [p.id, "", p.first_name, p.last_name] }
-    end
+    StatePeopleCsv.write(File.join(directory, "people.csv"), "nt id", people)
     CSV.open(File.join(directory, "members.csv"), "w") do |csv|
       csv << ["member id", "nt id", "name", "chamber", "electorate", "party", "date of election", "type of election",
               "date ceased to be a member", "reason"]
