@@ -67,6 +67,10 @@ RSpec.describe NtHansardParser do
       expect(division([[129, "Ayes 1"], [270, "Noes 1"]]).first).to include(**votes, totals: { ayes: 1, noes: 1 })
     end
 
+    it "raises an error when both totals are one piece of text" do
+      expect { division([129, "Ayes 2  Noes 1"]) }.to raise_error(described_class::Error, /one piece of text/)
+    end
+
     it "raises an error without totals" do
       expect { division([129, "Mr EXAMPLE"]) }.to raise_error(described_class::Error, /No totals/)
     end

@@ -183,7 +183,10 @@ class NtHansardParser
     raise Error, "No totals after a division on page #{@lines[index - 1].page}" unless tally
 
     totals = { ayes: Integer(tally[:ayes]), noes: Integer(tally[:noes]) }
-    middle = line.segments.reject { |s| s.text.strip.empty? }.map(&:left).minmax.sum / 2
+    first, last = line.segments.reject { |s| s.text.strip.empty? }.map(&:left).minmax
+    raise Error, "Both totals are one piece of text on page #{line.page}, so the columns are unknown" if first == last
+
+    middle = (first + last) / 2
     votes = { ayes: [], noes: [] }
     index += 1
     # Hansard can misprint a total: names can stop short of it, or run past it with no blank line between.
