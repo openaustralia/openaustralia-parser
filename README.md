@@ -177,11 +177,11 @@ bundle exec ./fetch-vic.rb 2026-09-01 2026-09-30
 ```
 
 `fetch-vic-members.rb` builds `people.csv` and `members.csv` from the Parliament's members list and member pages into
-a folder of its own, so the result can be compared with `data/vic` before copying anything over. Fetched pages are
-kept in `tmp/vic-members`, so a second run is quick. See `docs/data-updates.md` for the files.
+`tmp/vic-data`, or the folder you give it, so the result can be compared with `data/vic` before copying anything
+over. Fetched pages are kept in `tmp/vic-members`, so a second run is quick. See `docs/data-updates.md` for the files.
 
 ```
-bundle exec ./fetch-vic-members.rb tmp/vic-data
+bundle exec ./fetch-vic-members.rb
 ```
 
 In twfy, `make docker-load-vic-members` then `make docker-load-vic` load them into the dev database.
@@ -261,11 +261,11 @@ bundle exec ./fetch-sa.rb 2026-11-01 2026-11-30
 ```
 
 The members list and pages are not behind that firewall. `fetch-sa-members.rb` builds `people.csv` and `members.csv`
-into a folder of its own, keeping the fetched list and pages in `tmp/sa-members`. See `docs/data-updates.md` for the
-files.
+into `tmp/sa-data`, or the folder you give it, keeping the fetched list and pages in `tmp/sa-members`. See
+`docs/data-updates.md` for the files.
 
 ```
-bundle exec ./fetch-sa-members.rb tmp/sa-data
+bundle exec ./fetch-sa-members.rb
 ```
 
 In twfy, `make docker-load-sa-members` then `make docker-load-sa` load them into the dev database.
@@ -277,8 +277,10 @@ ministry PDFs and the suspended-members spreadsheet, including the browser-assis
 Stories debate PDFs with their source metadata, CC BY terms and citations using:
 
 ```sh
-ruby fetch-nt-pdfs.rb ../nt-assembly-documents/nt-debates
+bundle exec ./fetch-nt-pdfs.rb
 ```
+
+They are saved in `orig/nt_pdfs` under the configured `xml_path`, or under `PATH` with `--output-dir=PATH`.
 
 NT Hansard runs by hand only, with `fetch-nt-pdfs.rb` then `parse-nt.rb`: `sync-state.rb` refuses `nt`, so twfy's
 `scripts/stateupdate` won't fetch or parse NT PDFs on the server until the PDF parsing is sandboxed

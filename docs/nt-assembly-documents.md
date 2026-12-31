@@ -15,11 +15,12 @@ ministry documents:
 Run from the parser checkout:
 
 ```sh
-ruby fetch-nt-pdfs.rb ../nt-assembly-documents/nt-debates
+bundle exec ./fetch-nt-pdfs.rb
 ```
 
-This script needs only Ruby's standard library, not a browser or Copilot. It downloads the entire collection,
-including daily debates, drafts, indexes and minutes of proceedings. On 13 December 2026 it listed 168 PDFs.
+This script doesn't need a browser or Copilot. It saves into `orig/nt_pdfs` under the configured `xml_path`, or under
+`PATH` with `--output-dir=PATH`. It downloads the entire collection, including daily debates, drafts, indexes and
+minutes of proceedings. On 13 December 2026 it listed 168 PDFs.
 Use `--collection='NAME'` for another Territory Stories collection and `--delay=SECONDS` to change the default
 half-second pause between requests.
 

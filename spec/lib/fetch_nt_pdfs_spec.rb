@@ -44,6 +44,27 @@ RSpec.describe FetchNtPdfs do
     expect(manifest.first).to include(filename: "123456.pdf", licence: described_class::LICENCE)
   end
 
+  it "saves files that Apache can read" do
+    fetcher.fetch
+    modes = Dir.glob(File.join(directory, "*")).map { |path| File.stat(path).mode & 0o777 }
+    expect(modes).to all(eq(0o644))
+  end
+
+  describe ".parse_args" do
+    it "saves into orig/nt_pdfs under the configured xml_path by default" do
+      config = instance_double(Configuration, xml_path: "/example/pwdata")
+      expect(described_class.parse_args([], config: config)).to include(output_dir: "/example/pwdata/orig/nt_pdfs")
+    end
+
+    it "saves into orig/nt_pdfs under --output-dir when given" do
+      expect(described_class.parse_args(["--output-dir=/example/other"])).to include(output_dir: "/example/other/orig/nt_pdfs")
+    end
+
+    it "refuses a bare folder, which it used to take" do
+      expect { described_class.parse_args(["/example/other"]) }.to raise_error(SystemExit).and output(/Usage/).to_stderr
+    end
+  end
+
   it "checks metadata but does not download an unchanged PDF twice" do
     2.times { fetcher.fetch }
     expect(a_request(:get, pdf_url)).to have_been_made.once
