@@ -8,10 +8,11 @@ require "open3"
 require "uri"
 require_relative "nt_hansard_parser"
 require_relative "nt_speakers"
+require_relative "state_divisions"
 
 # Turns the Hansard PDFs fetch-nt-pdfs.rb saved from Territory Stories into one folder per sitting day, under
 # nt_legislative_assembly_debates/, holding event.json (the day's details and source) and day.xml (its headings,
-# speeches, procedural text and divisions, with each speaker's nt id where one fits).
+# speeches, procedural text and divisions, with each speaker's nt id where one fits, and each division's id and result).
 #
 # A day published in its final form ("Debates and Questions") replaces its draft ("Draft Daily Hansard").
 class NtHansardDays
@@ -50,7 +51,9 @@ class NtHansardDays
 
     parser = NtHansardParser.new(@pdftohtml.call(day.pdf))
     unmatched = Hash.new(0)
-    files = { "day.xml" => build(day, parser.items, parser.chair, unmatched).to_xml,
+    document = build(day, parser.items, parser.chair, unmatched)
+    check_divisions(File.join(folder, "day.xml"), document.doc)
+    files = { "day.xml" => document.to_xml,
               "event.json" => "#{JSON.pretty_generate(event(day))}\n" }
     FileUtils.mkdir_p(folder)
     files.each { |name, content| File.write(File.join(folder, "#{name}.tmp"), content) }
@@ -98,6 +101,9 @@ class NtHansardDays
   end
 
   def build(day, items, chair, unmatched)
+    divisions = StateDivisions.new("nt.assembly", day.date)
+    items.each_cons(2) { |item, following| item[:result] = result(following) if item[:type] == :division }
+    items.each { |item| item[:attributes] = divisions.next_attributes.merge(result: item[:result]).compact if item[:type] == :division }
     Nokogiri::XML::Builder.new(encoding: "UTF-8") do |xml|
       xml.day(date: day.date.iso8601, draft: day.draft) do
         items.each { |item| item(xml, item, day.date, chair, unmatched) }
@@ -112,13 +118,35 @@ class NtHansardDays
     when :procedural
       xml.procedural { paragraphs(xml, item) }
     when :division
-      xml.division do
+      check_totals(item, date)
+      xml.division(item[:attributes]) do
         xml.ayes { item[:ayes].each { |name| member(xml, name, date, chair, unmatched) } }
         xml.noes { item[:noes].each { |name| member(xml, name, date, chair, unmatched) } }
       end
     when :speech
       speech(xml, item, date, chair, unmatched)
     end
+  end
+
+  # What Hansard prints under a division, such as "Motion agreed to; Bill read a third time."
+  def result(item)
+    return unless item[:type] == :procedural
+
+    item[:paragraphs].filter_map { |text| text[/\A[^.]*\bagreed to\b[^.]*\./] }.first
+  end
+
+  def check_divisions(saved, document)
+    messages = StateDivisions.repeats(document)
+    messages += StateDivisions.changes(Nokogiri::XML(File.read(saved)), document) if File.exist?(saved)
+    messages.each { |message| warn "WARNING: #{message}" }
+  end
+
+  def check_totals(item, date)
+    listed = item.slice(:ayes, :noes).transform_values(&:size)
+    return if listed == item[:totals]
+
+    warn "WARNING: #{date}: a division lists #{listed[:ayes]} ayes and #{listed[:noes]} noes, " \
+         "but its totals are #{item[:totals][:ayes]} and #{item[:totals][:noes]}"
   end
 
   def speech(xml, item, date, chair, unmatched)

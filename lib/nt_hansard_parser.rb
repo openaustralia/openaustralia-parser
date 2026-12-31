@@ -6,11 +6,10 @@ require "nokogiri"
 # Hansard PDF, and returns its headings, speeches, procedural text and divisions in order.
 #
 # The PDFs are Word exports with a fixed layout: speaker labels are bold at the left margin (108), headings are bold
-# and centred, capitals for a major heading and mixed case for a minor one, and division lists put the ayes at 129
-# and the noes at 270.
+# and centred, capitals for a major heading and mixed case for a minor one, and a division prints its totals, "Ayes 7"
+# and "Noes 17", above a column of names for each.
 class NtHansardParser
   LEFT_MARGIN = 115
-  NOES_COLUMN = 250
   # The running header and the page number.
   BODY_TOP = 75
   BODY_BOTTOM = 1170
@@ -25,6 +24,10 @@ class NtHansardParser
   LABEL_START = /\A(?:#{TITLE}|[A-Z])\s|\A(?:Members|A member|Honourable members):/
   # "Mr KERLE to MINISTER for HEALTH", "Mr YOUNG to the TREASURER" or "Mr HOWE for MINISTER for MINING and ENERGY".
   QUESTION = /\A(?<asker>(?:#{TITLE}|[A-Z]) \S+) (?:to|for) (?:the )?(?<to>[A-Z]{3,}\b.*)\z/
+  TALLY = /\AAyes (?<ayes>\d+)\s*Noes (?<noes>\d+)\z/
+  VOTER_TITLE = /(?:#{TITLE}|[A-Z])[[:space:]]/
+  # Hansard can misprint a title, such as "My Example".
+  VOTER = /\A[A-Z][a-z]* [A-Z][[:alpha:]'’ -]+\z/
 
   Segment = Struct.new(:page, :top, :left, :bold, :text)
 
@@ -171,23 +174,43 @@ class NtHansardParser
 
   def name(match) = "#{match[:title]} #{match[:name]}".strip
 
+  # Reads the totals and the names under them, and returns the index of the line after them.
   def division(index)
     flush
-    ayes = []
-    noes = []
-    while (line = @lines[index]) && (line.blank? || line.segments.all? { |s| s.left >= 120 } || line.text =~ /\A(Ayes|Noes)/)
-      line.segments.each do |s|
-        name = s.text.strip
-        next if name.empty? || name =~ /\A(Ayes|Noes) \d+/
+    index += 1 while @lines[index]&.blank?
+    line = @lines[index]
+    tally = line && TALLY.match(line.text)
+    raise Error, "No totals after a division on page #{@lines[index - 1].page}" unless tally
 
-        (s.left < NOES_COLUMN ? ayes : noes) << name
-      end
+    totals = { ayes: Integer(tally[:ayes]), noes: Integer(tally[:noes]) }
+    first, last = line.segments.reject { |s| s.text.strip.empty? }.map(&:left).minmax
+    raise Error, "Both totals are one piece of text on page #{line.page}, so the columns are unknown" if first == last
+
+    middle = (first + last) / 2
+    votes = { ayes: [], noes: [] }
+    index += 1
+    # Hansard can misprint a total: names can stop short of it, or run past it with no blank line between.
+    while (line = @lines[index]) && (line.blank? ? votes.values.sum(&:size) < totals.values.sum : voters?(line))
+      line.segments.each { |segment| add_votes(votes, segment, middle) }
       index += 1
     end
     @items.last&.delete(:open)
-    @items << { type: :division, ayes: ayes, noes: noes }
+    @items << { type: :division, **votes, totals: totals }
     @speech = nil
     index
+  end
+
+  def voters?(line) = line.segments.flat_map { |segment| voters(segment) }.all?(VOTER)
+
+  # An aye and a no on the same line can come as one piece of text, such as "Ms SAMPLE  Mr EXAMPLE".
+  def voters(segment)
+    segment.text.split(/[[:space:]]+(?=#{VOTER_TITLE})/).map { |name| name.gsub(/[[:space:]]+/, " ").strip }.reject(&:empty?)
+  end
+
+  def add_votes(votes, segment, middle)
+    voters(segment).each_with_index do |name, position|
+      votes[segment.left < middle && position.zero? ? :ayes : :noes] << name
+    end
   end
 
   def start_speech(**details)
