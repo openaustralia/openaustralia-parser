@@ -2,9 +2,11 @@
 
 require "open3"
 require "state_listings"
-require "nsw_hansard_fetcher"
-require "vic_hansard_fetcher"
-require "sa_hansard_fetcher"
+require "nsw_hansard"
+require "vic_hansard"
+require "sa_hansard"
+require "sa_chrome_client"
+require "state_hansard_fetcher"
 require_relative "../../adapters/wa_state_listings"
 require_relative "../../fetch-act"
 
@@ -49,8 +51,8 @@ RSpec.describe StateListings do
 
     it "lists each NSW year back from this one, then runs the plan" do
       with_env("STATE_FIRST_YEAR" => "2024")
-      fetcher = instance_double(NswHansardFetcher, offer_year: nil)
-      allow(NswHansardFetcher).to receive(:new).with(output_dir: "root").and_return(fetcher)
+      fetcher = instance_double(StateHansardFetcher, offer_year: nil)
+      allow(StateHansardFetcher).to receive(:new).with(hash_including(state: an_instance_of(NswHansard), output_dir: "root")).and_return(fetcher)
       listings.scan("nsw")
       expect([plan.keys, plan.ran]).to eq([[2026, 2025, 2024], true])
       expect(fetcher).to have_received(:offer_year).with(plan, 2024)
@@ -58,13 +60,13 @@ RSpec.describe StateListings do
 
     it "rejects a STATE_FIRST_YEAR outside 1800 to this year" do
       with_env("STATE_FIRST_YEAR" => "2027")
-      allow(NswHansardFetcher).to receive(:new).and_return(instance_double(NswHansardFetcher))
+      allow(StateHansardFetcher).to receive(:new).and_return(instance_double(StateHansardFetcher))
       expect { listings.scan("nsw") }.to raise_error(ArgumentError, /STATE_FIRST_YEAR must be between 1800 and 2026/)
     end
 
     it "lists each Victorian month back to December 2018, ending this month today" do
-      fetcher = instance_double(VicHansardFetcher, offer_month: nil)
-      allow(VicHansardFetcher).to receive(:new).and_return(fetcher)
+      fetcher = instance_double(StateHansardFetcher, offer_month: nil)
+      allow(StateHansardFetcher).to receive(:new).with(hash_including(state: an_instance_of(VicHansard))).and_return(fetcher)
       listings(Date.new(2019, 2, 15)).scan("vic")
       expect(plan.keys).to eq([Date.new(2019, 2, 1), Date.new(2019, 1, 1), Date.new(2018, 12, 1)])
       expect(fetcher).to have_received(:offer_month).with(plan, Date.new(2019, 2, 1), Date.new(2019, 2, 15))
@@ -74,7 +76,8 @@ RSpec.describe StateListings do
       with_env("STATE_FIRST_YEAR" => "2026")
       client = instance_double(SaChromeClient, close: nil)
       allow(SaChromeClient).to receive(:new).and_return(client)
-      allow(SaHansardFetcher).to receive(:new).and_return(instance_double(SaHansardFetcher, offer_year: nil))
+      allow(StateHansardFetcher).to receive(:new).with(hash_including(state: an_instance_of(SaHansard), client: client))
+                                                 .and_return(instance_double(StateHansardFetcher, offer_year: nil))
       listings.scan("sa")
       expect(client).to have_received(:close)
     end

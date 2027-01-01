@@ -10,20 +10,26 @@ require "optparse"
 require_relative "lib/configuration"
 require_relative "lib/state_fetch_dates"
 require_relative "lib/fetch_progress"
-require_relative "lib/nsw_hansard_fetcher"
+require_relative "lib/state_hansard_fetcher"
+require_relative "lib/nsw_hansard"
+require_relative "lib/vic_hansard"
+require_relative "lib/sa_hansard"
 
-# Saves NSW Parliament Hansard from the Parliament's API into <xml_path>/orig. It only fetches: nothing is parsed or
-# loaded, and nothing is written to the database.
-class FetchNsw
+# Saves a state Parliament's Hansard into <xml_path>/orig. It only fetches: nothing is parsed or loaded, and nothing is
+# written to the database.
+class FetchState
+  STATES = { "nsw" => NswHansard, "vic" => VicHansard, "sa" => SaHansard }.freeze
+
   def initialize(args)
     @args = args
   end
 
   def run
-    options = { delay: 0.5 }
+    state = STATES[@args.shift]
+    options = {}
 
-    OptionParser.new do |opts|
-      opts.banner = "Usage: fetch-nsw.rb #{StateFetchDates::USAGE}"
+    parser = OptionParser.new do |opts|
+      opts.banner = "Usage: fetch-state.rb #{StateFetchDates::USAGE}"
       opts.on("--all", "Fetches every day since #{StateFetchDates::FIRST_DATE}, skipping any we already have") do
         options[:all] = true
       end
@@ -39,10 +45,17 @@ class FetchNsw
       opts.on("--check", "Lists the days we don't have yet, and fetches nothing") do
         options[:check] = true
       end
-      opts.on("--delay=SECONDS", Float, "Wait this long before each request (default 0.5)") do |seconds|
+      opts.on("--delay=SECONDS", Float, "Wait this long before each request (default 0.5, or 1 for SA)") do |seconds|
         options[:delay] = seconds
       end
-    end.parse!(@args)
+    end
+    parser.parse!(@args)
+
+    unless state
+      puts parser.help
+      exit 1
+    end
+    state = state.new
 
     if options[:check] && options[:refetch]
       puts "--check fetches nothing, so it can't take --force or --proof"
@@ -56,11 +69,17 @@ class FetchNsw
       exit 1
     end
     output_dir = options[:output_dir] || Configuration.new.xml_path
-    progress = FetchProgress.new(state: "New South Wales")
+    progress = FetchProgress.new(state: state.name)
 
-    result = NswHansardFetcher.new(output_dir: output_dir, delay: options[:delay], check: options[:check],
-                                   refetch: options[:refetch],
-                                   progress: progress, logger: Logger.new(progress, progname: progress.state)).fetch(from_date, to_date)
+    client = state.new_client
+    begin
+      result = StateHansardFetcher.new(state: state, client: client, output_dir: output_dir,
+                                       delay: options[:delay] || state.delay, check: options[:check],
+                                       refetch: options[:refetch], progress: progress,
+                                       logger: Logger.new(progress, progname: state.name)).fetch(from_date, to_date)
+    ensure
+      client.close
+    end
     if options[:check]
       puts "#{result[:missing]} chamber days missing from #{output_dir}/orig, #{result[:skipped]} we have, " \
            "#{result[:no_sitting]} with no sitting"
@@ -73,4 +92,4 @@ class FetchNsw
   end
 end
 
-Configuration.report_errors { FetchNsw.new(ARGV).run } if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)
+Configuration.report_errors { FetchState.new(ARGV).run } if File.expand_path($PROGRAM_NAME) == File.expand_path(__FILE__)

@@ -3,13 +3,11 @@
 require "spec_helper"
 require "state_backfill"
 require "tmpdir"
-require "sa_hansard_fetcher"
+require "sa_chrome_client"
+require "sa_hansard"
 
-RSpec.describe SaHansardFetcher do
-  subject(:fetcher) do
-    described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil),
-                        sleeper: ->(seconds) { waits << seconds })
-  end
+RSpec.describe SaHansard do
+  subject(:fetcher) { build(sleeper: ->(seconds) { waits << seconds }) }
 
   let(:output_dir) { Dir.mktmpdir }
   let(:waits) { [] }
@@ -25,6 +23,11 @@ RSpec.describe SaHansardFetcher do
       answer.respond_to?(:call) ? answer.call : answer
     end
     double
+  end
+
+  def build(**)
+    StateHansardFetcher.new(state: described_class.new, client: client, output_dir: output_dir, delay: 0,
+                            logger: Logger.new(nil), sleeper: ->(_) {}, **)
   end
 
   def api
@@ -71,8 +74,8 @@ RSpec.describe SaHansardFetcher do
   end
 
   def force_fetch_day
-    described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: :all)
-                   .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
+    build(refetch: :all)
+      .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
   end
 
   before do
@@ -204,13 +207,13 @@ RSpec.describe SaHansardFetcher do
       before { answers.delete("#{api}/lh/2026-11-26/subject/2") }
 
       it "raises an error" do
-        expect { fetch_day }.to raise_error(SaHansardFetcher::Error, /returned 404/)
+        expect { fetch_day }.to raise_error(described_class::Error, /returned 404/)
       end
 
       it "doesn't try again" do
         begin
           fetch_day
-        rescue SaHansardFetcher::Error
+        rescue described_class::Error
           nil
         end
         expect(waits).to be_empty
@@ -256,11 +259,11 @@ RSpec.describe SaHansardFetcher do
       before { answers["#{api}/uh/2026-11-26/subject/1"] = [200, "<html>Maintenance</html>"] }
 
       it "raises an error" do
-        expect { fetch_day }.to raise_error(SaHansardFetcher::Error, /not Hansard XML/)
+        expect { fetch_day }.to raise_error(described_class::Error, /not Hansard XML/)
       end
 
       it "saves none of the day" do
-        expect { fetch_day }.to raise_error(SaHansardFetcher::Error)
+        expect { fetch_day }.to raise_error(described_class::Error)
         expect(File).not_to exist(council_day)
       end
     end
@@ -273,11 +276,11 @@ RSpec.describe SaHansardFetcher do
       end
 
       it "raises an error" do
-        expect { force_fetch_day }.to raise_error(SaHansardFetcher::Error, /not Hansard XML/)
+        expect { force_fetch_day }.to raise_error(described_class::Error, /not Hansard XML/)
       end
 
       it "keeps the day saved before" do
-        expect { force_fetch_day }.to raise_error(SaHansardFetcher::Error)
+        expect { force_fetch_day }.to raise_error(described_class::Error)
         expect(Dir.children(File.join(assembly_day, "subjects")).sort).to eq(%w[1.xml 2.xml])
       end
     end
@@ -286,15 +289,15 @@ RSpec.describe SaHansardFetcher do
       before { answers["#{api}/uh/2026-11-26/toc"] = [200, toc] }
 
       it "raises an error" do
-        expect { fetch_day }.to raise_error(SaHansardFetcher::Error, /lists no subjects/)
+        expect { fetch_day }.to raise_error(described_class::Error, /lists no subjects/)
       end
     end
   end
 
   describe "#fetch with check" do
     def check_day
-      described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, check: true)
-                     .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
+      build(check: true)
+        .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
     end
 
     it "counts days not saved yet as missing" do
@@ -329,8 +332,8 @@ RSpec.describe SaHansardFetcher do
 
   describe "#fetch with refetch" do
     def refetch_day(mode)
-      described_class.new(output_dir: output_dir, client: client, delay: 0, logger: Logger.new(nil), sleeper: ->(_) {}, refetch: mode)
-                     .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
+      build(refetch: mode)
+        .fetch(Date.new(2026, 11, 26), Date.new(2026, 11, 26))
     end
 
     def publish(house_code, *indices)
