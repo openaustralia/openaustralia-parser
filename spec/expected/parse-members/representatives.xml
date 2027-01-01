@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <members>
- <member division="Testville" firstname="Alice" fromdate="2000-01-01" fromwhy="general_election" house="representatives" id="uk.org.publicwhip/member/1" lastname="Anderson" party="Australian Labor Party" title="" todate="2010-12-31" towhy="retired"/>
+ <member division="Testville" dob="1950-01-02" firstname="Alice" fromdate="2000-01-01" fromwhy="general_election" house="representatives" id="uk.org.publicwhip/member/1" lastname="Anderson" party="Australian Labor Party" title="" todate="2010-12-31" towhy="retired"/>
  <member division="Sampleton" firstname="Bob" fromdate="2015-06-01" fromwhy="by_election" house="representatives" id="uk.org.publicwhip/member/2" lastname="Brown" party="Liberal Party" title="" todate="9999-12-31" towhy="still_in_office"/>
 </members>
