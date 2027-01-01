@@ -9,8 +9,11 @@ RSpec.describe NtHansardParser do
   # A page of pdftohtml -xml output. Each line is [left, text], with text in <b> when it is bold, and lines run down
   # the page 20 apart.
   def page(*lines, number: 2)
-    texts = lines.each_with_index.map do |(left, text), n|
-      %(<text top="#{100 + (n * 20)}" left="#{left}" width="300" height="19" font="6">#{text}</text>)
+    texts = lines.each_with_index.flat_map do |line, n|
+      # A line is [left, text], or a list of those for several pieces of text on one line.
+      (line.first.is_a?(Array) ? line : [line]).map do |left, text|
+        %(<text top="#{100 + (n * 20)}" left="#{left}" width="300" height="19" font="6">#{text}</text>)
+      end
     end
     %(<page number="#{number}" position="absolute" top="0" left="0" height="1262" width="892">#{texts.join}</page>)
   end
@@ -22,6 +25,56 @@ RSpec.describe NtHansardParser do
   let(:lines) { [] }
 
   def of_type(type) = items.select { |item| item[:type] == type }
+
+  describe "a division" do
+    # The names are Mr EXAMPLE and Ms SAMPLE for, and Mrs PLACEHOLDER against, unless given.
+    def division(totals, *names)
+      names = [[[129, "Mr EXAMPLE"], [270, "Mrs PLACEHOLDER"]], [129, "Ms SAMPLE"]] if names.empty?
+      day = document(page(opening, [108, "The Assembly divided:"], [108, " "], totals, *names, [108, "Motion agreed to."]))
+      described_class.new(day).items.drop(1)
+    end
+
+    let(:votes) { { ayes: ["Mr EXAMPLE", "Ms SAMPLE"], noes: ["Mrs PLACEHOLDER"] } }
+
+    it "lists the ayes and noes" do
+      expect(division([[129, "Ayes 2"], [270, "Noes 1"]]).first).to include(votes)
+    end
+
+    it "keeps the result out of the names" do
+      expect(division([[129, "Ayes 2"], [270, "Noes 1"]]).last).to eq(type: :procedural, paragraphs: ["Motion agreed to."])
+    end
+
+    it "reads ayes at the left margin" do
+      items = division([[108, "Ayes 2"], [216, "Noes 1"]], [[108, "Mr EXAMPLE"], [216, "Mrs PLACEHOLDER"]], [108, "Ms SAMPLE"])
+      expect(items.first).to include(votes)
+    end
+
+    it "reads names a little to the left of the totals" do
+      items = division([[140, "Ayes 2"], [278, "Noes 1"]], [[126, "Mr EXAMPLE"], [265, "Mrs PLACEHOLDER"]], [126, "Ms SAMPLE"])
+      expect(items.first).to include(votes)
+    end
+
+    it "splits an aye and a no in one piece of text" do
+      items = division([[129, "Ayes 2"], [270, "Noes 1"]], [129, "Mr EXAMPLE  Mrs PLACEHOLDER"], [129, "Ms SAMPLE"])
+      expect(items.first).to include(votes)
+    end
+
+    it "stops at the result when a total is higher than the names listed" do
+      expect(division([[129, "Ayes 2"], [270, "Noes 3"]]).first).to include(**votes, totals: { ayes: 2, noes: 3 })
+    end
+
+    it "keeps names past a total that is too low" do
+      expect(division([[129, "Ayes 1"], [270, "Noes 1"]]).first).to include(**votes, totals: { ayes: 1, noes: 1 })
+    end
+
+    it "raises an error when both totals are one piece of text" do
+      expect { division([129, "Ayes 2  Noes 1"]) }.to raise_error(described_class::Error, /one piece of text/)
+    end
+
+    it "raises an error without totals" do
+      expect { division([129, "Mr EXAMPLE"]) }.to raise_error(described_class::Error, /No totals/)
+    end
+  end
 
   describe "#chair" do
     it "is the Speaker who took the Chair" do
@@ -130,21 +183,6 @@ RSpec.describe NtHansardParser do
 
       it "reads it as a question" do
         expect(of_type(:speech).first[:to]).to eq("TREASURER")
-      end
-    end
-
-    context "with a division" do
-      let(:lines) do
-        [[108, "The Assembly divided:"], [129, "Ayes 2"], [129, "Mr EXAMPLE"], [129, "Ms SAMPLE"],
-         [270, "Noes 1"], [270, "Mrs PLACEHOLDER"], [108, "Motion agreed to."]]
-      end
-
-      it "lists the ayes" do
-        expect(of_type(:division).first[:ayes]).to eq(["Mr EXAMPLE", "Ms SAMPLE"])
-      end
-
-      it "lists the noes" do
-        expect(of_type(:division).first[:noes]).to eq(["Mrs PLACEHOLDER"])
       end
     end
 
