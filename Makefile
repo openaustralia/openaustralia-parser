@@ -1,4 +1,4 @@
-.PHONY: help setup up services-up down clean clobber status logs shell test lint console pull-xml pull-xml-test fetch-nsw fetch-vic fetch-sa fetch-act check-nsw check-vic check-sa
+.PHONY: help setup up services-up down clean clobber status logs shell test lint console pull-xml pull-xml-test fetch-nsw fetch-vic fetch-sa fetch-act check-nsw check-vic check-sa update-nsw update-vic update-sa update-wa update-act update-nt
 
 help: ## Show this help (the default target)
 	@grep -hE '^[a-zA-Z0-9_.-]+:.*## ' $(MAKEFILE_LIST) | \
@@ -81,3 +81,16 @@ check-vic: ## List the Victorian days since 2010 we don't have yet (or from FROM
 check-sa: ## List the SA days since 2010 we don't have yet (or from FROM= to TO=, default today)
 check-nsw check-vic check-sa: check-%:
 	bin/run fetch-$*.rb --check $(if $(FROM),$(FROM) $(or $(TO),today),--all)
+
+# For production and staging, as twfy's stateupdate loads into the database in its conf/general. Fetches, parses and
+# loads the days missing from the database or changed since. With no dates, the newest 20 chamber days; with FROM or TO,
+# every one in the range. Dates are YYYY-MM-DD, today or yesterday. DRY_RUN=1 only lists the days.
+update-nsw: ## Fetch and load missing or changed NSW days (FROM= TO=, LIMIT=20 or 0 for no limit, DRY_RUN=1)
+update-vic: ## Fetch and load missing or changed Victorian days (FROM= TO=, LIMIT=, DRY_RUN=1)
+update-sa: ## Fetch and load missing or changed SA days (FROM= TO=, LIMIT=, DRY_RUN=1)
+update-wa: ## Fetch and load missing or changed WA days (FROM= TO=, LIMIT=, DRY_RUN=1)
+update-act: ## Fetch, parse and load missing or changed ACT days (FROM= TO=, LIMIT=, DRY_RUN=1)
+update-nt: ## Fetch, parse and load missing or changed NT days (FROM= TO=, LIMIT=, DRY_RUN=1)
+update-nsw update-vic update-sa update-wa update-act update-nt: update-%:
+	STATE_BY_HAND=1 $(if $(FROM),STATE_FROM=$(FROM)) $(if $(TO),STATE_TO=$(TO)) $(if $(LIMIT),STATE_BACKFILL_LIMIT=$(LIMIT)) \
+	  $(if $(DRY_RUN),DRY_RUN=1) ../twfy/scripts/stateupdate $*

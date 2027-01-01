@@ -52,6 +52,13 @@ RSpec.describe StateBackfill do
     expect(loads.map { |dir| File.basename(File.dirname(dir)) }).to eq([assembly, council, council])
   end
 
+  it "leaves out days outside the dates" do
+    job = plan(dates: date..date)
+    [date - 1, date, date + 1].each { |day| offer(job, assembly, day) }
+    run_job(job)
+    expect(loads.map { |dir| File.basename(dir) }).to eq([date.to_s])
+  end
+
   it "repairs a partial final then skips the restored day" do
     [nil, 2, 3].each do |count|
       inventory["assembly"][date.to_s] = { "status" => "final", "count" => count } if count

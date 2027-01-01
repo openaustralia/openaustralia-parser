@@ -13,12 +13,13 @@ class StateBackfill
     def key = "#{folder}/#{date}"
   end
 
-  def initialize(root:, inventory:, load_day:, dry_run: false, limit: 20, today: Date.today)
+  def initialize(root:, inventory:, load_day:, dry_run: false, limit: 20, dates: nil..nil, today: Date.today)
     @root = root
     @inventory = inventory
     @load_day = load_day
     @dry_run = dry_run
     @limit = limit
+    @dates = dates
     @today = today
     @pending = {}
     @checks = {}
@@ -33,7 +34,7 @@ class StateBackfill
   end
 
   def offer(date, folder, version, draft: nil, changed: nil, &download)
-    return if date > @today
+    return if date > @today || !@dates.cover?(date)
 
     day = Day.new(date, folder, Digest::SHA256.hexdigest(JSON.generate(version)), draft, download)
     status = @inventory.fetch(day.chamber)[date.iso8601]

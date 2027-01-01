@@ -4,6 +4,7 @@
 require "bundler/setup"
 require "open3"
 require_relative "lib/state_backfill"
+require_relative "lib/state_fetch_dates"
 require_relative "lib/state_listings"
 
 # Run from twfy's scripts/stateupdate with the sibling parser checkout.
@@ -29,12 +30,21 @@ class SyncState
   private
 
   def sync
-    limit = Integer(ENV.fetch("STATE_BACKFILL_LIMIT", "20"), 10)
+    dates = date("STATE_FROM")..date("STATE_TO")
+    abort "STATE_FROM must not be after STATE_TO" if dates.begin && dates.end && dates.begin > dates.end
+    # Someone who asks for a range wants all of it.
+    limit = Integer(ENV.fetch("STATE_BACKFILL_LIMIT", dates == (nil..nil) ? "20" : "0"), 10)
     abort "STATE_BACKFILL_LIMIT must be non-negative" if limit.negative?
 
     plan = StateBackfill.new(root: @root, inventory: inventory, load_day: method(:load_day),
-                             dry_run: ENV["DRY_RUN"] == "1", limit: limit)
-    StateListings.new(@root, plan).scan(@state)
+                             dry_run: ENV["DRY_RUN"] == "1", limit: limit, dates: dates)
+    StateListings.new(@root, plan, dates: dates, by_hand: ENV["STATE_BY_HAND"] == "1").scan(@state)
+  end
+
+  def date(name)
+    StateFetchDates.parse(ENV.fetch(name), Date.today) if ENV.key?(name)
+  rescue ArgumentError => e
+    abort "#{name}: #{e.message}"
   end
 
   def inventory(*options)
