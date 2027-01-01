@@ -1,6 +1,8 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
+require "bundler/setup"
+
 require "date"
 require "digest"
 require "fileutils"
@@ -10,7 +12,9 @@ require "optparse"
 require "tempfile"
 require "uri"
 
-# Downloads Territory Stories PDFs with their original records and attribution information.
+require_relative "lib/configuration"
+
+# Downloads Territory Stories PDFs with their original records and attribution information into <xml_path>/orig/nt_pdfs.
 class FetchNtPdfs
   class Error < StandardError; end
 
@@ -20,10 +24,13 @@ class FetchNtPdfs
   LICENCE = "https://creativecommons.org/licenses/by/4.0/"
   USER_AGENT = "OpenAustralia.org.au (https://github.com/openaustralia/openaustralia-parser)"
 
-  def self.parse_args(args)
+  def self.parse_args(args, config: nil)
     options = { collection: COLLECTION, delay: 0.5 }
     parser = OptionParser.new do |opts|
-      opts.banner = "Usage: ruby fetch-nt-pdfs.rb [options] <output-dir>"
+      opts.banner = "Usage: fetch-nt-pdfs.rb [options]"
+      opts.on("--output-dir=PATH", "Save into PATH/orig/nt_pdfs instead of conf.xml_path/orig/nt_pdfs") do |path|
+        options[:output_dir] = path
+      end
       opts.on("--collection=NAME", "Territory Stories collection (default 15th assembly 2024 -)") do |name|
         options[:collection] = name
       end
@@ -34,9 +41,10 @@ class FetchNtPdfs
     rescue OptionParser::ParseError => e
       abort "#{e.class}: #{e.message}"
     end
-    abort parser.banner unless args.size == 1
+    abort parser.banner unless args.empty?
     abort "Delay must be non-negative" if options[:delay].negative?
-    options.merge(output_dir: args.first)
+    root = options[:output_dir] || (config || Configuration.new).xml_path
+    options.merge(output_dir: File.join(root, "orig", "nt_pdfs"))
   end
 
   def initialize(output_dir:, collection: COLLECTION, delay: 0.5)
@@ -174,6 +182,8 @@ class FetchNtPdfs
     Tempfile.create([".nt-download-", ".tmp"], @output_dir) do |file|
       file.binmode
       file.write(content)
+      # Tempfile makes files only their owner can read, and Apache serves these.
+      file.chmod(0o644)
       file.close
       File.rename(file.path, File.join(@output_dir, name))
     end

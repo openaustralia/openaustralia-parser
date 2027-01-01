@@ -19,7 +19,7 @@ class FetchVicMembers
   def run
     options = { delay: 0.5, cache_dir: "tmp/vic-members" }
     OptionParser.new do |opts|
-      opts.banner = "Usage: fetch-vic-members.rb [options] <output-dir>"
+      opts.banner = "Usage: fetch-vic-members.rb [options] [output-dir] (default tmp/vic-data)"
       opts.on("--cache-dir=PATH", "Keep fetched member pages here (default tmp/vic-members)") do |path|
         options[:cache_dir] = path
       end
@@ -28,14 +28,15 @@ class FetchVicMembers
       end
     end.parse!(@args)
 
-    unless @args.size == 1
-      puts "Need to supply the folder to write into"
+    if @args.size > 1
+      puts "Give at most one folder to write into"
       exit 1
     end
+    output_dir = @args.fetch(0, "tmp/vic-data")
 
     people, review = VicMembersFetcher.new(cache_dir: options[:cache_dir], delay: options[:delay]).fetch
-    VicMembersFetcher.write(@args[0], people, review)
-    puts "Wrote #{people.size} people to #{@args[0]}, and #{review.size} to check by hand in review.csv"
+    VicMembersFetcher.write(output_dir, people, review)
+    puts "Wrote #{people.size} people to #{output_dir}, and #{review.size} to check by hand in review.csv"
   end
 end
 
