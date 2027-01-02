@@ -193,7 +193,7 @@ class VicMembersFetcher
     title, first, last = split_name(text(document.at_css("main h1")).sub(/\s*\([^)]*\)\s*\z/, ""))
     party = party(document)
     stints = former_stints(document, party)
-    stints = current_stints(document, entry, party) if stints.empty?
+    stints = current_stints(document, entry, party) if stints.empty? && entry["subtitle"] != "Former Member"
     Person.new(id: id, title: title, first_name: first, last_name: last, url: BASE_URL + entry["url"], stints: stints)
   end
 

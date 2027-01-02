@@ -117,6 +117,25 @@ RSpec.describe VicMembersFetcher do
       expect(people[1].stints.map(&:party).uniq).to eq(["Example Party"])
     end
 
+    context "when a former member's page lists no electorate" do
+      before do
+        former = hit("b", "Sam Specimen", "/members/sam/", 9002).merge("subtitle" => "Former Member")
+        stub_request(:get, base).with(query: hash_including("member-electorate" => "Testville")).to_return(
+          body: JSON.generate("result" => { "totalMatching" => 1, "hits" => [former] })
+        )
+        page = '<main><div><h1>Sam Specimen</h1><span class="flex">Former Member</span></div></main>'
+        stub_request(:get, "https://www.parliament.vic.gov.au/members/sam/").to_return(body: page)
+      end
+
+      it "leaves them out of the people" do
+        expect(people.map(&:id)).not_to include(9002)
+      end
+
+      it "lists them for review" do
+        expect(review.map { |entry| entry.slice(:name, :reason) }).to include(name: "Sam Specimen", reason: "the page lists no electorate or house")
+      end
+    end
+
     it "lists someone with no number for review" do
       expect(review).to eq([{ name: "No Photo", url: "https://www.parliament.vic.gov.au/members/no-photo/", reason: "no member number (the list has no photo)" }])
     end
