@@ -224,7 +224,16 @@ RSpec.describe NtMembersBuilder do
     end
 
     it "writes people.csv" do
-      expect(written("people.csv")).to eq("nt id,title,first name,last name\n1,\"\",Ada,Example\n")
+      expect(written("people.csv")).to eq("nt id,title,first name,last name,dob\n1,\"\",Ada,Example\n")
+    end
+
+    it "keeps the dates of birth already in people.csv" do
+      Dir.mktmpdir do |directory|
+        path = File.join(directory, "people.csv")
+        File.write(path, "nt id,title,first name,last name,dob\n1,\"\",Ada,Example,1950-02-03\n")
+        described_class.write(directory, people, builder.review)
+        expect(File.readlines(path).last).to eq("1,\"\",Ada,Example,1950-02-03\n")
+      end
     end
 
     it "writes members.csv" do

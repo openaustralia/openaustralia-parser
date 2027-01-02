@@ -28,7 +28,7 @@ merged since 2018, and from the parser code that reads these files (`lib/people_
 | `data/act/members.csv` | period of service in the ACT Legislative Assembly | `d.m.yyyy` |
 | `data/sa/people.csv` | South Australian member | `yyyy-mm-dd` (dob) |
 | `data/sa/members.csv` | period of service in a South Australian chamber | `d.m.yyyy` |
-| `data/nt/people.csv` | Northern Territory member | |
+| `data/nt/people.csv` | Northern Territory member | `yyyy-mm-dd` (dob) |
 | `data/nt/members.csv` | period of service in the Northern Territory Legislative Assembly | `d.m.yyyy` |
 | `data/tas/people.csv` | Tasmanian member | `yyyy-mm-dd` (dob) |
 | `data/tas/members.csv` | period of service in a Tasmanian chamber | `d.m.yyyy` |
@@ -394,6 +394,11 @@ Members of the Legislative Assembly of the Northern Territory, laid out as the S
 - **nt id** - our own number. The Parliament gives no one an id, so `build-nt-members.rb` numbers people in the order
   they first appear, and keeps the numbers already in `people.csv` when it is run again. twfy derives the person's id
   from it (6,000,000 plus the id).
+- **dob** - date of birth as `yyyy-mm-dd`, entered by hand, as the workbook gives none. `build-nt-members.rb` keeps the
+  dates already in `people.csv`. Use the member's record in Library & Archives NT's
+  [Territory Stories](https://territorystories.nt.gov.au/) if there is one (its Territory Women collection covers many of
+  the women who have been members), otherwise Wikipedia. Leave it blank when there is only a year, or when sources
+  disagree.
 - **member id** - 6,000,000 plus the nt id times ten plus a digit: 1 for a first period, 3 to 9 for later periods.
 
 `build-nt-members.rb` builds both files from the Parliament's members workbook, which has to be downloaded by hand
