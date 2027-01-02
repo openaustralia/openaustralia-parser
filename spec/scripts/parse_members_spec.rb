@@ -54,6 +54,15 @@ RSpec.describe "parse-members.rb", :integration do
     expect(output).to match(/xml2db\.pl/)
   end
 
+  it "leaves the published people alone when someone has no permanent id" do
+    published = File.join(output_dir, "people.xml")
+    File.write(published, "old")
+    allow(CSV).to receive(:read).and_call_original
+    allow(CSV).to receive(:read).with(/person-guids/, anything).and_return([])
+    expect { run_script }.to raise_error(PersonGuids::Error, /federal person 1 has no row/)
+    expect(File.read(published)).to eq("old")
+  end
+
   output_files_list = %w[people.xml representatives.xml senators.xml ministers.xml divisions.xml]
   output_files_list.each do |filename|
     it "produces #{filename} matching expected output" do

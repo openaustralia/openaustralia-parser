@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <people>
- <person id="uk.org.publicwhip/person/10001" latestname="Alice Anderson">
+ <person guid="au.org.openaustralia.person.aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa" id="uk.org.publicwhip/person/10001" latestname="Alice Anderson">
   <office id="uk.org.publicwhip/member/1"/>
  </person>
- <person id="uk.org.publicwhip/person/10002" latestname="Bob Brown">
+ <person guid="au.org.openaustralia.person.bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb" id="uk.org.publicwhip/person/10002" latestname="Bob Brown">
+  <guidredirect newguid="au.org.openaustralia.person.bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb" oldguid="au.org.openaustralia.person.dddddddd-dddd-dddd-dddd-dddddddddddd"/>
   <office current="yes" id="uk.org.publicwhip/member/2"/>
  </person>
- <person id="uk.org.publicwhip/person/10003" latestname="Carol Carter">
+ <person guid="au.org.openaustralia.person.cccccccc-cccc-cccc-cccc-cccccccccccc" id="uk.org.publicwhip/person/10003" latestname="Carol Carter">
   <office current="yes" id="uk.org.publicwhip/lord/100003"/>
  </person>
 </people>

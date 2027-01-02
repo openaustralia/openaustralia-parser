@@ -3,8 +3,8 @@
 require_relative "builder_alpha_attributes"
 
 class PeopleXMLWriter
-  def self.write(people:, people_filename:, members_filename:, senators_filename:, ministers_filename:, divisions_filename:)
-    write_people(people, people_filename)
+  def self.write(people:, people_filename:, members_filename:, senators_filename:, ministers_filename:, divisions_filename:, guids:)
+    write_people(people, people_filename, guids)
     write_members(people, members_filename)
     write_senators(people, senators_filename)
     write_ministers(people, ministers_filename)
@@ -114,13 +114,16 @@ class PeopleXMLWriter
     xml.close
   end
 
-  def self.write_people(people, filename)
+  def self.write_people(people, filename, guids)
+    # Looks everyone up first, so a missing id leaves the published file alone.
+    person_guids = people.map { |person| guids.fetch("federal", person.person_count) }
     xml = File.open(filename, "w")
     x = Builder::XmlMarkup.new(target: xml, indent: 1)
     x.instruct!
     x.people do
-      people.each do |person|
-        x.person(id: person.id, latestname: person.name.informal_name) do
+      people.zip(person_guids).each do |person, guid|
+        x.person(id: person.id, latestname: person.name.informal_name, guid: guid) do
+          guids.write_redirects(x, guid)
           person.house_periods.each do |period|
             if period.current?
               x.office(id: period.id, current: "yes")

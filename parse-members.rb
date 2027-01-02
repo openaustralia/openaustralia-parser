@@ -104,7 +104,7 @@ class ParseMembers
 
     puts "Writing xml files #{output_dir}/{people.xml,representatives.xml,senators.xml,ministers.xml,divisions.xml}..."
     people.write_xml("#{output_dir}/people.xml", "#{output_dir}/representatives.xml", "#{output_dir}/senators.xml",
-                     "#{output_dir}/ministers.xml", "#{output_dir}/divisions.xml")
+                     "#{output_dir}/ministers.xml", "#{output_dir}/divisions.xml", guids: PersonGuids.new(*options[:data_dir]))
 
     command = "#{conf.web_root}/twfy/bin/run scripts/xml2db.pl --members --all --force"
     if options[:load_database]

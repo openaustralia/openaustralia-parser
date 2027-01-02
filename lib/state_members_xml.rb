@@ -6,6 +6,7 @@ require "fileutils"
 require_relative "builder_alpha_attributes"
 require_relative "date_with_future"
 require_relative "people_xml_writer"
+require_relative "person_guids"
 
 # Writes one state's people, members and electorates as XML, in the shape of the federal files, from data/<state>.
 class StateMembersXML
@@ -16,7 +17,7 @@ class StateMembersXML
   # What twfy stores when a start date isn't known.
   UNKNOWN_START = Date.new(1000, 1, 1)
 
-  Term = Struct.new(:id, :person_id, :house, :title, :first_name, :last_name, :electorate, :party, :from, :to, :from_why, :to_why, keyword_init: true) do
+  Term = Struct.new(:id, :person_id, :house, :title, :first_name, :last_name, :electorate, :party, :from, :to, :from_why, :to_why, :guid, keyword_init: true) do
     def gid = "uk.org.publicwhip/member/#{id}"
     def current?(today = Date.today) = (from..to).cover?(today)
   end
@@ -45,7 +46,8 @@ class StateMembersXML
     document(:people) do |x|
       terms.group_by(&:person_id).sort.each do |person_id, person_terms|
         latest = person_terms.max_by(&:from)
-        x.person(id: "uk.org.publicwhip/person/#{person_id}", latestname: "#{latest.first_name} #{latest.last_name}".strip) do
+        x.person(id: "uk.org.publicwhip/person/#{person_id}", latestname: "#{latest.first_name} #{latest.last_name}".strip, guid: latest.guid) do
+          guids.write_redirects(x, latest.guid)
           person_terms.sort_by(&:from).each { |t| x.office(t.current? ? { id: t.gid, current: "yes" } : { id: t.gid }) }
         end
       end
@@ -89,7 +91,8 @@ class StateMembersXML
              title: person["title"].to_s, first_name: person["first name"].to_s, last_name: person["last name"].to_s,
              electorate: row["electorate"].to_s, party: row["party"].to_s, from: from, to: to,
              from_why: PeopleXMLWriter.limit_from_why(row["type of election"]),
-             to_why: ended.nil? && row["reason"].to_s.empty? ? "still_in_office" : PeopleXMLWriter.limit_to_why(row["reason"]))
+             to_why: ended.nil? && row["reason"].to_s.empty? ? "still_in_office" : PeopleXMLWriter.limit_to_why(row["reason"]),
+             guid: guids.fetch(@state.upcase, state_id))
   end
 
   # The name is only there for people reading the file, but it catches a mistyped id, as twfy's StateMembersCsv does.
@@ -107,6 +110,10 @@ class StateMembersXML
   # The person id of each member who is also someone in another parliament.
   def links
     @links ||= rows("person-links.csv").filter_map { |row, _| [row["state id"].to_i, row["person id"].to_i] if row["state"] == @state.upcase }.to_h
+  end
+
+  def guids
+    @guids ||= PersonGuids.new(@data_dir)
   end
 
   def date(text, where)
